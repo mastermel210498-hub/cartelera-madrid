@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-28T12:48",
+ "generado": "2026-11-28T18:53",
  "dias": [
   "2026-11-28",
   "2026-11-29",
@@ -10,25 +10,25 @@
   "2026-12-04"
  ],
  "estado": {
-  "MK2": {
-   "ok": true,
-   "sesiones": 234,
-   "segundos": 2.4
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 132,
-   "segundos": 3.3
-  },
   "Renoir": {
    "ok": true,
    "sesiones": 447,
-   "segundos": 3.7
+   "segundos": 2.9
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 127,
+   "segundos": 4.3
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 216,
+   "segundos": 7.2
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 611,
-   "segundos": 132.4
+   "sesiones": 724,
+   "segundos": 132.3
   }
  },
  "cines": [
@@ -109,6 +109,16 @@
    "web": "https://www.ocinequadernillos.es/",
    "zona": "henares",
    "localidad": "Alcalá de Henares"
+  },
+  {
+   "id": "ocine-plaza-eboli",
+   "nombre": "Ocine Plaza Éboli (Pinto)",
+   "cadena": "Ocine",
+   "lat": 40.240284,
+   "lon": -3.68965,
+   "web": "https://www.ocineplazaeboli.es/",
+   "zona": "sur",
+   "localidad": "Pinto"
   },
   {
    "id": "odeon-alcala-norte",
