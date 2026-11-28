@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-28T18:53",
+ "generado": "2026-11-28T23:13",
  "dias": [
   "2026-11-28",
   "2026-11-29",
@@ -10,25 +10,25 @@
   "2026-12-04"
  ],
  "estado": {
+  "Verdi": {
+   "ok": true,
+   "sesiones": 117,
+   "segundos": 4.1
+  },
   "Renoir": {
    "ok": true,
    "sesiones": 447,
-   "segundos": 2.9
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 127,
-   "segundos": 4.3
+   "segundos": 4.8
   },
   "MK2": {
    "ok": true,
-   "sesiones": 216,
-   "segundos": 7.2
+   "sesiones": 253,
+   "segundos": 5.7
   },
   "Ocine": {
    "ok": true,
    "sesiones": 724,
-   "segundos": 132.3
+   "segundos": 131.5
   }
  },
  "cines": [
@@ -71,6 +71,16 @@
    "web": "https://www.mk2palaciodehielo.es/es/cartelera",
    "zona": "este",
    "localidad": "Madrid (Hortaleza)"
+  },
+  {
+   "id": "mk2-cine-paz",
+   "nombre": "MK2 Cine Paz",
+   "cadena": "MK2",
+   "lat": 40.430995,
+   "lon": -3.702535,
+   "web": "https://www.cinepazmadrid.es/es/cartelera",
+   "zona": "centro",
+   "localidad": "Madrid (Chamberí)"
   },
   {
    "id": "verdi-madrid",
@@ -369,6 +379,12 @@
    "duracion": 106
   },
   {
+   "id": "ballet-el-cascanueces-desde-the-royal-ballet",
+   "titulo": "Ballet El Cascanueces desde The Royal Ballet",
+   "poster": "https://www.cinepazmadrid.es/data/fotos/2627-rbo-cinema-thumbnails-nutcrack64.jpg",
+   "duracion": 140
+  },
+  {
    "id": "carmen-st-margarethen-open-air-opera",
    "titulo": "Carmen (St. Margarethen Open Air Opera)",
    "poster": "https://www.bizcochito.es/img/tt111199-es-pos.webp",
@@ -385,7 +401,7 @@
   {
    "id": "el-director",
    "titulo": "El director",
-   "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004ti.jpg",
+   "poster": "https://media.pillalas.com/imagenes/f2eaf7bcf073da91b63d7e746283c8a318e9f29d4c4d40ba61c66001.jpg",
    "duracion": 115
   },
   {
@@ -507,6 +523,12 @@
    "titulo": "Los juegos del hambre: Amanecer en la cosecha",
    "poster": "https://www.mk2palaciodehielo.es/data/fotos/losjuegos.jpg",
    "duracion": 157
+  },
+  {
+   "id": "los-mejores-cortometrajes-29-de-noviembre",
+   "titulo": "Los mejores cortometrajes - 29 de noviembre",
+   "poster": "https://www.cinepazmadrid.es/data/fotos/ficbueu--29-de-noviembre.jpg",
+   "duracion": 73
   },
   {
    "id": "naza",
