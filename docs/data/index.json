@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T19:23",
+ "generado": "2026-11-29T23:14",
  "dias": [
   "2026-11-29",
   "2026-11-30",
@@ -10,25 +10,25 @@
   "2026-12-05"
  ],
  "estado": {
-  "MK2": {
+  "Verdi": {
    "ok": true,
-   "sesiones": 163,
-   "segundos": 3.1
+   "sesiones": 94,
+   "segundos": 3.2
   },
   "Renoir": {
    "ok": true,
    "sesiones": 371,
-   "segundos": 3.4
+   "segundos": 3.8
   },
-  "Verdi": {
+  "MK2": {
    "ok": true,
-   "sesiones": 103,
-   "segundos": 3.6
+   "sesiones": 146,
+   "segundos": 4.9
   },
   "Ocine": {
    "ok": true,
    "sesiones": 582,
-   "segundos": 117.7
+   "segundos": 113.3
   }
  },
  "cines": [
@@ -375,7 +375,7 @@
   {
    "id": "el-director",
    "titulo": "El director",
-   "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004ti.jpg",
+   "poster": "https://media.pillalas.com/imagenes/f2eaf7bcf073da91b63d7e746283c8a318e9f29d4c4d40ba61c66001.jpg",
    "duracion": 115
   },
   {
