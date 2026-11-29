@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T12:59",
+ "generado": "2026-11-29T19:23",
  "dias": [
   "2026-11-29",
   "2026-11-30",
@@ -10,25 +10,25 @@
   "2026-12-05"
  ],
  "estado": {
+  "MK2": {
+   "ok": true,
+   "sesiones": 163,
+   "segundos": 3.1
+  },
   "Renoir": {
    "ok": true,
    "sesiones": 371,
-   "segundos": 3.6
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 184,
-   "segundos": 4.6
+   "segundos": 3.4
   },
   "Verdi": {
    "ok": true,
-   "sesiones": 109,
-   "segundos": 4.7
+   "sesiones": 103,
+   "segundos": 3.6
   },
   "Ocine": {
    "ok": true,
    "sesiones": 582,
-   "segundos": 113.6
+   "segundos": 117.7
   }
  },
  "cines": [
@@ -610,7 +610,7 @@
   },
   {
    "id": "wild-horse-nine",
-   "titulo": "Wild Horse Nine",
+   "titulo": "Wild horse nine",
    "poster": "https://media.pillalas.com/imagenes/726afb526abffa83cf2bcb9a69c605ec76c37dc25ad047a0dcc02dc5560e90e75a7b97ae.jpg",
    "duracion": 116
   },
