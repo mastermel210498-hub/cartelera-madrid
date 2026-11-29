@@ -1,34 +1,34 @@
 {
- "generado": "2026-11-28T23:13",
+ "generado": "2026-11-29T12:59",
  "dias": [
-  "2026-11-28",
   "2026-11-29",
   "2026-11-30",
   "2026-12-01",
   "2026-12-02",
   "2026-12-03",
-  "2026-12-04"
+  "2026-12-04",
+  "2026-12-05"
  ],
  "estado": {
-  "Verdi": {
-   "ok": true,
-   "sesiones": 117,
-   "segundos": 4.1
-  },
   "Renoir": {
    "ok": true,
-   "sesiones": 447,
-   "segundos": 4.8
+   "sesiones": 371,
+   "segundos": 3.6
   },
   "MK2": {
    "ok": true,
-   "sesiones": 253,
-   "segundos": 5.7
+   "sesiones": 184,
+   "segundos": 4.6
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 109,
+   "segundos": 4.7
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 724,
-   "segundos": 131.5
+   "sesiones": 582,
+   "segundos": 113.6
   }
  },
  "cines": [
@@ -71,16 +71,6 @@
    "web": "https://www.mk2palaciodehielo.es/es/cartelera",
    "zona": "este",
    "localidad": "Madrid (Hortaleza)"
-  },
-  {
-   "id": "mk2-cine-paz",
-   "nombre": "MK2 Cine Paz",
-   "cadena": "MK2",
-   "lat": 40.430995,
-   "lon": -3.702535,
-   "web": "https://www.cinepazmadrid.es/es/cartelera",
-   "zona": "centro",
-   "localidad": "Madrid (Chamberí)"
   },
   {
    "id": "verdi-madrid",
@@ -379,29 +369,13 @@
    "duracion": 106
   },
   {
-   "id": "ballet-el-cascanueces-desde-the-royal-ballet",
-   "titulo": "Ballet El Cascanueces desde The Royal Ballet",
-   "poster": "https://www.cinepazmadrid.es/data/fotos/2627-rbo-cinema-thumbnails-nutcrack64.jpg",
-   "duracion": 140
-  },
-  {
-   "id": "carmen-st-margarethen-open-air-opera",
-   "titulo": "Carmen (St. Margarethen Open Air Opera)",
-   "poster": "https://www.bizcochito.es/img/tt111199-es-pos.webp",
-   "duracion": 150
-  },
-  {
-   "id": "clayface",
-   "titulo": "Clayface"
-  },
-  {
    "id": "como-robar-un-banco",
    "titulo": "Cómo robar un banco"
   },
   {
    "id": "el-director",
    "titulo": "El director",
-   "poster": "https://media.pillalas.com/imagenes/f2eaf7bcf073da91b63d7e746283c8a318e9f29d4c4d40ba61c66001.jpg",
+   "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004ti.jpg",
    "duracion": 115
   },
   {
@@ -525,12 +499,6 @@
    "duracion": 157
   },
   {
-   "id": "los-mejores-cortometrajes-29-de-noviembre",
-   "titulo": "Los mejores cortometrajes - 29 de noviembre",
-   "poster": "https://www.cinepazmadrid.es/data/fotos/ficbueu--29-de-noviembre.jpg",
-   "duracion": 73
-  },
-  {
    "id": "naza",
    "titulo": "Naza",
    "poster": "https://media.pillalas.com/imagenes/726afb526abffa839f49a928edf70529a7dec2d9c2fe80bdcbbf3f05d20a7955536f6e29.jpg",
@@ -569,17 +537,6 @@
   {
    "id": "resident-evil",
    "titulo": "Resident Evil"
-  },
-  {
-   "id": "rompemadrid-domingo-pirata-hook",
-   "titulo": "Rompemadrid Domingo Pirata: Hook",
-   "poster": "https://www.mk2palaciodehielo.es/data/fotos/posterhook.jpg",
-   "duracion": 137
-  },
-  {
-   "id": "rompemadrid-abono-domingo-pirata",
-   "titulo": "ROMPEMADRID: Abono Domingo Pirata",
-   "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004s2.jpg"
   },
   {
    "id": "rose",
