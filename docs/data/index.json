@@ -1,34 +1,34 @@
 {
- "generado": "2026-11-29T23:14",
+ "generado": "2026-11-30T14:43",
  "dias": [
-  "2026-11-29",
   "2026-11-30",
   "2026-12-01",
   "2026-12-02",
   "2026-12-03",
   "2026-12-04",
-  "2026-12-05"
+  "2026-12-05",
+  "2026-12-06"
  ],
  "estado": {
   "Verdi": {
    "ok": true,
-   "sesiones": 94,
-   "segundos": 3.2
+   "sesiones": 86,
+   "segundos": 1.9
   },
   "Renoir": {
    "ok": true,
-   "sesiones": 371,
-   "segundos": 3.8
+   "sesiones": 295,
+   "segundos": 2.4
   },
   "MK2": {
    "ok": true,
-   "sesiones": 146,
-   "segundos": 4.9
+   "sesiones": 190,
+   "segundos": 3.1
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 582,
-   "segundos": 113.3
+   "sesiones": 451,
+   "segundos": 102.5
   }
  },
  "cines": [
@@ -71,6 +71,16 @@
    "web": "https://www.mk2palaciodehielo.es/es/cartelera",
    "zona": "este",
    "localidad": "Madrid (Hortaleza)"
+  },
+  {
+   "id": "mk2-cine-paz",
+   "nombre": "MK2 Cine Paz",
+   "cadena": "MK2",
+   "lat": 40.430995,
+   "lon": -3.702535,
+   "web": "https://www.cinepazmadrid.es/es/cartelera",
+   "zona": "centro",
+   "localidad": "Madrid (Chamberí)"
   },
   {
    "id": "verdi-madrid",
@@ -369,13 +379,23 @@
    "duracion": 106
   },
   {
+   "id": "ballet-el-cascanueces-desde-the-royal-ballet",
+   "titulo": "Ballet El Cascanueces desde The Royal Ballet",
+   "poster": "https://www.cinepazmadrid.es/data/fotos/2627-rbo-cinema-thumbnails-nutcrack64.jpg",
+   "duracion": 140
+  },
+  {
    "id": "como-robar-un-banco",
    "titulo": "Cómo robar un banco"
   },
   {
+   "id": "dune-parte-uno",
+   "titulo": "Dune: Parte Uno"
+  },
+  {
    "id": "el-director",
    "titulo": "El director",
-   "poster": "https://media.pillalas.com/imagenes/f2eaf7bcf073da91b63d7e746283c8a318e9f29d4c4d40ba61c66001.jpg",
+   "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004ti.jpg",
    "duracion": 115
   },
   {
@@ -467,10 +487,6 @@
    "duracion": 106
   },
   {
-   "id": "la-otra-madre",
-   "titulo": "La otra madre"
-  },
-  {
    "id": "la-pieta",
    "titulo": "La pietà",
    "poster": "https://media.pillalas.com/imagenes/71db65bd1feb9609ed54d281569e10a7baa05a2c53d207b4c12e3139.jpg",
@@ -517,16 +533,10 @@
    "duracion": 113
   },
   {
-   "id": "porco-rosso",
-   "titulo": "Porco Rosso",
-   "poster": "https://www.bizcochito.es/img/tt0104652-es-pos.webp",
-   "duracion": 94
-  },
-  {
    "id": "primavera",
    "titulo": "Primavera",
    "poster": "https://www.bizcochito.es/img/tt33586629-es-pos.webp",
-   "duracion": 110
+   "duracion": 111
   },
   {
    "id": "ratones-al-ataque-operacion-navidad",
@@ -610,7 +620,7 @@
   },
   {
    "id": "wild-horse-nine",
-   "titulo": "Wild horse nine",
+   "titulo": "Wild Horse Nine",
    "poster": "https://media.pillalas.com/imagenes/726afb526abffa83cf2bcb9a69c605ec76c37dc25ad047a0dcc02dc5560e90e75a7b97ae.jpg",
    "duracion": 116
   },
