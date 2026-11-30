@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T14:43",
+ "generado": "2026-11-30T23:59",
  "dias": [
   "2026-11-30",
   "2026-12-01",
@@ -12,23 +12,23 @@
  "estado": {
   "Verdi": {
    "ok": true,
-   "sesiones": 86,
-   "segundos": 1.9
+   "sesiones": 68,
+   "segundos": 3.5
   },
   "Renoir": {
    "ok": true,
-   "sesiones": 295,
-   "segundos": 2.4
+   "sesiones": 475,
+   "segundos": 5.3
   },
   "MK2": {
    "ok": true,
-   "sesiones": 190,
-   "segundos": 3.1
+   "sesiones": 145,
+   "segundos": 6.8
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 451,
-   "segundos": 102.5
+   "sesiones": 508,
+   "segundos": 102.2
   }
  },
  "cines": [
@@ -385,8 +385,30 @@
    "duracion": 140
   },
   {
+   "id": "club-kid",
+   "titulo": "Club kid",
+   "poster": "https://media.pillalas.com/imagenes/9cfdd53a98e834a757e045668ec8271d8986fdc117e1c203411fedb1.jpg",
+   "duracion": 126
+  },
+  {
    "id": "como-robar-un-banco",
    "titulo": "Cómo robar un banco"
+  },
+  {
+   "id": "desposados",
+   "titulo": "Desposados"
+  },
+  {
+   "id": "dune",
+   "titulo": "Dune",
+   "poster": "https://media.pillalas.com/imagenes/726afb526abffa83059b71aa0e01d01e76251a6c98f0835c343d08f8ee363662f5b85de6.jpg",
+   "duracion": 155
+  },
+  {
+   "id": "dune-parte-dos",
+   "titulo": "Dune: Parte dos",
+   "poster": "https://media.pillalas.com/imagenes/726afb526abffa83eafbf98671549dfb05a389e6b572e6fbe89ac78d1a46f1b71563bb84.jpg",
+   "duracion": 166
   },
   {
    "id": "dune-parte-uno",
@@ -395,7 +417,7 @@
   {
    "id": "el-director",
    "titulo": "El director",
-   "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004ti.jpg",
+   "poster": "https://media.pillalas.com/imagenes/f2eaf7bcf073da91b63d7e746283c8a318e9f29d4c4d40ba61c66001.jpg",
    "duracion": 115
   },
   {
@@ -439,6 +461,12 @@
    "duracion": 188
   },
   {
+   "id": "fatherland",
+   "titulo": "Fatherland",
+   "poster": "https://media.pillalas.com/imagenes/23ced0fe55a870baeb37574479e059a31715f807f9f84b693d9431d0.jpg",
+   "duracion": 82
+  },
+  {
    "id": "hechizo-bienvenidos-a-hexe",
    "titulo": "Hechizo: Bienvenidos a Hexe",
    "poster": "https://www.mk2palaciodehielo.es/data/fotos/hechizo19.jpg",
@@ -455,6 +483,12 @@
    "titulo": "Hora y veinte",
    "poster": "https://www.bizcochito.es/img/tt30811432-es-pos.webp",
    "duracion": 80
+  },
+  {
+   "id": "i-want-your-sex",
+   "titulo": "I want your sex",
+   "poster": "https://media.pillalas.com/imagenes/b829a3d9275f7b32a73a82a46ed1c68f7320d960762c796739467a68.jpg",
+   "duracion": 90
   },
   {
    "id": "inside-the-uffizi",
@@ -511,8 +545,8 @@
   {
    "id": "los-juegos-del-hambre-amanecer-en-la-cosecha",
    "titulo": "Los juegos del hambre: Amanecer en la cosecha",
-   "poster": "https://www.mk2palaciodehielo.es/data/fotos/losjuegos.jpg",
-   "duracion": 157
+   "poster": "https://media.pillalas.com/imagenes/726afb526abffa8313aebffbc88c58dbad8b45e8a840ef5ca61d67d8087d1d6d18ef77a5.jpg",
+   "duracion": 150
   },
   {
    "id": "naza",
@@ -535,7 +569,7 @@
   {
    "id": "primavera",
    "titulo": "Primavera",
-   "poster": "https://www.bizcochito.es/img/tt33586629-es-pos.webp",
+   "poster": "https://media.pillalas.com/imagenes/fbea892d98a497eb891e456da5fc2df2f25884adc28e2e5c76645cd2.jpg",
    "duracion": 111
   },
   {
@@ -607,6 +641,12 @@
    "duracion": 92
   },
   {
+   "id": "trinidad",
+   "titulo": "Trinidad",
+   "poster": "https://media.pillalas.com/imagenes/abba6ba62b78275792d4c748da47159b37b331cb624c8f569cd9c8be.jpg",
+   "duracion": 115
+  },
+  {
    "id": "un-hombre-en-un-puente",
    "titulo": "Un hombre en un puente",
    "poster": "https://media.pillalas.com/imagenes/2cdaa35604080da853e62f45888824b439018d689f96dde144f32c41.jpg",
@@ -620,7 +660,7 @@
   },
   {
    "id": "wild-horse-nine",
-   "titulo": "Wild Horse Nine",
+   "titulo": "Wild horse nine",
    "poster": "https://media.pillalas.com/imagenes/726afb526abffa83cf2bcb9a69c605ec76c37dc25ad047a0dcc02dc5560e90e75a7b97ae.jpg",
    "duracion": 116
   },
