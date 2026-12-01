@@ -29,7 +29,7 @@
 "el-gato-con-sombrero": {
 "primera": "2026-11-16",
 "titulo": "El gato con sombrero",
-"ultima": "2026-12-03",
+"ultima": "2026-12-07",
 "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004s1.jpg"
 },
 "scrooge-y-los-fantasmas-de-la-navidad": {
@@ -100,8 +100,8 @@
 "tiempos-de-ilusion": {
 "primera": "2026-11-16",
 "titulo": "Tiempos de ilusión",
-"ultima": "2026-12-03",
-"poster": "https://media.pillalas.com/imagenes/726afb526abffa8345521d25e2a4480ad1250167ef633067346b55bfb75f7f7945aa6b35.jpg"
+"ultima": "2026-12-04",
+"poster": "https://www.bizcochito.es/img/tt36842933-es-pos.webp"
 },
 "leviticus": {
 "primera": "2026-11-16",
@@ -130,7 +130,7 @@
 "ratones-al-ataque-operacion-navidad": {
 "primera": "2026-11-16",
 "titulo": "Ratones al ataque: Operación Navidad",
-"ultima": "2026-12-03",
+"ultima": "2026-12-07",
 "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004sq.jpg"
 },
 "me-entiendes-o-te-lo-explico": {
@@ -181,7 +181,7 @@
 "en-el-corazon-de-la-bestia": {
 "primera": "2026-11-16",
 "titulo": "En el corazón de la bestia",
-"ultima": "2026-12-03"
+"ultima": "2026-12-07"
 },
 "la-otra-madre": {
 "primera": "2026-11-16",
@@ -215,7 +215,7 @@
 "leones-en-invierno": {
 "primera": "2026-11-16",
 "titulo": "Leones en Invierno",
-"ultima": "2026-12-03"
+"ultima": "2026-12-06"
 },
 "los-rivales-de-amziah-king": {
 "primera": "2026-11-16",
@@ -225,7 +225,7 @@
 "resident-evil": {
 "primera": "2026-11-16",
 "titulo": "Resident Evil",
-"ultima": "2026-12-03"
+"ultima": "2026-12-07"
 },
 "ramayana-el-nacimiento-de-una-leyenda": {
 "primera": "2026-11-16",
@@ -308,7 +308,7 @@
 "primera": "2026-11-20",
 "titulo": "El director",
 "ultima": "2026-12-07",
-"poster": "https://media.pillalas.com/imagenes/f2eaf7bcf073da91b63d7e746283c8a318e9f29d4c4d40ba61c66001.jpg"
+"poster": "https://www.cinepazmadrid.es/data/fotos/el-director-110543.jpg"
 },
 "diversion-navidena-con-peppa-la-experiencia-en-cines": {
 "primera": "2026-11-21",
@@ -462,7 +462,7 @@
 "primera": "2026-11-27",
 "titulo": "Hechizo: Bienvenidos a Hexe",
 "ultima": "2026-12-07",
-"poster": "https://www.mk2palaciodehielo.es/data/fotos/hechizo19.jpg"
+"poster": "https://www.bizcochito.es/img/tt38077943-es-pos.webp"
 },
 "porco-rosso": {
 "primera": "2026-11-27",
@@ -504,7 +504,7 @@
 "primera": "2026-11-27",
 "titulo": "Ahora los suegros son ellos",
 "ultima": "2026-12-07",
-"poster": "https://www.mk2palaciodehielo.es/data/fotos/ahora-los-suegros-son-ellos-110536-.jpg"
+"poster": "https://www.bizcochito.es/img/tt34966140-es-pos.webp"
 },
 "haz-que-pare": {
 "primera": "2026-11-28",
@@ -515,7 +515,7 @@
 "oro-sin-ley": {
 "primera": "2026-11-27",
 "titulo": "Oro sin ley",
-"ultima": "2026-12-03",
+"ultima": "2026-12-07",
 "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004tr.jpg"
 },
 "oro-sin-ley-el-peso-de-la-libertad": {
@@ -558,7 +558,7 @@
 "primera": "2026-12-01",
 "titulo": "Primavera",
 "ultima": "2026-12-07",
-"poster": "https://media.pillalas.com/imagenes/fbea892d98a497eb891e456da5fc2df2f25884adc28e2e5c76645cd2.jpg"
+"poster": "https://www.bizcochito.es/img/tt33586629-es-pos.webp"
 },
 "fanny-y-alexander": {
 "primera": "2026-12-01",
@@ -646,5 +646,31 @@
 "primera": "2026-12-05",
 "titulo": "Concierto de Navidad de André Rieu 2026: \"Let It Snow\"",
 "ultima": "2026-12-06"
+},
+"burundanga": {
+"primera": "2026-12-04",
+"titulo": "Burundanga",
+"ultima": "2026-12-07"
+},
+"momonsters-la-pelicula-de-navidad": {
+"primera": "2026-12-04",
+"titulo": "Momonsters. La película de navidad",
+"ultima": "2026-12-07"
+},
+"noche-de-paz-2": {
+"primera": "2026-12-04",
+"titulo": "Noche de paz 2",
+"ultima": "2026-12-07"
+},
+"spider-man-brand-new-day": {
+"primera": "2026-12-04",
+"titulo": "Spider-man: Brand New Day",
+"ultima": "2026-12-07"
+},
+"luciano-pavarotti-live-from-central-park": {
+"primera": "2026-12-06",
+"titulo": "Luciano Pavarotti: Live from Central Park",
+"ultima": "2026-12-06",
+"poster": "https://www.bizcochito.es/img/tt26740915-es-pos.webp"
 }
 }
