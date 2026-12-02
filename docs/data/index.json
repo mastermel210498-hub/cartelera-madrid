@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T08:26",
+ "generado": "2026-12-02T14:14",
  "dias": [
   "2026-12-02",
   "2026-12-03",
@@ -12,23 +12,23 @@
  "estado": {
   "Verdi": {
    "ok": true,
-   "sesiones": 168,
-   "segundos": 3.1
+   "sesiones": 164,
+   "segundos": 3.2
   },
   "Renoir": {
    "ok": true,
    "sesiones": 526,
-   "segundos": 4.4
+   "segundos": 4.2
   },
   "MK2": {
    "ok": true,
    "sesiones": 430,
-   "segundos": 4.6
+   "segundos": 7.8
   },
   "Ocine": {
    "ok": true,
    "sesiones": 895,
-   "segundos": 171.3
+   "segundos": 168.9
   }
  },
  "cines": [
@@ -556,11 +556,7 @@
   },
   {
    "id": "momonsters-la-pelicula-de-navidad",
-   "titulo": "Momonsters. La película de navidad"
-  },
-  {
-   "id": "momonsters-pelicula-de-navidad",
-   "titulo": "Momonsters. Película de navidad",
+   "titulo": "Momonsters. La película de navidad",
    "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004u2.jpg",
    "duracion": 70
   },
