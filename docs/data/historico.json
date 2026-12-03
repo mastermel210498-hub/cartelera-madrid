@@ -100,8 +100,8 @@
 "tiempos-de-ilusion": {
 "primera": "2026-11-16",
 "titulo": "Tiempos de ilusión",
-"ultima": "2026-12-04",
-"poster": "https://media.pillalas.com/imagenes/726afb526abffa8345521d25e2a4480ad1250167ef633067346b55bfb75f7f7945aa6b35.jpg"
+"ultima": "2026-12-09",
+"poster": "https://www.bizcochito.es/img/tt36842933-es-pos.webp"
 },
 "leviticus": {
 "primera": "2026-11-16",
@@ -558,7 +558,7 @@
 "primera": "2026-12-01",
 "titulo": "Primavera",
 "ultima": "2026-12-09",
-"poster": "https://media.pillalas.com/imagenes/fbea892d98a497eb891e456da5fc2df2f25884adc28e2e5c76645cd2.jpg"
+"poster": "https://www.bizcochito.es/img/tt33586629-es-pos.webp"
 },
 "fanny-y-alexander": {
 "primera": "2026-12-01",
@@ -682,5 +682,11 @@
 "titulo": "Momonsters. Película de navidad",
 "ultima": "2026-12-08",
 "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004u2.jpg"
+},
+"el-coleccionista-danes": {
+"primera": "2026-12-09",
+"titulo": "El coleccionista danés",
+"ultima": "2026-12-09",
+"poster": "https://www.bizcochito.es/img/tt16379208-es-pos.webp"
 }
 }

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T03:23",
+ "generado": "2026-12-03T13:09",
  "dias": [
   "2026-12-03",
   "2026-12-04",
@@ -10,27 +10,25 @@
   "2026-12-09"
  ],
  "estado": {
+  "MK2": {
+   "ok": true,
+   "sesiones": 436,
+   "segundos": 2.9
+  },
   "Verdi": {
-   "ok": false,
-   "sesiones": 0,
-   "error": "0 sesiones",
-   "segundos": 0.3,
-   "reutilizadas": 145
+   "ok": true,
+   "sesiones": 162,
+   "segundos": 3.1
   },
   "Renoir": {
    "ok": true,
    "sesiones": 526,
-   "segundos": 3.4
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 435,
-   "segundos": 16.2
+   "segundos": 3.9
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 841,
-   "segundos": 368.0
+   "sesiones": 899,
+   "segundos": 176.7
   }
  },
  "cines": [
@@ -393,6 +391,10 @@
    "duracion": 126
   },
   {
+   "id": "concierto-de-navidad-de-andre-rieu-2026-let-it-snow",
+   "titulo": "Concierto de Navidad de André Rieu 2026: \"Let It Snow\""
+  },
+  {
    "id": "como-robar-un-banco",
    "titulo": "Cómo robar un banco"
   },
@@ -417,6 +419,12 @@
   {
    "id": "dune-parte-uno",
    "titulo": "Dune: Parte Uno"
+  },
+  {
+   "id": "el-coleccionista-danes",
+   "titulo": "El coleccionista danés",
+   "poster": "https://www.bizcochito.es/img/tt16379208-es-pos.webp",
+   "duracion": 82
   },
   {
    "id": "el-director",
@@ -573,7 +581,7 @@
   {
    "id": "primavera",
    "titulo": "Primavera",
-   "poster": "https://media.pillalas.com/imagenes/fbea892d98a497eb891e456da5fc2df2f25884adc28e2e5c76645cd2.jpg",
+   "poster": "https://www.bizcochito.es/img/tt33586629-es-pos.webp",
    "duracion": 111
   },
   {
@@ -639,8 +647,8 @@
   {
    "id": "tiempos-de-ilusion",
    "titulo": "Tiempos de ilusión",
-   "poster": "https://media.pillalas.com/imagenes/726afb526abffa8345521d25e2a4480ad1250167ef633067346b55bfb75f7f7945aa6b35.jpg",
-   "duracion": 119
+   "poster": "https://www.bizcochito.es/img/tt36842933-es-pos.webp",
+   "duracion": 116
   },
   {
    "id": "tokyo-godfathers",
