@@ -1,34 +1,36 @@
 {
- "generado": "2026-12-02T14:14",
+ "generado": "2026-12-03T03:23",
  "dias": [
-  "2026-12-02",
   "2026-12-03",
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
   "2026-12-07",
-  "2026-12-08"
+  "2026-12-08",
+  "2026-12-09"
  ],
  "estado": {
   "Verdi": {
-   "ok": true,
-   "sesiones": 164,
-   "segundos": 3.2
+   "ok": false,
+   "sesiones": 0,
+   "error": "0 sesiones",
+   "segundos": 0.3,
+   "reutilizadas": 145
   },
   "Renoir": {
    "ok": true,
    "sesiones": 526,
-   "segundos": 4.2
+   "segundos": 3.4
   },
   "MK2": {
    "ok": true,
-   "sesiones": 430,
-   "segundos": 7.8
+   "sesiones": 435,
+   "segundos": 16.2
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 895,
-   "segundos": 168.9
+   "sesiones": 841,
+   "segundos": 368.0
   }
  },
  "cines": [
@@ -391,10 +393,6 @@
    "duracion": 126
   },
   {
-   "id": "concierto-de-navidad-de-andre-rieu-2026-let-it-snow",
-   "titulo": "Concierto de Navidad de André Rieu 2026: \"Let It Snow\""
-  },
-  {
    "id": "como-robar-un-banco",
    "titulo": "Cómo robar un banco"
   },
@@ -491,12 +489,6 @@
    "duracion": 90
   },
   {
-   "id": "inside-the-uffizi",
-   "titulo": "Inside the Uffizi",
-   "poster": "https://www.bizcochito.es/img/tt15583714-es-pos.webp",
-   "duracion": 96
-  },
-  {
    "id": "iron-boy",
    "titulo": "Iron boy",
    "poster": "https://media.pillalas.com/imagenes/4741fcae8bb23ffe2346487f5cba58ffe21058eafd2cc4347a8a2483.jpg",
@@ -529,12 +521,6 @@
   {
    "id": "leones-en-invierno",
    "titulo": "Leones en Invierno"
-  },
-  {
-   "id": "leviticus",
-   "titulo": "Leviticus",
-   "poster": "https://media.pillalas.com/imagenes/726afb526abffa83f915849a29ed8d5bac27efdfc140c03ab35e3f58b3d55b7c31fe1a4e.jpg",
-   "duracion": 88
   },
   {
    "id": "lisboa-story",
@@ -587,7 +573,7 @@
   {
    "id": "primavera",
    "titulo": "Primavera",
-   "poster": "https://www.bizcochito.es/img/tt33586629-es-pos.webp",
+   "poster": "https://media.pillalas.com/imagenes/fbea892d98a497eb891e456da5fc2df2f25884adc28e2e5c76645cd2.jpg",
    "duracion": 111
   },
   {
@@ -653,8 +639,8 @@
   {
    "id": "tiempos-de-ilusion",
    "titulo": "Tiempos de ilusión",
-   "poster": "https://www.bizcochito.es/img/tt36842933-es-pos.webp",
-   "duracion": 116
+   "poster": "https://media.pillalas.com/imagenes/726afb526abffa8345521d25e2a4480ad1250167ef633067346b55bfb75f7f7945aa6b35.jpg",
+   "duracion": 119
   },
   {
    "id": "tokyo-godfathers",
