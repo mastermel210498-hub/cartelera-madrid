@@ -1,36 +1,34 @@
 {
- "generado": "2026-12-03T18:26",
+ "generado": "2026-12-04T05:35",
  "dias": [
-  "2026-12-03",
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
   "2026-12-07",
   "2026-12-08",
-  "2026-12-09"
+  "2026-12-09",
+  "2026-12-10"
  ],
  "estado": {
   "Verdi": {
-   "ok": false,
-   "sesiones": 0,
-   "error": "0 sesiones",
-   "segundos": 0.3,
-   "reutilizadas": 152
-  },
-  "MK2": {
    "ok": true,
-   "sesiones": 412,
-   "segundos": 2.7
+   "sesiones": 166,
+   "segundos": 4.4
   },
   "Renoir": {
    "ok": true,
-   "sesiones": 526,
-   "segundos": 2.8
+   "sesiones": 525,
+   "segundos": 5.8
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 440,
+   "segundos": 6.1
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 899,
-   "segundos": 173.0
+   "sesiones": 909,
+   "segundos": 171.1
   }
  },
  "cines": [
@@ -397,10 +395,6 @@
    "titulo": "Concierto de Navidad de André Rieu 2026: \"Let It Snow\""
   },
   {
-   "id": "como-robar-un-banco",
-   "titulo": "Cómo robar un banco"
-  },
-  {
    "id": "desposados",
    "titulo": "Desposados",
    "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004tz.jpg",
@@ -435,6 +429,12 @@
    "duracion": 115
   },
   {
+   "id": "el-dulce-porvenir",
+   "titulo": "El dulce porvenir",
+   "poster": "https://www.bizcochito.es/img/tt0120255-es-pos.webp",
+   "duracion": 112
+  },
+  {
    "id": "el-gato-con-sombrero",
    "titulo": "El gato con sombrero",
    "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004s1.jpg",
@@ -445,12 +445,6 @@
    "titulo": "El mal padre",
    "poster": "https://media.pillalas.com/imagenes/726afb526abffa83ad9761c875da7afd0b06e8e4cda16b52b1c4eb93e415fdf3a7cd7175.jpg",
    "duracion": 120
-  },
-  {
-   "id": "el-precio-de-la-red",
-   "titulo": "El precio de la red",
-   "poster": "https://media.pillalas.com/imagenes/726afb526abffa83cd53d56a34175822a29ca27295096337c63a4692152e4bedcfa84cd2.jpg",
-   "duracion": 112
   },
   {
    "id": "el-ser-querido",
@@ -481,28 +475,10 @@
    "duracion": 100
   },
   {
-   "id": "hora-y-veinte",
-   "titulo": "Hora y veinte",
-   "poster": "https://www.bizcochito.es/img/tt30811432-es-pos.webp",
-   "duracion": 80
-  },
-  {
    "id": "i-want-your-sex",
    "titulo": "I want your sex",
    "poster": "https://media.pillalas.com/imagenes/b829a3d9275f7b32a73a82a46ed1c68f7320d960762c796739467a68.jpg",
    "duracion": 90
-  },
-  {
-   "id": "iron-boy",
-   "titulo": "Iron boy",
-   "poster": "https://media.pillalas.com/imagenes/4741fcae8bb23ffe2346487f5cba58ffe21058eafd2cc4347a8a2483.jpg",
-   "duracion": 90
-  },
-  {
-   "id": "jaleos",
-   "titulo": "Jaleos",
-   "poster": "https://media.pillalas.com/imagenes/726afb526abffa831e10982bc078ea7d200e3ea44e3e98e2d1425c105961f27a80d8d4f3.jpg",
-   "duracion": 80
   },
   {
    "id": "la-bola-negra",
@@ -517,20 +493,14 @@
    "duracion": 106
   },
   {
-   "id": "la-pieta",
-   "titulo": "La pietà",
-   "poster": "https://media.pillalas.com/imagenes/71db65bd1feb9609ed54d281569e10a7baa05a2c53d207b4c12e3139.jpg",
-   "duracion": 82
-  },
-  {
    "id": "leones-en-invierno",
    "titulo": "Leones en Invierno"
   },
   {
-   "id": "lisboa-story",
-   "titulo": "Lisboa Story",
-   "poster": "https://www.bizcochito.es/img/tt0110361-es-pos.webp",
-   "duracion": 100
+   "id": "los-cazafantasmas",
+   "titulo": "Los cazafantasmas",
+   "poster": "https://media.pillalas.com/imagenes/f0c30214016845ca56d1414dfb83aa027833600d79e1b363fcc19431.jpg",
+   "duracion": 105
   },
   {
    "id": "los-juegos-del-hambre-amanecer-en-la-cosecha",
@@ -577,7 +547,7 @@
   {
    "id": "primavera",
    "titulo": "Primavera",
-   "poster": "https://media.pillalas.com/imagenes/fbea892d98a497eb891e456da5fc2df2f25884adc28e2e5c76645cd2.jpg",
+   "poster": "https://www.bizcochito.es/img/tt33586629-es-pos.webp",
    "duracion": 111
   },
   {
@@ -601,12 +571,6 @@
    "titulo": "Ruega por nosotras",
    "poster": "https://media.pillalas.com/imagenes/726afb526abffa832dd89fb595e81297ccc3ce69d983d06280c57cd1e36185404b19dbf2.jpg",
    "duracion": 136
-  },
-  {
-   "id": "sacamantecas",
-   "titulo": "Sacamantecas",
-   "poster": "https://media.pillalas.com/imagenes/726afb526abffa83befb8cb206d34654260239441bb501e27b1d20a0f104525d81368dc8.jpg",
-   "duracion": 105
   },
   {
    "id": "sanguine",
@@ -637,38 +601,22 @@
    "duracion": 154
   },
   {
-   "id": "tadeo-jones-y-la-lampara-maravillosa",
-   "titulo": "Tadeo Jones y la lámpara maravillosa"
-  },
-  {
    "id": "tiempos-de-ilusion",
    "titulo": "Tiempos de ilusión",
-   "poster": "https://media.pillalas.com/imagenes/726afb526abffa8345521d25e2a4480ad1250167ef633067346b55bfb75f7f7945aa6b35.jpg",
-   "duracion": 119
+   "poster": "https://www.bizcochito.es/img/tt36842933-es-pos.webp",
+   "duracion": 116
   },
   {
-   "id": "tokyo-godfathers",
-   "titulo": "Tokyo godfathers",
-   "poster": "https://media.pillalas.com/imagenes/bc7c43ebcfd3a016c13bc4d914ceb2911bc79c2f31233fdcd1b64088.jpg",
-   "duracion": 92
+   "id": "todos-somos-gaza",
+   "titulo": "Todos somos gaza",
+   "poster": "https://www.mk2palaciodehielo.es/data/fotos/cartel-todosomosgaza-a3-scaled97.jpg",
+   "duracion": 106
   },
   {
    "id": "trinidad",
    "titulo": "Trinidad",
    "poster": "https://media.pillalas.com/imagenes/abba6ba62b78275792d4c748da47159b37b331cb624c8f569cd9c8be.jpg",
    "duracion": 115
-  },
-  {
-   "id": "un-hombre-en-un-puente",
-   "titulo": "Un hombre en un puente",
-   "poster": "https://media.pillalas.com/imagenes/2cdaa35604080da853e62f45888824b439018d689f96dde144f32c41.jpg",
-   "duracion": 117
-  },
-  {
-   "id": "wicker",
-   "titulo": "Wicker",
-   "poster": "https://media.pillalas.com/imagenes/726afb526abffa83d5bf4e792081a9ede9e980410467ef4083dfe33e70be35d5e3a7576e.jpg",
-   "duracion": 105
   },
   {
    "id": "wild-horse-nine",
