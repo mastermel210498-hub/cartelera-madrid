@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T05:35",
+ "generado": "2026-12-04T19:31",
  "dias": [
   "2026-12-04",
   "2026-12-05",
@@ -10,25 +10,25 @@
   "2026-12-10"
  ],
  "estado": {
-  "Verdi": {
+  "MK2": {
    "ok": true,
-   "sesiones": 166,
-   "segundos": 4.4
+   "sesiones": 412,
+   "segundos": 3.3
   },
   "Renoir": {
    "ok": true,
    "sesiones": 525,
-   "segundos": 5.8
+   "segundos": 3.5
   },
-  "MK2": {
+  "Verdi": {
    "ok": true,
-   "sesiones": 440,
-   "segundos": 6.1
+   "sesiones": 154,
+   "segundos": 4.9
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 909,
-   "segundos": 171.1
+   "sesiones": 888,
+   "segundos": 173.6
   }
  },
  "cines": [
