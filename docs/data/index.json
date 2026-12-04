@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T19:31",
+ "generado": "2026-12-04T23:39",
  "dias": [
   "2026-12-04",
   "2026-12-05",
@@ -10,25 +10,25 @@
   "2026-12-10"
  ],
  "estado": {
-  "MK2": {
+  "Verdi": {
    "ok": true,
-   "sesiones": 412,
-   "segundos": 3.3
+   "sesiones": 146,
+   "segundos": 3.1
   },
   "Renoir": {
    "ok": true,
    "sesiones": 525,
-   "segundos": 3.5
+   "segundos": 4.3
   },
-  "Verdi": {
+  "MK2": {
    "ok": true,
-   "sesiones": 154,
-   "segundos": 4.9
+   "sesiones": 387,
+   "segundos": 6.5
   },
   "Ocine": {
    "ok": true,
    "sesiones": 888,
-   "segundos": 173.6
+   "segundos": 168.9
   }
  },
  "cines": [
@@ -425,7 +425,7 @@
   {
    "id": "el-director",
    "titulo": "El director",
-   "poster": "https://www.cinepazmadrid.es/data/fotos/el-director-110543.jpg",
+   "poster": "https://media.pillalas.com/imagenes/f2eaf7bcf073da91b63d7e746283c8a318e9f29d4c4d40ba61c66001.jpg",
    "duracion": 115
   },
   {
