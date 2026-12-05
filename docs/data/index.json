@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T13:16",
+ "generado": "2026-12-05T13:23",
  "dias": [
   "2026-12-05",
   "2026-12-06",
@@ -13,28 +13,31 @@
   "MK2": {
    "ok": true,
    "sesiones": 375,
-   "segundos": 2.9
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 140,
-   "segundos": 3.1
+   "segundos": 2.3
   },
   "Renoir": {
    "ok": true,
    "sesiones": 451,
-   "segundos": 3.8
+   "segundos": 2.3
+  },
+  "Verdi": {
+   "ok": false,
+   "sesiones": 0,
+   "error": "0 sesiones",
+   "segundos": 61.3,
+   "reutilizadas": 139
   },
   "Ocine": {
    "ok": true,
    "sesiones": 765,
-   "segundos": 162.0
+   "segundos": 160.3
   },
   "Yelmo": {
    "ok": false,
    "sesiones": 0,
    "error": "0 sesiones",
-   "segundos": 188.6
+   "segundos": 193.1,
+   "reutilizadas": 0
   }
  },
  "cines": [
@@ -567,7 +570,7 @@
   {
    "id": "primavera",
    "titulo": "Primavera",
-   "poster": "https://www.bizcochito.es/img/tt33586629-es-pos.webp",
+   "poster": "https://media.pillalas.com/imagenes/fbea892d98a497eb891e456da5fc2df2f25884adc28e2e5c76645cd2.jpg",
    "duracion": 111
   },
   {
