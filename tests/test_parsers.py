@@ -324,10 +324,10 @@ def test_tmdb_eleccion_y_ficha_sin_tocar_carteles(tmp_path):
     out = enriquecer(tmp_path / "data", token="x", cliente=Cli())
     assert out["tmdb_con_ficha"] == 1
     idx = _j.loads((tmp_path / "data" / "index.json").read_text())
-    assert idx["peliculas"][0]["poster"] == "https://cadena/p.jpg"  # el cartel NO cambia
+    assert idx["peliculas"][0]["poster"] == "https://image.tmdb.org/t/p/w342/p.jpg"  # cartel de TMDB
     generar(tmp_path)
     ficha = (tmp_path / "pelicula" / "hamnet" / "index.html").read_text()
     assert "Shakespeare y Agnes." in ficha and "Chloé Zhao" in ficha and "Jessie Buckley" in ficha
-    assert "image.tmdb.org" not in ficha and "no está respaldado ni certificado por TMDB" in ficha
+    assert "image.tmdb.org" in ficha and "no está respaldado ni certificado por TMDB" in ficha
     # sin token: no rompe nada
     assert enriquecer(tmp_path / "data", token="")["token"] is False
