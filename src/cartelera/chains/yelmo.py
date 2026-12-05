@@ -146,7 +146,14 @@ class Yelmo(Scraper):
                 await page.wait_for_selector(".mf-schedules-date-item", timeout=45_000)
                 await page.wait_for_selector(".mf-schedules-schedule-section", timeout=45_000)
             except Exception as e:
-                self.log.warning("%s: no carga la vista de horarios (%s)", cine.nombre, e)
+                try:  # qué está viendo el navegador (redirección por país, aviso de cookies...)
+                    visto = await page.evaluate(
+                        "() => location.href + ' | ' + document.title + ' | '"
+                        " + document.body.innerText.replace(/\\s+/g, ' ').slice(0, 300)"
+                    )
+                except Exception:
+                    visto = "?"
+                self.log.warning("%s: no carga la vista de horarios (%s) — %s", cine.nombre, e, visto)
                 await ctx.fetch.dump_page(page, f"yelmo_{cine.id}_error")
                 return res
 
