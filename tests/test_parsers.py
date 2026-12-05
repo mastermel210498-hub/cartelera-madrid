@@ -377,3 +377,49 @@ def test_versiones_mk2_y_verdi():
     )
     s = mk2.parse_cartelera(html_mk2, POR_ID["mk2-cine-paz"], date(2026, 12, 5))
     assert [(x.inicio.hour, x.version) for x in s] == [(19, "VOSE"), (21, None)]
+
+
+def test_golem_embajadores_cineteca():
+    from cartelera.chains import cineteca, embajadores, golem
+
+    g = (
+        '<table><tr><td bgcolor="#ffffff"><table><tr><td><a href="/golem/pelicula/Rose-(V.O.S.E.)" '
+        'class="txtNegXXL m5"> Rose (V.O.S.E.) </a></td></tr></table>'
+        '<img src="/golem/carteles/r.jpg" class="bordeCartel">'
+        '<span class="horaXXXL">16:10</span><a href="/golem/urlcheck.php?idCine=8&perfCode=1" class="horaXXXL">22:15</a>'
+        '</td></tr></table>'
+    )
+    s = golem.parse_dia(g, POR_ID["golem-madrid"], date(2026, 12, 6))
+    assert [(x.inicio.hour, x.titulo) for x in s] == [(16, "Rose (V.O.S.E.)"), (22, "Rose (V.O.S.E.)")]
+    assert s[1].url.startswith("https://www.golem.es/golem/urlcheck.php") and s[0].poster.endswith("/r.jpg")
+    assert golem.url_dia(POR_ID["golem-madrid"], date(2026, 12, 6)).endswith("/golem-madrid/20261206")
+
+    e = (
+        '<li class="movie"><div class="poster"><img src="https://cinesembajadores.es/p.jpg"></div>'
+        '<div class="info"><h2><a href="https://cinesembajadores.es/pelicula/x/">Hechizo (DOBLADA AL ESPAÑOL)</a></h2>'
+        '<ul><li class="minutos">100 min.</li><li class="doblaje">V.E.</li></ul>'
+        '<span data-recinto="Cines Embajadores" data-direccion="Gta." data-sala="Emb2" data-dia="06/12" data-hora="18:00">'
+        '<a class="compraTicket" href="https://www.reservaentradas.com/entrada/1/">18:00</a></span>'
+        '<span data-recinto="Cine Embajadores Río" data-direccion="Calle Ercilla, 53" data-sala="RIO 5" '
+        'data-dia="06/12" data-hora="20:15"><a href="https://www.reservaentradas.com/entrada/2/">20:15</a></span>'
+        '</div></li>'
+    )
+    cines = {c.id: c for c in (POR_ID["embajadores"], POR_ID["embajadores-rio"])}
+    s = embajadores.parse_dia(e, cines, date(2026, 12, 5))
+    assert [(x.cine_id, x.sala, x.inicio.hour) for x in s] == [("embajadores", "2", 18), ("embajadores-rio", "5", 20)]
+    assert s[0].titulo == "Hechizo" and s[0].version == "Castellano" and s[0].duracion_min == 100
+    assert embajadores.version_emb("V.O.S.E.") == "VOSE" and embajadores.version_emb("V.O.") == "VO"
+
+    c = (
+        '<div><div class="image-holder"><img src="/sites/x.jpg"></div><div class="content-wrap">'
+        '<span class="fCategory"><a>FESTIVALES</a></span><h2 class="title"><a href="/programacion/sonata">Sonata</a></h2>'
+        '<div class="field-name-field-duration"><span>(118\')</span></div>'
+        '<div class="field field--name-field-dias-de-proyeccion field__items">'
+        '<div><strong>Diciembre</strong>: Vie-4 (20:00), Sáb-5 (17:00 y 19:30)</div>'
+        '<div><strong>Enero</strong>: Sáb-2 (18:00)</div></div></div></div>'
+    )
+    s = cineteca.parse_lista(c, POR_ID["cineteca-madrid"], date(2026, 12, 5))
+    assert [(x.inicio.month, x.inicio.day, x.inicio.hour) for x in s] == [
+        (12, 4, 20), (12, 5, 17), (12, 5, 19), (1, 2, 18)]
+    assert s[-1].inicio.year == 2027 and s[0].eventos == ["Festivales"] and s[0].duracion_min == 118
+    assert s[0].url == "https://www.cinetecamadrid.com/programacion/sonata"
