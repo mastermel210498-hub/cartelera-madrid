@@ -423,3 +423,45 @@ def test_golem_embajadores_cineteca():
         (12, 4, 20), (12, 5, 17), (12, 5, 19), (1, 2, 18)]
     assert s[-1].inicio.year == 2027 and s[0].eventos == ["Festivales"] and s[0].duracion_min == 118
     assert s[0].url == "https://www.cinetecamadrid.com/programacion/sonata"
+
+
+def test_berlanga_circulo_callao():
+    from cartelera.chains import berlanga, callao, circulo
+
+    b = (
+        '<div class="card"><img src="https://salaberlanga.com/p.jpg"><div class="categoria-sala-berlanga"><p>Cine</p></div>'
+        '<h5 class="card-title"><a href="https://salaberlanga.com/actividad/india-song/"> India Song </a></h5>'
+        '<p class="card-text-time">Marguerite Duras | 1975 | 120’</p>'
+        '<p class="card-text-date"> 1 de Diciembre - 18:30h<br> 5 de Diciembre - 20:30h<br></p>'
+        '<p class="card-text-comprar"><a href="https://compra/x">Entradas</a></p></div>'
+        '<div class="card"><div class="categoria-sala-berlanga"><p>Música</p></div>'
+        '<h5 class="card-title"><a href="/x">Concierto</a></h5><p class="card-text-date">5 de Diciembre - 21:00h</p></div>'
+    )
+    s = berlanga.parse_programa(b, POR_ID["sala-berlanga"], date(2026, 12, 1))
+    assert [(x.titulo, x.inicio.day, x.inicio.hour) for x in s] == [("India Song", 1, 18), ("India Song", 5, 20)]
+    assert s[0].duracion_min == 120 and s[0].url == "https://compra/x"
+
+    lista = '<a href="/ciclos-cine/peliculas/club-kid/">x</a><a href="/ciclos-cine/peliculas/club-kid/#t">y</a>'
+    assert circulo.parse_lista(lista) == ["https://www.circulobellasartes.com/ciclos-cine/peliculas/club-kid/"]
+    f = (
+        '<html><head><meta property="og:title" content="Club Kid - Círculo de Bellas Artes"></head><body>'
+        '<span>VOSE</span><table class="cba_tabla_sesiones"><tr><td>Vie 04/12, 21:00</td><td></td></tr>'
+        '<tr><td>Mié 09/12, 21:15</td><td>Precio reducido</td></tr></table></body></html>'
+    )
+    s = circulo.parse_ficha(f, POR_ID["cine-estudio-cba"], date(2026, 12, 3), "https://u")
+    assert [(x.titulo, x.inicio.day, x.inicio.hour, x.version) for x in s] == [
+        ("Club Kid", 4, 21, "VOSE"), ("Club Kid", 9, 21, "VOSE")]
+
+    c = (
+        '<div class="et_pb_column"><div class="et_pb_text_inner"><p>ESTRENO</p></div>'
+        '<div class="et_pb_text_inner"><p>Mayores de 16 años</p></div>'
+        '<div class="et_pb_text_inner"><p>SÓLO VERSIÓN EN CASTELLANO</p></div>'
+        '<a href="https://cinescallao.es/club-kid/"><img src="https://cinescallao.es/c.jpg" alt="CLUB KID"></a>'
+        '<div class="et_pb_text_inner"><p>Club Kid</p></div>'
+        '<div class="et_pb_text_inner"><p>Viernes 4/12 15:45, 18:00 ______ Jueves 03/12 --- _____ Sábado 5/12 19:30</p></div>'
+        '</div>'
+    )
+    s = callao.parse_cartelera(c, POR_ID["cines-callao"], date(2026, 12, 3))
+    assert [(x.titulo, x.inicio.day, x.inicio.hour, x.inicio.minute) for x in s] == [
+        ("Club Kid", 4, 15, 45), ("Club Kid", 4, 18, 0), ("Club Kid", 5, 19, 30)]
+    assert s[0].version == "Castellano" and s[0].url == "https://cinescallao.es/club-kid/"
