@@ -451,6 +451,8 @@ function montarUI() {
 // El aviso de consentimiento lo pone la CMP de Google configurada en el panel de AdSense.
 async function cargarAnuncios() {
   try {
+    // Si la portada ya trae la etiqueta en el HTML (la pone sitio.py), no cargarla dos veces.
+    if (document.querySelector('script[src*="adsbygoogle.js"]')) return;
     const r = await fetch("data/sitio.json", { cache: "no-cache" });
     if (!r.ok) return;
     const { adsense } = await r.json();
