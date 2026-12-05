@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T13:27",
+ "generado": "2026-12-05T13:50",
  "dias": [
   "2026-12-05",
   "2026-12-06",
@@ -10,25 +10,25 @@
   "2026-12-11"
  ],
  "estado": {
-  "Verdi": {
-   "ok": true,
-   "sesiones": 140,
-   "segundos": 2.5
-  },
   "Renoir": {
    "ok": true,
    "sesiones": 451,
-   "segundos": 3.4
+   "segundos": 3.6
   },
   "MK2": {
    "ok": true,
    "sesiones": 375,
-   "segundos": 4.8
+   "segundos": 5.0
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 140,
+   "segundos": 5.1
   },
   "Ocine": {
    "ok": true,
    "sesiones": 765,
-   "segundos": 157.5
+   "segundos": 157.0
   }
  },
  "cines": [
@@ -485,26 +485,43 @@
   {
    "id": "adolescencia-sexo-y-muerte-en-campamento-miasma",
    "titulo": "Adolescencia sexo y muerte en campamento miasma",
-   "poster": "https://media.pillalas.com/imagenes/4b5d4bda4099a011046b6839d9e1d860eea08ddf433e9030076b0aaa.jpg",
-   "duracion": 111
+   "poster": "https://image.tmdb.org/t/p/w342/8UTCpwvHxWPllCJ7YnaCbffmYyD.jpg",
+   "duracion": 111,
+   "generos": [
+    "Comedia",
+    "Terror",
+    "Romance"
+   ]
   },
   {
    "id": "ahora-los-suegros-son-ellos",
    "titulo": "Ahora los suegros son ellos",
-   "poster": "https://www.mk2palaciodehielo.es/data/fotos/ahora-los-suegros-son-ellos-110536-.jpg",
-   "duracion": 105
+   "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
+   "duracion": 105,
+   "generos": [
+    "Comedia",
+    "Romance"
+   ]
   },
   {
    "id": "burundanga",
    "titulo": "Burundanga",
-   "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004u1.jpg",
-   "duracion": 88
+   "poster": "https://image.tmdb.org/t/p/w342/dooIbNThUhVNzhZoIw1INzttev.jpg",
+   "duracion": 88,
+   "generos": [
+    "Comedia",
+    "Romance"
+   ]
   },
   {
    "id": "club-kid",
    "titulo": "Club kid",
-   "poster": "https://media.pillalas.com/imagenes/9cfdd53a98e834a757e045668ec8271d8986fdc117e1c203411fedb1.jpg",
-   "duracion": 126
+   "poster": "https://image.tmdb.org/t/p/w342/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg",
+   "duracion": 126,
+   "generos": [
+    "Comedia",
+    "Drama"
+   ]
   },
   {
    "id": "concierto-de-navidad-de-andre-rieu-2026-let-it-snow",
@@ -513,20 +530,31 @@
   {
    "id": "desposados",
    "titulo": "Desposados",
-   "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004tz.jpg",
-   "duracion": 87
+   "poster": "https://image.tmdb.org/t/p/w342/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
+   "duracion": 87,
+   "generos": [
+    "Comedia"
+   ]
   },
   {
    "id": "dune",
    "titulo": "Dune",
-   "poster": "https://media.pillalas.com/imagenes/726afb526abffa83059b71aa0e01d01e76251a6c98f0835c343d08f8ee363662f5b85de6.jpg",
-   "duracion": 155
+   "poster": "https://image.tmdb.org/t/p/w342/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
+   "duracion": 155,
+   "generos": [
+    "Ciencia ficción",
+    "Aventura"
+   ]
   },
   {
    "id": "dune-parte-dos",
    "titulo": "Dune: Parte Dos",
-   "poster": "https://media.pillalas.com/imagenes/726afb526abffa83eafbf98671549dfb05a389e6b572e6fbe89ac78d1a46f1b71563bb84.jpg",
-   "duracion": 166
+   "poster": "https://image.tmdb.org/t/p/w342/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
+   "duracion": 166,
+   "generos": [
+    "Ciencia ficción",
+    "Aventura"
+   ]
   },
   {
    "id": "dune-parte-uno",
@@ -535,100 +563,173 @@
   {
    "id": "el-coleccionista-danes",
    "titulo": "El coleccionista danés",
-   "poster": "https://www.bizcochito.es/img/tt16379208-es-pos.webp",
-   "duracion": 82
+   "poster": "https://image.tmdb.org/t/p/w342/lYt0QlFQk3aySKuUypkYcfcdWv9.jpg",
+   "duracion": 82,
+   "generos": [
+    "Documental"
+   ]
   },
   {
    "id": "el-director",
    "titulo": "El director",
-   "poster": "https://www.cinepazmadrid.es/data/fotos/el-director-110543.jpg",
-   "duracion": 115
+   "poster": "https://image.tmdb.org/t/p/w342/4yzE44Sx99RF8z7PJW0JXdhsgNt.jpg",
+   "duracion": 115,
+   "generos": [
+    "Drama"
+   ]
   },
   {
    "id": "el-dulce-porvenir",
    "titulo": "El dulce porvenir",
-   "poster": "https://www.bizcochito.es/img/tt0120255-es-pos.webp",
-   "duracion": 112
+   "poster": "https://image.tmdb.org/t/p/w342/gJy7LMq4b5qO5fsSUSoBgm24BHf.jpg",
+   "duracion": 112,
+   "generos": [
+    "Drama"
+   ]
   },
   {
    "id": "el-gato-con-sombrero",
    "titulo": "El gato con sombrero",
-   "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004s1.jpg",
-   "duracion": 105
+   "poster": "https://image.tmdb.org/t/p/w342/8TW5oOMZbxaMFVgletpW0bxd2Aa.jpg",
+   "duracion": 105,
+   "generos": [
+    "Animación",
+    "Fantasía",
+    "Aventura"
+   ]
   },
   {
    "id": "el-mal-padre",
    "titulo": "El mal padre",
-   "poster": "https://media.pillalas.com/imagenes/726afb526abffa83ad9761c875da7afd0b06e8e4cda16b52b1c4eb93e415fdf3a7cd7175.jpg",
-   "duracion": 120
+   "poster": "https://image.tmdb.org/t/p/w342/6mkvrIjJ7913uXrUuTpaER7cijQ.jpg",
+   "duracion": 120,
+   "generos": [
+    "Comedia",
+    "Drama"
+   ]
   },
   {
    "id": "el-ser-querido",
    "titulo": "El ser querido",
-   "poster": "https://media.pillalas.com/imagenes/726afb526abffa83084baf1795c0a42266f525b1c5839e2a1986a1807ecace9a9e66cbdb.jpg",
-   "duracion": 135
+   "poster": "https://image.tmdb.org/t/p/w342/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
+   "duracion": 135,
+   "generos": [
+    "Drama"
+   ]
   },
   {
    "id": "en-el-corazon-de-la-bestia",
-   "titulo": "En el corazón de la bestia"
+   "titulo": "En el corazón de la bestia",
+   "poster": "https://image.tmdb.org/t/p/w342/ya8iLCNyoVpBO7B7JrNJVj3g7tK.jpg",
+   "duracion": 101,
+   "generos": [
+    "Aventura",
+    "Suspense"
+   ]
   },
   {
    "id": "fatherland",
    "titulo": "Fatherland",
-   "poster": "https://media.pillalas.com/imagenes/23ced0fe55a870baeb37574479e059a31715f807f9f84b693d9431d0.jpg",
-   "duracion": 82
+   "poster": "https://image.tmdb.org/t/p/w342/mb1lrVrsCumVG9MApkTJLu58CZC.jpg",
+   "duracion": 82,
+   "generos": [
+    "Drama",
+    "Historia"
+   ]
   },
   {
    "id": "ghost-in-the-shell-2-innocence",
    "titulo": "Ghost in the Shell 2: Innocence",
-   "poster": "https://www.bizcochito.es/img/tt0347246-es-pos.webp",
-   "duracion": 100
+   "poster": "https://image.tmdb.org/t/p/w342/ltaWpzIbNWUnGlPLLre4tDi0PU8.jpg",
+   "duracion": 100,
+   "generos": [
+    "Animación",
+    "Drama",
+    "Ciencia ficción"
+   ]
   },
   {
    "id": "hechizo-bienvenidos-a-hexe",
    "titulo": "Hechizo: Bienvenidos a Hexe",
-   "poster": "https://www.mk2palaciodehielo.es/data/fotos/hechizo19.jpg",
-   "duracion": 110
+   "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
+   "duracion": 110,
+   "generos": [
+    "Animación",
+    "Aventura",
+    "Fantasía"
+   ]
   },
   {
    "id": "hermanas",
    "titulo": "Hermanas",
-   "poster": "https://media.pillalas.com/imagenes/bbdd0a4b80e05baab8fe01db1dab63f301eb0e86dabb4a2e91b173c0.jpg",
-   "duracion": 100
+   "poster": "https://image.tmdb.org/t/p/w342/yOPPHZFZ2NqU9lVgwAcPu6pWxHK.jpg",
+   "duracion": 100,
+   "generos": [
+    "Drama"
+   ]
   },
   {
    "id": "i-want-your-sex",
    "titulo": "I want your sex",
-   "poster": "https://media.pillalas.com/imagenes/b829a3d9275f7b32a73a82a46ed1c68f7320d960762c796739467a68.jpg",
-   "duracion": 90
+   "poster": "https://image.tmdb.org/t/p/w342/elfSneOaK7vJaIr7DgLYJ0Fvj4c.jpg",
+   "duracion": 90,
+   "generos": [
+    "Comedia",
+    "Suspense",
+    "Misterio"
+   ]
   },
   {
    "id": "la-bola-negra",
    "titulo": "La bola negra",
-   "poster": "https://media.pillalas.com/imagenes/726afb526abffa831886eb920647a20198ff54902bf99ba0380ede61c8d68439955de714.jpg",
-   "duracion": 155
+   "poster": "https://image.tmdb.org/t/p/w342/t1azKLExwUxKj6v6m2L535evuRa.jpg",
+   "duracion": 155,
+   "generos": [
+    "Drama",
+    "Bélica"
+   ]
   },
   {
    "id": "la-invitacion",
    "titulo": "La invitación",
-   "poster": "https://media.pillalas.com/imagenes/726afb526abffa83b881dcf969c745f4ec3cf473b33d4b10237fea09d16aad17429daa0b.jpg",
-   "duracion": 106
+   "poster": "https://image.tmdb.org/t/p/w342/21JnfyCARiRkms9AZHtTXiZKbIj.jpg",
+   "duracion": 106,
+   "generos": [
+    "Comedia",
+    "Drama",
+    "Romance"
+   ]
   },
   {
    "id": "leones-en-invierno",
-   "titulo": "Leones en Invierno"
+   "titulo": "Leones en Invierno",
+   "poster": "https://image.tmdb.org/t/p/w342/ozr5OyKt1whnfuLei2viZsS38Kp.jpg",
+   "duracion": 117,
+   "generos": [
+    "Acción",
+    "Suspense"
+   ]
   },
   {
    "id": "los-cazafantasmas",
    "titulo": "Los cazafantasmas",
-   "poster": "https://media.pillalas.com/imagenes/f0c30214016845ca56d1414dfb83aa027833600d79e1b363fcc19431.jpg",
-   "duracion": 105
+   "poster": "https://image.tmdb.org/t/p/w342/7eZUL4fvjVkmNPbD8IxQT4X9emt.jpg",
+   "duracion": 105,
+   "generos": [
+    "Comedia",
+    "Fantasía"
+   ]
   },
   {
    "id": "los-juegos-del-hambre-amanecer-en-la-cosecha",
    "titulo": "Los juegos del hambre: Amanecer en la cosecha",
-   "poster": "https://www.mk2palaciodehielo.es/data/fotos/losjuegos.jpg",
-   "duracion": 157
+   "poster": "https://image.tmdb.org/t/p/w342/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
+   "duracion": 157,
+   "generos": [
+    "Ciencia ficción",
+    "Acción",
+    "Aventura"
+   ]
   },
   {
    "id": "luciano-pavarotti-live-from-central-park",
@@ -639,32 +740,49 @@
   {
    "id": "meditar",
    "titulo": "Meditar",
-   "poster": "https://www.bizcochito.es/img/tt43698488-es-pos.webp",
-   "duracion": 83
+   "poster": "https://image.tmdb.org/t/p/w342/opxZAzG8pg6NOSugqt3qgWIMtGC.jpg",
+   "duracion": 83,
+   "generos": [
+    "Documental"
+   ]
   },
   {
    "id": "momonsters-la-pelicula-de-navidad",
    "titulo": "Momonsters. La película de navidad",
-   "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004u2.jpg",
-   "duracion": 70
+   "poster": "https://image.tmdb.org/t/p/w342/dDKCYmcYHnFKP4deVlW1eI1gzHe.jpg",
+   "duracion": 70,
+   "generos": [
+    "Animación"
+   ]
   },
   {
    "id": "naza",
    "titulo": "Naza",
-   "poster": "https://media.pillalas.com/imagenes/726afb526abffa839f49a928edf70529a7dec2d9c2fe80bdcbbf3f05d20a7955536f6e29.jpg",
-   "duracion": 77
+   "poster": "https://image.tmdb.org/t/p/w342/urM4MnCGIsCxowqDnwExSUtVKAg.jpg",
+   "duracion": 77,
+   "generos": [
+    "Documental"
+   ]
   },
   {
    "id": "noche-de-paz-2",
    "titulo": "Noche de paz 2",
-   "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004u0.jpg",
-   "duracion": 110
+   "poster": "https://image.tmdb.org/t/p/w342/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
+   "duracion": 110,
+   "generos": [
+    "Acción",
+    "Comedia"
+   ]
   },
   {
    "id": "oro-sin-ley",
    "titulo": "Oro sin ley",
-   "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004tr.jpg",
-   "duracion": 115
+   "poster": "https://image.tmdb.org/t/p/w342/hTT42eBEiYcpgRormrS8re82Nt9.jpg",
+   "duracion": 115,
+   "generos": [
+    "Drama",
+    "Suspense"
+   ]
   },
   {
    "id": "oro-sin-ley-el-peso-de-la-libertad",
@@ -675,52 +793,96 @@
   {
    "id": "primavera",
    "titulo": "Primavera",
-   "poster": "https://www.bizcochito.es/img/tt33586629-es-pos.webp",
-   "duracion": 111
+   "poster": "https://image.tmdb.org/t/p/w342/yjIJHYc3jkpP9lIJvRsxWxTbzlo.jpg",
+   "duracion": 111,
+   "generos": [
+    "Historia",
+    "Drama",
+    "Música"
+   ]
   },
   {
    "id": "ratones-al-ataque-operacion-navidad",
    "titulo": "Ratones al ataque: Operación Navidad",
-   "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004sq.jpg",
-   "duracion": 80
+   "poster": "https://image.tmdb.org/t/p/w342/tEpDFz33WclWa0c1rxLhqM2DNFE.jpg",
+   "duracion": 80,
+   "generos": [
+    "Familia",
+    "Animación",
+    "Comedia"
+   ]
   },
   {
    "id": "resident-evil",
-   "titulo": "Resident Evil"
+   "titulo": "Resident Evil",
+   "poster": "https://image.tmdb.org/t/p/w342/4HI2hDsr0wFCvdl4ujh9Iyp53Mj.jpg",
+   "duracion": 94,
+   "generos": [
+    "Terror",
+    "Ciencia ficción",
+    "Aventura"
+   ]
   },
   {
    "id": "rose",
    "titulo": "Rose",
-   "poster": "https://media.pillalas.com/imagenes/f113c79b7eebe0ee85ce1e08ca997b152a9e6cb587fb8f924fda9245.jpg",
-   "duracion": 94
+   "poster": "https://image.tmdb.org/t/p/w342/3myAuZIQdQNrAXpQKA4zk5Z163s.jpg",
+   "duracion": 94,
+   "generos": [
+    "Drama",
+    "Historia",
+    "Bélica"
+   ]
   },
   {
    "id": "ruega-por-nosotras",
    "titulo": "Ruega por nosotras",
-   "poster": "https://media.pillalas.com/imagenes/726afb526abffa832dd89fb595e81297ccc3ce69d983d06280c57cd1e36185404b19dbf2.jpg",
-   "duracion": 136
+   "poster": "https://image.tmdb.org/t/p/w342/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg",
+   "duracion": 136,
+   "generos": [
+    "Drama"
+   ]
   },
   {
    "id": "sanguine",
    "titulo": "Sanguine",
-   "poster": "https://media.pillalas.com/imagenes/20df3810100f6896dbb6af28e06557e67fb3c671697899c01362e5e3.jpg",
-   "duracion": 103
+   "poster": "https://image.tmdb.org/t/p/w342/dAOiih0oNEYWYGmBaXryakDtsDI.jpg",
+   "duracion": 103,
+   "generos": [
+    "Ciencia ficción",
+    "Terror"
+   ]
   },
   {
    "id": "scrooge-y-los-fantasmas-de-la-navidad",
    "titulo": "Scrooge y los fantasmas de la navidad",
-   "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004st.jpg",
-   "duracion": 115
+   "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+   "duracion": 115,
+   "generos": [
+    "Fantasía",
+    "Comedia"
+   ]
   },
   {
    "id": "sentido-y-sensibilidad",
    "titulo": "Sentido y sensibilidad",
-   "poster": "https://media.pillalas.com/imagenes/726afb526abffa83e9a608e8f5d4a82598b7cb63667af13fe2853de34387ca9fc7961cca.jpg",
-   "duracion": 132
+   "poster": "https://image.tmdb.org/t/p/w342/9BvQHFAQ3BhKk5NSYxtYSMn5lrb.jpg",
+   "duracion": 132,
+   "generos": [
+    "Drama",
+    "Romance"
+   ]
   },
   {
    "id": "spider-man-brand-new-day",
-   "titulo": "Spider-man: Brand New Day"
+   "titulo": "Spider-man: Brand New Day",
+   "poster": "https://image.tmdb.org/t/p/w342/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+   "duracion": 145,
+   "generos": [
+    "Ciencia ficción",
+    "Acción",
+    "Aventura"
+   ]
   },
   {
    "id": "spider-man-brand-new-day-reestreno",
@@ -731,32 +893,54 @@
   {
    "id": "tiempos-de-ilusion",
    "titulo": "Tiempos de ilusión",
-   "poster": "https://www.bizcochito.es/img/tt36842933-es-pos.webp",
-   "duracion": 116
+   "poster": "https://image.tmdb.org/t/p/w342/ku7zVdj7yUZn71cG6YvCoC3Rxjm.jpg",
+   "duracion": 116,
+   "generos": [
+    "Comedia",
+    "Drama"
+   ]
   },
   {
    "id": "todos-somos-gaza",
    "titulo": "Todos somos gaza",
-   "poster": "https://www.mk2palaciodehielo.es/data/fotos/cartel-todosomosgaza-a3-scaled97.jpg",
-   "duracion": 106
+   "poster": "https://image.tmdb.org/t/p/w342/qVd2RjrpLLwTju9zjDxmsB5WZgV.jpg",
+   "duracion": 106,
+   "generos": [
+    "Documental"
+   ]
   },
   {
    "id": "trinidad",
    "titulo": "Trinidad",
-   "poster": "https://media.pillalas.com/imagenes/abba6ba62b78275792d4c748da47159b37b331cb624c8f569cd9c8be.jpg",
-   "duracion": 115
+   "poster": "https://image.tmdb.org/t/p/w342/lNwmSbMqUTGisUb6U9FMbZdAbzl.jpg",
+   "duracion": 115,
+   "generos": [
+    "Western",
+    "Acción",
+    "Crimen"
+   ]
   },
   {
    "id": "wild-horse-nine",
    "titulo": "Wild horse nine",
-   "poster": "https://media.pillalas.com/imagenes/726afb526abffa83cf2bcb9a69c605ec76c37dc25ad047a0dcc02dc5560e90e75a7b97ae.jpg",
-   "duracion": 116
+   "poster": "https://image.tmdb.org/t/p/w342/bLDrHn76oiNYiELv1qw3Tfdkqc8.jpg",
+   "duracion": 116,
+   "generos": [
+    "Comedia",
+    "Crimen",
+    "Suspense"
+   ]
   },
   {
    "id": "wildwood",
    "titulo": "Wildwood",
-   "poster": "https://media.pillalas.com/imagenes/726afb526abffa838e0144d155325222ca263ff7760db4e399771e06a80fceb4b260eac8.jpg",
-   "duracion": 132
+   "poster": "https://image.tmdb.org/t/p/w342/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg",
+   "duracion": 132,
+   "generos": [
+    "Animación",
+    "Aventura",
+    "Fantasía"
+   ]
   }
  ]
 }
