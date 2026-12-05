@@ -7,6 +7,8 @@ Ficha de cada película: ScreeningEvent de toda la semana.
 from __future__ import annotations
 
 import asyncio
+import re
+import time
 
 from .. import jsonld
 from ..models import Cine, Sesion
@@ -62,11 +64,18 @@ class Verdi(Scraper):
         (cine,) = self.cines
         # A veces la portada llega sin el ItemList (página intermedia/caché): reintentar antes de rendirse
         for intento in range(1, 4):
-            portada = await ctx.fetch.get_text(cine.web)
+            # A partir del 2º intento, URL distinta para saltar cachés intermedias (CDN)
+            url = cine.web if intento == 1 else f"{cine.web}{'&' if '?' in cine.web else '?'}_={int(time.time())}"
+            portada = await ctx.fetch.get_text(url)
             pelis = parse_portada(portada)
             if pelis:
                 break
-            self.log.warning("%s: portada sin películas (intento %d/3)", cine.nombre, intento)
+            titulo = re.search(r"<title[^>]*>(.*?)</title>", portada, re.S | re.I)
+            self.log.warning(
+                "%s: portada sin películas (intento %d/3, %d bytes, título %r, ld+json: %d)",
+                cine.nombre, intento, len(portada), (titulo.group(1).strip()[:80] if titulo else None),
+                portada.count("application/ld+json"),
+            )
             await asyncio.sleep(10 * intento)
         self.log.info("%s: %d películas", cine.nombre, len(pelis))
 
