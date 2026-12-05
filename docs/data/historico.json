@@ -386,8 +386,8 @@
 "por-que-no-escribo-nada": {
 "primera": "2026-11-24",
 "titulo": "Por qué no escribo nada",
-"ultima": "2026-11-26",
-"poster": "https://www.bizcochito.es/img/tt41046922-es-pos.webp"
+"ultima": "2026-12-10",
+"poster": "https://image.tmdb.org/t/p/w342/vuY2A58jHTA0VMU2y5rYr6Vttp3.jpg"
 },
 "hermanas": {
 "primera": "2026-11-24",
@@ -911,7 +911,7 @@
 "lejos-de-los-arboles": {
 "primera": "2026-12-09",
 "titulo": "Lejos de los árboles",
-"ultima": "2026-12-09",
+"ultima": "2026-12-11",
 "poster": "https://image.tmdb.org/t/p/w342/4iWLfuS9TWyl0KPJtfBnrs95Iq7.jpg"
 },
 "la-tumba-de-las-luciernagas": {
@@ -937,5 +937,83 @@
 "titulo": "We Are Aliens",
 "ultima": "2026-12-11",
 "poster": "https://cinesembajadores.es/wp-content/uploads/2026/12/we_are_aliens-464171267-large-280x400.jpg"
+},
+"los-cangrejos": {
+"primera": "2026-12-05",
+"titulo": "Los Cangrejos",
+"ultima": "2026-12-11",
+"poster": "https://image.tmdb.org/t/p/w342/7K0MnVbSp4MWppbDfY37n4oNvyx.jpg"
+},
+"distant-voices-still-lives-voces-distantes": {
+"primera": "2026-12-05",
+"titulo": "Distant Voices, Still Lives (Voces distantes)",
+"ultima": "2026-12-05",
+"poster": "https://image.tmdb.org/t/p/w342/kCmgOkAXbV1E569W3SlZ2Sym0I4.jpg"
+},
+"india-song": {
+"primera": "2026-12-05",
+"titulo": "India Song",
+"ultima": "2026-12-05",
+"poster": "https://image.tmdb.org/t/p/w342/p9TcpsGmp0c0fg72uQK5X1QMYaq.jpg"
+},
+"salta-conmigo": {
+"primera": "2026-12-06",
+"titulo": "Salta Conmigo",
+"ultima": "2026-12-08",
+"poster": "https://cinescallao.es/wp-content/uploads/2026/11/Salta-conmigo-imagen.jpeg"
+},
+"la-differenza-tra-otto-e-nove": {
+"primera": "2026-12-07",
+"titulo": "La differenza tra otto e nove",
+"ultima": "2026-12-07",
+"poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/45-1.jpg"
+},
+"storie-per-sandro": {
+"primera": "2026-12-07",
+"titulo": "Storie per Sandro",
+"ultima": "2026-12-07",
+"poster": "https://image.tmdb.org/t/p/w342/rwYNv2cOi308K9f5cRAeKjEAODa.jpg"
+},
+"dal-mio-punto-di-vista": {
+"primera": "2026-12-08",
+"titulo": "Dal mio punto di vista",
+"ultima": "2026-12-08",
+"poster": "https://image.tmdb.org/t/p/w342/oQalsmaVkiml9JjHY6lqFqIwE2K.jpg"
+},
+"in-un-battito": {
+"primera": "2026-12-08",
+"titulo": "In un battito",
+"ultima": "2026-12-08",
+"poster": "https://image.tmdb.org/t/p/w342/cuYB8P1i9iySjMop9HJaGlMywE6.jpg"
+},
+"cortometraje-la-boda-largometraje-los-ninos-salvajes-cima-20-anos": {
+"primera": "2026-12-08",
+"titulo": "Cortometraje: La boda + Largometraje: Los niños salvajes – CIMA 20 años",
+"ultima": "2026-12-08",
+"poster": "https://salaberlanga.com/wp-content/uploads/2026/11/SalaBerlanga-8DIC-IGMesa-de-trabajo-1-copia-40@2x-1-240x300.png"
+},
+"cortometraje-el-adios-largometraje-viaje-al-cuarto-de-una-madre-cima-20-anos": {
+"primera": "2026-12-09",
+"titulo": "Cortometraje: El adiós + Largometraje: Viaje al cuarto de una madre – CIMA 20 años",
+"ultima": "2026-12-09",
+"poster": "https://salaberlanga.com/wp-content/uploads/2026/11/9dic-IG-Berlanga-CIMA-240x300.jpg"
+},
+"still-game": {
+"primera": "2026-12-10",
+"titulo": "Still Game",
+"ultima": "2026-12-10",
+"poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/cine-1920x600-2026-12-03T161730.868.jpg"
+},
+"aspettando-mr-hyde": {
+"primera": "2026-12-11",
+"titulo": "Aspettando Mr. Hyde",
+"ultima": "2026-12-11",
+"poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/cine-1920x600-20.png"
+},
+"il-mut-il-cuet-e-il-vuarp": {
+"primera": "2026-12-11",
+"titulo": "Il mut, il çuet e il vuarp",
+"ultima": "2026-12-11",
+"poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/cine-1920x600-2026-12-03T162944.420-1.jpg"
 }
 }

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T20:22",
+ "generado": "2026-12-05T20:26",
  "dias": [
   "2026-12-05",
   "2026-12-06",
@@ -10,42 +10,55 @@
   "2026-12-11"
  ],
  "estado": {
+  "Callao": {
+   "ok": true,
+   "sesiones": 14,
+   "segundos": 1.3
+  },
   "Cineteca": {
    "ok": true,
    "sesiones": 14,
    "segundos": 2.0
   },
-  "Renoir": {
+  "Berlanga": {
    "ok": true,
-   "sesiones": 450,
-   "segundos": 3.8
+   "sesiones": 4,
+   "segundos": 2.4
   },
   "MK2": {
    "ok": true,
-   "sesiones": 407,
-   "segundos": 4.1
+   "sesiones": 404,
+   "segundos": 3.4
+  },
+  "Renoir": {
+   "ok": true,
+   "sesiones": 450,
+   "segundos": 3.5
   },
   "Golem": {
    "ok": true,
    "sesiones": 102,
-   "segundos": 5.4
+   "segundos": 4.4
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 130,
+   "segundos": 4.8
+  },
+  "Círculo de Bellas Artes": {
+   "ok": true,
+   "sesiones": 22,
+   "segundos": 6.0
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 150,
-   "segundos": 35.8
-  },
-  "Verdi": {
-   "ok": false,
-   "sesiones": 0,
-   "error": "0 sesiones",
-   "segundos": 61.4,
-   "reutilizadas": 126
+   "segundos": 26.0
   },
   "Ocine": {
    "ok": true,
    "sesiones": 765,
-   "segundos": 160.9
+   "segundos": 160.8
   }
  },
  "cines": [
@@ -188,6 +201,36 @@
    "web": "https://www.cinetecamadrid.com/programacion",
    "zona": "centro",
    "localidad": "Madrid (Arganzuela)"
+  },
+  {
+   "id": "sala-berlanga",
+   "nombre": "Sala Berlanga",
+   "cadena": "Berlanga",
+   "lat": 40.43594,
+   "lon": -3.71449,
+   "web": "https://salaberlanga.com/programacion-de-actividades",
+   "zona": "centro",
+   "localidad": "Madrid (Chamberí)"
+  },
+  {
+   "id": "cine-estudio-cba",
+   "nombre": "Cine Estudio (Círculo de Bellas Artes)",
+   "cadena": "Círculo de Bellas Artes",
+   "lat": 40.418504,
+   "lon": -3.696441,
+   "web": "https://www.circulobellasartes.com/cine-estudio/",
+   "zona": "centro",
+   "localidad": "Madrid (Centro)"
+  },
+  {
+   "id": "cines-callao",
+   "nombre": "Cines Callao",
+   "cadena": "Callao",
+   "lat": 40.419948,
+   "lon": -3.706065,
+   "web": "https://cinescallao.es/cartelera-de-cine/",
+   "zona": "centro",
+   "localidad": "Madrid (Centro)"
   },
   {
    "id": "odeon-alcala-norte",
@@ -594,6 +637,11 @@
    "duracion": 85
   },
   {
+   "id": "aspettando-mr-hyde",
+   "titulo": "Aspettando Mr. Hyde",
+   "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/cine-1920x600-20.png"
+  },
+  {
    "id": "bailar-la-muerte",
    "titulo": "Bailar la muerte",
    "poster": "https://image.tmdb.org/t/p/w342/qbA4Nv3XOYu06TODlFjta3ED4tT.jpg",
@@ -638,12 +686,42 @@
    "duracion": 80
   },
   {
+   "id": "cortometraje-el-adios-largometraje-viaje-al-cuarto-de-una-madre-cima-20-anos",
+   "titulo": "Cortometraje: El adiós + Largometraje: Viaje al cuarto de una madre – CIMA 20 años",
+   "poster": "https://salaberlanga.com/wp-content/uploads/2026/11/9dic-IG-Berlanga-CIMA-240x300.jpg",
+   "duracion": 109
+  },
+  {
+   "id": "cortometraje-la-boda-largometraje-los-ninos-salvajes-cima-20-anos",
+   "titulo": "Cortometraje: La boda + Largometraje: Los niños salvajes – CIMA 20 años",
+   "poster": "https://salaberlanga.com/wp-content/uploads/2026/11/SalaBerlanga-8DIC-IGMesa-de-trabajo-1-copia-40@2x-1-240x300.png",
+   "duracion": 112
+  },
+  {
+   "id": "dal-mio-punto-di-vista",
+   "titulo": "Dal mio punto di vista",
+   "poster": "https://image.tmdb.org/t/p/w342/oQalsmaVkiml9JjHY6lqFqIwE2K.jpg",
+   "generos": [
+    "Documental"
+   ]
+  },
+  {
    "id": "desposados",
    "titulo": "Desposados",
    "poster": "https://image.tmdb.org/t/p/w342/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
    "duracion": 87,
    "generos": [
     "Comedia"
+   ]
+  },
+  {
+   "id": "distant-voices-still-lives-voces-distantes",
+   "titulo": "Distant Voices, Still Lives (Voces distantes)",
+   "poster": "https://image.tmdb.org/t/p/w342/kCmgOkAXbV1E569W3SlZ2Sym0I4.jpg",
+   "duracion": 85,
+   "generos": [
+    "Drama",
+    "Música"
    ]
   },
   {
@@ -869,9 +947,32 @@
    ]
   },
   {
+   "id": "il-mut-il-cuet-e-il-vuarp",
+   "titulo": "Il mut, il çuet e il vuarp",
+   "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/cine-1920x600-2026-12-03T162944.420-1.jpg"
+  },
+  {
+   "id": "in-un-battito",
+   "titulo": "In un battito",
+   "poster": "https://image.tmdb.org/t/p/w342/cuYB8P1i9iySjMop9HJaGlMywE6.jpg",
+   "generos": [
+    "Documental"
+   ]
+  },
+  {
    "id": "inauguracion-viva-carmen-daughters-of-the-late-colonel",
    "titulo": "Inauguración: ¡Viva Carmen! + Daughters of the Late Colonel",
    "duracion": 99
+  },
+  {
+   "id": "india-song",
+   "titulo": "India Song",
+   "poster": "https://image.tmdb.org/t/p/w342/p9TcpsGmp0c0fg72uQK5X1QMYaq.jpg",
+   "duracion": 120,
+   "generos": [
+    "Drama",
+    "Romance"
+   ]
   },
   {
    "id": "iron-boy",
@@ -909,6 +1010,11 @@
     "Drama",
     "Romance"
    ]
+  },
+  {
+   "id": "la-differenza-tra-otto-e-nove",
+   "titulo": "La differenza tra otto e nove",
+   "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/45-1.jpg"
   },
   {
    "id": "la-invasio-dels-barbars",
@@ -992,6 +1098,15 @@
    "generos": [
     "Acción",
     "Suspense"
+   ]
+  },
+  {
+   "id": "los-cangrejos",
+   "titulo": "Los Cangrejos",
+   "poster": "https://image.tmdb.org/t/p/w342/7K0MnVbSp4MWppbDfY37n4oNvyx.jpg",
+   "duracion": 64,
+   "generos": [
+    "Documental"
    ]
   },
   {
@@ -1097,6 +1212,16 @@
    "poster": "https://image.tmdb.org/t/p/w342/rqbTEsVFeye6SGFDU9J7OYFEPwq.jpg"
   },
   {
+   "id": "por-que-no-escribo-nada",
+   "titulo": "Por qué no escribo nada",
+   "poster": "https://image.tmdb.org/t/p/w342/vuY2A58jHTA0VMU2y5rYr6Vttp3.jpg",
+   "duracion": 103,
+   "generos": [
+    "Documental",
+    "Historia"
+   ]
+  },
+  {
    "id": "primavera",
    "titulo": "Primavera",
    "poster": "https://image.tmdb.org/t/p/w342/yjIJHYc3jkpP9lIJvRsxWxTbzlo.jpg",
@@ -1153,6 +1278,12 @@
    "generos": [
     "Drama"
    ]
+  },
+  {
+   "id": "salta-conmigo",
+   "titulo": "Salta Conmigo",
+   "poster": "https://cinescallao.es/wp-content/uploads/2026/11/Salta-conmigo-imagen.jpeg",
+   "duracion": 7
   },
   {
    "id": "sanguine",
@@ -1221,6 +1352,24 @@
    "titulo": "Spider-Man: Brand New Day (reestreno)",
    "poster": "https://www.mk2palaciodehielo.es/data/fotos/spider.png",
    "duracion": 154
+  },
+  {
+   "id": "still-game",
+   "titulo": "Still Game",
+   "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/cine-1920x600-2026-12-03T161730.868.jpg",
+   "duracion": 77,
+   "generos": [
+    "Comedia"
+   ]
+  },
+  {
+   "id": "storie-per-sandro",
+   "titulo": "Storie per Sandro",
+   "poster": "https://image.tmdb.org/t/p/w342/rwYNv2cOi308K9f5cRAeKjEAODa.jpg",
+   "duracion": 81,
+   "generos": [
+    "Documental"
+   ]
   },
   {
    "id": "teatro-infantil-la-mansion-encantada-de-conocerte",
