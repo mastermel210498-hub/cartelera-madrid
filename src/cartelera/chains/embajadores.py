@@ -91,13 +91,33 @@ def parse_dia(html: str, cines: dict[str, Cine], hoy: date) -> list[Sesion]:
 
 class Embajadores(Scraper):
     cadena = "Embajadores"
+    usa_navegador = True  # sólo como plan B, ver _html
+
+    def __init__(self) -> None:
+        super().__init__()
+        self._navegador = False
+
+    async def _html(self, ctx: Ctx, url: str) -> str:
+        """Su servidor no envía el certificado intermedio: httpx no puede verificar el HTTPS,
+        pero Chromium completa la cadena (AIA) y lo verifica. No se desactiva ninguna verificación."""
+        if not self._navegador:
+            try:
+                return await ctx.fetch.get_text(url)
+            except Exception as e:
+                if "CERTIFICATE_VERIFY_FAILED" not in str(e):
+                    raise
+                self.log.info("Embajadores: certificado incompleto en su servidor, uso el navegador")
+                self._navegador = True
+        async with ctx.fetch.page(url) as page:
+            await page.wait_for_selector("div.info, footer", timeout=30_000)
+            return await page.content()
 
     async def scrape(self, ctx: Ctx) -> list[Sesion]:
         cines = {c.id: c for c in self.cines}
         res: list[Sesion] = []
         for n in range(ctx.dias):
             try:
-                html = await ctx.fetch.get_text(URL.format(n=n))
+                html = await self._html(ctx, URL.format(n=n))
             except Exception as e:
                 self.log.warning("día %d: %s", n, e)
                 continue
