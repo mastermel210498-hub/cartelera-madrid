@@ -57,7 +57,7 @@ def parse_eventos(
                 cine_id=cine.id,
                 titulo=peli.get("name") or ev.get("name") or titulo,
                 inicio=parse_iso(ev["startDate"]),
-                version=_version(peli.get("inLanguage", "")),
+                version=_version(ev.get("inLanguage") or peli.get("inLanguage") or ""),  # en fichas va en la sesión
                 url=oferta.get("url") or peli.get("@id"),
                 poster=poster or jsonld.imagen(peli),
                 duracion_min=jsonld.duracion_min(peli.get("duration")),
