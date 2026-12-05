@@ -151,9 +151,9 @@
 },
 "la-violinista": {
 "primera": "2026-11-16",
-"titulo": "La violinista",
-"ultima": "2026-11-26",
-"poster": "https://media.pillalas.com/imagenes/726afb526abffa83ef9e32730cf973d20f0186496d1d1dd4e671e8d58f4d1d940ad1b299.jpg"
+"titulo": "La Violinista",
+"ultima": "2026-12-10",
+"poster": "https://image.tmdb.org/t/p/w342/eS83uVLN6OAH5ZLrUPyoWDVXI2b.jpg"
 },
 "el-cielo-es-para-siempre": {
 "primera": "2026-11-16",
@@ -752,5 +752,94 @@
 "titulo": "VIKINGOS TURCOS: Tarkan vs the vikings (1971)",
 "ultima": "2026-12-11",
 "poster": "https://www.cinepazmadrid.es/data/fotos/tarkan-viking-kani-original-poster.jpg"
+},
+"forque-el-oficio-de-hacer-cine": {
+"primera": "2026-12-05",
+"titulo": "Forqué. El oficio de hacer cine",
+"ultima": "2026-12-10",
+"poster": "https://image.tmdb.org/t/p/w342/xaJ67tGcPNzjrHugxWc11cqz7Rf.jpg"
+},
+"pasos-perdidos": {
+"primera": "2026-12-05",
+"titulo": "Pasos perdidos",
+"ultima": "2026-12-05",
+"poster": "https://image.tmdb.org/t/p/w342/rqbTEsVFeye6SGFDU9J7OYFEPwq.jpg"
+},
+"sonata": {
+"primera": "2026-12-05",
+"titulo": "Sonata",
+"ultima": "2026-12-05",
+"poster": "https://image.tmdb.org/t/p/w342/2OLqxhHOxGh3vbSmM1A1Ufiyd9V.jpg"
+},
+"la-carn": {
+"primera": "2026-12-05",
+"titulo": "La Carn",
+"ultima": "2026-12-06",
+"poster": "https://image.tmdb.org/t/p/w342/7OrOyDGt5WlzvTiRX4U2Lx9eCYg.jpg"
+},
+"para-vivir-el-implacable-tiempo-de-pablo-milanes": {
+"primera": "2026-12-05",
+"titulo": "Para vivir: El implacable tiempo de Pablo Milanés",
+"ultima": "2026-12-10",
+"poster": "https://image.tmdb.org/t/p/w342/wSWIirnIEMIWCIWdnFZqTdZI3ex.jpg"
+},
+"la-voz-quebrada": {
+"primera": "2026-12-05",
+"titulo": "La voz quebrada",
+"ultima": "2026-12-10",
+"poster": "https://image.tmdb.org/t/p/w342/4cPhWQu79dUJnVrxJRAtVp94Bda.jpg"
+},
+"perdida-de-equilibrio": {
+"primera": "2026-12-06",
+"titulo": "Pérdida de equilibrio",
+"ultima": "2026-12-06"
+},
+"las-casas-en-mi": {
+"primera": "2026-12-08",
+"titulo": "Las casas en mí",
+"ultima": "2026-12-08",
+"poster": "https://image.tmdb.org/t/p/w342/k4vBytB6iP5FmADWtMTtr0tvfvw.jpg"
+},
+"colores-primarios": {
+"primera": "2026-12-09",
+"titulo": "Colores primarios",
+"ultima": "2026-12-09",
+"poster": "https://image.tmdb.org/t/p/w342/mt3nitsowjx3mytiIuWM553i55F.jpg"
+},
+"el-dia-que-ella-volvio": {
+"primera": "2026-12-09",
+"titulo": "El día que ella volvió",
+"ultima": "2026-12-09",
+"poster": "https://image.tmdb.org/t/p/w342/pzAR32SOHwYT9OebuPh7jiSWapf.jpg"
+},
+"inauguracion-viva-carmen-daughters-of-the-late-colonel": {
+"primera": "2026-12-10",
+"titulo": "Inauguración: ¡Viva Carmen! + Daughters of the Late Colonel",
+"ultima": "2026-12-10"
+},
+"sesion-3-animario-26": {
+"primera": "2026-12-11",
+"titulo": "Sesión 3 / ANIMARIO 26",
+"ultima": "2026-12-11"
+},
+"amor-azar-y-otras-anomalias-priit-y-olga-parn": {
+"primera": "2026-12-11",
+"titulo": "Amor, azar y otras anomalías: Priit y Olga Pärn",
+"ultima": "2026-12-11"
+},
+"sesion-1-animario-26": {
+"primera": "2026-12-11",
+"titulo": "Sesión 1 / ANIMARIO 26",
+"ultima": "2026-12-11"
+},
+"trazando-el-camino": {
+"primera": "2026-12-11",
+"titulo": "Trazando el camino",
+"ultima": "2026-12-11"
+},
+"contemporaneos-nuevas-voces": {
+"primera": "2026-12-11",
+"titulo": "Contemporáneos: Nuevas voces",
+"ultima": "2026-12-11"
 }
 }

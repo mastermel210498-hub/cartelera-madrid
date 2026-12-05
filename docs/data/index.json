@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T19:57",
+ "generado": "2026-12-05T20:01",
  "dias": [
   "2026-12-05",
   "2026-12-06",
@@ -10,25 +10,41 @@
   "2026-12-11"
  ],
  "estado": {
-  "Verdi": {
+  "Cineteca": {
    "ok": true,
-   "sesiones": 135,
+   "sesiones": 14,
+   "segundos": 2.5
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 410,
+   "segundos": 3.0
+  },
+  "Golem": {
+   "ok": true,
+   "sesiones": 102,
    "segundos": 3.0
   },
   "Renoir": {
    "ok": true,
    "sesiones": 450,
-   "segundos": 3.8
+   "segundos": 3.7
   },
-  "MK2": {
+  "Verdi": {
    "ok": true,
-   "sesiones": 410,
-   "segundos": 6.6
+   "sesiones": 135,
+   "segundos": 4.2
+  },
+  "Embajadores": {
+   "ok": false,
+   "sesiones": 0,
+   "error": "0 sesiones",
+   "segundos": 71.5
   },
   "Ocine": {
    "ok": true,
    "sesiones": 765,
-   "segundos": 158.0
+   "segundos": 160.3
   }
  },
  "cines": [
@@ -131,6 +147,26 @@
    "web": "https://www.ocineplazaeboli.es/",
    "zona": "sur",
    "localidad": "Pinto"
+  },
+  {
+   "id": "golem-madrid",
+   "nombre": "Golem Madrid",
+   "cadena": "Golem",
+   "lat": 40.424617,
+   "lon": -3.713608,
+   "web": "https://www.golem.es/golem/golem-madrid",
+   "zona": "centro",
+   "localidad": "Madrid (Moncloa-Aravaca)"
+  },
+  {
+   "id": "cineteca-madrid",
+   "nombre": "Cineteca Madrid (Matadero)",
+   "cadena": "Cineteca",
+   "lat": 40.391538,
+   "lon": -3.696417,
+   "web": "https://www.cinetecamadrid.com/programacion",
+   "zona": "centro",
+   "localidad": "Madrid (Arganzuela)"
   },
   {
    "id": "odeon-alcala-norte",
@@ -521,6 +557,11 @@
    ]
   },
   {
+   "id": "amor-azar-y-otras-anomalias-priit-y-olga-parn",
+   "titulo": "Amor, azar y otras anomalías: Priit y Olga Pärn",
+   "duracion": 85
+  },
+  {
    "id": "burundanga",
    "titulo": "Burundanga",
    "poster": "https://image.tmdb.org/t/p/w342/dooIbNThUhVNzhZoIw1INzttev.jpg",
@@ -541,8 +582,19 @@
    ]
   },
   {
+   "id": "colores-primarios",
+   "titulo": "Colores primarios",
+   "duracion": 47,
+   "poster": "https://image.tmdb.org/t/p/w342/mt3nitsowjx3mytiIuWM553i55F.jpg"
+  },
+  {
    "id": "concierto-de-navidad-de-andre-rieu-2026-let-it-snow",
    "titulo": "Concierto de Navidad de André Rieu 2026: \"Let It Snow\""
+  },
+  {
+   "id": "contemporaneos-nuevas-voces",
+   "titulo": "Contemporáneos: Nuevas voces",
+   "duracion": 80
   },
   {
    "id": "desposados",
@@ -600,6 +652,15 @@
    "titulo": "El dulce porvenir",
    "poster": "https://image.tmdb.org/t/p/w342/gJy7LMq4b5qO5fsSUSoBgm24BHf.jpg",
    "duracion": 112,
+   "generos": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "el-dia-que-ella-volvio",
+   "titulo": "El día que ella volvió",
+   "poster": "https://image.tmdb.org/t/p/w342/pzAR32SOHwYT9OebuPh7jiSWapf.jpg",
+   "duracion": 85,
    "generos": [
     "Drama"
    ]
@@ -666,6 +727,15 @@
    ]
   },
   {
+   "id": "forque-el-oficio-de-hacer-cine",
+   "titulo": "Forqué. El oficio de hacer cine",
+   "poster": "https://image.tmdb.org/t/p/w342/xaJ67tGcPNzjrHugxWc11cqz7Rf.jpg",
+   "duracion": 103,
+   "generos": [
+    "Documental"
+   ]
+  },
+  {
    "id": "ghost-in-the-shell-2-innocence",
    "titulo": "Ghost in the Shell 2: Innocence",
    "poster": "https://image.tmdb.org/t/p/w342/ltaWpzIbNWUnGlPLLre4tDi0PU8.jpg",
@@ -708,6 +778,11 @@
    ]
   },
   {
+   "id": "inauguracion-viva-carmen-daughters-of-the-late-colonel",
+   "titulo": "Inauguración: ¡Viva Carmen! + Daughters of the Late Colonel",
+   "duracion": 99
+  },
+  {
    "id": "la-bola-negra",
    "titulo": "La bola negra",
    "poster": "https://image.tmdb.org/t/p/w342/t1azKLExwUxKj6v6m2L535evuRa.jpg",
@@ -715,6 +790,16 @@
    "generos": [
     "Drama",
     "Bélica"
+   ]
+  },
+  {
+   "id": "la-carn",
+   "titulo": "La Carn",
+   "duracion": 83,
+   "poster": "https://image.tmdb.org/t/p/w342/7OrOyDGt5WlzvTiRX4U2Lx9eCYg.jpg",
+   "generos": [
+    "Drama",
+    "Documental"
    ]
   },
   {
@@ -735,6 +820,35 @@
     "Comedia",
     "Drama",
     "Romance"
+   ]
+  },
+  {
+   "id": "la-violinista",
+   "titulo": "La Violinista",
+   "duracion": 114,
+   "poster": "https://image.tmdb.org/t/p/w342/eS83uVLN6OAH5ZLrUPyoWDVXI2b.jpg",
+   "generos": [
+    "Animación",
+    "Historia",
+    "Música"
+   ]
+  },
+  {
+   "id": "la-voz-quebrada",
+   "titulo": "La voz quebrada",
+   "poster": "https://image.tmdb.org/t/p/w342/4cPhWQu79dUJnVrxJRAtVp94Bda.jpg",
+   "duracion": 88,
+   "generos": [
+    "Documental"
+   ]
+  },
+  {
+   "id": "las-casas-en-mi",
+   "titulo": "Las casas en mí",
+   "duracion": 92,
+   "poster": "https://image.tmdb.org/t/p/w342/k4vBytB6iP5FmADWtMTtr0tvfvw.jpg",
+   "generos": [
+    "Documental"
    ]
   },
   {
@@ -828,6 +942,22 @@
    "duracion": 113
   },
   {
+   "id": "para-vivir-el-implacable-tiempo-de-pablo-milanes",
+   "titulo": "Para vivir: El implacable tiempo de Pablo Milanés",
+   "poster": "https://image.tmdb.org/t/p/w342/wSWIirnIEMIWCIWdnFZqTdZI3ex.jpg",
+   "duracion": 106,
+   "generos": [
+    "Documental",
+    "Música"
+   ]
+  },
+  {
+   "id": "pasos-perdidos",
+   "titulo": "Pasos perdidos",
+   "duracion": 60,
+   "poster": "https://image.tmdb.org/t/p/w342/rqbTEsVFeye6SGFDU9J7OYFEPwq.jpg"
+  },
+  {
    "id": "primavera",
    "titulo": "Primavera",
    "poster": "https://image.tmdb.org/t/p/w342/yjIJHYc3jkpP9lIJvRsxWxTbzlo.jpg",
@@ -837,6 +967,11 @@
     "Drama",
     "Música"
    ]
+  },
+  {
+   "id": "perdida-de-equilibrio",
+   "titulo": "Pérdida de equilibrio",
+   "duracion": 94
   },
   {
    "id": "ratones-al-ataque-operacion-navidad",
@@ -911,6 +1046,27 @@
    ]
   },
   {
+   "id": "sesion-1-animario-26",
+   "titulo": "Sesión 1 / ANIMARIO 26",
+   "duracion": 75
+  },
+  {
+   "id": "sesion-3-animario-26",
+   "titulo": "Sesión 3 / ANIMARIO 26",
+   "duracion": 75
+  },
+  {
+   "id": "sonata",
+   "titulo": "Sonata",
+   "duracion": 118,
+   "poster": "https://image.tmdb.org/t/p/w342/2OLqxhHOxGh3vbSmM1A1Ufiyd9V.jpg",
+   "generos": [
+    "Drama",
+    "Familia",
+    "Música"
+   ]
+  },
+  {
    "id": "spider-man-brand-new-day",
    "titulo": "Spider-man: Brand New Day",
    "poster": "https://image.tmdb.org/t/p/w342/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
@@ -951,6 +1107,11 @@
    "generos": [
     "Documental"
    ]
+  },
+  {
+   "id": "trazando-el-camino",
+   "titulo": "Trazando el camino",
+   "duracion": 80
   },
   {
    "id": "trinidad",
