@@ -60,8 +60,14 @@ class Verdi(Scraper):
 
     async def scrape(self, ctx: Ctx) -> list[Sesion]:
         (cine,) = self.cines
-        portada = await ctx.fetch.get_text(cine.web)
-        pelis = parse_portada(portada)
+        # A veces la portada llega sin el ItemList (página intermedia/caché): reintentar antes de rendirse
+        for intento in range(1, 4):
+            portada = await ctx.fetch.get_text(cine.web)
+            pelis = parse_portada(portada)
+            if pelis:
+                break
+            self.log.warning("%s: portada sin películas (intento %d/3)", cine.nombre, intento)
+            await asyncio.sleep(10 * intento)
         self.log.info("%s: %d películas", cine.nombre, len(pelis))
 
         async def ficha(p: dict) -> list[Sesion]:
