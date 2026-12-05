@@ -362,3 +362,18 @@ def test_yelmo_parsers():
     assert ses[0].version is None and ses[0].duracion_min == 120 and ses[0].inicio.hour == 17
     assert ses[0].poster == "https://x/p.jpg" and ses[0].cine_id == "yelmo-ideal"
     assert ses[1].version == "VOSE" and ses[1].inicio.date() == _d(2026, 12, 6)  # madrugada
+
+
+def test_versiones_mk2_y_verdi():
+    from cartelera.chains.verdi import _version
+
+    assert _version("Inglés") == "VOSE" and _version("Español") == "Castellano" and _version("") is None
+    html_mk2 = (
+        '<div class="rotulo_dia" data-num="0">Hoy</div>'
+        '<div class="contenedor_cines cines-0"><div class="horarios"><div class="peli"><b>Club kid</b></div>'
+        '<div class="horas"><a class="btn" href="https://cine.entradas.com/x?mode=widget&language=VOSE">'
+        '<span>VOSE</span>19:30</a><a class="btn" href="https://cine.entradas.com/y?mode=widget">21:00</a>'
+        '</div></div></div>'
+    )
+    s = mk2.parse_cartelera(html_mk2, POR_ID["mk2-cine-paz"], date(2026, 12, 5))
+    assert [(x.inicio.hour, x.version) for x in s] == [(19, "VOSE"), (21, None)]
