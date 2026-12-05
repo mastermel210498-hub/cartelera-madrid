@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T20:01",
+ "generado": "2026-12-05T20:08",
  "dias": [
   "2026-12-05",
   "2026-12-06",
@@ -13,38 +13,37 @@
   "Cineteca": {
    "ok": true,
    "sesiones": 14,
-   "segundos": 2.5
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 410,
-   "segundos": 3.0
+   "segundos": 2.4
   },
   "Golem": {
    "ok": true,
    "sesiones": 102,
-   "segundos": 3.0
+   "segundos": 2.7
   },
   "Renoir": {
    "ok": true,
    "sesiones": 450,
-   "segundos": 3.7
+   "segundos": 4.1
   },
   "Verdi": {
    "ok": true,
-   "sesiones": 135,
-   "segundos": 4.2
+   "sesiones": 130,
+   "segundos": 4.3
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 409,
+   "segundos": 5.3
   },
   "Embajadores": {
-   "ok": false,
-   "sesiones": 0,
-   "error": "0 sesiones",
-   "segundos": 71.5
+   "ok": true,
+   "sesiones": 150,
+   "segundos": 23.1
   },
   "Ocine": {
    "ok": true,
    "sesiones": 765,
-   "segundos": 160.3
+   "segundos": 158.4
   }
  },
  "cines": [
@@ -157,6 +156,26 @@
    "web": "https://www.golem.es/golem/golem-madrid",
    "zona": "centro",
    "localidad": "Madrid (Moncloa-Aravaca)"
+  },
+  {
+   "id": "embajadores",
+   "nombre": "Cines Embajadores",
+   "cadena": "Embajadores",
+   "lat": 40.400646,
+   "lon": -3.698566,
+   "web": "https://cinesembajadores.es/madrid/",
+   "zona": "centro",
+   "localidad": "Madrid (Arganzuela)"
+  },
+  {
+   "id": "embajadores-rio",
+   "nombre": "Cines Embajadores Río",
+   "cadena": "Embajadores",
+   "lat": 40.400124,
+   "lon": -3.70062,
+   "web": "https://cinesembajadores.es/madrid/",
+   "zona": "centro",
+   "localidad": "Madrid (Arganzuela)"
   },
   {
    "id": "cineteca-madrid",
@@ -530,6 +549,17 @@
  ],
  "peliculas": [
   {
+   "id": "2046",
+   "titulo": "2046",
+   "poster": "https://image.tmdb.org/t/p/w342/93i0MALIu2r1IxTOp4gLsWmgWrC.jpg",
+   "duracion": 128,
+   "generos": [
+    "Drama",
+    "Ciencia ficción",
+    "Romance"
+   ]
+  },
+  {
    "id": "7th-jazz-canciones-de-oscar",
    "titulo": "7th JAZZ: Canciones de oscar",
    "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004hn.jpg",
@@ -560,6 +590,15 @@
    "id": "amor-azar-y-otras-anomalias-priit-y-olga-parn",
    "titulo": "Amor, azar y otras anomalías: Priit y Olga Pärn",
    "duracion": 85
+  },
+  {
+   "id": "bailar-la-muerte",
+   "titulo": "Bailar la muerte",
+   "poster": "https://image.tmdb.org/t/p/w342/qbA4Nv3XOYu06TODlFjta3ED4tT.jpg",
+   "duracion": 80,
+   "generos": [
+    "Documental"
+   ]
   },
   {
    "id": "burundanga",
@@ -606,6 +645,23 @@
    ]
   },
   {
+   "id": "domingo-de-clasicos-ladron-de-bicicletas",
+   "titulo": "Domingo de clásicos: Ladrón de bicicletas",
+   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/10/ladri_di_biciclette-422447043-large-280x400.jpg",
+   "duracion": 93
+  },
+  {
+   "id": "donnie-darko",
+   "titulo": "Donnie Darko",
+   "poster": "https://image.tmdb.org/t/p/w342/fK9jj2umCO52GFFoux8tDdrUipK.jpg",
+   "duracion": 113,
+   "generos": [
+    "Fantasía",
+    "Drama",
+    "Misterio"
+   ]
+  },
+  {
    "id": "dune",
    "titulo": "Dune",
    "poster": "https://image.tmdb.org/t/p/w342/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
@@ -628,6 +684,15 @@
   {
    "id": "dune-parte-uno",
    "titulo": "Dune: Parte Uno"
+  },
+  {
+   "id": "el-blasco",
+   "titulo": "El Blasco",
+   "poster": "https://image.tmdb.org/t/p/w342/1imO3E9ly3plWkwNFDbsrSJy04L.jpg",
+   "duracion": 73,
+   "generos": [
+    "Documental"
+   ]
   },
   {
    "id": "el-coleccionista-danes",
@@ -687,6 +752,15 @@
    ]
   },
   {
+   "id": "el-odio",
+   "titulo": "El odio",
+   "poster": "https://image.tmdb.org/t/p/w342/cRhjRtGfUvm9pOVid2BrrNUnjR5.jpg",
+   "duracion": 95,
+   "generos": [
+    "Drama"
+   ]
+  },
+  {
    "id": "el-ser-querido",
    "titulo": "El ser querido",
    "poster": "https://image.tmdb.org/t/p/w342/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
@@ -703,6 +777,15 @@
    "generos": [
     "Aventura",
     "Suspense"
+   ]
+  },
+  {
+   "id": "fallen-angels",
+   "titulo": "Fallen angels",
+   "poster": "https://image.tmdb.org/t/p/w342/sWKGtoDXyQmzz3bEE6REzSkiEFd.jpg",
+   "duracion": 92,
+   "generos": [
+    "Terror"
    ]
   },
   {
@@ -747,6 +830,12 @@
    ]
   },
   {
+   "id": "hadoota",
+   "titulo": "Hadoota",
+   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/11/Captura-de-pantalla-2026-11-06-121644-280x400.png",
+   "duracion": 120
+  },
+  {
    "id": "hechizo-bienvenidos-a-hexe",
    "titulo": "Hechizo: Bienvenidos a Hexe",
    "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
@@ -783,6 +872,12 @@
    "duracion": 99
   },
   {
+   "id": "iron-boy",
+   "titulo": "Iron Boy",
+   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/11/le_corset-464938699-large-280x400.jpg",
+   "duracion": 90
+  },
+  {
    "id": "la-bola-negra",
    "titulo": "La bola negra",
    "poster": "https://image.tmdb.org/t/p/w342/t1azKLExwUxKj6v6m2L535evuRa.jpg",
@@ -800,6 +895,17 @@
    "generos": [
     "Drama",
     "Documental"
+   ]
+  },
+  {
+   "id": "la-ciudad-de-las-estrellas-la-la-land",
+   "titulo": "La ciudad de las estrellas (La La Land)",
+   "poster": "https://image.tmdb.org/t/p/w342/7pFsAaJmiOppVHcldBzg8JKBHwe.jpg",
+   "duracion": 127,
+   "generos": [
+    "Comedia",
+    "Drama",
+    "Romance"
    ]
   },
   {
@@ -823,6 +929,15 @@
    ]
   },
   {
+   "id": "la-tumba-de-las-luciernagas",
+   "titulo": "La tumba de las luciérnagas",
+   "poster": "https://image.tmdb.org/t/p/w342/dYWdJ1DLPZwL93yraPgfC3dpUJc.jpg",
+   "duracion": 93,
+   "generos": [
+    "Drama"
+   ]
+  },
+  {
    "id": "la-violinista",
    "titulo": "La Violinista",
    "duracion": 114,
@@ -843,12 +958,28 @@
    ]
   },
   {
+   "id": "laca-y-palomitas-the-doom-generation",
+   "titulo": "Laca y Palomitas: The Doom Generation",
+   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/11/Captura-de-pantalla-2026-11-18-a-las-12.28.45-280x400.png",
+   "duracion": 85
+  },
+  {
    "id": "las-casas-en-mi",
    "titulo": "Las casas en mí",
    "duracion": 92,
    "poster": "https://image.tmdb.org/t/p/w342/k4vBytB6iP5FmADWtMTtr0tvfvw.jpg",
    "generos": [
     "Documental"
+   ]
+  },
+  {
+   "id": "lejos-de-los-arboles",
+   "titulo": "Lejos de los árboles",
+   "poster": "https://image.tmdb.org/t/p/w342/4iWLfuS9TWyl0KPJtfBnrs95Iq7.jpg",
+   "duracion": 121,
+   "generos": [
+    "Aventura",
+    "Drama"
    ]
   },
   {
@@ -939,6 +1070,12 @@
    "id": "oro-sin-ley-el-peso-de-la-libertad",
    "titulo": "Oro sin ley: El peso de la libertad",
    "poster": "https://media.pillalas.com/imagenes/38827a7f8fdbd2896d7346ba4823848e8e9185446a5dcc7b8022ca14.jpg",
+   "duracion": 113
+  },
+  {
+   "id": "palestina-en-pantalla-pon-tu-alma-en-la-mano-y-anda",
+   "titulo": "Palestina en pantalla: Pon tu alma en la mano y anda",
+   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/11/put_your_soul_on_your_hand_and_walk-569028723-large-280x400.jpg",
    "duracion": 113
   },
   {
@@ -1090,6 +1227,16 @@
    "duracion": 60
   },
   {
+   "id": "the-holiday-vacaciones",
+   "titulo": "The Holiday (Vacaciones)",
+   "poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
+   "duracion": 138,
+   "generos": [
+    "Comedia",
+    "Romance"
+   ]
+  },
+  {
    "id": "tiempos-de-ilusion",
    "titulo": "Tiempos de ilusión",
    "poster": "https://image.tmdb.org/t/p/w342/ku7zVdj7yUZn71cG6YvCoC3Rxjm.jpg",
@@ -1109,6 +1256,17 @@
    ]
   },
   {
+   "id": "tommy-tom-en-busca-del-peluche-perdido",
+   "titulo": "Tommy Tom: En busca del peluche perdido",
+   "poster": "https://image.tmdb.org/t/p/w342/xjWvtjBo41axJZjVu6WVxhJAOqC.jpg",
+   "duracion": 62,
+   "generos": [
+    "Animación",
+    "Familia",
+    "Aventura"
+   ]
+  },
+  {
    "id": "trazando-el-camino",
    "titulo": "Trazando el camino",
    "duracion": 80
@@ -1125,10 +1283,22 @@
    ]
   },
   {
+   "id": "universo-villenueve-prisioneros",
+   "titulo": "Universo Villenueve: Prisioneros",
+   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/11/prisoners-483443820-large-280x400.jpg",
+   "duracion": 153
+  },
+  {
    "id": "vikingos-turcos-tarkan-vs-the-vikings-1971",
    "titulo": "VIKINGOS TURCOS: Tarkan vs the vikings (1971)",
    "poster": "https://www.cinepazmadrid.es/data/fotos/tarkan-viking-kani-original-poster.jpg",
    "duracion": 86
+  },
+  {
+   "id": "we-are-aliens",
+   "titulo": "We Are Aliens",
+   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/12/we_are_aliens-464171267-large-280x400.jpg",
+   "duracion": 116
   },
   {
    "id": "wild-horse-nine",
@@ -1146,6 +1316,17 @@
    "titulo": "Wildwood",
    "poster": "https://image.tmdb.org/t/p/w342/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg",
    "duracion": 132,
+   "generos": [
+    "Animación",
+    "Aventura",
+    "Fantasía"
+   ]
+  },
+  {
+   "id": "wildwood-el-bosque-salvaje",
+   "titulo": "Wildwood (El bosque salvaje)",
+   "poster": "https://image.tmdb.org/t/p/w342/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg",
+   "duracion": 130,
    "generos": [
     "Animación",
     "Aventura",

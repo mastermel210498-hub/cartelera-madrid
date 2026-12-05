@@ -268,8 +268,8 @@
 "wildwood-el-bosque-salvaje": {
 "primera": "2026-11-18",
 "titulo": "Wildwood (El bosque salvaje)",
-"ultima": "2026-11-19",
-"poster": "https://www.mk2palaciodehielo.es/data/fotos/wildwood-el-bosque-salvaje-110287.jpg"
+"ultima": "2026-12-08",
+"poster": "https://image.tmdb.org/t/p/w342/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg"
 },
 "club-kid": {
 "primera": "2026-11-18",
@@ -327,9 +327,9 @@
 },
 "iron-boy": {
 "primera": "2026-11-20",
-"titulo": "Iron boy",
-"ultima": "2026-12-03",
-"poster": "https://media.pillalas.com/imagenes/4741fcae8bb23ffe2346487f5cba58ffe21058eafd2cc4347a8a2483.jpg"
+"titulo": "Iron Boy",
+"ultima": "2026-12-07",
+"poster": "https://cinesembajadores.es/wp-content/uploads/2026/11/le_corset-464938699-large-280x400.jpg"
 },
 "hechos-probados": {
 "primera": "2026-11-20",
@@ -357,8 +357,8 @@
 "bailar-la-muerte": {
 "primera": "2026-11-20",
 "titulo": "Bailar la muerte",
-"ultima": "2026-11-25",
-"poster": "https://media.pillalas.com/imagenes/171bdf20f23dfed44c225f881fa216a71dd6d7a61a9fe8fd0d60cfb2.jpg"
+"ultima": "2026-12-06",
+"poster": "https://image.tmdb.org/t/p/w342/qbA4Nv3XOYu06TODlFjta3ED4tT.jpg"
 },
 "la-odisea": {
 "primera": "2026-11-21",
@@ -736,7 +736,7 @@
 "poster": "https://image.tmdb.org/t/p/w342/e25EHAVCA16rnbeAYl8qrSrc942.jpg"
 },
 "la-invasio-dels-barbars": {
-"primera": "2026-12-11",
+"primera": "2026-12-06",
 "titulo": "La invasió dels bàrbars",
 "ultima": "2026-12-11",
 "poster": "https://image.tmdb.org/t/p/w342/a3mzC5xB7ipXx3jEgrGPFHs3Ynv.jpg"
@@ -841,5 +841,101 @@
 "primera": "2026-12-11",
 "titulo": "Contemporáneos: Nuevas voces",
 "ultima": "2026-12-11"
+},
+"laca-y-palomitas-the-doom-generation": {
+"primera": "2026-12-05",
+"titulo": "Laca y Palomitas: The Doom Generation",
+"ultima": "2026-12-05",
+"poster": "https://cinesembajadores.es/wp-content/uploads/2026/11/Captura-de-pantalla-2026-11-18-a-las-12.28.45-280x400.png"
+},
+"el-blasco": {
+"primera": "2026-12-05",
+"titulo": "El Blasco",
+"ultima": "2026-12-06",
+"poster": "https://image.tmdb.org/t/p/w342/1imO3E9ly3plWkwNFDbsrSJy04L.jpg"
+},
+"hadoota": {
+"primera": "2026-12-05",
+"titulo": "Hadoota",
+"ultima": "2026-12-06",
+"poster": "https://cinesembajadores.es/wp-content/uploads/2026/11/Captura-de-pantalla-2026-11-06-121644-280x400.png"
+},
+"tommy-tom-en-busca-del-peluche-perdido": {
+"primera": "2026-12-05",
+"titulo": "Tommy Tom: En busca del peluche perdido",
+"ultima": "2026-12-06",
+"poster": "https://image.tmdb.org/t/p/w342/xjWvtjBo41axJZjVu6WVxhJAOqC.jpg"
+},
+"la-ciudad-de-las-estrellas-la-la-land": {
+"primera": "2026-12-05",
+"titulo": "La ciudad de las estrellas (La La Land)",
+"ultima": "2026-12-05",
+"poster": "https://image.tmdb.org/t/p/w342/7pFsAaJmiOppVHcldBzg8JKBHwe.jpg"
+},
+"domingo-de-clasicos-ladron-de-bicicletas": {
+"primera": "2026-12-06",
+"titulo": "Domingo de clásicos: Ladrón de bicicletas",
+"ultima": "2026-12-06",
+"poster": "https://cinesembajadores.es/wp-content/uploads/2026/10/ladri_di_biciclette-422447043-large-280x400.jpg"
+},
+"donnie-darko": {
+"primera": "2026-12-06",
+"titulo": "Donnie Darko",
+"ultima": "2026-12-06",
+"poster": "https://image.tmdb.org/t/p/w342/fK9jj2umCO52GFFoux8tDdrUipK.jpg"
+},
+"palestina-en-pantalla-pon-tu-alma-en-la-mano-y-anda": {
+"primera": "2026-12-07",
+"titulo": "Palestina en pantalla: Pon tu alma en la mano y anda",
+"ultima": "2026-12-07",
+"poster": "https://cinesembajadores.es/wp-content/uploads/2026/11/put_your_soul_on_your_hand_and_walk-569028723-large-280x400.jpg"
+},
+"el-odio": {
+"primera": "2026-12-07",
+"titulo": "El odio",
+"ultima": "2026-12-07",
+"poster": "https://image.tmdb.org/t/p/w342/cRhjRtGfUvm9pOVid2BrrNUnjR5.jpg"
+},
+"fallen-angels": {
+"primera": "2026-12-07",
+"titulo": "Fallen angels",
+"ultima": "2026-12-07",
+"poster": "https://image.tmdb.org/t/p/w342/sWKGtoDXyQmzz3bEE6REzSkiEFd.jpg"
+},
+"universo-villenueve-prisioneros": {
+"primera": "2026-12-08",
+"titulo": "Universo Villenueve: Prisioneros",
+"ultima": "2026-12-08",
+"poster": "https://cinesembajadores.es/wp-content/uploads/2026/11/prisoners-483443820-large-280x400.jpg"
+},
+"lejos-de-los-arboles": {
+"primera": "2026-12-09",
+"titulo": "Lejos de los árboles",
+"ultima": "2026-12-09",
+"poster": "https://image.tmdb.org/t/p/w342/4iWLfuS9TWyl0KPJtfBnrs95Iq7.jpg"
+},
+"la-tumba-de-las-luciernagas": {
+"primera": "2026-12-10",
+"titulo": "La tumba de las luciérnagas",
+"ultima": "2026-12-10",
+"poster": "https://image.tmdb.org/t/p/w342/dYWdJ1DLPZwL93yraPgfC3dpUJc.jpg"
+},
+"2046": {
+"primera": "2026-12-10",
+"titulo": "2046",
+"ultima": "2026-12-10",
+"poster": "https://image.tmdb.org/t/p/w342/93i0MALIu2r1IxTOp4gLsWmgWrC.jpg"
+},
+"the-holiday-vacaciones": {
+"primera": "2026-12-11",
+"titulo": "The Holiday (Vacaciones)",
+"ultima": "2026-12-11",
+"poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg"
+},
+"we-are-aliens": {
+"primera": "2026-12-11",
+"titulo": "We Are Aliens",
+"ultima": "2026-12-11",
+"poster": "https://cinesembajadores.es/wp-content/uploads/2026/12/we_are_aliens-464171267-large-280x400.jpg"
 }
 }
