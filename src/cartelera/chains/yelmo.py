@@ -136,6 +136,14 @@ class Yelmo(Scraper):
         res: list[Sesion] = []
         async with ctx.fetch.page(cine.web) as page:
             try:
+                # Aviso de cookies (Cookiebot): sin responderlo la app no pinta. Se deniega lo opcional.
+                try:
+                    await page.click(
+                        "#CybotCookiebotDialogBodyButtonDecline, #CybotCookiebotDialogBodyLevelButtonLevelOptinDeclineAll",
+                        timeout=15_000,
+                    )
+                except Exception:
+                    pass
                 await page.wait_for_function(
                     "() => [...document.querySelectorAll('button')].some(b => b.textContent.trim() === 'Horarios')",
                     timeout=45_000,
@@ -148,8 +156,9 @@ class Yelmo(Scraper):
             except Exception as e:
                 try:  # qué está viendo el navegador (redirección por país, aviso de cookies...)
                     visto = await page.evaluate(
-                        "() => location.href + ' | ' + document.title + ' | '"
-                        " + document.body.innerText.replace(/\\s+/g, ' ').slice(0, 300)"
+                        "() => location.href + ' | botones: ' + [...document.querySelectorAll('button')]"
+                        ".map(b => b.textContent.trim()).filter(Boolean).slice(0, 15).join(', ')"
+                        " + ' | ' + document.body.innerText.replace(/\\s+/g, ' ').slice(-300)"
                     )
                 except Exception:
                     visto = "?"
