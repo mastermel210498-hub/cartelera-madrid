@@ -76,6 +76,27 @@ CINES: list[Cine] = [
        lat=40.506186, lon=-3.331516, web="https://www.ocinequadernillos.es/"),
     _C(id="ocine-plaza-eboli", nombre="Ocine Plaza Éboli (Pinto)", cadena="Ocine",
        lat=40.240284, lon=-3.689650, web="https://www.ocineplazaeboli.es/"),
+    # Yelmo (Cinépolis): el slug de cineyelmo.com va en ?cinema= (lo usa chains/yelmo.py)
+    _C(id="yelmo-ideal", nombre="Yelmo Ideal", cadena="Yelmo",
+       lat=40.413661, lon=-3.703886, web="https://cineyelmo.com/es?cinema=ideal-madrid"),
+    _C(id="yelmo-palafox-luxury", nombre="Yelmo Palafox Luxury", cadena="Yelmo",
+       lat=40.430102, lon=-3.700900, web="https://cineyelmo.com/es?cinema=palafox-luxury-madrid"),
+    _C(id="yelmo-la-vaguada", nombre="Yelmo La Vaguada", cadena="Yelmo",
+       lat=40.479983, lon=-3.706610, web="https://cineyelmo.com/es?cinema=la-vaguada-madrid"),
+    _C(id="yelmo-plaza-norte-2", nombre="Yelmo Plaza Norte 2 (S. S. de los Reyes)", cadena="Yelmo",
+       lat=40.540994, lon=-3.613855, web="https://cineyelmo.com/es?cinema=cinepolis-plaza-norte-2"),
+    _C(id="yelmo-plenilunio", nombre="Yelmo Plenilunio", cadena="Yelmo",
+       lat=40.446903, lon=-3.586931, web="https://cineyelmo.com/es?cinema=plenilunio-madrid"),
+    _C(id="yelmo-rivas-h2o", nombre="Yelmo Rivas H2O", cadena="Yelmo",
+       lat=40.336738, lon=-3.526422, web="https://cineyelmo.com/es?cinema=rivas-h2o-madrid"),
+    _C(id="yelmo-islazul", nombre="Yelmo Islazul", cadena="Yelmo",
+       lat=40.364927, lon=-3.737860, web="https://cineyelmo.com/es?cinema=islazul-madrid"),
+    _C(id="yelmo-tresaguas", nombre="Yelmo TresAguas (Alcorcón)", cadena="Yelmo",
+       lat=40.358089, lon=-3.831647, web="https://cineyelmo.com/es?cinema=tresaguas-madrid"),
+    _C(id="yelmo-parque-corredor", nombre="Yelmo Premium Parque Corredor (Torrejón)", cadena="Yelmo",
+       lat=40.476257, lon=-3.480790, web="https://cineyelmo.com/es?cinema=premium-parque-corredor-madrid"),
+    _C(id="yelmo-planetocio", nombre="Yelmo Planetocio (Collado Villalba)", cadena="Yelmo",
+       lat=40.637214, lon=-4.016998, web="https://cineyelmo.com/es?cinema=planetocio-madrid"),
 ]
 
 # Zonas para las páginas /zona/<slug>/ (búsquedas tipo "cines en la zona sur de Madrid")
@@ -120,6 +141,16 @@ _UBICACION: dict[str, tuple[str, str]] = {
     "ocine-urban-caleido": ("norte", "Madrid (Fuencarral-El Pardo)"),
     "ocine-quadernillos": ("henares", "Alcalá de Henares"),
     "ocine-plaza-eboli": ("sur", "Pinto"),
+    "yelmo-ideal": ("centro", "Madrid (Centro)"),
+    "yelmo-palafox-luxury": ("centro", "Madrid (Chamberí)"),
+    "yelmo-la-vaguada": ("norte", "Madrid (Fuencarral-El Pardo)"),
+    "yelmo-plaza-norte-2": ("norte", "San Sebastián de los Reyes"),
+    "yelmo-plenilunio": ("este", "Madrid (San Blas-Canillejas)"),
+    "yelmo-rivas-h2o": ("este", "Rivas-Vaciamadrid"),
+    "yelmo-islazul": ("sur", "Madrid (Carabanchel)"),
+    "yelmo-tresaguas": ("sur", "Alcorcón"),
+    "yelmo-parque-corredor": ("henares", "Torrejón de Ardoz"),
+    "yelmo-planetocio": ("oeste", "Collado Villalba"),
 }
 for _c in CINES:
     _c.zona, _c.localidad = _UBICACION[_c.id]
