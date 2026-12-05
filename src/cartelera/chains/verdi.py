@@ -17,6 +17,15 @@ from ..timeutil import parse_iso
 from .base import Ctx, Scraper
 
 
+def _version(idioma: str) -> str | None:
+    """Verdi proyecta todo en V.O.: si el idioma no es castellano ('Inglés', 'Francés'...), es VOSE.
+
+    Antes publicaba 'Versión Original Subtitulada' / 'Versión Original Castellano'; desde
+    dic-2026 pone sólo el idioma, que version_desde_texto no reconoce.
+    """
+    return version_desde_texto(idioma) or ("VOSE" if (idioma or "").strip() else None)
+
+
 def parse_portada(html: str) -> list[dict]:
     pelis: dict[str, dict] = {}
     for lista in jsonld.de_tipo(html, "ItemList"):
@@ -48,7 +57,7 @@ def parse_eventos(
                 cine_id=cine.id,
                 titulo=peli.get("name") or ev.get("name") or titulo,
                 inicio=parse_iso(ev["startDate"]),
-                version=version_desde_texto(peli.get("inLanguage", "")),
+                version=_version(peli.get("inLanguage", "")),
                 url=oferta.get("url") or peli.get("@id"),
                 poster=poster or jsonld.imagen(peli),
                 duracion_min=jsonld.duracion_min(peli.get("duration")),
