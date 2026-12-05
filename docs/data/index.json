@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T20:08",
+ "generado": "2026-12-05T20:22",
  "dias": [
   "2026-12-05",
   "2026-12-06",
@@ -13,37 +13,39 @@
   "Cineteca": {
    "ok": true,
    "sesiones": 14,
-   "segundos": 2.4
-  },
-  "Golem": {
-   "ok": true,
-   "sesiones": 102,
-   "segundos": 2.7
+   "segundos": 2.0
   },
   "Renoir": {
    "ok": true,
    "sesiones": 450,
-   "segundos": 4.1
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 130,
-   "segundos": 4.3
+   "segundos": 3.8
   },
   "MK2": {
    "ok": true,
-   "sesiones": 409,
-   "segundos": 5.3
+   "sesiones": 407,
+   "segundos": 4.1
+  },
+  "Golem": {
+   "ok": true,
+   "sesiones": 102,
+   "segundos": 5.4
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 150,
-   "segundos": 23.1
+   "segundos": 35.8
+  },
+  "Verdi": {
+   "ok": false,
+   "sesiones": 0,
+   "error": "0 sesiones",
+   "segundos": 61.4,
+   "reutilizadas": 126
   },
   "Ocine": {
    "ok": true,
    "sesiones": 765,
-   "segundos": 158.4
+   "segundos": 160.9
   }
  },
  "cines": [
