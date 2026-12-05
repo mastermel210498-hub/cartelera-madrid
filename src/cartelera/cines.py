@@ -108,6 +108,12 @@ CINES: list[Cine] = [
        lat=40.400124, lon=-3.700620, web="https://cinesembajadores.es/madrid/"),
     _C(id="cineteca-madrid", nombre="Cineteca Madrid (Matadero)", cadena="Cineteca",
        lat=40.391538, lon=-3.696417, web="https://www.cinetecamadrid.com/programacion"),
+    _C(id="sala-berlanga", nombre="Sala Berlanga", cadena="Berlanga",
+       lat=40.435940, lon=-3.714490, web="https://salaberlanga.com/programacion-de-actividades"),
+    _C(id="cine-estudio-cba", nombre="Cine Estudio (Círculo de Bellas Artes)", cadena="Círculo de Bellas Artes",
+       lat=40.418504, lon=-3.696441, web="https://www.circulobellasartes.com/cine-estudio/"),
+    _C(id="cines-callao", nombre="Cines Callao", cadena="Callao",
+       lat=40.419948, lon=-3.706065, web="https://cinescallao.es/cartelera-de-cine/"),
 ]
 
 # Zonas para las páginas /zona/<slug>/ (búsquedas tipo "cines en la zona sur de Madrid")
@@ -167,6 +173,9 @@ _UBICACION: dict[str, tuple[str, str]] = {
     "embajadores": ("centro", "Madrid (Arganzuela)"),
     "embajadores-rio": ("centro", "Madrid (Arganzuela)"),
     "cineteca-madrid": ("centro", "Madrid (Arganzuela)"),
+    "sala-berlanga": ("centro", "Madrid (Chamberí)"),
+    "cine-estudio-cba": ("centro", "Madrid (Centro)"),
+    "cines-callao": ("centro", "Madrid (Centro)"),
 }
 for _c in CINES:
     _c.zona, _c.localidad = _UBICACION[_c.id]
