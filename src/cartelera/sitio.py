@@ -533,6 +533,12 @@ reunimos todas: {e(", ".join(tipos)) or "—"}.</p>
             t = idx_html.read_text("utf-8")
             t = _re.sub(r"<!--PRERENDER-->.*?<!--/PRERENDER-->", lambda m: f"<!--PRERENDER-->{pre}<!--/PRERENDER-->",
                         t, flags=_re.S)
+            # AdSense en el HTML de la portada (Google verifica el sitio leyendo el <head>, no lo que mete app.js)
+            t = _re.sub(r"\s*<!--ADSENSE-->.*?<!--/ADSENSE-->", "", t, flags=_re.S)
+            if c["adsense"]:
+                tag = (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
+                       f'?client={e(c["adsense"])}" crossorigin="anonymous"></script>')
+                t = t.replace("</head>", f"  <!--ADSENSE-->{tag}<!--/ADSENSE-->\n</head>", 1)
             idx_html.write_text(t, "utf-8")
 
     # ---- páginas fijas
@@ -553,7 +559,7 @@ reunimos todas: {e(", ".join(tipos)) or "—"}.</p>
         + "".join(f"<url><loc>https://{c['dominio']}/{u}</loc><lastmod>{lastmod}</lastmod></url>\n" for u in urls)
         + "</urlset>\n", "utf-8")
     (docs / "robots.txt").write_text(
-        f"User-agent: *\nAllow: /\nDisallow: /data/\nSitemap: https://{c['dominio']}/sitemap.xml\n", "utf-8")
+        f"User-agent: *\nAllow: /\nSitemap: https://{c['dominio']}/sitemap.xml\n", "utf-8")
     ads = docs / "ads.txt"
     if c["adsense"]:
         pub = c["adsense"].removeprefix("ca-")
