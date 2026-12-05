@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T19:05",
+ "generado": "2026-12-05T19:21",
  "dias": [
   "2026-12-05",
   "2026-12-06",
@@ -13,22 +13,22 @@
   "Renoir": {
    "ok": true,
    "sesiones": 451,
-   "segundos": 3.7
+   "segundos": 4.1
   },
   "Verdi": {
    "ok": true,
    "sesiones": 135,
-   "segundos": 4.9
+   "segundos": 5.7
   },
   "MK2": {
    "ok": true,
-   "sesiones": 344,
-   "segundos": 6.9
+   "sesiones": 343,
+   "segundos": 8.0
   },
   "Ocine": {
    "ok": true,
    "sesiones": 765,
-   "segundos": 156.7
+   "segundos": 157.5
   }
  },
  "cines": [
