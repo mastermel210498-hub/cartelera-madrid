@@ -1143,5 +1143,66 @@
 "poster": "https://image.tmdb.org/t/p/w342/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg",
 "fondo": "https://image.tmdb.org/t/p/w780/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
 "url": "https://www.themoviedb.org/movie/791523"
+},
+"7th-jazz-canciones-de-oscar": {
+"no": "2026-12-05"
+},
+"fargo": {
+"id": 275,
+"titulo": "Fargo",
+"original": "Fargo",
+"sinopsis": "Un hombre apocado y tímido, casado con la hija de un millonario que le impide disfrutar de su fortuna, decide contratar a dos delincuentes para que secuestren a su mujer con el fin de montar un negocio propio con el dinero del rescate. Pero, por una serie de azarosas circunstancias, al secuestro se suman tres brutales asesinatos, lo que obliga a la policía a intervenir.",
+"generos": [
+"Crimen",
+"Drama",
+"Suspense"
+],
+"director": [
+"Joel Coen"
+],
+"reparto": [
+"Frances McDormand",
+"William H. Macy",
+"Steve Buscemi",
+"Peter Stormare",
+"Harve Presnell",
+"John Carroll Lynch"
+],
+"estreno": "1996-03-08",
+"duracion": 98,
+"nota": 7.8,
+"poster": "https://image.tmdb.org/t/p/w342/e25EHAVCA16rnbeAYl8qrSrc942.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/747dgDfL5d8esobk7h4odaOFhUq.jpg",
+"url": "https://www.themoviedb.org/movie/275"
+},
+"la-invasio-dels-barbars": {
+"id": 1487159,
+"titulo": "La invasió dels bàrbars",
+"original": "La invasió dels bàrbars",
+"generos": [
+"Drama"
+],
+"director": [
+"Vicent Monsonís"
+],
+"reparto": [
+"Olga Alamán",
+"Jordi Cadellans",
+"Jordi Ballester",
+"Pepa Juan",
+"Pep Munné",
+"Pep Molina"
+],
+"estreno": "2025-11-14",
+"duracion": 117,
+"poster": "https://image.tmdb.org/t/p/w342/a3mzC5xB7ipXx3jEgrGPFHs3Ynv.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/33lucPudou1aPPz2Pm70Nkz1IfF.jpg",
+"url": "https://www.themoviedb.org/movie/1487159"
+},
+"teatro-infantil-la-mansion-encantada-de-conocerte": {
+"no": "2026-12-05"
+},
+"vikingos-turcos-tarkan-vs-the-vikings-1971": {
+"no": "2026-12-05"
 }
 }

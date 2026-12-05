@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T19:25",
+ "generado": "2026-12-05T19:34",
  "dias": [
   "2026-12-05",
   "2026-12-06",
@@ -13,22 +13,22 @@
   "Verdi": {
    "ok": true,
    "sesiones": 135,
-   "segundos": 3.8
+   "segundos": 3.9
   },
   "Renoir": {
    "ok": true,
    "sesiones": 451,
-   "segundos": 4.0
+   "segundos": 4.2
   },
   "MK2": {
    "ok": true,
-   "sesiones": 343,
-   "segundos": 4.2
+   "sesiones": 411,
+   "segundos": 5.7
   },
   "Ocine": {
    "ok": true,
    "sesiones": 765,
-   "segundos": 157.5
+   "segundos": 157.4
   }
  },
  "cines": [
@@ -494,6 +494,12 @@
  ],
  "peliculas": [
   {
+   "id": "7th-jazz-canciones-de-oscar",
+   "titulo": "7th JAZZ: Canciones de oscar",
+   "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004hn.jpg",
+   "duracion": 90
+  },
+  {
    "id": "adolescencia-sexo-y-muerte-en-campamento-miasma",
    "titulo": "Adolescencia sexo y muerte en campamento miasma",
    "poster": "https://image.tmdb.org/t/p/w342/8UTCpwvHxWPllCJ7YnaCbffmYyD.jpg",
@@ -639,6 +645,17 @@
    ]
   },
   {
+   "id": "fargo",
+   "titulo": "Fargo",
+   "poster": "https://image.tmdb.org/t/p/w342/e25EHAVCA16rnbeAYl8qrSrc942.jpg",
+   "duracion": 97,
+   "generos": [
+    "Crimen",
+    "Drama",
+    "Suspense"
+   ]
+  },
+  {
    "id": "fatherland",
    "titulo": "Fatherland",
    "poster": "https://image.tmdb.org/t/p/w342/mb1lrVrsCumVG9MApkTJLu58CZC.jpg",
@@ -698,6 +715,15 @@
    "generos": [
     "Drama",
     "Bélica"
+   ]
+  },
+  {
+   "id": "la-invasio-dels-barbars",
+   "titulo": "La invasió dels bàrbars",
+   "poster": "https://image.tmdb.org/t/p/w342/a3mzC5xB7ipXx3jEgrGPFHs3Ynv.jpg",
+   "duracion": 117,
+   "generos": [
+    "Drama"
    ]
   },
   {
@@ -902,6 +928,12 @@
    "duracion": 154
   },
   {
+   "id": "teatro-infantil-la-mansion-encantada-de-conocerte",
+   "titulo": "TEATRO INFANTIL: La mansión encantada.... de conocerte",
+   "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg00456.jpg",
+   "duracion": 60
+  },
+  {
    "id": "tiempos-de-ilusion",
    "titulo": "Tiempos de ilusión",
    "poster": "https://image.tmdb.org/t/p/w342/ku7zVdj7yUZn71cG6YvCoC3Rxjm.jpg",
@@ -930,6 +962,12 @@
     "Acción",
     "Crimen"
    ]
+  },
+  {
+   "id": "vikingos-turcos-tarkan-vs-the-vikings-1971",
+   "titulo": "VIKINGOS TURCOS: Tarkan vs the vikings (1971)",
+   "poster": "https://www.cinepazmadrid.es/data/fotos/tarkan-viking-kani-original-poster.jpg",
+   "duracion": 86
   },
   {
    "id": "wild-horse-nine",
