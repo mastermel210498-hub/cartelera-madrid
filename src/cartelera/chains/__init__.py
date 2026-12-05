@@ -6,9 +6,10 @@ from .ocine import Ocine
 from .odeon import Odeon
 from .renoir import Renoir
 from .verdi import Verdi
+from .yelmo import Yelmo
 
-# Yelmo: yelmocines.es redirige a cineyelmo.com (Cinépolis, nov-2026). Los horarios
-# sólo salen tras un flujo interactivo (ciudad → cine → aplicar). Pendiente.
+# Yelmo: yelmocines.es redirige a cineyelmo.com (Cinépolis, nov-2026). SPA: se recorre la
+# web pública con Playwright (?cinema=<slug> → pestaña Horarios → chips de día).
 TODAS: dict[str, type[Scraper]] = {
     "odeon": Odeon,
     "verdi": Verdi,
@@ -17,6 +18,7 @@ TODAS: dict[str, type[Scraper]] = {
     "kinepolis": Kinepolis,
     "cinesa": Cinesa,
     "ocine": Ocine,
+    "yelmo": Yelmo,
 }
 
 # Cadenas que bloquean el acceso automatizado (Cloudflare "you have been blocked" / 403
