@@ -73,7 +73,7 @@ CINES: list[Cine] = [
     _C(id="ocine-urban-caleido", nombre="Ocine Urban Caleido", cadena="Ocine",
        lat=40.476970, lon=-3.687880, web="https://www.ocineurbancaleido.es/"),
     _C(id="ocine-quadernillos", nombre="Ocine Quadernillos (Alcalá)", cadena="Ocine",
-       lat=None, lon=None, web="https://www.ocinequadernillos.es/"),
+       lat=40.506186, lon=-3.331516, web="https://www.ocinequadernillos.es/"),
     _C(id="ocine-plaza-eboli", nombre="Ocine Plaza Éboli (Pinto)", cadena="Ocine",
        lat=40.240284, lon=-3.689650, web="https://www.ocineplazaeboli.es/"),
 ]
