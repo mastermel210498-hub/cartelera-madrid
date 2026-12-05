@@ -55,7 +55,8 @@ def parse_cartelera(html: str, cine: Cine, hoy: date) -> list[Sesion]:
             img = peli.select_one("img")
             dur = re.search(r"(\d{2,3})\s*minutos", peli.get_text(" "))
             for a in h.select(".horas a"):
-                hhmm = parse_hhmm(a.get_text())
+                # get_text(" "): "<span>VOSE</span>19:30" daría "VOSE19:30" y no se leería la hora
+                hhmm = parse_hhmm(a.get_text(" "))
                 if not hhmm:
                     continue
                 # La VOSE va en cada pase: <span>VOSE</span> y ?language=VOSE en el enlace de compra
