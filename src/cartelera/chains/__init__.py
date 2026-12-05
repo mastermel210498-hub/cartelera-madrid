@@ -28,6 +28,9 @@ SOLO_ENLACE: dict[str, str] = {
     "Cinesa": "https://www.cinesa.es/peliculas/",
     "Kinépolis": "https://kinepolis.es/",
     "Odeon": "https://odeonmulticines.com/",
+    # Yelmo: el scraper (chains/yelmo.py) funciona en un navegador normal, pero desde GitHub
+    # Actions la cartelera llega vacía (dic-2026). Se reactiva quitándolo de aquí.
+    "Yelmo": "https://cineyelmo.com/es",
 }
 
 ACTIVAS: dict[str, type[Scraper]] = {
