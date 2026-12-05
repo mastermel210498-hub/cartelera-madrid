@@ -119,7 +119,7 @@ jobs:
             echo "Sin cambios en los datos"
           else
             git commit -m "datos: cartelera $(date +'%F %H:%M')"
-            git pull --rebase --autostash
+            git pull --rebase --autostash -X theirs  # si otro run tocó los mismos JSON, ganan los de este run
             git push
           fi
 
