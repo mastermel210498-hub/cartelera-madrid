@@ -97,6 +97,8 @@ CINES: list[Cine] = [
        lat=40.476257, lon=-3.480790, web="https://cineyelmo.com/es?cinema=premium-parque-corredor-madrid"),
     _C(id="yelmo-planetocio", nombre="Yelmo Planetocio (Collado Villalba)", cadena="Yelmo",
        lat=40.637214, lon=-4.016998, web="https://cineyelmo.com/es?cinema=planetocio-madrid"),
+    _C(id="yelmo-luxury-lesix", nombre="Yelmo Luxury Lesìx (Aravaca)", cadena="Yelmo",
+       lat=40.467947, lon=-3.815396, web="https://cineyelmo.com/es?cinema=lesix-luxury-cineyelmo"),
 ]
 
 # Zonas para las páginas /zona/<slug>/ (búsquedas tipo "cines en la zona sur de Madrid")
@@ -151,6 +153,7 @@ _UBICACION: dict[str, tuple[str, str]] = {
     "yelmo-tresaguas": ("sur", "Alcorcón"),
     "yelmo-parque-corredor": ("henares", "Torrejón de Ardoz"),
     "yelmo-planetocio": ("oeste", "Collado Villalba"),
+    "yelmo-luxury-lesix": ("oeste", "Madrid (Moncloa-Aravaca)"),
 }
 for _c in CINES:
     _c.zona, _c.localidad = _UBICACION[_c.id]
