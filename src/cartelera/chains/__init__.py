@@ -1,5 +1,8 @@
 from .base import Ctx, Scraper
 from .cinesa import Cinesa
+from .cineteca import Cineteca
+from .embajadores import Embajadores
+from .golem import Golem
 from .kinepolis import Kinepolis
 from .mk2 import MK2
 from .ocine import Ocine
@@ -19,6 +22,9 @@ TODAS: dict[str, type[Scraper]] = {
     "cinesa": Cinesa,
     "ocine": Ocine,
     "yelmo": Yelmo,
+    "golem": Golem,
+    "embajadores": Embajadores,
+    "cineteca": Cineteca,
 }
 
 # Cadenas que bloquean el acceso automatizado (Cloudflare "you have been blocked" / 403
