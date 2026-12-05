@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T12:15",
+ "generado": "2026-12-05T12:30",
  "dias": [
   "2026-12-05",
   "2026-12-06",
@@ -10,25 +10,25 @@
   "2026-12-11"
  ],
  "estado": {
-  "Verdi": {
-   "ok": true,
-   "sesiones": 140,
-   "segundos": 3.7
-  },
   "Renoir": {
    "ok": true,
    "sesiones": 451,
-   "segundos": 4.7
+   "segundos": 4.0
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 140,
+   "segundos": 4.8
   },
   "MK2": {
    "ok": true,
-   "sesiones": 379,
-   "segundos": 4.9
+   "sesiones": 375,
+   "segundos": 5.7
   },
   "Ocine": {
    "ok": true,
    "sesiones": 764,
-   "segundos": 164.7
+   "segundos": 158.1
   }
  },
  "cines": [
@@ -116,6 +116,8 @@
    "id": "ocine-quadernillos",
    "nombre": "Ocine Quadernillos (Alcalá)",
    "cadena": "Ocine",
+   "lat": 40.506186,
+   "lon": -3.331516,
    "web": "https://www.ocinequadernillos.es/",
    "zona": "henares",
    "localidad": "Alcalá de Henares"
