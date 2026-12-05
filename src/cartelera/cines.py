@@ -99,6 +99,15 @@ CINES: list[Cine] = [
        lat=40.637214, lon=-4.016998, web="https://cineyelmo.com/es?cinema=planetocio-madrid"),
     _C(id="yelmo-luxury-lesix", nombre="Yelmo Luxury Lesìx (Aravaca)", cadena="Yelmo",
        lat=40.467947, lon=-3.815396, web="https://cineyelmo.com/es?cinema=lesix-luxury-cineyelmo"),
+    # Salas independientes / VOSE
+    _C(id="golem-madrid", nombre="Golem Madrid", cadena="Golem",
+       lat=40.424617, lon=-3.713608, web="https://www.golem.es/golem/golem-madrid"),
+    _C(id="embajadores", nombre="Cines Embajadores", cadena="Embajadores",
+       lat=40.400646, lon=-3.698566, web="https://cinesembajadores.es/madrid/"),
+    _C(id="embajadores-rio", nombre="Cines Embajadores Río", cadena="Embajadores",
+       lat=40.400124, lon=-3.700620, web="https://cinesembajadores.es/madrid/"),
+    _C(id="cineteca-madrid", nombre="Cineteca Madrid (Matadero)", cadena="Cineteca",
+       lat=40.391538, lon=-3.696417, web="https://www.cinetecamadrid.com/programacion"),
 ]
 
 # Zonas para las páginas /zona/<slug>/ (búsquedas tipo "cines en la zona sur de Madrid")
@@ -154,6 +163,10 @@ _UBICACION: dict[str, tuple[str, str]] = {
     "yelmo-parque-corredor": ("henares", "Torrejón de Ardoz"),
     "yelmo-planetocio": ("oeste", "Collado Villalba"),
     "yelmo-luxury-lesix": ("oeste", "Madrid (Moncloa-Aravaca)"),
+    "golem-madrid": ("centro", "Madrid (Moncloa-Aravaca)"),
+    "embajadores": ("centro", "Madrid (Arganzuela)"),
+    "embajadores-rio": ("centro", "Madrid (Arganzuela)"),
+    "cineteca-madrid": ("centro", "Madrid (Arganzuela)"),
 }
 for _c in CINES:
     _c.zona, _c.localidad = _UBICACION[_c.id]
