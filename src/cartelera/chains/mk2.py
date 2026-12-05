@@ -15,6 +15,7 @@ from urllib.parse import urljoin
 from bs4 import BeautifulSoup
 
 from ..models import Cine, Sesion
+from ..normalize import version_desde_texto
 from ..timeutil import combine, infer_year, parse_hhmm
 from .base import Ctx, Scraper
 
@@ -57,11 +58,18 @@ def parse_cartelera(html: str, cine: Cine, hoy: date) -> list[Sesion]:
                 hhmm = parse_hhmm(a.get_text())
                 if not hhmm:
                     continue
+                # La VOSE va en cada pase: <span>VOSE</span> y ?language=VOSE en el enlace de compra
+                lang = re.search(r"[?&]language=([^&]+)", a.get("href") or "")
+                etq = a.select_one("span")
+                version = version_desde_texto(lang.group(1) if lang else "") or (
+                    version_desde_texto(etq.get_text(strip=True)) if etq else None
+                )
                 out.append(
                     Sesion(
                         cine_id=cine.id,
                         titulo=tnode.get_text(strip=True),
                         inicio=combine(dia, hhmm),
+                        version=version,
                         url=a.get("href") or (ficha.get("href") if ficha else None),
                         poster=urljoin(base, img["src"]) if img and img.get("src") else None,
                         duracion_min=int(dur.group(1)) if dur else None,
