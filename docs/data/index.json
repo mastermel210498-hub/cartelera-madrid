@@ -1,34 +1,34 @@
 {
- "generado": "2026-12-04T23:39",
+ "generado": "2026-12-05T12:15",
  "dias": [
-  "2026-12-04",
   "2026-12-05",
   "2026-12-06",
   "2026-12-07",
   "2026-12-08",
   "2026-12-09",
-  "2026-12-10"
+  "2026-12-10",
+  "2026-12-11"
  ],
  "estado": {
   "Verdi": {
    "ok": true,
-   "sesiones": 146,
-   "segundos": 3.1
+   "sesiones": 140,
+   "segundos": 3.7
   },
   "Renoir": {
    "ok": true,
-   "sesiones": 525,
-   "segundos": 4.3
+   "sesiones": 451,
+   "segundos": 4.7
   },
   "MK2": {
    "ok": true,
-   "sesiones": 387,
-   "segundos": 6.5
+   "sesiones": 379,
+   "segundos": 4.9
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 888,
-   "segundos": 168.9
+   "sesiones": 764,
+   "segundos": 164.7
   }
  },
  "cines": [
@@ -425,7 +425,7 @@
   {
    "id": "el-director",
    "titulo": "El director",
-   "poster": "https://media.pillalas.com/imagenes/f2eaf7bcf073da91b63d7e746283c8a318e9f29d4c4d40ba61c66001.jpg",
+   "poster": "https://www.cinepazmadrid.es/data/fotos/el-director-110543.jpg",
    "duracion": 115
   },
   {
@@ -461,6 +461,12 @@
    "titulo": "Fatherland",
    "poster": "https://media.pillalas.com/imagenes/23ced0fe55a870baeb37574479e059a31715f807f9f84b693d9431d0.jpg",
    "duracion": 82
+  },
+  {
+   "id": "ghost-in-the-shell-2-innocence",
+   "titulo": "Ghost in the Shell 2: Innocence",
+   "poster": "https://www.bizcochito.es/img/tt0347246-es-pos.webp",
+   "duracion": 100
   },
   {
    "id": "hechizo-bienvenidos-a-hexe",
@@ -513,6 +519,12 @@
    "titulo": "Luciano Pavarotti: Live from Central Park",
    "poster": "https://www.bizcochito.es/img/tt26740915-es-pos.webp",
    "duracion": 68
+  },
+  {
+   "id": "meditar",
+   "titulo": "Meditar",
+   "poster": "https://www.bizcochito.es/img/tt43698488-es-pos.webp",
+   "duracion": 83
   },
   {
    "id": "momonsters-la-pelicula-de-navidad",

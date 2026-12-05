@@ -308,7 +308,7 @@
 "primera": "2026-11-20",
 "titulo": "El director",
 "ultima": "2026-12-10",
-"poster": "https://media.pillalas.com/imagenes/f2eaf7bcf073da91b63d7e746283c8a318e9f29d4c4d40ba61c66001.jpg"
+"poster": "https://www.cinepazmadrid.es/data/fotos/el-director-110543.jpg"
 },
 "diversion-navidena-con-peppa-la-experiencia-en-cines": {
 "primera": "2026-11-21",
@@ -706,5 +706,17 @@
 "titulo": "Todos somos gaza",
 "ultima": "2026-12-10",
 "poster": "https://www.mk2palaciodehielo.es/data/fotos/cartel-todosomosgaza-a3-scaled97.jpg"
+},
+"meditar": {
+"primera": "2026-12-11",
+"titulo": "Meditar",
+"ultima": "2026-12-11",
+"poster": "https://www.bizcochito.es/img/tt43698488-es-pos.webp"
+},
+"ghost-in-the-shell-2-innocence": {
+"primera": "2026-12-11",
+"titulo": "Ghost in the Shell 2: Innocence",
+"ultima": "2026-12-11",
+"poster": "https://www.bizcochito.es/img/tt0347246-es-pos.webp"
 }
 }
