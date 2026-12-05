@@ -331,3 +331,34 @@ def test_tmdb_eleccion_y_ficha_sin_tocar_carteles(tmp_path):
     assert "image.tmdb.org" in ficha and "no está respaldado ni certificado por TMDB" in ficha
     # sin token: no rompe nada
     assert enriquecer(tmp_path / "data", token="")["token"] is False
+
+
+def test_yelmo_parsers():
+    from datetime import date as _d
+
+    from cartelera.chains.yelmo import a_sesiones, duracion, fecha_chip, slug, version_yelmo
+    from cartelera.cines import POR_ID
+
+    hoy = _d(2026, 12, 5)
+    assert fecha_chip("Hoy\n5 Dic", hoy) == _d(2026, 12, 5)
+    assert fecha_chip("Lunes 7 Dic", hoy) == _d(2026, 12, 7)
+    assert fecha_chip("2 Ene", hoy) == _d(2027, 1, 2)
+    assert fecha_chip("Fecha", hoy) is None
+    assert version_yelmo("Sub esp") == ("VOSE", [])
+    assert version_yelmo("Español")[0] is None
+    assert duracion("2h 1m") == 121 and duracion("2h") == 120 and duracion(None) is None
+    cine = POR_ID["yelmo-ideal"]
+    assert slug(cine) == "ideal-madrid"
+    filas = [
+        {"titulo": "Desposados", "poster": "https://x/p.jpg", "dur": "2h", "cine": "ideal-madrid",
+         "etiqueta": "Español", "hora": "17:25"},
+        {"titulo": "Club Kid", "poster": None, "dur": "2h 1m", "cine": "ideal-madrid",
+         "etiqueta": "Sub esp", "hora": "00:15"},
+        {"titulo": "Otra", "poster": None, "dur": None, "cine": "plenilunio-madrid",
+         "etiqueta": "Español", "hora": "18:00"},
+    ]
+    ses = a_sesiones(filas, hoy, cine)
+    assert len(ses) == 2  # la de otro cine se descarta
+    assert ses[0].version is None and ses[0].duracion_min == 120 and ses[0].inicio.hour == 17
+    assert ses[0].poster == "https://x/p.jpg" and ses[0].cine_id == "yelmo-ideal"
+    assert ses[1].version == "VOSE" and ses[1].inicio.date() == _d(2026, 12, 6)  # madrugada
