@@ -49,9 +49,10 @@ async def ejecutar(
             try:
                 ses = await scraper.scrape(ctx)
                 res.sesiones.extend(ses)
-                res.estado[scraper.cadena] = {"ok": bool(ses), "sesiones": len(ses)}
+                vacia_ok = not ses and scraper.puede_estar_vacia
+                res.estado[scraper.cadena] = {"ok": bool(ses) or vacia_ok, "sesiones": len(ses)}
                 if not ses:
-                    res.estado[scraper.cadena]["error"] = "0 sesiones"
+                    res.estado[scraper.cadena]["aviso" if vacia_ok else "error"] = "0 sesiones"
             except Exception as e:  # una cadena rota no tumba las demás
                 log.exception("%s falló", scraper.cadena)
                 res.estado[scraper.cadena] = {"ok": False, "sesiones": 0, "error": repr(e)[:300]}
