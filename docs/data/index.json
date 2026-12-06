@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T18:47",
+ "generado": "2026-12-06T18:51",
  "dias": [
   "2026-12-06",
   "2026-12-07",
@@ -10,64 +10,70 @@
   "2026-12-12"
  ],
  "estado": {
-  "Berlanga": {
-   "ok": false,
-   "sesiones": 0,
-   "error": "0 sesiones",
-   "segundos": 0.5,
-   "reutilizadas": 2
+  "Zoco": {
+   "ok": true,
+   "sesiones": 67,
+   "segundos": 0.9
   },
   "Callao": {
    "ok": true,
    "sesiones": 11,
    "segundos": 1.4
   },
+  "Filmoteca Española": {
+   "ok": true,
+   "sesiones": 12,
+   "segundos": 1.7
+  },
   "Berlanga": {
    "ok": true,
    "sesiones": 2,
-   "segundos": 1.7
+   "segundos": 2.0
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 21,
-   "segundos": 1.1
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 242,
-   "segundos": 2.4
-  },
-  "Renoir": {
-   "ok": true,
-   "sesiones": 374,
-   "segundos": 2.5
-  },
-  "Círculo de Bellas Artes": {
-   "ok": true,
-   "sesiones": 22,
-   "segundos": 4.0
+   "segundos": 2.1
   },
   "Golem": {
    "ok": true,
    "sesiones": 85,
-   "segundos": 4.3
+   "segundos": 2.9
+  },
+  "Renoir": {
+   "ok": true,
+   "sesiones": 374,
+   "segundos": 3.8
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 335,
+   "segundos": 5.4
+  },
+  "Círculo de Bellas Artes": {
+   "ok": true,
+   "sesiones": 22,
+   "segundos": 6.9
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 111,
+   "segundos": 7.3
+  },
+  "Conde Duque": {
+   "ok": true,
+   "sesiones": 116,
+   "segundos": 14.6
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 124,
-   "segundos": 22.1
-  },
-  "Verdi": {
-   "ok": false,
-   "sesiones": 0,
-   "error": "0 sesiones",
-   "segundos": 60.8,
-   "reutilizadas": 106
+   "segundos": 35.5
   },
   "Ocine": {
    "ok": true,
    "sesiones": 614,
-   "segundos": 141.1
+   "segundos": 142.1
   }
  },
  "cines": [
@@ -228,6 +234,36 @@
    "lat": 40.419948,
    "lon": -3.706065,
    "web": "https://cinescallao.es/cartelera-de-cine/",
+   "zona": "centro",
+   "localidad": "Madrid (Centro)"
+  },
+  {
+   "id": "conde-duque-morasol",
+   "nombre": "Cines Conde Duque Morasol",
+   "cadena": "Conde Duque",
+   "lat": 40.448281,
+   "lon": -3.675988,
+   "web": "https://www.condeduquemorasol.com/index?pag=cartelera",
+   "zona": "norte",
+   "localidad": "Madrid (Chamartín)"
+  },
+  {
+   "id": "zoco-majadahonda",
+   "nombre": "Cines Zoco Majadahonda",
+   "cadena": "Zoco",
+   "lat": 40.466552,
+   "lon": -3.866359,
+   "web": "https://cineszocomajadahonda.org/cartelera/",
+   "zona": "oeste",
+   "localidad": "Majadahonda"
+  },
+  {
+   "id": "cine-dore",
+   "nombre": "Cine Doré (Filmoteca Española)",
+   "cadena": "Filmoteca Española",
+   "lat": 40.411839,
+   "lon": -3.699129,
+   "web": "https://entradasfilmoteca.sacatuentrada.es/",
    "zona": "centro",
    "localidad": "Madrid (Centro)"
   },
@@ -571,6 +607,28 @@
    "zona": "oeste",
    "localidad": "Madrid (Moncloa-Aravaca)",
    "enlace": true
+  },
+  {
+   "id": "capitol-gran-via",
+   "nombre": "Cine Capitol",
+   "cadena": "Capitol",
+   "lat": 40.420512,
+   "lon": -3.706678,
+   "web": "https://www.capitolgranvia.com/es/cine/",
+   "zona": "centro",
+   "localidad": "Madrid (Centro)",
+   "enlace": true
+  },
+  {
+   "id": "palacio-de-la-prensa",
+   "nombre": "Palacio de la Prensa",
+   "cadena": "Palacio de la Prensa",
+   "lat": 40.420696,
+   "lon": -3.705935,
+   "web": "https://palaciodelaprensa.com/",
+   "zona": "centro",
+   "localidad": "Madrid (Centro)",
+   "enlace": true
   }
  ],
  "otras_cadenas": [
@@ -589,6 +647,14 @@
   {
    "cadena": "Yelmo",
    "web": "https://cineyelmo.com/es"
+  },
+  {
+   "cadena": "Capitol",
+   "web": "https://www.capitolgranvia.com/es/cine/"
+  },
+  {
+   "cadena": "Palacio de la Prensa",
+   "web": "https://palaciodelaprensa.com/"
   }
  ],
  "peliculas": [
@@ -636,6 +702,16 @@
    "duracion": 85
   },
   {
+   "id": "angelina-o-el-honor-de-un-brigadier",
+   "titulo": "Angelina o el honor de un brigadier",
+   "poster": "https://image.tmdb.org/t/p/w342/i1qO7vxDpsrcKIrGdJz15dRE5Ol.jpg",
+   "duracion": 74,
+   "generos": [
+    "Comedia",
+    "Romance"
+   ]
+  },
+  {
    "id": "aspettando-mr-hyde",
    "titulo": "Aspettando Mr. Hyde",
    "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/cine-1920x600-20.png"
@@ -657,6 +733,15 @@
    "generos": [
     "Comedia",
     "Romance"
+   ]
+  },
+  {
+   "id": "ciudad-sin-sueno",
+   "titulo": "Ciudad sin sueño",
+   "poster": "https://image.tmdb.org/t/p/w342/l2JNUcLimAYEhbHKLuRQ44LJJO1.jpg",
+   "duracion": 97,
+   "generos": [
+    "Drama"
    ]
   },
   {
@@ -728,6 +813,11 @@
    ]
   },
   {
+   "id": "directores-en-el-zoco-david-varela-presenta-el-milagro",
+   "titulo": "DIRECTORES EN EL ZOCO. DAVID VARELA presenta: «El milagro»",
+   "poster": "https://cineszocomajadahonda.org/wp-content/uploads/el_milagro-594142968-large.jpg"
+  },
+  {
    "id": "domingo-de-clasicos-ladron-de-bicicletas",
    "titulo": "Domingo de clásicos: Ladrón de bicicletas",
    "poster": "https://cinesembajadores.es/wp-content/uploads/2026/10/ladri_di_biciclette-422447043-large-280x400.jpg",
@@ -767,6 +857,15 @@
   {
    "id": "dune-parte-uno",
    "titulo": "Dune: Parte Uno"
+  },
+  {
+   "id": "el-amor-solfeando",
+   "titulo": "El amor solfeando",
+   "poster": "https://cdn.tenemosplan.com/tiendas/0_1795716602.7864_9579dbd0ef00d57567b50fdbf8b198b0",
+   "duracion": 85,
+   "generos": [
+    "Comedia"
+   ]
   },
   {
    "id": "el-blasco",
@@ -822,6 +921,15 @@
     "Animación",
     "Fantasía",
     "Aventura"
+   ]
+  },
+  {
+   "id": "el-hombre-robado",
+   "titulo": "El hombre robado",
+   "poster": "https://image.tmdb.org/t/p/w342/6cQ95glVXQGtYnbrEFfVB5cNJs8.jpg",
+   "duracion": 90,
+   "generos": [
+    "Drama"
    ]
   },
   {
@@ -921,6 +1029,15 @@
    ]
   },
   {
+   "id": "gipsy-queen",
+   "titulo": "Gipsy Queen",
+   "poster": "https://image.tmdb.org/t/p/w342/42sMDFQxsHra3OZT55J78jjOWuw.jpg",
+   "duracion": 117,
+   "generos": [
+    "Drama"
+   ]
+  },
+  {
    "id": "hadoota",
    "titulo": "Hadoota",
    "poster": "https://cinesembajadores.es/wp-content/uploads/2026/11/Captura-de-pantalla-2026-11-06-121644-280x400.png",
@@ -930,7 +1047,7 @@
    "id": "hechizo-bienvenidos-a-hexe",
    "titulo": "Hechizo: Bienvenidos a Hexe",
    "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-   "duracion": 110,
+   "duracion": 109,
    "generos": [
     "Animación",
     "Aventura",
@@ -1038,6 +1155,24 @@
    ]
   },
   {
+   "id": "la-lengua-de-las-mariposas",
+   "titulo": "La lengua de las mariposas",
+   "poster": "https://image.tmdb.org/t/p/w342/cKnzNCvKrgRpREHTuj2JODg21ZE.jpg",
+   "duracion": 92,
+   "generos": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "la-muerte-tenia-un-precio",
+   "titulo": "La muerte tenía un precio",
+   "poster": "https://image.tmdb.org/t/p/w342/1jYm6eU09zX3D5RlTGiCWbJzn5p.jpg",
+   "duracion": 132,
+   "generos": [
+    "Western"
+   ]
+  },
+  {
    "id": "la-tumba-de-las-luciernagas",
    "titulo": "La tumba de las luciérnagas",
    "poster": "https://image.tmdb.org/t/p/w342/dYWdJ1DLPZwL93yraPgfC3dpUJc.jpg",
@@ -1126,6 +1261,16 @@
    ]
   },
   {
+   "id": "mala-junta",
+   "titulo": "Mala junta",
+   "poster": "https://image.tmdb.org/t/p/w342/jvqR71EvySFXJ3gcZakJEjLz3wv.jpg",
+   "duracion": 96,
+   "generos": [
+    "Comedia",
+    "Drama"
+   ]
+  },
+  {
    "id": "meditar",
    "titulo": "Meditar",
    "poster": "https://image.tmdb.org/t/p/w342/opxZAzG8pg6NOSugqt3qgWIMtGC.jpg",
@@ -1185,6 +1330,16 @@
    ]
   },
   {
+   "id": "occidente-y-sabotaje",
+   "titulo": "Occidente y sabotaje",
+   "poster": "https://image.tmdb.org/t/p/w342/uqAFFQZaqOl8D1B4iSx0de49yyJ.jpg",
+   "duracion": 110,
+   "generos": [
+    "Drama",
+    "Suspense"
+   ]
+  },
+  {
    "id": "oro-sin-ley",
    "titulo": "Oro sin ley",
    "poster": "https://image.tmdb.org/t/p/w342/hTT42eBEiYcpgRormrS8re82Nt9.jpg",
@@ -1222,6 +1377,16 @@
    ]
   },
   {
+   "id": "pelisky",
+   "titulo": "Pelísky",
+   "poster": "https://image.tmdb.org/t/p/w342/pcmeM8epUgYWlxSxkzQEzp7PJ4N.jpg",
+   "duracion": 121,
+   "generos": [
+    "Comedia",
+    "Drama"
+   ]
+  },
+  {
    "id": "por-que-no-escribo-nada",
    "titulo": "Por qué no escribo nada",
    "poster": "https://image.tmdb.org/t/p/w342/vuY2A58jHTA0VMU2y5rYr6Vttp3.jpg",
@@ -1229,6 +1394,15 @@
    "generos": [
     "Documental",
     "Historia"
+   ]
+  },
+  {
+   "id": "por-un-punado-de-dolares",
+   "titulo": "Por un puñado de dólares",
+   "poster": "https://image.tmdb.org/t/p/w342/la1A6gknPnZd0bZgL6C7poN11v.jpg",
+   "duracion": 99,
+   "generos": [
+    "Western"
    ]
   },
   {
@@ -1241,6 +1415,12 @@
     "Drama",
     "Música"
    ]
+  },
+  {
+   "id": "primavera-2026",
+   "titulo": "Primavera (2026)",
+   "poster": "https://www.condeduquemorasol.com/obj/LCinesD_dat/eventos/JPg001nc.jpg",
+   "duracion": 111
   },
   {
    "id": "perdida-de-equilibrio",
@@ -1256,6 +1436,17 @@
     "Familia",
     "Animación",
     "Comedia"
+   ]
+  },
+  {
+   "id": "ray-gunn",
+   "titulo": "Ray gunn",
+   "poster": "https://image.tmdb.org/t/p/w342/beGZqhL2Eb3lmAMLBGOmXPRuUnc.jpg",
+   "duracion": 119,
+   "generos": [
+    "Animación",
+    "Ciencia ficción",
+    "Crimen"
    ]
   },
   {
@@ -1276,6 +1467,15 @@
     "Terror",
     "Ciencia ficción",
     "Aventura"
+   ]
+  },
+  {
+   "id": "romancero-marroqui",
+   "titulo": "Romancero marroquí",
+   "poster": "https://image.tmdb.org/t/p/w342/lehQ5VTmBRiROaQa6x0KTfZph5S.jpg",
+   "duracion": 103,
+   "generos": [
+    "Documental"
    ]
   },
   {
@@ -1407,6 +1607,16 @@
    "generos": [
     "Comedia",
     "Drama"
+   ]
+  },
+  {
+   "id": "todo-el-mundo-quiere-a-bill-evans",
+   "titulo": "Todo el mundo quiere a Bill Evans",
+   "poster": "https://image.tmdb.org/t/p/w342/lJppmgJTTr91Dnm1QmD1NF9lYHo.jpg",
+   "duracion": 102,
+   "generos": [
+    "Drama",
+    "Música"
    ]
   },
   {
