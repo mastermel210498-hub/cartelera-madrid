@@ -114,6 +114,17 @@ CINES: list[Cine] = [
        lat=40.418504, lon=-3.696441, web="https://www.circulobellasartes.com/cine-estudio/"),
     _C(id="cines-callao", nombre="Cines Callao", cadena="Callao",
        lat=40.419948, lon=-3.706065, web="https://cinescallao.es/cartelera-de-cine/"),
+    _C(id="conde-duque-morasol", nombre="Cines Conde Duque Morasol", cadena="Conde Duque",
+       lat=40.448281, lon=-3.675988, web="https://www.condeduquemorasol.com/index?pag=cartelera"),
+    _C(id="zoco-majadahonda", nombre="Cines Zoco Majadahonda", cadena="Zoco",
+       lat=40.466552, lon=-3.866359, web="https://cineszocomajadahonda.org/cartelera/"),
+    _C(id="cine-dore", nombre="Cine Doré (Filmoteca Española)", cadena="Filmoteca Española",
+       lat=40.411839, lon=-3.699129, web="https://entradasfilmoteca.sacatuentrada.es/"),
+    # Solo enlace: Capitol (robots.txt pide crawl-delay 60 s) y Palacio de la Prensa
+    _C(id="capitol-gran-via", nombre="Cine Capitol", cadena="Capitol",
+       lat=40.420512, lon=-3.706678, web="https://www.capitolgranvia.com/es/cine/"),
+    _C(id="palacio-de-la-prensa", nombre="Palacio de la Prensa", cadena="Palacio de la Prensa",
+       lat=40.420696, lon=-3.705935, web="https://palaciodelaprensa.com/"),
 ]
 
 # Zonas para las páginas /zona/<slug>/ (búsquedas tipo "cines en la zona sur de Madrid")
@@ -176,6 +187,11 @@ _UBICACION: dict[str, tuple[str, str]] = {
     "sala-berlanga": ("centro", "Madrid (Chamberí)"),
     "cine-estudio-cba": ("centro", "Madrid (Centro)"),
     "cines-callao": ("centro", "Madrid (Centro)"),
+    "conde-duque-morasol": ("norte", "Madrid (Chamartín)"),
+    "zoco-majadahonda": ("oeste", "Majadahonda"),
+    "cine-dore": ("centro", "Madrid (Centro)"),
+    "capitol-gran-via": ("centro", "Madrid (Centro)"),
+    "palacio-de-la-prensa": ("centro", "Madrid (Centro)"),
 }
 for _c in CINES:
     _c.zona, _c.localidad = _UBICACION[_c.id]
