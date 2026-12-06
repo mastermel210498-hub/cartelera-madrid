@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T18:51",
+ "generado": "2026-12-06T18:57",
  "dias": [
   "2026-12-06",
   "2026-12-07",
@@ -13,67 +13,67 @@
   "Zoco": {
    "ok": true,
    "sesiones": 67,
-   "segundos": 0.9
+   "segundos": 0.6
   },
   "Callao": {
    "ok": true,
    "sesiones": 11,
-   "segundos": 1.4
-  },
-  "Filmoteca Española": {
-   "ok": true,
-   "sesiones": 12,
-   "segundos": 1.7
+   "segundos": 1.2
   },
   "Berlanga": {
    "ok": true,
    "sesiones": 2,
-   "segundos": 2.0
+   "segundos": 1.5
+  },
+  "Filmoteca Española": {
+   "ok": true,
+   "sesiones": 12,
+   "segundos": 1.9
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 21,
-   "segundos": 2.1
+   "segundos": 2.0
   },
   "Golem": {
    "ok": true,
    "sesiones": 85,
-   "segundos": 2.9
+   "segundos": 3.4
   },
   "Renoir": {
    "ok": true,
    "sesiones": 374,
    "segundos": 3.8
   },
-  "MK2": {
-   "ok": true,
-   "sesiones": 335,
-   "segundos": 5.4
-  },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 22,
-   "segundos": 6.9
+   "segundos": 5.7
   },
   "Verdi": {
    "ok": true,
    "sesiones": 111,
-   "segundos": 7.3
+   "segundos": 6.9
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 335,
+   "segundos": 7.1
   },
   "Conde Duque": {
    "ok": true,
-   "sesiones": 116,
-   "segundos": 14.6
+   "sesiones": 115,
+   "segundos": 12.6
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 124,
-   "segundos": 35.5
+   "segundos": 20.0
   },
   "Ocine": {
    "ok": true,
    "sesiones": 614,
-   "segundos": 142.1
+   "segundos": 144.2
   }
  },
  "cines": [
@@ -116,6 +116,16 @@
    "web": "https://www.mk2palaciodehielo.es/es/cartelera",
    "zona": "este",
    "localidad": "Madrid (Hortaleza)"
+  },
+  {
+   "id": "mk2-cine-paz",
+   "nombre": "MK2 Cine Paz",
+   "cadena": "MK2",
+   "lat": 40.430995,
+   "lon": -3.702535,
+   "web": "https://www.cinepazmadrid.es/es/cartelera",
+   "zona": "centro",
+   "localidad": "Madrid (Chamberí)"
   },
   {
    "id": "verdi-madrid",
@@ -1319,6 +1329,12 @@
    ]
   },
   {
+   "id": "nuevas-miradas-de-cine-asiatico-edjop",
+   "titulo": "Nuevas miradas de cine asiático: Edjop",
+   "poster": "https://www.cinepazmadrid.es/data/fotos/afiches-casaasia-edjop.png",
+   "duracion": 122
+  },
+  {
    "id": "o-filho-da-puta",
    "titulo": "O Filho da Puta",
    "duracion": 73,
@@ -1662,6 +1678,12 @@
    "duracion": 153
   },
   {
+   "id": "vikingos-turcos-tarkan-vs-the-vikings-1971",
+   "titulo": "VIKINGOS TURCOS: Tarkan vs the vikings (1971)",
+   "poster": "https://www.cinepazmadrid.es/data/fotos/tarkan-viking-kani-original-poster.jpg",
+   "duracion": 86
+  },
+  {
    "id": "we-are-aliens",
    "titulo": "We Are Aliens",
    "poster": "https://cinesembajadores.es/wp-content/uploads/2026/12/we_are_aliens-464171267-large-280x400.jpg",
@@ -1698,6 +1720,17 @@
     "Animación",
     "Aventura",
     "Fantasía"
+   ]
+  },
+  {
+   "id": "quien-engano-a-roger-rabbit",
+   "titulo": "¿Quién engañó a Roger Rabbit?",
+   "poster": "https://image.tmdb.org/t/p/w342/nXqhkF0tJ1K2fglVMgimVZd5kMH.jpg",
+   "duracion": 219,
+   "generos": [
+    "Fantasía",
+    "Animación",
+    "Comedia"
    ]
   },
   {
