@@ -465,3 +465,27 @@ def test_berlanga_circulo_callao():
     assert [(x.titulo, x.inicio.day, x.inicio.hour, x.inicio.minute) for x in s] == [
         ("Club Kid", 4, 15, 45), ("Club Kid", 4, 18, 0), ("Club Kid", 5, 19, 30)]
     assert s[0].version == "Castellano" and s[0].url == "https://cinescallao.es/club-kid/"
+
+
+def test_run_parcial_conserva_las_demas_cadenas(tmp_path):
+    """`-c yelmo` (o cualquier subconjunto) no debe vaciar la web de las cadenas no ejecutadas."""
+    import json as _j
+    from datetime import timedelta
+
+    from cartelera.models import Sesion
+    from cartelera.pipeline import Resultado, escribir
+
+    m = date.today() + timedelta(days=1)
+    out = tmp_path / "data"
+    escribir(Resultado(sesiones=[
+        Sesion(cine_id="verdi-madrid", titulo="Hamnet", inicio=datetime(m.year, m.month, m.day, 20, 0)),
+    ], estado={"Verdi": {"ok": True, "sesiones": 1}}), out)
+
+    idx = escribir(Resultado(sesiones=[
+        Sesion(cine_id="yelmo-ideal", titulo="Avatar", inicio=datetime(m.year, m.month, m.day, 18, 0)),
+    ], estado={"Yelmo": {"ok": True, "sesiones": 1}}), out)
+
+    dia = _j.loads((out / "dias" / f"{m.isoformat()}.json").read_text())
+    assert {s["c"] for s in dia} == {"verdi-madrid", "yelmo-ideal"}
+    assert idx["estado"]["Verdi"]["no_ejecutada"] and idx["estado"]["Verdi"]["ok"]
+    assert {p["titulo"] for p in idx["peliculas"]} == {"Hamnet", "Avatar"}
