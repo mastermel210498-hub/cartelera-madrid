@@ -61,4 +61,16 @@ ACTIVAS: dict[str, type[Scraper]] = {
     k: v for k, v in TODAS.items() if v.cadena not in SOLO_ENLACE
 }
 
-__all__ = ["ACTIVAS", "Ctx", "SOLO_ENLACE", "Scraper", "TODAS"]
+# Cadenas que se scrapean FUERA de GitHub Actions (bloquean la IP del runner, p. ej. Yelmo:
+# CloudFront 403 a Azure/EE. UU.). Un PC con IP española ejecuta `cartelera -c yelmo --solo-datos`
+# y hace push de docs/data; los runs de Actions no las ejecutan y conservan sus datos previos.
+SOLO_LOCAL: set[str] = {"yelmo"}
+CADENAS_LOCALES: set[str] = {TODAS[k].cadena for k in SOLO_LOCAL}
+
+# Lo que ejecuta `cartelera` sin -c (es decir, Actions)
+EN_ACTIONS: dict[str, type[Scraper]] = {
+    k: v for k, v in ACTIVAS.items() if k not in SOLO_LOCAL
+}
+
+__all__ = ["ACTIVAS", "CADENAS_LOCALES", "Ctx", "EN_ACTIONS", "SOLO_ENLACE", "SOLO_LOCAL",
+           "Scraper", "TODAS"]
