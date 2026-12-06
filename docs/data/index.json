@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T19:36",
+ "generado": "2026-12-06T19:40",
  "dias": [
   "2026-12-06",
   "2026-12-07",
@@ -13,7 +13,7 @@
   "Zoco": {
    "ok": true,
    "sesiones": 67,
-   "segundos": 0.7
+   "segundos": 1.0
   },
   "Callao": {
    "ok": true,
@@ -23,62 +23,68 @@
   "Berlanga": {
    "ok": true,
    "sesiones": 2,
-   "segundos": 1.5
+   "segundos": 2.1
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 12,
-   "segundos": 1.6
+   "segundos": 2.2
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 21,
-   "segundos": 2.6
-  },
-  "Golem": {
-   "ok": true,
-   "sesiones": 85,
-   "segundos": 3.0
+   "segundos": 2.5
   },
   "Renoir": {
    "ok": true,
    "sesiones": 374,
-   "segundos": 4.7
+   "segundos": 4.2
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 22,
-   "segundos": 5.6
+   "segundos": 5.3
   },
   "MK2": {
    "ok": true,
    "sesiones": 329,
-   "segundos": 6.7
+   "segundos": 5.7
+  },
+  "Golem": {
+   "ok": true,
+   "sesiones": 85,
+   "segundos": 5.7
   },
   "Verdi": {
    "ok": true,
    "sesiones": 111,
-   "segundos": 8.4
+   "segundos": 5.9
+  },
+  "Palacio de la Prensa": {
+   "ok": false,
+   "sesiones": 0,
+   "error": "FetchError('No pude descargar https://apiw5.janto.es/v5/events/01?combinedsalesentities=20,99,105: HTTP 500')",
+   "segundos": 10.7
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 110,
-   "segundos": 13.2
+   "segundos": 14.4
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 124,
-   "segundos": 21.5
+   "segundos": 23.0
   },
   "Ocine": {
    "ok": true,
    "sesiones": 614,
-   "segundos": 142.8
+   "segundos": 141.4
   },
   "Capitol": {
    "ok": true,
    "sesiones": 24,
-   "segundos": 183.4
+   "segundos": 183.6
   }
  },
  "cines": [
@@ -632,17 +638,6 @@
    "zona": "oeste",
    "localidad": "Madrid (Moncloa-Aravaca)",
    "enlace": true
-  },
-  {
-   "id": "palacio-de-la-prensa",
-   "nombre": "Palacio de la Prensa",
-   "cadena": "Palacio de la Prensa",
-   "lat": 40.420696,
-   "lon": -3.705935,
-   "web": "https://palaciodelaprensa.com/",
-   "zona": "centro",
-   "localidad": "Madrid (Centro)",
-   "enlace": true
   }
  ],
  "otras_cadenas": [
@@ -661,10 +656,6 @@
   {
    "cadena": "Yelmo",
    "web": "https://cineyelmo.com/es"
-  },
-  {
-   "cadena": "Palacio de la Prensa",
-   "web": "https://palaciodelaprensa.com/"
   }
  ],
  "peliculas": [
