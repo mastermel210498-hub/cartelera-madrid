@@ -20,7 +20,7 @@ from dataclasses import dataclass, field
 from datetime import date, datetime
 from pathlib import Path
 
-from .chains import SOLO_ENLACE, TODAS, Ctx
+from .chains import ACTIVAS, SOLO_ENLACE, TODAS, Ctx
 from .cines import CINES, POR_ID
 from .fetch import Fetcher
 from .models import Sesion
@@ -147,19 +147,29 @@ def escribir(res: Resultado, out_dir: Path) -> dict:
     ahora = datetime.now(MADRID).replace(tzinfo=None)
     peliculas, sesiones = unificar(res.sesiones)
 
-    # Reutilizar datos previos de cadenas caídas
-    caidas = {cad for cad, e in res.estado.items() if not e.get("ok")}
+    # Cadenas activas que no se han ejecutado en esta pasada (run parcial, p. ej. `-c yelmo`):
+    # se conservan sus sesiones y su estado anteriores para que la web no se quede sin ellas.
+    old_idx = out_dir / "index.json"
+    old_estado = (
+        json.loads(old_idx.read_text("utf-8")).get("estado", {}) if old_idx.exists() else {}
+    )
+    no_ejecutadas = {cls.cadena for cls in ACTIVAS.values()} - set(res.estado)
+    for cad in no_ejecutadas:
+        if cad in old_estado:
+            res.estado[cad] = {**old_estado[cad], "no_ejecutada": True}
+
+    # Reutilizar datos previos de cadenas caídas (y de las no ejecutadas)
+    caidas = {cad for cad, e in res.estado.items() if not e.get("ok")} | no_ejecutadas
     cines_caidos = {c.id for c in CINES if c.cadena in caidas}
     previas = _previas(out_dir, cines_caidos, ahora)
     if previas:
         log.warning("Reutilizo %d sesiones previas de: %s", len(previas), ", ".join(caidas))
         sesiones += previas
-        for cad in caidas:
+        for cad in caidas & set(res.estado):
             res.estado[cad]["reutilizadas"] = sum(
                 1 for s in previas if POR_ID[s["c"]].cadena == cad
             )
         # Asegurar que las películas de sesiones previas existen en el índice
-        old_idx = out_dir / "index.json"
         if old_idx.exists():
             old = {p["id"]: p for p in json.loads(old_idx.read_text("utf-8"))["peliculas"]}
             ids = {p["id"] for p in peliculas}
