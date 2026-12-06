@@ -29,6 +29,8 @@ class Scraper(ABC):
 
     cadena: str = ""
     usa_navegador: bool = False
+    # True si una semana sin sesiones es normal (sala que alterna cine y teatro): no cuenta como fallo
+    puede_estar_vacia: bool = False
 
     def __init__(self) -> None:
         self.log = logging.getLogger(f"cartelera.{self.cadena.lower()}")
