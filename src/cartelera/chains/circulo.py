@@ -18,6 +18,7 @@ from urllib.parse import urljoin
 from bs4 import BeautifulSoup
 
 from ..models import Cine, Sesion
+from ..normalize import eventos_desde_texto
 from ..timeutil import combine, infer_year, parse_hhmm
 from .base import Ctx, Scraper
 
@@ -51,6 +52,8 @@ def parse_ficha(html: str, cine: Cine, hoy: date, url: str) -> list[Sesion]:
     out: list[Sesion] = []
     for td in soup.select("table.cba_tabla_sesiones td"):
         m = _SES.search(td.get_text(" ", strip=True))
+        fila = td.find_parent("tr")  # 2ª celda: "Precio reducido", "Con coloquio"…
+        nota = fila.get_text(" ", strip=True) if fila else ""
         if not m:
             continue
         hhmm = parse_hhmm(m.group(3).replace(".", ":"))
@@ -62,6 +65,7 @@ def parse_ficha(html: str, cine: Cine, hoy: date, url: str) -> list[Sesion]:
             titulo=titulo,
             inicio=combine(d, hhmm),
             version="VOSE" if vose else None,
+            eventos=eventos_desde_texto(nota),
             url=url,
             poster=img["content"] if img and img.get("content", "").startswith("http") else None,
         ))
