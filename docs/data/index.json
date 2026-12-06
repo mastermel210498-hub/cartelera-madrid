@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T19:19",
+ "generado": "2026-12-06T19:23",
  "dias": [
   "2026-12-06",
   "2026-12-07",
@@ -13,67 +13,72 @@
   "Zoco": {
    "ok": true,
    "sesiones": 67,
-   "segundos": 0.8
+   "segundos": 0.7
   },
   "Callao": {
    "ok": true,
    "sesiones": 11,
-   "segundos": 1.7
-  },
-  "Berlanga": {
-   "ok": true,
-   "sesiones": 2,
-   "segundos": 2.1
+   "segundos": 1.5
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 12,
-   "segundos": 2.2
+   "segundos": 1.5
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 21,
    "segundos": 2.6
   },
+  "Berlanga": {
+   "ok": true,
+   "sesiones": 2,
+   "segundos": 2.3
+  },
   "Golem": {
    "ok": true,
    "sesiones": 85,
-   "segundos": 3.5
+   "segundos": 3.1
   },
   "Verdi": {
    "ok": true,
    "sesiones": 111,
-   "segundos": 4.5
+   "segundos": 3.5
   },
   "Renoir": {
    "ok": true,
    "sesiones": 374,
-   "segundos": 4.6
+   "segundos": 3.5
   },
   "MK2": {
    "ok": true,
    "sesiones": 333,
-   "segundos": 7.2
+   "segundos": 4.3
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 22,
-   "segundos": 8.3
+   "segundos": 4.8
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 110,
-   "segundos": 14.6
+   "segundos": 15.5
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 124,
-   "segundos": 37.8
+   "segundos": 25.7
   },
   "Ocine": {
    "ok": true,
    "sesiones": 614,
-   "segundos": 147.8
+   "segundos": 144.3
+  },
+  "Capitol": {
+   "ok": true,
+   "sesiones": 24,
+   "segundos": 184.2
   }
  },
  "cines": [
@@ -274,6 +279,16 @@
    "lat": 40.411839,
    "lon": -3.699129,
    "web": "https://entradasfilmoteca.sacatuentrada.es/",
+   "zona": "centro",
+   "localidad": "Madrid (Centro)"
+  },
+  {
+   "id": "capitol-gran-via",
+   "nombre": "Cine Capitol",
+   "cadena": "Capitol",
+   "lat": 40.420512,
+   "lon": -3.706678,
+   "web": "https://www.capitolgranvia.com/es/cine/",
    "zona": "centro",
    "localidad": "Madrid (Centro)"
   },
@@ -619,17 +634,6 @@
    "enlace": true
   },
   {
-   "id": "capitol-gran-via",
-   "nombre": "Cine Capitol",
-   "cadena": "Capitol",
-   "lat": 40.420512,
-   "lon": -3.706678,
-   "web": "https://www.capitolgranvia.com/es/cine/",
-   "zona": "centro",
-   "localidad": "Madrid (Centro)",
-   "enlace": true
-  },
-  {
    "id": "palacio-de-la-prensa",
    "nombre": "Palacio de la Prensa",
    "cadena": "Palacio de la Prensa",
@@ -657,10 +661,6 @@
   {
    "cadena": "Yelmo",
    "web": "https://cineyelmo.com/es"
-  },
-  {
-   "cadena": "Capitol",
-   "web": "https://www.capitolgranvia.com/es/cine/"
   },
   {
    "cadena": "Palacio de la Prensa",
