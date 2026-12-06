@@ -82,6 +82,40 @@ _ETIQUETAS: list[tuple[re.Pattern, str]] = [
     (re.compile(r"\b(?:concierto|live (?:from|in)|world tour|in cinemas)\b", re.I), "Concierto"),
     (re.compile(r"\btaller\b", re.I), "Taller"),
 ]
+# Sesiones especiales en CUALQUIER texto propio de la sesión (título crudo, etiquetas de la cadena,
+# notas de taquilla). Nunca en la sinopsis: una película sobre un taller no es un taller.
+_ESPECIALES: list[tuple[re.Pattern, str]] = [
+    (re.compile(r"\bsesi[oó]n\s+teta\b", re.I), "Sesión TETA (con bebés)"),
+    (re.compile(r"\bcon\s+beb[eé]s\b|\bsesi[oó]n\s+(?:para\s+)?beb[eé]s\b", re.I), "Con bebés"),
+    (re.compile(r"\bcoloquio\b|\bcinef[oó]rum\b|\bq\s?&\s?a\b|\bmesa\s+redonda\b|\bdebate\b", re.I), "Coloquio"),
+    (re.compile(r"\bcharla\b|\bconferencia\b|\bmaster\s?class\b|\bclase\s+magistral\b", re.I), "Charla"),
+    (re.compile(r"\bpresentaci[oó]n\b|\bpresentad[ao]\s+por\b|\bpresenta(?:n)?\s*[:«\"]|\bcon\s+la\s+presencia\s+de\b",
+                re.I), "Presentación"),
+    (re.compile(r"\bencuentro\s+con\b", re.I), "Encuentro"),
+    (re.compile(r"\btaller(?:es)?\b|\bworkshop\b", re.I), "Taller"),
+    (re.compile(r"\bcata\b|\bdegustaci[oó]n\b|\bmaridaje\b", re.I), "Cata / degustación"),
+    (re.compile(r"\bpreestreno\b|\bavant[- ]?premi[eè]re\b|\bpremi[eè]re\b", re.I), "Preestreno"),
+    (re.compile(r"\bsesi[oó]n\s+relajada\b|\binclusiv[ao]\b|\baudiodescrip|\bsubt[ií]tulos?\s+para\s+sord|\blengua\s+de\s+signos\b",
+                re.I), "Sesión accesible"),
+    (re.compile(r"\bmarat[oó]n\b", re.I), "Maratón"),
+    (re.compile(r"\bconcierto\b|\bm[uú]sica\s+en\s+directo\b|\bsing[- ]?along\b|\bkaraoke\b", re.I), "Concierto"),
+    (re.compile(r"\bses\.?\s?esp\.?|\bsesi[oó]n\s+especial\b|\bpase\s+especial\b|\bevento\s+especial\b", re.I),
+     "Sesión especial"),
+]
+
+
+def eventos_desde_texto(*textos: str | None) -> list[str]:
+    """Etiquetas de sesión especial encontradas en los textos dados (sin tocar el título)."""
+    t = " ".join(x for x in textos if x)
+    out: list[str] = []
+    for rx, etiqueta in _ESPECIALES:
+        if rx.search(t) and etiqueta not in out:
+            out.append(etiqueta)
+    if "Sesión TETA (con bebés)" in out and "Con bebés" in out:
+        out.remove("Con bebés")
+    return out
+
+
 _CICLO = re.compile(r"\s*\[([^\]]{3,40})\]\s*$")
 _CICLOS_IGNORAR = {"renoir", "princesa", "verdi"}
 
