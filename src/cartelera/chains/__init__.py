@@ -49,9 +49,6 @@ SOLO_ENLACE: dict[str, str] = {
     "Cinesa": "https://www.cinesa.es/peliculas/",
     "Kinépolis": "https://kinepolis.es/",
     "Odeon": "https://odeonmulticines.com/",
-    # Yelmo: el scraper (chains/yelmo.py) funciona en un navegador normal, pero desde GitHub
-    # Actions la cartelera llega vacía (dic-2026). Se reactiva quitándolo de aquí.
-    "Yelmo": "https://cineyelmo.com/es",
     # Palacio de la Prensa: chains/palacio.py lee la API JSON de Janto que usa su web; en el
     # navegador responde, pero desde Actions da HTTP 500 (dic-2026). Se reactiva quitándolo de aquí.
     "Palacio de la Prensa": "https://palaciodelaprensa.com/",
@@ -62,8 +59,9 @@ ACTIVAS: dict[str, type[Scraper]] = {
 }
 
 # Cadenas que se scrapean FUERA de GitHub Actions (bloquean la IP del runner, p. ej. Yelmo:
-# CloudFront 403 a Azure/EE. UU.). Un PC con IP española ejecuta `cartelera -c yelmo --solo-datos`
-# y hace push de docs/data; los runs de Actions no las ejecutan y conservan sus datos previos.
+# CloudFront 403 a Azure/EE. UU., dic-2026; ver diagnostico-yelmo.yml). Un PC con IP española
+# ejecuta scripts/yelmo_local.ps1 (`cartelera -c yelmo --solo-datos` + push de docs/data); los
+# runs de Actions no las ejecutan y conservan sus datos previos.
 SOLO_LOCAL: set[str] = {"yelmo"}
 CADENAS_LOCALES: set[str] = {TODAS[k].cadena for k in SOLO_LOCAL}
 
