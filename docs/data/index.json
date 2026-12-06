@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T19:23",
+ "generado": "2026-12-06T19:36",
  "dias": [
   "2026-12-06",
   "2026-12-07",
@@ -18,67 +18,67 @@
   "Callao": {
    "ok": true,
    "sesiones": 11,
+   "segundos": 1.4
+  },
+  "Berlanga": {
+   "ok": true,
+   "sesiones": 2,
    "segundos": 1.5
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 12,
-   "segundos": 1.5
+   "segundos": 1.6
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 21,
    "segundos": 2.6
   },
-  "Berlanga": {
-   "ok": true,
-   "sesiones": 2,
-   "segundos": 2.3
-  },
   "Golem": {
    "ok": true,
    "sesiones": 85,
-   "segundos": 3.1
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 111,
-   "segundos": 3.5
+   "segundos": 3.0
   },
   "Renoir": {
    "ok": true,
    "sesiones": 374,
-   "segundos": 3.5
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 333,
-   "segundos": 4.3
+   "segundos": 4.7
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 22,
-   "segundos": 4.8
+   "segundos": 5.6
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 329,
+   "segundos": 6.7
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 111,
+   "segundos": 8.4
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 110,
-   "segundos": 15.5
+   "segundos": 13.2
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 124,
-   "segundos": 25.7
+   "segundos": 21.5
   },
   "Ocine": {
    "ok": true,
    "sesiones": 614,
-   "segundos": 144.3
+   "segundos": 142.8
   },
   "Capitol": {
    "ok": true,
    "sesiones": 24,
-   "segundos": 184.2
+   "segundos": 183.4
   }
  },
  "cines": [
