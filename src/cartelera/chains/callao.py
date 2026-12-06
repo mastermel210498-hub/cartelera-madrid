@@ -15,6 +15,7 @@ from datetime import date
 from bs4 import BeautifulSoup
 
 from ..models import Cine, Sesion
+from ..normalize import eventos_desde_texto
 from ..timeutil import combine, infer_year, parse_hhmm
 from .base import Ctx, Scraper
 
@@ -51,6 +52,8 @@ def parse_cartelera(html: str, cine: Cine, hoy: date) -> list[Sesion]:
         if not titulo:
             titulo = col.select_one("img[alt]")["alt"]
         version = version_callao([t for t in textos if _ETIQUETA.match(t)])
+        # Etiquetas sueltas de la columna ("COLOQUIO CON EL DIRECTOR", "PREESTRENO"…), no la sinopsis
+        eventos = eventos_desde_texto(*[t for t in textos if len(t) < 80 and not _LINEA.search(t)])
         ficha = col.select_one("a[href]")
         img = col.select_one("img[src]")
         for dnum, mnum, horas in _LINEA.findall(cuerpo):
@@ -65,6 +68,7 @@ def parse_cartelera(html: str, cine: Cine, hoy: date) -> list[Sesion]:
                     titulo=titulo,
                     inicio=combine(d, hhmm),
                     version=version,
+                    eventos=eventos,
                     url=ficha["href"] if ficha else URL,
                     poster=img["src"] if img and img["src"].startswith("http") else None,
                 ))
