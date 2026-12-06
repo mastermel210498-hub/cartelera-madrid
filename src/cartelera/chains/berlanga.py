@@ -18,7 +18,7 @@ from datetime import date
 from bs4 import BeautifulSoup
 
 from ..models import Cine, Sesion
-from ..normalize import unidecode
+from ..normalize import eventos_desde_texto, unidecode
 from ..timeutil import combine, infer_year, parse_hhmm
 from .base import Ctx, Scraper
 
@@ -45,6 +45,8 @@ def parse_programa(html: str, cine: Cine, hoy: date) -> list[Sesion]:
         dur = re.search(r"(\d{2,3})\s*[’'′]", meta.get_text()) if meta else None
         compra = card.select_one(".card-text-comprar a[href]")
         img = card.select_one("img[src]")
+        # La tarjeta no lleva sinopsis: título, ficha técnica, fechas → "+ coloquio", "presentación"…
+        eventos = eventos_desde_texto(titulo, meta.get_text(" ") if meta else "", fechas.get_text(" "))
         for dnum, mes_txt, hm in _FECHA.findall(fechas.get_text(" ")):
             mes = MESES.get(unidecode(mes_txt).lower())
             hhmm = parse_hhmm(hm.replace(";", ":").replace(".", ":"))
@@ -58,6 +60,7 @@ def parse_programa(html: str, cine: Cine, hoy: date) -> list[Sesion]:
                 cine_id=cine.id,
                 titulo=titulo,
                 inicio=combine(d, hhmm),
+                eventos=eventos,
                 url=compra["href"] if compra else a.get("href"),
                 poster=img["src"] if img and img["src"].startswith("http") else None,
                 duracion_min=int(dur.group(1)) if dur else None,
