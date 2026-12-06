@@ -4,6 +4,7 @@
   cartelera -c odeon,mk2 -d 3     # sólo algunas cadenas / días
   cartelera --debug-html debug/   # guarda el HTML descargado (para arreglar selectores)
   cartelera --check               # falla (exit 1) si alguna cadena devuelve 0 sesiones
+  cartelera -c yelmo --solo-datos # PC local: sólo docs/data (sin TMDB ni páginas)
 """
 
 from __future__ import annotations
@@ -15,7 +16,7 @@ import logging
 import sys
 from pathlib import Path
 
-from .chains import ACTIVAS, TODAS
+from .chains import EN_ACTIONS, TODAS
 from .pipeline import ejecutar, escribir
 from .sitio import generar
 
@@ -23,13 +24,16 @@ from .sitio import generar
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="cartelera", description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("-c", "--cadenas", default=",".join(ACTIVAS),
-                    help=f"lista separada por comas (por defecto: {','.join(ACTIVAS)})")
+    ap.add_argument("-c", "--cadenas", default=",".join(EN_ACTIONS),
+                    help=f"lista separada por comas (por defecto: {','.join(EN_ACTIONS)})")
     ap.add_argument("-d", "--dias", type=int, default=7)
     ap.add_argument("-o", "--out", type=Path, default=Path("docs/data"))
     ap.add_argument("--debug-html", type=Path, default=None)
     ap.add_argument("--check", action="store_true",
                     help="exit 1 si alguna cadena falla (para que Actions avise)")
+    ap.add_argument("--solo-datos", action="store_true",
+                    help="sólo escribe los JSON de datos: sin TMDB ni páginas estáticas "
+                         "(las páginas las genera Actions, que tiene ADSENSE_CLIENT y demás)")
     ap.add_argument("-v", "--verbose", action="store_true")
     args = ap.parse_args(argv)
 
@@ -47,7 +51,7 @@ def main(argv: list[str] | None = None) -> int:
 
     res = asyncio.run(ejecutar(cadenas, dias=args.dias, debug_dir=args.debug_html))
     index = escribir(res, args.out)
-    if args.out.name == "data":  # docs/data → TMDB + páginas estáticas de docs/
+    if args.out.name == "data" and not args.solo_datos:  # docs/data → TMDB + páginas de docs/
         from .tmdb import enriquecer
 
         print("tmdb:", enriquecer(args.out))
