@@ -1,6 +1,7 @@
 from .base import Ctx, Scraper
 from .berlanga import Berlanga
 from .callao import Callao
+from .capitol import Capitol
 from .circulo import Circulo
 from .condeduque import CondeDuque
 from .cinesa import Cinesa
@@ -37,6 +38,7 @@ TODAS: dict[str, type[Scraper]] = {
     "condeduque": CondeDuque,
     "zoco": Zoco,
     "filmoteca": Filmoteca,
+    "capitol": Capitol,  # robots.txt: Crawl-delay 60 → una petición por minuto
 }
 
 # Cadenas que bloquean el acceso automatizado (Cloudflare "you have been blocked" / 403
@@ -49,8 +51,7 @@ SOLO_ENLACE: dict[str, str] = {
     # Yelmo: el scraper (chains/yelmo.py) funciona en un navegador normal, pero desde GitHub
     # Actions la cartelera llega vacía (dic-2026). Se reactiva quitándolo de aquí.
     "Yelmo": "https://cineyelmo.com/es",
-    # Salas únicas sin scraper: Capitol pide crawl-delay de 60 s en robots.txt.
-    "Capitol": "https://www.capitolgranvia.com/es/cine/",
+    # Sala única sin scraper todavía.
     "Palacio de la Prensa": "https://palaciodelaprensa.com/",
 }
 
