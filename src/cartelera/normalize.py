@@ -75,7 +75,7 @@ _EVENTOS: list[tuple[re.Pattern, str | None]] = [
 # Etiquetas que NO tocan el título (el título ya lo dice), sólo marcan la sesión
 _ETIQUETAS: list[tuple[re.Pattern, str]] = [
     (re.compile(r"\bballet\b|royal ballet|bolshoi", re.I), "Ballet"),
-    (re.compile(r"\b(?:[oó]pera|zarzuela|rigoletto|traviata|tosca|carmen \(|chenier|\(roh\))", re.I),
+    (re.compile(r"\b(?:[oó]pera\b|zarzuela|rigoletto|traviata|tosca|carmen \(|chenier|\(roh\))", re.I),
      "Ópera y zarzuela"),
     (re.compile(r"\b(?:festival|cutrecon|rompemadrid|abono)\b", re.I), "Festival"),
     (re.compile(r"\bcortometrajes?\b", re.I), "Cortometrajes"),
