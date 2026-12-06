@@ -17,7 +17,7 @@ from urllib.parse import urljoin
 from bs4 import BeautifulSoup
 
 from ..models import Cine, Sesion
-from ..normalize import unidecode
+from ..normalize import eventos_desde_texto, unidecode
 from ..timeutil import combine, infer_year, parse_hhmm
 from .base import Ctx, Scraper
 
@@ -41,6 +41,7 @@ def parse_lista(html: str, cine: Cine, hoy: date) -> list[Sesion]:
         sec = c.select_one(".fCategory")
         seccion = sec.get_text(" ", strip=True).capitalize() if sec else ""
         eventos = [seccion] if seccion and seccion.lower() != "estrenos" else []
+        eventos += [e for e in eventos_desde_texto(titulo, seccion) if e not in eventos]
         dur = c.select_one(".field-name-field-duration")
         m = re.search(r"(\d{2,3})", dur.get_text()) if dur else None
         img = c.select_one(".image-holder img")
