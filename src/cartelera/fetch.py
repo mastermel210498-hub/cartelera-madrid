@@ -60,11 +60,11 @@ class Fetcher:
         if self._pw:
             await self._pw.stop()
 
-    async def get_text(self, url: str) -> str:
+    async def get_text(self, url: str, retries: int | None = None) -> str:
         host = urlparse(url).netloc
         last: Exception | None = None
         async with self._sems[host]:
-            for intento in range(1, self.retries + 1):
+            for intento in range(1, (retries or self.retries) + 1):
                 try:
                     r = await self._client.get(url)
                 except Exception as e:  # red, timeout... → reintentar
