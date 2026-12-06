@@ -1947,5 +1947,160 @@
 "poster": "https://image.tmdb.org/t/p/w342/rwYNv2cOi308K9f5cRAeKjEAODa.jpg",
 "fondo": "https://image.tmdb.org/t/p/w780/hdHaHfG9z9OVsnzNWPhPVfH2Cr0.jpg",
 "url": "https://www.themoviedb.org/movie/1657477"
+},
+"clasicos-al-detalle-el-apartamento": {
+"no": "2026-12-06"
+},
+"contemporaneos-cuerpos-instintos-y-otros-monstruos": {
+"no": "2026-12-06"
+},
+"cuando-el-guion-impulsa-la-tecnologia-seminario-impartido-por-priit-y-olga-parn": {
+"no": "2026-12-06"
+},
+"el-personaje-animado-taller-dirigido-a-adultos": {
+"no": "2026-12-06"
+},
+"el-personaje-animado-taller-para-familias": {
+"no": "2026-12-06"
+},
+"la-herencia-de-flora": {
+"id": 1230641,
+"titulo": "La herencia de Flora",
+"original": "La herencia de Flora",
+"generos": [
+"Drama",
+"Historia",
+"Romance"
+],
+"director": [
+"Augusto Tamayo San Román"
+],
+"reparto": [
+"Paloma Yerovi",
+"Diego Bertie",
+"Gonzalo Revoredo",
+"Alberto Ísola",
+"Silvana Cañote",
+"Milena Alva"
+],
+"estreno": "2024-03-07",
+"duracion": 133,
+"poster": "https://image.tmdb.org/t/p/w342/qgx3utvNIDJdfl6lhBIPANu9gl.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/x7NSEymq1DBHnolvyHpFajkXgmf.jpg",
+"url": "https://www.themoviedb.org/movie/1230641"
+},
+"mu-ki-ra": {
+"id": 1446898,
+"titulo": "Mu-Ki-Ra",
+"original": "Mu-Ki-Ra",
+"generos": [
+"Animación",
+"Aventura",
+"Música"
+],
+"director": [
+"Estefania Piñeres"
+],
+"reparto": [
+"Carmenza Gómez",
+"Isa Mosquera",
+"María Fernanda Marín",
+"Witsey Mena"
+],
+"estreno": "2027-01-22",
+"duracion": 82,
+"poster": "https://image.tmdb.org/t/p/w342/arJSTCDZ1Q34c6aXZxZJF9XuhhQ.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/h0aNEJzCsXLkC2Q3dRr7BJsFC7o.jpg",
+"url": "https://www.themoviedb.org/movie/1446898"
+},
+"nuevas-miradas-de-cine-asiatico-edjop": {
+"no": "2026-12-06"
+},
+"o-filho-da-puta": {
+"id": 1263313,
+"titulo": "O Filho da Puta",
+"original": "O Filho da Puta",
+"generos": [
+"Animación",
+"Comedia",
+"Drama"
+],
+"director": [
+"Erica Maradona",
+"Otto Guerra"
+],
+"reparto": [
+"Gabriel Martins",
+"Matheus Nachtergaele",
+"Zora Santos",
+"Inês Peixoto",
+"Teuda Bara",
+"Raquel Pedras"
+],
+"estreno": "2026-06-09",
+"duracion": 72,
+"poster": "https://image.tmdb.org/t/p/w342/uHC5TChRqMcJyCz7D3rorImQsZS.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/i0fVWcAnJMnR5S5NtDlmOnkOEA1.jpg",
+"url": "https://www.themoviedb.org/movie/1263313"
+},
+"panorama-de-animacion-espanola-animario-26": {
+"no": "2026-12-06"
+},
+"raiz": {
+"id": 1670138,
+"titulo": "Una Raíz",
+"original": "Una Raíz",
+"generos": [
+"Suspense"
+],
+"director": [
+"Andrés Martínez Ortíz"
+],
+"reparto": [
+"Sebastián de Oteyza",
+"Julio Graham",
+"Jonathan Fox"
+],
+"estreno": "2026-10-01",
+"duracion": 80,
+"url": "https://www.themoviedb.org/movie/1670138"
+},
+"screening-lav-37-jardin-para-el-devenir": {
+"no": "2026-12-06"
+},
+"sesion-2-animario-26": {
+"no": "2026-12-06"
+},
+"quien-engano-a-roger-rabbit": {
+"id": 856,
+"titulo": "¿Quién engañó a Roger Rabbit?",
+"original": "Who Framed Roger Rabbit",
+"sinopsis": "Hollywood, 1947. Eddie Valiant, un detective de poca monta, ha sido contratado para encontrar pruebas que demuestren que Marvin Acme, magnate del negocio de los artículos de broma y dueño de Toontown, está rondando a Jessica Rabbit, mujer fatal y esposa de la superestrella del Marron Cartoon, Roger Rabbit. Cuando Acme aparece asesinado, todas las pruebas apuntan a Roger, y el siniestro y ambicioso Juez Doom está decidido a condenarlo como sea. Roger suplica a Valiant que le ayude a encontrar al verdadero culpable, pero el asunto se irá complicando a medida que Eddie va descubriendo, escándalo tras escándalo, que la propia existencia de Toontown corre peligro.",
+"generos": [
+"Fantasía",
+"Animación",
+"Comedia",
+"Crimen"
+],
+"director": [
+"Robert Zemeckis"
+],
+"reparto": [
+"Bob Hoskins",
+"Christopher Lloyd",
+"Joanna Cassidy",
+"Charles Fleischer",
+"Stubby Kaye",
+"Alan Tilvern"
+],
+"estreno": "1988-06-22",
+"duracion": 104,
+"nota": 7.5,
+"poster": "https://image.tmdb.org/t/p/w342/nXqhkF0tJ1K2fglVMgimVZd5kMH.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/udIE8Cdon9wnYmVIOFYrBPfA2Mq.jpg",
+"url": "https://www.themoviedb.org/movie/856"
+},
+"ulo-pikkov-objetos-contra-el-olvido": {
+"no": "2026-12-06"
 }
 }

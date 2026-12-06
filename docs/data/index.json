@@ -1,64 +1,64 @@
 {
- "generado": "2026-12-05T23:25",
+ "generado": "2026-12-06T12:57",
  "dias": [
-  "2026-12-05",
   "2026-12-06",
   "2026-12-07",
   "2026-12-08",
   "2026-12-09",
   "2026-12-10",
-  "2026-12-11"
+  "2026-12-11",
+  "2026-12-12"
  ],
  "estado": {
   "Callao": {
    "ok": true,
-   "sesiones": 14,
-   "segundos": 1.0
-  },
-  "Berlanga": {
-   "ok": true,
-   "sesiones": 4,
-   "segundos": 1.7
+   "sesiones": 11,
+   "segundos": 1.2
   },
   "Cineteca": {
    "ok": true,
-   "sesiones": 14,
-   "segundos": 2.3
+   "sesiones": 21,
+   "segundos": 2.0
+  },
+  "Berlanga": {
+   "ok": true,
+   "sesiones": 2,
+   "segundos": 2.1
   },
   "Golem": {
    "ok": true,
-   "sesiones": 102,
-   "segundos": 2.7
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 125,
-   "segundos": 3.1
+   "sesiones": 85,
+   "segundos": 2.5
   },
   "Renoir": {
    "ok": true,
-   "sesiones": 450,
-   "segundos": 3.7
+   "sesiones": 374,
+   "segundos": 3.9
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 22,
    "segundos": 4.5
   },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 116,
+   "segundos": 6.0
+  },
   "MK2": {
    "ok": true,
-   "sesiones": 382,
-   "segundos": 4.9
+   "sesiones": 367,
+   "segundos": 6.6
   },
   "Embajadores": {
    "ok": true,
-   "sesiones": 150,
-   "segundos": 29.3
+   "sesiones": 124,
+   "segundos": 22.5
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 765,
-   "segundos": 157.1
+   "sesiones": 614,
+   "segundos": 144.3
   }
  },
  "cines": [
@@ -671,6 +671,11 @@
    ]
   },
   {
+   "id": "clasicos-al-detalle-el-apartamento",
+   "titulo": "Clásicos al detalle: El Apartamento",
+   "poster": "https://cinesembajadores.es/wp-content/uploads/2024/11/APARTAMENTO_DETALLE-280x400.jpg"
+  },
+  {
    "id": "colores-primarios",
    "titulo": "Colores primarios",
    "duracion": 47,
@@ -679,6 +684,11 @@
   {
    "id": "concierto-de-navidad-de-andre-rieu-2026-let-it-snow",
    "titulo": "Concierto de Navidad de André Rieu 2026: \"Let It Snow\""
+  },
+  {
+   "id": "contemporaneos-cuerpos-instintos-y-otros-monstruos",
+   "titulo": "Contemporáneos: Cuerpos, instintos y otros monstruos",
+   "duracion": 73
   },
   {
    "id": "contemporaneos-nuevas-voces",
@@ -698,6 +708,10 @@
    "duracion": 112
   },
   {
+   "id": "cuando-el-guion-impulsa-la-tecnologia-seminario-impartido-por-priit-y-olga-parn",
+   "titulo": "Cuando el guion impulsa la tecnología: Seminario impartido por Priit y Olga Pärn"
+  },
+  {
    "id": "dal-mio-punto-di-vista",
    "titulo": "Dal mio punto di vista",
    "poster": "https://image.tmdb.org/t/p/w342/oQalsmaVkiml9JjHY6lqFqIwE2K.jpg",
@@ -712,16 +726,6 @@
    "duracion": 87,
    "generos": [
     "Comedia"
-   ]
-  },
-  {
-   "id": "distant-voices-still-lives-voces-distantes",
-   "titulo": "Distant Voices, Still Lives (Voces distantes)",
-   "poster": "https://image.tmdb.org/t/p/w342/kCmgOkAXbV1E569W3SlZ2Sym0I4.jpg",
-   "duracion": 85,
-   "generos": [
-    "Drama",
-    "Música"
    ]
   },
   {
@@ -839,6 +843,14 @@
    "generos": [
     "Drama"
    ]
+  },
+  {
+   "id": "el-personaje-animado-taller-dirigido-a-adultos",
+   "titulo": "El personaje animado: Taller dirigido a adultos"
+  },
+  {
+   "id": "el-personaje-animado-taller-para-familias",
+   "titulo": "El personaje animado: Taller para familias"
   },
   {
    "id": "el-ser-querido",
@@ -965,16 +977,6 @@
    "duracion": 99
   },
   {
-   "id": "india-song",
-   "titulo": "India Song",
-   "poster": "https://image.tmdb.org/t/p/w342/p9TcpsGmp0c0fg72uQK5X1QMYaq.jpg",
-   "duracion": 120,
-   "generos": [
-    "Drama",
-    "Romance"
-   ]
-  },
-  {
    "id": "iron-boy",
    "titulo": "Iron Boy",
    "poster": "https://cinesembajadores.es/wp-content/uploads/2026/11/le_corset-464938699-large-280x400.jpg",
@@ -1001,20 +1003,20 @@
    ]
   },
   {
-   "id": "la-ciudad-de-las-estrellas-la-la-land",
-   "titulo": "La ciudad de las estrellas (La La Land)",
-   "poster": "https://image.tmdb.org/t/p/w342/7pFsAaJmiOppVHcldBzg8JKBHwe.jpg",
-   "duracion": 127,
-   "generos": [
-    "Comedia",
-    "Drama",
-    "Romance"
-   ]
-  },
-  {
    "id": "la-differenza-tra-otto-e-nove",
    "titulo": "La differenza tra otto e nove",
    "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/45-1.jpg"
+  },
+  {
+   "id": "la-herencia-de-flora",
+   "titulo": "La herencia de Flora",
+   "poster": "https://image.tmdb.org/t/p/w342/qgx3utvNIDJdfl6lhBIPANu9gl.jpg",
+   "duracion": 133,
+   "generos": [
+    "Drama",
+    "Historia",
+    "Romance"
+   ]
   },
   {
    "id": "la-invasio-dels-barbars",
@@ -1064,12 +1066,6 @@
    "generos": [
     "Documental"
    ]
-  },
-  {
-   "id": "laca-y-palomitas-the-doom-generation",
-   "titulo": "Laca y Palomitas: The Doom Generation",
-   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/11/Captura-de-pantalla-2026-11-18-a-las-12.28.45-280x400.png",
-   "duracion": 85
   },
   {
    "id": "las-casas-en-mi",
@@ -1131,12 +1127,6 @@
    ]
   },
   {
-   "id": "luciano-pavarotti-live-from-central-park",
-   "titulo": "Luciano Pavarotti: Live from Central Park",
-   "poster": "https://www.bizcochito.es/img/tt26740915-es-pos.webp",
-   "duracion": 68
-  },
-  {
    "id": "meditar",
    "titulo": "Meditar",
    "poster": "https://image.tmdb.org/t/p/w342/opxZAzG8pg6NOSugqt3qgWIMtGC.jpg",
@@ -1152,6 +1142,17 @@
    "duracion": 70,
    "generos": [
     "Animación"
+   ]
+  },
+  {
+   "id": "mu-ki-ra",
+   "titulo": "Mu-Ki-Ra",
+   "duracion": 81,
+   "poster": "https://image.tmdb.org/t/p/w342/arJSTCDZ1Q34c6aXZxZJF9XuhhQ.jpg",
+   "generos": [
+    "Animación",
+    "Aventura",
+    "Música"
    ]
   },
   {
@@ -1171,6 +1172,23 @@
    "generos": [
     "Acción",
     "Comedia"
+   ]
+  },
+  {
+   "id": "nuevas-miradas-de-cine-asiatico-edjop",
+   "titulo": "Nuevas miradas de cine asiático: Edjop",
+   "poster": "https://www.cinepazmadrid.es/data/fotos/afiches-casaasia-edjop.png",
+   "duracion": 122
+  },
+  {
+   "id": "o-filho-da-puta",
+   "titulo": "O Filho da Puta",
+   "duracion": 73,
+   "poster": "https://image.tmdb.org/t/p/w342/uHC5TChRqMcJyCz7D3rorImQsZS.jpg",
+   "generos": [
+    "Animación",
+    "Comedia",
+    "Drama"
    ]
   },
   {
@@ -1196,6 +1214,11 @@
    "duracion": 113
   },
   {
+   "id": "panorama-de-animacion-espanola-animario-26",
+   "titulo": "Panorama de animación española / ANIMARIO 26",
+   "duracion": 85
+  },
+  {
    "id": "para-vivir-el-implacable-tiempo-de-pablo-milanes",
    "titulo": "Para vivir: El implacable tiempo de Pablo Milanés",
    "poster": "https://image.tmdb.org/t/p/w342/wSWIirnIEMIWCIWdnFZqTdZI3ex.jpg",
@@ -1204,12 +1227,6 @@
     "Documental",
     "Música"
    ]
-  },
-  {
-   "id": "pasos-perdidos",
-   "titulo": "Pasos perdidos",
-   "duracion": 60,
-   "poster": "https://image.tmdb.org/t/p/w342/rqbTEsVFeye6SGFDU9J7OYFEPwq.jpg"
   },
   {
    "id": "por-que-no-escribo-nada",
@@ -1246,6 +1263,15 @@
     "Familia",
     "Animación",
     "Comedia"
+   ]
+  },
+  {
+   "id": "raiz",
+   "titulo": "Raíz",
+   "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/raiz-2_vanguardia-2-1024x429.jpg",
+   "duracion": 80,
+   "generos": [
+    "Suspense"
    ]
   },
   {
@@ -1296,6 +1322,11 @@
    ]
   },
   {
+   "id": "screening-lav-37-jardin-para-el-devenir",
+   "titulo": "Screening LAV #37. Jardín para el devenir",
+   "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/cine-1920x600-2026-12-02T152738.168.jpg"
+  },
+  {
    "id": "scrooge-y-los-fantasmas-de-la-navidad",
    "titulo": "Scrooge y los fantasmas de la navidad",
    "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
@@ -1321,20 +1352,14 @@
    "duracion": 75
   },
   {
+   "id": "sesion-2-animario-26",
+   "titulo": "Sesión 2 / ANIMARIO 26",
+   "duracion": 69
+  },
+  {
    "id": "sesion-3-animario-26",
    "titulo": "Sesión 3 / ANIMARIO 26",
    "duracion": 75
-  },
-  {
-   "id": "sonata",
-   "titulo": "Sonata",
-   "duracion": 118,
-   "poster": "https://image.tmdb.org/t/p/w342/2OLqxhHOxGh3vbSmM1A1Ufiyd9V.jpg",
-   "generos": [
-    "Drama",
-    "Familia",
-    "Música"
-   ]
   },
   {
    "id": "spider-man-brand-new-day",
@@ -1370,12 +1395,6 @@
    "generos": [
     "Documental"
    ]
-  },
-  {
-   "id": "teatro-infantil-la-mansion-encantada-de-conocerte",
-   "titulo": "TEATRO INFANTIL: La mansión encantada.... de conocerte",
-   "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg00456.jpg",
-   "duracion": 60
   },
   {
    "id": "the-holiday-vacaciones",
@@ -1483,6 +1502,22 @@
     "Aventura",
     "Fantasía"
    ]
+  },
+  {
+   "id": "quien-engano-a-roger-rabbit",
+   "titulo": "¿Quién engañó a Roger Rabbit?",
+   "poster": "https://image.tmdb.org/t/p/w342/nXqhkF0tJ1K2fglVMgimVZd5kMH.jpg",
+   "duracion": 219,
+   "generos": [
+    "Fantasía",
+    "Animación",
+    "Comedia"
+   ]
+  },
+  {
+   "id": "ulo-pikkov-objetos-contra-el-olvido",
+   "titulo": "Ülo Pikkov: Objetos contra el olvido",
+   "duracion": 45
   }
  ]
 }

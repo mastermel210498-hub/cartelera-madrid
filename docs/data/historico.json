@@ -274,7 +274,7 @@
 "club-kid": {
 "primera": "2026-11-18",
 "titulo": "Club kid",
-"ultima": "2026-12-10",
+"ultima": "2026-12-12",
 "poster": "https://image.tmdb.org/t/p/w342/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg"
 },
 "el-extranjero": {
@@ -714,7 +714,7 @@
 "meditar": {
 "primera": "2026-12-11",
 "titulo": "Meditar",
-"ultima": "2026-12-11",
+"ultima": "2026-12-12",
 "poster": "https://image.tmdb.org/t/p/w342/opxZAzG8pg6NOSugqt3qgWIMtGC.jpg"
 },
 "ghost-in-the-shell-2-innocence": {
@@ -830,7 +830,7 @@
 "sesion-1-animario-26": {
 "primera": "2026-12-11",
 "titulo": "Sesión 1 / ANIMARIO 26",
-"ultima": "2026-12-11"
+"ultima": "2026-12-12"
 },
 "trazando-el-camino": {
 "primera": "2026-12-11",
@@ -911,7 +911,7 @@
 "lejos-de-los-arboles": {
 "primera": "2026-12-09",
 "titulo": "Lejos de los árboles",
-"ultima": "2026-12-11",
+"ultima": "2026-12-12",
 "poster": "https://image.tmdb.org/t/p/w342/4iWLfuS9TWyl0KPJtfBnrs95Iq7.jpg"
 },
 "la-tumba-de-las-luciernagas": {
@@ -935,7 +935,7 @@
 "we-are-aliens": {
 "primera": "2026-12-11",
 "titulo": "We Are Aliens",
-"ultima": "2026-12-11",
+"ultima": "2026-12-12",
 "poster": "https://cinesembajadores.es/wp-content/uploads/2026/12/we_are_aliens-464171267-large-280x400.jpg"
 },
 "los-cangrejos": {
@@ -1015,5 +1015,88 @@
 "titulo": "Il mut, il çuet e il vuarp",
 "ultima": "2026-12-11",
 "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/cine-1920x600-2026-12-03T162944.420-1.jpg"
+},
+"clasicos-al-detalle-el-apartamento": {
+"primera": "2026-12-12",
+"titulo": "Clásicos al detalle: El Apartamento",
+"ultima": "2026-12-12",
+"poster": "https://cinesembajadores.es/wp-content/uploads/2024/11/APARTAMENTO_DETALLE-280x400.jpg"
+},
+"cuando-el-guion-impulsa-la-tecnologia-seminario-impartido-por-priit-y-olga-parn": {
+"primera": "2026-12-12",
+"titulo": "Cuando el guion impulsa la tecnología: Seminario impartido por Priit y Olga Pärn",
+"ultima": "2026-12-12"
+},
+"el-personaje-animado-taller-para-familias": {
+"primera": "2026-12-12",
+"titulo": "El personaje animado: Taller para familias",
+"ultima": "2026-12-12"
+},
+"mu-ki-ra": {
+"primera": "2026-12-12",
+"titulo": "Mu-Ki-Ra",
+"ultima": "2026-12-12",
+"poster": "https://image.tmdb.org/t/p/w342/arJSTCDZ1Q34c6aXZxZJF9XuhhQ.jpg"
+},
+"nuevas-miradas-de-cine-asiatico-edjop": {
+"primera": "2026-12-12",
+"titulo": "Nuevas miradas de cine asiático: Edjop",
+"ultima": "2026-12-12",
+"poster": "https://www.cinepazmadrid.es/data/fotos/afiches-casaasia-edjop.png"
+},
+"quien-engano-a-roger-rabbit": {
+"primera": "2026-12-12",
+"titulo": "¿Quién engañó a Roger Rabbit?",
+"ultima": "2026-12-12",
+"poster": "https://image.tmdb.org/t/p/w342/nXqhkF0tJ1K2fglVMgimVZd5kMH.jpg"
+},
+"el-personaje-animado-taller-dirigido-a-adultos": {
+"primera": "2026-12-12",
+"titulo": "El personaje animado: Taller dirigido a adultos",
+"ultima": "2026-12-12"
+},
+"la-herencia-de-flora": {
+"primera": "2026-12-12",
+"titulo": "La herencia de Flora",
+"ultima": "2026-12-12",
+"poster": "https://image.tmdb.org/t/p/w342/qgx3utvNIDJdfl6lhBIPANu9gl.jpg"
+},
+"panorama-de-animacion-espanola-animario-26": {
+"primera": "2026-12-12",
+"titulo": "Panorama de animación española / ANIMARIO 26",
+"ultima": "2026-12-12"
+},
+"ulo-pikkov-objetos-contra-el-olvido": {
+"primera": "2026-12-12",
+"titulo": "Ülo Pikkov: Objetos contra el olvido",
+"ultima": "2026-12-12"
+},
+"sesion-2-animario-26": {
+"primera": "2026-12-12",
+"titulo": "Sesión 2 / ANIMARIO 26",
+"ultima": "2026-12-12"
+},
+"contemporaneos-cuerpos-instintos-y-otros-monstruos": {
+"primera": "2026-12-12",
+"titulo": "Contemporáneos: Cuerpos, instintos y otros monstruos",
+"ultima": "2026-12-12"
+},
+"screening-lav-37-jardin-para-el-devenir": {
+"primera": "2026-12-12",
+"titulo": "Screening LAV #37. Jardín para el devenir",
+"ultima": "2026-12-12",
+"poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/cine-1920x600-2026-12-02T152738.168.jpg"
+},
+"o-filho-da-puta": {
+"primera": "2026-12-12",
+"titulo": "O Filho da Puta",
+"ultima": "2026-12-12",
+"poster": "https://image.tmdb.org/t/p/w342/uHC5TChRqMcJyCz7D3rorImQsZS.jpg"
+},
+"raiz": {
+"primera": "2026-12-12",
+"titulo": "Raíz",
+"ultima": "2026-12-12",
+"poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/raiz-2_vanguardia-2-1024x429.jpg"
 }
 }
