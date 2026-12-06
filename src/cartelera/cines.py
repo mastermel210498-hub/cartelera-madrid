@@ -120,7 +120,7 @@ CINES: list[Cine] = [
        lat=40.466552, lon=-3.866359, web="https://cineszocomajadahonda.org/cartelera/"),
     _C(id="cine-dore", nombre="Cine Doré (Filmoteca Española)", cadena="Filmoteca Española",
        lat=40.411839, lon=-3.699129, web="https://entradasfilmoteca.sacatuentrada.es/"),
-    # Capitol: scraper con el Crawl-delay de 60 s de su robots.txt. Palacio de la Prensa: solo enlace
+    # Capitol: scraper con el Crawl-delay de 60 s de su robots.txt. Palacio de la Prensa: API de Janto
     _C(id="capitol-gran-via", nombre="Cine Capitol", cadena="Capitol",
        lat=40.420512, lon=-3.706678, web="https://www.capitolgranvia.com/es/cine/"),
     _C(id="palacio-de-la-prensa", nombre="Palacio de la Prensa", cadena="Palacio de la Prensa",
