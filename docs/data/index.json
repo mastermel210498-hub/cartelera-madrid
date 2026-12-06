@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T20:13",
+ "generado": "2026-12-06T23:28",
  "dias": [
   "2026-12-06",
   "2026-12-07",
@@ -13,72 +13,76 @@
   "Zoco": {
    "ok": true,
    "sesiones": 67,
-   "segundos": 0.6
+   "segundos": 0.7
+  },
+  "Berlanga": {
+   "ok": false,
+   "sesiones": 0,
+   "error": "0 sesiones",
+   "segundos": 1.1,
+   "reutilizadas": 2
   },
   "Callao": {
    "ok": true,
    "sesiones": 11,
-   "segundos": 1.2
+   "segundos": 1.4
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 12,
-   "segundos": 1.8
-  },
-  "Berlanga": {
-   "ok": true,
-   "sesiones": 2,
-   "segundos": 1.8
+   "segundos": 1.6
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 21,
-   "segundos": 2.5
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 111,
-   "segundos": 3.2
+   "segundos": 2.7
   },
   "Golem": {
    "ok": true,
    "sesiones": 85,
-   "segundos": 3.2
+   "segundos": 3.1
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 300,
+   "segundos": 3.3
   },
   "Renoir": {
    "ok": true,
    "sesiones": 374,
-   "segundos": 3.3
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 327,
-   "segundos": 4.1
+   "segundos": 3.9
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 22,
-   "segundos": 5.1
+   "segundos": 5.6
   },
   "Conde Duque": {
    "ok": true,
-   "sesiones": 109,
-   "segundos": 15.2
+   "sesiones": 100,
+   "segundos": 14.2
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 124,
-   "segundos": 25.5
+   "segundos": 36.1
+  },
+  "Verdi": {
+   "ok": false,
+   "sesiones": 0,
+   "error": "0 sesiones",
+   "segundos": 61.4,
+   "reutilizadas": 96
   },
   "Ocine": {
    "ok": true,
    "sesiones": 614,
-   "segundos": 144.5
+   "segundos": 143.9
   },
   "Capitol": {
    "ok": true,
    "sesiones": 24,
-   "segundos": 182.7
+   "segundos": 184.4
   }
  },
  "cines": [
@@ -1053,7 +1057,7 @@
    "id": "hechizo-bienvenidos-a-hexe",
    "titulo": "Hechizo: Bienvenidos a Hexe",
    "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-   "duracion": 109,
+   "duracion": 110,
    "generos": [
     "Animación",
     "Aventura",
