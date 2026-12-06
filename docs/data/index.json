@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T18:40",
+ "generado": "2026-12-06T18:43",
  "dias": [
   "2026-12-06",
   "2026-12-07",
@@ -20,49 +20,52 @@
   "Callao": {
    "ok": true,
    "sesiones": 11,
-   "segundos": 0.8
+   "segundos": 1.4
+  },
+  "Berlanga": {
+   "ok": true,
+   "sesiones": 2,
+   "segundos": 1.7
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 21,
-   "segundos": 1.7
-  },
-  "Golem": {
-   "ok": true,
-   "sesiones": 85,
-   "segundos": 2.3
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 337,
-   "segundos": 2.7
+   "segundos": 1.9
   },
   "Renoir": {
    "ok": true,
    "sesiones": 374,
-   "segundos": 2.7
+   "segundos": 3.6
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 111,
+   "segundos": 3.9
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 336,
+   "segundos": 4.1
+  },
+  "Golem": {
+   "ok": true,
+   "sesiones": 85,
+   "segundos": 5.2
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 22,
-   "segundos": 4.2
+   "segundos": 5.7
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 124,
-   "segundos": 23.2
-  },
-  "Verdi": {
-   "ok": false,
-   "sesiones": 0,
-   "error": "0 sesiones",
-   "segundos": 60.9,
-   "reutilizadas": 106
+   "segundos": 25.5
   },
   "Ocine": {
    "ok": true,
    "sesiones": 614,
-   "segundos": 140.7
+   "segundos": 143.8
   }
  },
  "cines": [
