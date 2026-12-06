@@ -2,9 +2,11 @@ from .base import Ctx, Scraper
 from .berlanga import Berlanga
 from .callao import Callao
 from .circulo import Circulo
+from .condeduque import CondeDuque
 from .cinesa import Cinesa
 from .cineteca import Cineteca
 from .embajadores import Embajadores
+from .filmoteca import Filmoteca
 from .golem import Golem
 from .kinepolis import Kinepolis
 from .mk2 import MK2
@@ -13,6 +15,7 @@ from .odeon import Odeon
 from .renoir import Renoir
 from .verdi import Verdi
 from .yelmo import Yelmo
+from .zoco import Zoco
 
 # Yelmo: yelmocines.es redirige a cineyelmo.com (Cinépolis, nov-2026). SPA: se recorre la
 # web pública con Playwright (?cinema=<slug> → pestaña Horarios → chips de día).
@@ -31,6 +34,9 @@ TODAS: dict[str, type[Scraper]] = {
     "berlanga": Berlanga,
     "circulo": Circulo,
     "callao": Callao,
+    "condeduque": CondeDuque,
+    "zoco": Zoco,
+    "filmoteca": Filmoteca,
 }
 
 # Cadenas que bloquean el acceso automatizado (Cloudflare "you have been blocked" / 403
@@ -43,6 +49,9 @@ SOLO_ENLACE: dict[str, str] = {
     # Yelmo: el scraper (chains/yelmo.py) funciona en un navegador normal, pero desde GitHub
     # Actions la cartelera llega vacía (dic-2026). Se reactiva quitándolo de aquí.
     "Yelmo": "https://cineyelmo.com/es",
+    # Salas únicas sin scraper: Capitol pide crawl-delay de 60 s en robots.txt.
+    "Capitol": "https://www.capitolgranvia.com/es/cine/",
+    "Palacio de la Prensa": "https://palaciodelaprensa.com/",
 }
 
 ACTIVAS: dict[str, type[Scraper]] = {
