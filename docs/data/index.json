@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T19:52",
+ "generado": "2026-12-06T20:03",
  "dias": [
   "2026-12-06",
   "2026-12-07",
@@ -13,12 +13,12 @@
   "Zoco": {
    "ok": true,
    "sesiones": 67,
-   "segundos": 0.7
+   "segundos": 0.8
   },
   "Callao": {
    "ok": true,
    "sesiones": 11,
-   "segundos": 1.3
+   "segundos": 1.5
   },
   "Berlanga": {
    "ok": true,
@@ -33,52 +33,52 @@
   "Cineteca": {
    "ok": true,
    "sesiones": 21,
-   "segundos": 3.1
+   "segundos": 3.3
   },
   "Golem": {
    "ok": true,
    "sesiones": 85,
-   "segundos": 3.4
+   "segundos": 3.3
   },
   "Renoir": {
    "ok": true,
    "sesiones": 374,
-   "segundos": 5.1
+   "segundos": 4.7
   },
-  "Callao": {
+  "MK2": {
+   "ok": true,
+   "sesiones": 327,
+   "segundos": 5.6
+  },
+  "Verdi": {
    "ok": true,
    "sesiones": 111,
-   "segundos": 5.1
+   "segundos": 5.7
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 22,
-   "segundos": 6.0
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 328,
-   "segundos": 6.8
+   "segundos": 7.0
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 109,
-   "segundos": 12.1
+   "segundos": 13.8
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 124,
-   "segundos": 18.3
+   "segundos": 33.5
   },
   "Ocine": {
    "ok": true,
    "sesiones": 614,
-   "segundos": 142.1
+   "segundos": 142.4
   },
   "Capitol": {
    "ok": true,
    "sesiones": 24,
-   "segundos": 182.6
+   "segundos": 183.5
   }
  },
  "cines": [
@@ -1057,7 +1057,7 @@
    "id": "hechizo-bienvenidos-a-hexe",
    "titulo": "Hechizo: Bienvenidos a Hexe",
    "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-   "duracion": 110,
+   "duracion": 109,
    "generos": [
     "Animación",
     "Aventura",
