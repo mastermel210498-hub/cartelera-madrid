@@ -142,13 +142,16 @@ def test_unificar_agrupa_y_deduplica():
 
 
 def test_solo_enlace_fuera_del_run_y_en_el_indice(tmp_path):
-    from cartelera.chains import ACTIVAS, SOLO_ENLACE
+    from cartelera.chains import ACTIVAS, CADENAS_LOCALES, EN_ACTIONS, SOLO_ENLACE, SOLO_LOCAL
     from cartelera.pipeline import Resultado, escribir
 
     assert not {"cinesa", "kinepolis", "odeon"} & set(ACTIVAS)
+    # Las cadenas que se scrapean en local (Yelmo) no las ejecuta Actions
+    assert "yelmo" in SOLO_LOCAL and not SOLO_LOCAL & set(EN_ACTIONS)
     idx = escribir(Resultado(), tmp_path)
     enl = [c for c in idx["cines"] if c.get("enlace")]
-    assert {c["cadena"] for c in enl} == set(SOLO_ENLACE)
+    # Sin datos, los cines de cadenas locales también salen con enlace
+    assert {c["cadena"] for c in enl} == set(SOLO_ENLACE) | CADENAS_LOCALES
     assert all(c.get("web") for c in enl)
     assert [o["cadena"] for o in idx["otras_cadenas"]] == list(SOLO_ENLACE)
 
