@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T20:08",
+ "generado": "2026-12-06T20:13",
  "dias": [
   "2026-12-06",
   "2026-12-07",
@@ -13,57 +13,57 @@
   "Zoco": {
    "ok": true,
    "sesiones": 67,
-   "segundos": 0.8
+   "segundos": 0.6
   },
   "Callao": {
    "ok": true,
    "sesiones": 11,
-   "segundos": 1.5
+   "segundos": 1.2
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 12,
-   "segundos": 1.7
-  },
-  "Cineteca": {
-   "ok": true,
-   "sesiones": 21,
-   "segundos": 1.7
+   "segundos": 1.8
   },
   "Berlanga": {
    "ok": true,
    "sesiones": 2,
-   "segundos": 1.9
+   "segundos": 1.8
   },
-  "Golem": {
+  "Cineteca": {
    "ok": true,
-   "sesiones": 85,
-   "segundos": 3.3
+   "sesiones": 21,
+   "segundos": 2.5
   },
   "Verdi": {
    "ok": true,
    "sesiones": 111,
-   "segundos": 3.6
+   "segundos": 3.2
+  },
+  "Golem": {
+   "ok": true,
+   "sesiones": 85,
+   "segundos": 3.2
   },
   "Renoir": {
    "ok": true,
    "sesiones": 374,
-   "segundos": 3.7
+   "segundos": 3.3
   },
   "MK2": {
    "ok": true,
    "sesiones": 327,
-   "segundos": 3.9
+   "segundos": 4.1
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 22,
-   "segundos": 5.6
+   "segundos": 5.1
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 109,
-   "segundos": 15.1
+   "segundos": 15.2
   },
   "Embajadores": {
    "ok": true,
@@ -657,10 +657,6 @@
   {
    "cadena": "Odeon",
    "web": "https://odeonmulticines.com/"
-  },
-  {
-   "cadena": "Yelmo",
-   "web": "https://cineyelmo.com/es"
   },
   {
    "cadena": "Palacio de la Prensa",
