@@ -13,6 +13,7 @@ from .kinepolis import Kinepolis
 from .mk2 import MK2
 from .ocine import Ocine
 from .odeon import Odeon
+from .palacio import Palacio
 from .renoir import Renoir
 from .verdi import Verdi
 from .yelmo import Yelmo
@@ -39,6 +40,7 @@ TODAS: dict[str, type[Scraper]] = {
     "zoco": Zoco,
     "filmoteca": Filmoteca,
     "capitol": Capitol,  # robots.txt: Crawl-delay 60 → una petición por minuto
+    "palacio": Palacio,
 }
 
 # Cadenas que bloquean el acceso automatizado (Cloudflare "you have been blocked" / 403
@@ -51,8 +53,6 @@ SOLO_ENLACE: dict[str, str] = {
     # Yelmo: el scraper (chains/yelmo.py) funciona en un navegador normal, pero desde GitHub
     # Actions la cartelera llega vacía (dic-2026). Se reactiva quitándolo de aquí.
     "Yelmo": "https://cineyelmo.com/es",
-    # Sala única sin scraper todavía.
-    "Palacio de la Prensa": "https://palaciodelaprensa.com/",
 }
 
 ACTIVAS: dict[str, type[Scraper]] = {
