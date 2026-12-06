@@ -1,0 +1,62 @@
+name: Diagnóstico Yelmo
+
+# Sólo manual. No toca docs/ ni publica nada: deja capturas, trace, red y JSON en un artefacto.
+on:
+  workflow_dispatch:
+    inputs:
+      cine:
+        description: "Slug de ?cinema= (ej. ideal-madrid, la-vaguada-madrid)"
+        required: false
+        default: "ideal-madrid"
+
+permissions:
+  contents: read
+
+jobs:
+  diag:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12", cache: pip }
+      - name: Instalar
+        run: |
+          pip install -e ".[browser]"
+          python -m playwright install --with-deps chromium
+
+      - name: Desde dónde sale el runner
+        run: |
+          mkdir -p diag
+          curl -s --max-time 10 https://ipinfo.io/json | tee diag/ip.json || true
+          echo
+          # ¿Qué contesta Yelmo a una petición sin navegador? (status, redirecciones, cabeceras)
+          curl -s -o /dev/null -L --max-time 20 -D diag/curl_headers.txt \
+            -w "curl: %{http_code} → %{url_effective}\n" \
+            -A "Mozilla/5.0 (X11; Linux x86_64) Chrome/130.0 Safari/537.36" \
+            "https://cineyelmo.com/es?cinema=${{ github.event.inputs.cine || 'ideal-madrid' }}" \
+            | tee diag/curl.txt || true
+
+      - name: Navegador con bloqueo de imágenes (como el scraper)
+        env: { TZ: Europe/Madrid, PYTHONUNBUFFERED: "1" }
+        run: python -m cartelera.diag_yelmo --cine "${{ github.event.inputs.cine || 'ideal-madrid' }}" --out diag/bloqueo --bloquear || true
+
+      - name: Navegador sin bloqueo
+        env: { TZ: Europe/Madrid, PYTHONUNBUFFERED: "1" }
+        run: python -m cartelera.diag_yelmo --cine "${{ github.event.inputs.cine || 'ideal-madrid' }}" --out diag/sin_bloqueo || true
+
+      - name: Resumen
+        if: always()
+        run: |
+          {
+            echo "## Runner"; echo '```'; cat diag/ip.json 2>/dev/null; echo; cat diag/curl.txt 2>/dev/null; echo '```'
+            cat diag/bloqueo/resumen.md 2>/dev/null
+            cat diag/sin_bloqueo/resumen.md 2>/dev/null
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with:
+          name: diag-yelmo
+          path: diag/
+          retention-days: 7
