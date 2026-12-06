@@ -24,7 +24,7 @@ from .chains import SOLO_ENLACE, TODAS, Ctx
 from .cines import CINES, POR_ID
 from .fetch import Fetcher
 from .models import Sesion
-from .normalize import limpiar_titulo
+from .normalize import eventos_desde_texto, limpiar_titulo
 from .timeutil import MADRID
 
 log = logging.getLogger("cartelera")
@@ -92,7 +92,8 @@ def unificar(sesiones: list[Sesion]) -> tuple[list[dict], list[dict]]:
             duraciones[slug][s.duracion_min] += 1
         version = s.version or lt.version
         formatos = sorted(set(s.formatos) | set(lt.formatos))
-        eventos = sorted(set(s.eventos) | set(lt.eventos))
+        # Sesiones especiales: lo que dijo la cadena + lo que se ve en el título crudo (coloquio, cata…)
+        eventos = sorted(set(s.eventos) | set(lt.eventos) | set(eventos_desde_texto(s.titulo)))
         clave = (s.cine_id, slug, s.inicio, version, s.sala, tuple(eventos))
         if clave in vistas:
             continue
