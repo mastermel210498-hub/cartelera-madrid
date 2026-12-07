@@ -24,6 +24,8 @@ from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 from pathlib import Path
 
+from .precios import BARATO
+
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 MESES = ["", "enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
          "septiembre", "octubre", "noviembre", "diciembre"]
@@ -140,7 +142,8 @@ def pagina(c: dict, titulo: str, descripcion: str, cuerpo: str, ruta: str,
 def pie(raiz: str) -> str:
     return f"""<footer class="muted pie">
 <nav><a href="{raiz}">Cartelera</a> · <a href="{raiz}vose/">Cine en VOSE</a> ·
-<a href="{raiz}especiales/">Sesiones especiales</a> · <a href="{raiz}estrenos/">Estrenos</a> ·
+<a href="{raiz}especiales/">Sesiones especiales</a> · <a href="{raiz}cine-barato/">Cine barato</a> ·
+<a href="{raiz}estrenos/">Estrenos</a> ·
 <a href="{raiz}sobre/">Sobre el proyecto</a> ·
 <a href="{raiz}aviso-legal/">Aviso legal</a> · <a href="{raiz}privacidad/">Privacidad</a> ·
 <a href="{raiz}cookies/">Cookies</a></nav>
@@ -160,12 +163,20 @@ def zonas_links(raiz: str) -> str:
     return " · ".join(f'<a href="{raiz}zona/{z}/">{e(corto)}</a>' for z, (corto, _f, _b) in ZONAS.items())
 
 
+def precio_txt(x: float) -> str:
+    return "Gratis" if x == 0 else f"{x:.2f}".replace(".", ",").replace(",00", "") + " €"
+
+
 def pases_html(ses: list[dict]) -> str:
     out = []
     for s in sorted(ses, key=lambda x: x["t"]):
         tags = f'<span class="tag v">{e(s["v"])}</span>' if s.get("v") else ""
         tags += "".join(f'<span class="tag e">{e(x)}</span>' for x in s.get("e", []))
         tags += "".join(f'<span class="tag">{e(x)}</span>' for x in s.get("f", []))
+        if s.get("r"):
+            tags += f'<span class="tag r">{e(s["r"])}</span>'
+        if s.get("pr") is not None:
+            tags += f'<span class="tag pr">{e(precio_txt(s["pr"]))}</span>'
         u = s.get("u") if str(s.get("u", "")).startswith("http") else None
         h = s["t"][11:16]
         out.append(f'<a class="pase" href="{e(u)}" rel="nofollow noopener" target="_blank">{h}{tags}</a>'
@@ -490,6 +501,9 @@ Entra en cada una para ver dónde y a qué hora se proyecta.</p>
 
     vose_html, n_vose, p_vose = listado_tematico(lambda s: s.get("v") in ("VOSE", "VO"))
     esp_html, n_esp, p_esp = listado_tematico(lambda s: bool(s.get("e")))
+    barato_html, n_barato, p_barato = listado_tematico(lambda s: s.get("pr") is not None and s["pr"] <= BARATO)
+    cines_con_precio = sorted({cines[cid]["nombre"] for d in por_peli.values() for dd in d.values()
+                               for cid, ss in dd.items() if cid in cines and any("pr" in s for s in ss)})
     tipos = sorted({t for d in por_peli.values() for dd in d.values() for ss in dd.values()
                     for s in ss for t in s.get("e", [])})
     tematicas = {
@@ -519,6 +533,22 @@ reunimos todas: {e(", ".join(tipos)) or "—"}.</p>
             n_esp > 0,
         ),
     }
+    tematicas["cine-barato"] = (
+        "Cine barato en Madrid: día del espectador y entradas a 6 € o menos",
+        f"{n_barato} sesiones de cine a {precio_txt(BARATO)} o menos esta semana en Madrid: día del espectador, "
+        f"primeras sesiones, miércoles al cine y pases gratis.",
+        f"""<h2>Cine barato en Madrid esta semana</h2>
+<p>Todas las sesiones con entrada general de <strong>{precio_txt(BARATO)} o menos</strong> que hemos encontrado:
+{n_barato} pases de {p_barato} películas. Incluye días del espectador, primeras sesiones, «miércoles al cine» y
+sesiones gratuitas.</p>
+<p>El precio es el de la <strong>entrada general</strong> según la tarifa que publica cada cine (descuentos de
+carnés, socios o mayores aparte). Tenemos en cuenta los festivos de Madrid, pero confírmalo siempre en la web del
+cine antes de comprar. Cines con precio: {e(", ".join(cines_con_precio)) or "—"}. Cinesa, Yelmo, Ocine y otras
+cadenas no publican el precio fuera de la compra, así que aquí no aparecen.</p>
+<p>¿Quieres verlo por hora o cerca de ti? Usa la <a href="../#barato=1">cartelera con el filtro «Más baratas»</a>.</p>
+{barato_html or "<p>No hay sesiones baratas estos días.</p>"}""",
+        n_barato > 0,
+    )
     for ruta, (titulo, desc, cuerpo, con_ads) in tematicas.items():
         out = docs / ruta
         out.mkdir(parents=True, exist_ok=True)
@@ -543,7 +573,8 @@ reunimos todas: {e(", ".join(tipos)) or "—"}.</p>
                 f'{nses} sesiones ({", ".join(primeras)}…)</li>')
         pre = (f'<article class="card sin-poster prerender"><div><h2>Cartelera de Madrid para {e(fecha_larga(hoy_d))}</h2>'
                f'<p>{len(items)} películas en {len({cid for p in por_peli.values() for cid in p.get(hoy_d, {})})} cines. '
-               f'Consulta también el <a href="vose/">cine en VOSE</a> y las <a href="especiales/">sesiones especiales</a>.</p>'
+               f'Consulta también el <a href="vose/">cine en VOSE</a>, las <a href="especiales/">sesiones especiales</a> '
+               f'y el <a href="cine-barato/">cine barato</a>.</p>'
                f'<ul class="lista-pre">{"".join(items)}</ul></div></article>')
         pids_hoy = [pid for pid in por_peli if por_peli[pid].get(hoy_d)]
         ld_home = [
