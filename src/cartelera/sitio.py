@@ -175,7 +175,10 @@ def pases_html(ses: list[dict]) -> str:
         tags += "".join(f'<span class="tag">{e(x)}</span>' for x in s.get("f", []))
         if s.get("r"):
             tags += f'<span class="tag r">{e(s["r"])}</span>'
-        if s.get("pr") is not None:
+        if s.get("pr") is not None and s.get("pa"):
+            tags += (f'<span class="tag pr aprox" title="Precio aproximado, no oficial">'
+                     f'≈ {e(precio_txt(s["pr"]))} aprox.</span>')
+        elif s.get("pr") is not None:
             tags += f'<span class="tag pr">{e(precio_txt(s["pr"]))}</span>'
         u = s.get("u") if str(s.get("u", "")).startswith("http") else None
         h = s["t"][11:16]
@@ -501,9 +504,10 @@ Entra en cada una para ver dónde y a qué hora se proyecta.</p>
 
     vose_html, n_vose, p_vose = listado_tematico(lambda s: s.get("v") in ("VOSE", "VO"))
     esp_html, n_esp, p_esp = listado_tematico(lambda s: bool(s.get("e")))
-    barato_html, n_barato, p_barato = listado_tematico(lambda s: s.get("pr") is not None and s["pr"] <= BARATO)
+    barato_html, n_barato, p_barato = listado_tematico(
+        lambda s: s.get("pr") is not None and not s.get("pa") and s["pr"] <= BARATO)
     cines_con_precio = sorted({cines[cid]["nombre"] for d in por_peli.values() for dd in d.values()
-                               for cid, ss in dd.items() if cid in cines and any("pr" in s for s in ss)})
+                               for cid, ss in dd.items() if cid in cines and any("pr" in s and not s.get("pa") for s in ss)})
     tipos = sorted({t for d in por_peli.values() for dd in d.values() for ss in dd.values()
                     for s in ss for t in s.get("e", [])})
     tematicas = {
