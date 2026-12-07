@@ -158,6 +158,8 @@ class Aprox:
 APROX: dict[str, Aprox] = {
     "mk2-palacio-de-hielo": Aprox(10.90, "tarifa general de MK2 Cine Paz (mismo grupo)", "2026-12-07"),
     "cine-estudio-cba": Aprox(5.50, "entrada general publicada en la web del Cine Estudio", "2026-12-07"),
+    "capitol-gran-via": Aprox(8.70, "WEB NORMAL 2D vista en la compra (festivo 8-dic, incl. 0,45 € de gestión)",
+                              "2026-12-07"),
     # Yelmo: entrada Adulto 12,40 € vista por MEL en la compra (7-dic). Fuera las salas Luxury/Premium
     # (Palafox Luxury, Luxury Lesìx, Premium Parque Corredor), que suelen ser más caras.
     **{cid: Aprox(12.40, "entrada Adulto vista en la compra de Yelmo", "2026-12-07") for cid in (
