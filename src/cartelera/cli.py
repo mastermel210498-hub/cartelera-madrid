@@ -58,6 +58,9 @@ def main(argv: list[str] | None = None) -> int:
     if args.git_pull:
         _git_pull()
     index = escribir(res, args.out)
+    if args.out.name == "data" and not args.solo_datos:  # Actions: ¿siguen las webs con los importes de las reglas?
+        index["tarifas"] = asyncio.run(_verificar_tarifas())
+        (args.out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), "utf-8")
     if args.out.name == "data" and not args.solo_datos:  # docs/data → TMDB + páginas de docs/
         from .tmdb import enriquecer
 
@@ -76,6 +79,14 @@ def main(argv: list[str] | None = None) -> int:
     ):
         return 1
     return 0
+
+
+async def _verificar_tarifas() -> dict:
+    from .fetch import Fetcher
+    from .precios import verificar
+
+    async with Fetcher() as fetch:
+        return await verificar(fetch)
 
 
 def _git_pull() -> None:
