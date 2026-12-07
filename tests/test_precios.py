@@ -193,3 +193,20 @@ def test_promos_en_ficha_y_cine_barato():
     assert "Odeon Days" in h and "para todos" in h and "odeonmulticines.com/promotions" in h
     assert any("3,90" in x.texto for x in promos_de("ocine-quadernillos", "Ocine"))
     assert promos_html([]) == ""
+
+
+def test_embajadores_tarifa_2026():
+    c = "embajadores-rio"
+    s = [ses(c, "2026-12-09T18:00"),   # miércoles
+         ses(c, "2026-12-10T18:00"),   # jueves
+         ses(c, "2026-12-07T18:00"),   # lunes festivo
+         ses(c, "2026-12-12T11:00"),   # sábado matinal
+         ses(c, "2026-12-12T16:00"),   # sábado primera de tarde (aunque hubo matinal)
+         ses(c, "2026-12-12T20:00"),
+         ses(c, "2026-12-13T16:00"),   # domingo primera
+         ses(c, "2026-12-13T22:00"),   # domingo última
+         ses(c, "2026-12-10T20:00", e=["Ópera"])]
+    aplicar(s)
+    assert [(x.get("pr"), x.get("r")) for x in s] == [
+        (5.90, "Lunes y miércoles"), (7.50, None), (9.50, None), (7.50, "Matinal"), (7.50, "Primera sesión"),
+        (9.50, None), (7.50, "Primera sesión"), (7.50, "Última sesión"), (None, None)]

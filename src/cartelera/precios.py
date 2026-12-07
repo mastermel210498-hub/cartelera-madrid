@@ -123,6 +123,36 @@ def _conde_duque(p: Pase):
     return 10.80, None
 
 
+_NO_EVENTO_GENERAL = re.compile(r"[óo]pera|ballet|piano|concierto|directo", re.I)
+
+
+def _embajadores(p: Pase):
+    """Embajadores y Embajadores Río (PDF «Tarifas Embajadores Madrid 2026»).
+
+    L y X 5,90 · M y J 7,50 · V/S/D 9,50, con 7,50 en matinales (antes de 14 h), primeras sesiones de
+    tarde (hasta 16:30) y últimas del domingo (desde 21:30) · festivos 9,50 · eventos 7,50 entre semana / 9,50 finde. Ópera (14 € directo,
+    9 € diferido) y piano (12 €) no se distinguen bien → sin precio.
+    """
+    finde = p.festivo or p.wd in (V, S, D)
+    if p.eventos:
+        if any(_NO_EVENTO_GENERAL.search(x) for x in p.eventos):
+            return None
+        return (9.50, None) if finde else (7.50, None)
+    if p.festivo and p.wd not in (V, S, D):
+        return 9.50, None
+    if p.wd in (V, S, D):
+        if p.minutos < 14 * 60:
+            return 7.50, "Matinal"
+        if p.minutos <= 16 * 60 + 30:  # «primeras sesiones (16h)»: los primeros pases de tarde, en plural
+            return 7.50, "Primera sesión"
+        if p.wd == D and p.minutos >= 21 * 60 + 30:  # «últimas sesiones domingos (22h)»
+            return 7.50, "Última sesión"
+        return 9.50, None
+    if p.wd in (L, X):
+        return 5.90, "Lunes y miércoles"
+    return 7.50, None
+
+
 def _ocine(laborable: float, miercoles: float, finde: float, matinal: float) -> Regla:
     """Ocine: misma tabla en los 4 cines, distintos importes.
 
@@ -168,6 +198,9 @@ TARIFAS: dict[str, Tarifa] = {
     "Conde Duque": Tarifa(_conde_duque, {"conde-duque-morasol"},
                           "https://www.condeduquemorasol.com/index?pag=promociones",
                           {10.80, 5.90, 7.90}, "2026-12-07"),
+    "Embajadores": Tarifa(_embajadores, {"embajadores", "embajadores-rio"},
+                          "https://cinesembajadores.es/tarifas/",  # enlaza a un PDF (pdffiller) → a mano
+                          {5.90, 7.50, 9.50}, "2026-12-07", vigilar=False),
     # Ocine: «Precios y promociones» de cada cine (SPA, los importes no están en el HTML → a mano).
     "Ocine X-Madrid": Tarifa(_ocine(9.40, 7.20, 10.40, 7.90), {"ocine-urban-xmadrid"},
                              "https://ocineurbanxmadrid.es/precios-y-promociones",
@@ -324,6 +357,14 @@ PROMOS: dict[str, list[Promo]] = {
     "mk2-palacio-de-hielo": [
         Promo("Martes a 2 € para mayores de 65", "Con DNI. No en preestrenos, coloquios ni 3D",
               "https://www.mk2palaciodehielo.es/es/promos", "colectivo"),
+    ],
+    "Embajadores": [
+        Promo("Martes y jueves: 6,50 € con descuento", "Mayores de 65, menores de 12, carné joven, discapacidad "
+              "o «vuelta al cine» (si has ido en los últimos 10 días: enseña la entrada anterior)",
+              "https://cinesembajadores.es/tarifas/", "colectivo"),
+        Promo("Mayores de 65: martes a 4 €", "Con DNI", "https://cinesembajadores.es/tarifas/", "colectivo"),
+        Promo("Socios Embajadores: 6 € martes y jueves, 7,50 € fin de semana y festivos",
+              "Acumulan puntos", "https://cinesembajadores.es/hazte-socio/", "socios"),
     ],
     "Ocine": [
         Promo("Tarjeta Fidelity: hasta 2 € menos por entrada", "Registro gratuito; importe según el cine",
