@@ -147,7 +147,8 @@ footer { padding: 1.5rem 1.25rem 2rem; font-size: .8rem; text-align: center; }
 /* ---------- precio y rebajas ---------- */
 .pase .tag.pr { background: transparent; color: var(--muted); border: 1px solid var(--line); }
 .pase .tag.r { background: color-mix(in srgb, #22c55e 22%, transparent); color: #bbf7d0; }
-.pase .tag.pr.aprox { border-style: dashed; font-style: italic; }
+.pase .tag.pr.aprox, .tag.pr.aprox { border: 1px dashed var(--line); font-style: italic; font-size: .7rem;
+  padding: 0 .3rem; border-radius: 4px; color: var(--muted); }
 .filtros select#evento { min-width: 200px; }
 
 /* ---------- quedada ---------- */
