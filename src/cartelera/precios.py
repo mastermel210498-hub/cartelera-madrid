@@ -1,0 +1,210 @@
+"""Precio de cada sesión.
+
+Dos fuentes, en este orden:
+1. Exacto: lo publica la cadena en la propia sesión (Verdi: `offers.price` del JSON-LD;
+   Conde Duque: sesiones gratuitas). Va en `Sesion.precio` / `Sesion.gratis`.
+2. Tarifa: la cadena publica una tabla con reglas por día, hora y festivo. Las REGLAS están
+   escritas a mano aquí abajo (son texto libre en cada web y cambian poco); los IMPORTES se
+   vigilan en cada run (`verificar`): si la página de tarifas deja de mostrar alguno, se avisa.
+
+Reglas conservadoras: si una sesión es especial (ópera, coloquio, sesión especial…) y la cadena
+no publica precio para ese tipo de sesión, NO se pone precio (puede costar distinto).
+Precio = entrada general para un adulto, sin carnés ni socios. Las cadenas que no publican
+precio fuera de la compra (Cinesa, Yelmo, Ocine…) quedan sin precio.
+
+En la sesión compacta: "pr" precio en €, "px": 1 si es exacto (lo publica la sesión),
+"r": etiqueta de rebaja ("Día del espectador", "Primera sesión", "Gratis"…).
+"""
+
+from __future__ import annotations
+
+import logging
+import re
+from collections import defaultdict
+from dataclasses import dataclass
+from datetime import date, datetime, timedelta
+from typing import Callable
+
+from .cines import POR_ID
+from .festivos import calendario_conocido, es_festivo, es_vispera
+
+log = logging.getLogger("cartelera.precios")
+
+BARATO = 6.0  # € o menos: entra en /cine-barato/ y en el filtro «Más baratas»
+L, M, X, J, V, S, D = range(7)
+
+
+@dataclass
+class Pase:
+    dia: date            # día de cartelera (un pase de madrugada cuenta como del día anterior)
+    minutos: int         # hora de inicio en minutos desde las 00:00
+    festivo: bool
+    vispera: bool
+    primera: bool        # primera sesión de ese cine ese día
+    ultima: bool         # última sesión de ese cine ese día
+    formatos: list[str]
+    eventos: list[str]
+
+    @property
+    def wd(self) -> int:
+        return self.dia.weekday()
+
+
+Regla = Callable[[Pase], "tuple[float, str | None] | None"]
+
+
+def _renoir(p: Pase):
+    # Precio web (pillalas.com, que es donde lleva el enlace de compra)
+    if p.eventos:
+        return None
+    if p.festivo or p.wd in (V, S, D):
+        return 9.70, None
+    if p.wd in (L, X):
+        return 5.40, "Día del espectador"
+    return 8.40, None
+
+
+def _golem(p: Pase):
+    if p.eventos:
+        return None
+    if p.festivo or p.wd in (S, D):
+        return (6.90, "Última sesión") if p.ultima else (9.50, None)
+    if p.wd in (L, X):
+        return 5.90, "Día del espectador"
+    return (6.90, "Primera sesión") if p.primera else (8.30, None)
+
+
+def _mk2_paz(p: Pase):
+    if p.eventos:
+        return None
+    if p.wd == X and not p.festivo:
+        return 8.00, "Miércoles al cine"
+    return 10.90, None
+
+
+def _callao(p: Pase):
+    if p.eventos:
+        return None
+    if "3D" in p.formatos:
+        return (7.50, "Miércoles") if p.wd == X and not p.festivo else (9.00, None)
+    if p.festivo or p.wd in (V, S, D):
+        return 8.00, None
+    if p.wd == X:
+        return 4.50, "Miércoles"
+    return 7.50, None
+
+
+def _zoco(p: Pase):
+    if p.eventos:  # ópera, directores, infantiles… tienen tarifa propia que no podemos distinguir bien
+        return None
+    if p.festivo or p.wd in (V, S, D):
+        return 9.00, None
+    if p.wd == X:
+        return 5.50, "Día del espectador"
+    return 8.00, None
+
+
+def _conde_duque(p: Pase):
+    if p.eventos:
+        return None
+    laborable = p.wd <= V and not p.festivo
+    if p.wd == X and laborable and not p.vispera:
+        return 5.90, "Miércoles"
+    if laborable and p.primera and p.minutos <= 17 * 60 + 30:
+        return 7.90, "Primera sesión"
+    return 10.80, None
+
+
+@dataclass
+class Tarifa:
+    regla: Regla
+    cines: set[str]
+    url: str              # página donde la cadena publica la tabla
+    importes: set[float]  # importes que deben seguir apareciendo en esa página
+    verificado: str       # fecha de la última revisión a mano de las reglas
+
+
+TARIFAS: dict[str, Tarifa] = {
+    "Renoir": Tarifa(_renoir, {"cines-princesa", "renoir-retiro", "renoir-plaza-de-espana"},
+                     "https://www.cinesrenoir.com/precios/madrid/", {8.40, 9.70, 5.40}, "2026-12-07"),
+    "Golem": Tarifa(_golem, {"golem-madrid"},
+                    "https://www.golem.es/golem/golem-madrid", {8.30, 9.50, 5.90, 6.90}, "2026-12-07"),
+    "MK2": Tarifa(_mk2_paz, {"mk2-cine-paz"},  # Palacio de Hielo no publica tabla
+                  "https://www.cinepazmadrid.es/es/cartelera", {10.90, 8.00}, "2026-12-07"),
+    "Callao": Tarifa(_callao, {"cines-callao"},
+                     "https://cinescallao.es/", {8.00, 7.50, 4.50, 9.00}, "2026-12-07"),
+    "Zoco": Tarifa(_zoco, {"zoco-majadahonda"},
+                   "https://cineszocomajadahonda.org/precios-horarios/", {8.00, 5.50, 9.00}, "2026-12-07"),
+    "Conde Duque": Tarifa(_conde_duque, {"conde-duque-morasol"},
+                          "https://www.condeduquemorasol.com/index?pag=promociones",
+                          {10.80, 5.90, 7.90}, "2026-12-07"),
+}
+_POR_CINE: dict[str, Tarifa] = {cid: t for t in TARIFAS.values() for cid in t.cines}
+
+
+def _dia_cartelera(t: datetime) -> date:
+    return (t - timedelta(days=1)).date() if t.hour < 6 else t.date()
+
+
+def _minutos(t: datetime) -> int:
+    m = t.hour * 60 + t.minute
+    return m + 1440 if t.hour < 6 else m
+
+
+def aplicar(compactas: list[dict]) -> None:
+    """Rellena "pr"/"r" de las sesiones que no traen precio exacto y tienen tarifa publicada."""
+    por_cine_dia: dict[tuple[str, date], list[int]] = defaultdict(list)
+    for c in compactas:
+        if c["c"] in _POR_CINE:
+            t = datetime.fromisoformat(c["t"])
+            por_cine_dia[(c["c"], _dia_cartelera(t))].append(_minutos(t))
+    for c in compactas:
+        if "pr" in c:
+            if c["pr"] <= BARATO and "r" not in c:
+                c["r"] = "Gratis" if c["pr"] == 0 else "Precio reducido"
+            continue
+        tarifa = _POR_CINE.get(c["c"])
+        if not tarifa:
+            continue
+        t = datetime.fromisoformat(c["t"])
+        d = _dia_cartelera(t)
+        if not calendario_conocido(d):
+            continue
+        capital = (POR_ID[c["c"]].localidad or "").startswith("Madrid")
+        mins = por_cine_dia[(c["c"], d)]
+        m = _minutos(t)
+        res = tarifa.regla(Pase(dia=d, minutos=m, festivo=es_festivo(d, capital), vispera=es_vispera(d, capital),
+                                primera=m == min(mins), ultima=m == max(mins),
+                                formatos=c.get("f", []), eventos=c.get("e", [])))
+        if res:
+            c["pr"] = res[0]
+            if res[1]:
+                c["r"] = res[1]
+
+
+_NUM = re.compile(r"(\d{1,3}(?:[.,]\d{1,2})?)\s*€")
+
+
+def importes_en(texto: str) -> set[float]:
+    return {float(n.replace(",", ".")) for n in _NUM.findall(texto)}
+
+
+async def verificar(fetch) -> dict[str, dict]:
+    """Comprueba que cada página de tarifas sigue mostrando los importes de las reglas.
+
+    Si falta alguno, la cadena ha cambiado precios: hay que revisar la regla a mano. Avisa en el
+    log (el resumen del run de Actions convierte los WARNING en anotaciones).
+    """
+    out: dict[str, dict] = {}
+    for cadena, tarifa in TARIFAS.items():
+        try:
+            texto = re.sub(r"<[^>]+>", " ", await fetch.get_text(tarifa.url))
+        except Exception as e:  # la web caída no es un cambio de tarifas
+            out[cadena] = {"ok": None, "error": repr(e)[:200]}
+            continue
+        faltan = sorted(tarifa.importes - importes_en(texto))
+        out[cadena] = {"ok": not faltan, "faltan": faltan, "verificado": tarifa.verificado}
+        if faltan:
+            log.warning("Tarifas %s: la web ya no muestra %s € (%s). Revisa la regla en precios.py",
+                        cadena, ", ".join(f"{x:.2f}" for x in faltan), tarifa.url)
+    return out
