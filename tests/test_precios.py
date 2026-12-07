@@ -53,7 +53,7 @@ def test_callao_3d_y_miercoles():
 def test_sesiones_especiales_y_cadenas_sin_tabla_quedan_sin_precio():
     s = [ses("renoir-retiro", "2026-12-09T18:00", e=["Coloquio"]),
          ses("cinesa-proyecciones", "2026-12-09T18:00"),
-         ses("mk2-palacio-de-hielo", "2026-12-09T18:00")]
+         ses("yelmo-ideal", "2026-12-09T18:00")]
     aplicar(s)
     assert all("pr" not in x for x in s)
 
@@ -89,3 +89,31 @@ def test_unificar_lleva_precio_exacto_y_gratis():
     assert por_cine["verdi-madrid"]["pr"] == 5.4 and por_cine["verdi-madrid"]["px"] == 1
     assert por_cine["conde-duque-morasol"]["pr"] == 0 and por_cine["conde-duque-morasol"]["r"] == "Gratis"
     assert por_cine["golem-madrid"]["pr"] == 5.90 and "px" not in por_cine["golem-madrid"]
+
+
+def test_cinesa_precio_desde_ticket_prices():
+    from datetime import datetime
+
+    from cartelera.chains.cinesa import poner_precios, precios_de_respuesta
+    from cartelera.models import Sesion
+
+    data = {"018-45318": {"adult": {"price": 15.4, "hoCode": "A1"}, "subscription": {"1": {"price": 0}}},
+            "018-45353": {"adult": {"price": 13.9}}, "018-x": {"subscription": {}}}
+    pr = precios_de_respuesta(data)
+    assert pr == {"018-45318": 15.4, "018-45353": 13.9}
+    s = [Sesion(cine_id="cinesa-proyecciones", titulo="X", inicio=datetime(2026, 12, 8, 16),
+                url="https://www.cinesa.es/compra/butacas/?showtimeId=018-45353"),
+         Sesion(cine_id="cinesa-proyecciones", titulo="X", inicio=datetime(2026, 12, 8, 18),
+                url="https://www.cinesa.es/compra/butacas/?showtimeId=018-99999")]
+    poner_precios(s, pr)
+    assert [x.precio for x in s] == [13.9, None]
+
+
+def test_precio_aproximado_no_oficial():
+    s = [ses("mk2-palacio-de-hielo", "2026-12-09T18:00"),
+         ses("mk2-palacio-de-hielo", "2026-12-09T20:00", e=["Coloquio"]),
+         ses("cine-estudio-cba", "2026-12-09T18:00")]
+    aplicar(s)
+    assert s[0]["pr"] == 10.90 and s[0]["pa"] == 1 and "r" not in s[0]
+    assert "pr" not in s[1]
+    assert s[2]["pa"] == 1 and "r" not in s[2]  # aunque sea ≤ 6 €, no es rebaja oficial
