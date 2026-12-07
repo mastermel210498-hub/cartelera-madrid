@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T00:04",
+ "generado": "2026-12-08T00:09",
  "dias": [
   "2026-12-08",
   "2026-12-09",
@@ -18,22 +18,22 @@
   "Callao": {
    "ok": true,
    "sesiones": 5,
-   "segundos": 1.4
-  },
-  "Cineteca": {
-   "ok": true,
-   "sesiones": 27,
-   "segundos": 1.7
+   "segundos": 1.5
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 14,
    "segundos": 1.7
   },
+  "Cineteca": {
+   "ok": true,
+   "sesiones": 27,
+   "segundos": 2.1
+  },
   "MK2": {
    "ok": true,
    "sesiones": 221,
-   "segundos": 2.9
+   "segundos": 2.8
   },
   "Golem": {
    "ok": true,
@@ -43,17 +43,17 @@
   "Renoir": {
    "ok": true,
    "sesiones": 222,
-   "segundos": 3.1
+   "segundos": 3.3
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 22,
-   "segundos": 4.9
+   "segundos": 5.0
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 5,
-   "segundos": 10.1
+   "segundos": 11.7
   },
   "Conde Duque": {
    "ok": true,
@@ -63,31 +63,17 @@
   "Embajadores": {
    "ok": true,
    "sesiones": 66,
-   "segundos": 35.9
+   "segundos": 25.4
+  },
+  "Ocine": {
+   "ok": true,
+   "sesiones": 421,
+   "segundos": 107.9
   },
   "Capitol": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 182.8
-  },
-  "Ocine": {
-   "ok": true,
-   "sesiones": 350,
-   "segundos": 258.4
-  },
-  "Yelmo": {
-   "ok": true,
-   "sesiones": 1544,
-   "segundos": 113.9,
-   "no_ejecutada": true,
-   "reutilizadas": 1464
-  },
-  "Berlanga": {
-   "ok": true,
-   "sesiones": 2,
-   "segundos": 0.8,
-   "no_ejecutada": true,
-   "reutilizadas": 2
+   "segundos": 184.2
   },
   "Verdi": {
    "ok": true,
@@ -96,12 +82,26 @@
    "no_ejecutada": true,
    "reutilizadas": 72
   },
+  "Yelmo": {
+   "ok": true,
+   "sesiones": 1544,
+   "segundos": 113.9,
+   "no_ejecutada": true,
+   "reutilizadas": 1464
+  },
   "Cinesa": {
    "ok": true,
    "sesiones": 2743,
    "segundos": 154.7,
    "no_ejecutada": true,
    "reutilizadas": 2661
+  },
+  "Berlanga": {
+   "ok": true,
+   "sesiones": 2,
+   "segundos": 0.8,
+   "no_ejecutada": true,
+   "reutilizadas": 2
   }
  },
  "cines": [
@@ -1731,6 +1731,17 @@
    ]
   },
   {
+   "id": "resident-evil",
+   "titulo": "Resident Evil",
+   "poster": "https://image.tmdb.org/t/p/w342/4HI2hDsr0wFCvdl4ujh9Iyp53Mj.jpg",
+   "duracion": 94,
+   "generos": [
+    "Terror",
+    "Ciencia ficción",
+    "Aventura"
+   ]
+  },
+  {
    "id": "romancero-marroqui",
    "titulo": "Romancero marroquí",
    "poster": "https://image.tmdb.org/t/p/w342/lehQ5VTmBRiROaQa6x0KTfZph5S.jpg",
@@ -1791,7 +1802,7 @@
   },
   {
    "id": "scrooge-y-los-fantasmas-de-la-navidad",
-   "titulo": "Scrooge y los fantasmas de la Navidad",
+   "titulo": "Scrooge y los fantasmas de la navidad",
    "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
    "duracion": 115,
    "generos": [
