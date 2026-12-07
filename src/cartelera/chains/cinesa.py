@@ -169,7 +169,13 @@ class Cinesa(Scraper):
                 try:
                     if i:
                         await _cerrar_popup(page)
-                        await page.locator(DATE_BTN_ACTIVO).nth(i).click(timeout=15_000)
+                        btn = page.locator(DATE_BTN_ACTIVO).nth(i)
+                        try:
+                            await btn.click(timeout=5_000)
+                        except Exception:
+                            # En algunos cines el carrusel de días queda tapado por el bloque de horarios
+                            # o fuera de la pantalla (días 4-6): se centra el botón y se pulsa por JS.
+                            await btn.evaluate("b => { b.scrollIntoView({block: 'center', inline: 'center'}); b.click(); }")
                     await page.wait_for_load_state("networkidle", timeout=20_000)
                     await page.wait_for_timeout(600)
                     html = await page.content()
