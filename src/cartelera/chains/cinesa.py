@@ -67,6 +67,42 @@ async def _rechazar_cookies(page) -> None:
             continue
 
 
+# Ventana promocional de la web (aside.global-popup) que a veces tapa el selector de días.
+_POPUP = "aside.global-popup"
+_CERRAR_POPUP = (
+    f"{_POPUP} button[aria-label*='errar']",
+    f"{_POPUP} button[aria-label*='lose']",
+    f"{_POPUP} .v-modal__close",
+    f"{_POPUP} button:has-text('Cerrar')",
+)
+
+
+async def _cerrar_popup(page) -> None:
+    """Cierra la ventana emergente si está abierta (Escape, botón de cerrar o, si no, la quita)."""
+    try:
+        if not await page.locator(_POPUP).first.is_visible(timeout=500):
+            return
+    except Exception:
+        return
+    try:
+        await page.keyboard.press("Escape")
+        await page.wait_for_timeout(300)
+        if not await page.locator(_POPUP).first.is_visible(timeout=300):
+            return
+    except Exception:
+        pass
+    for sel in _CERRAR_POPUP:
+        try:
+            await page.click(sel, timeout=1500)
+            return
+        except Exception:
+            continue
+    try:
+        await page.evaluate(f"document.querySelectorAll('{_POPUP}').forEach(e => e.remove())")
+    except Exception:
+        pass
+
+
 class Cinesa(Scraper):
     cadena = "Cinesa"
     usa_navegador = True
@@ -76,6 +112,7 @@ class Cinesa(Scraper):
         res: list[Sesion] = []
         async with ctx.fetch.page(cine.web) as page:
             await _rechazar_cookies(page)
+            await _cerrar_popup(page)
             try:
                 await page.wait_for_selector(DATE_BTN, timeout=45_000)
             except Exception:
@@ -86,7 +123,8 @@ class Cinesa(Scraper):
             for i in range(n):
                 try:
                     if i:
-                        await page.locator(DATE_BTN).nth(i).click()
+                        await _cerrar_popup(page)
+                        await page.locator(DATE_BTN).nth(i).click(timeout=15_000)
                     await page.wait_for_load_state("networkidle", timeout=20_000)
                     await page.wait_for_timeout(600)
                     html = await page.content()
