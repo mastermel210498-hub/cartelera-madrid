@@ -100,6 +100,7 @@ def parse_sesiones(html: str, cine: Cine, url: str = CARTELERA, carteles: dict[s
             url=url,
             poster=poster or (carteles or {}).get(nombre.upper()),
             duracion_min=duracion,
+            gratis=str(s.get("Gratuita")) == "1",
         ))
     return out
 
