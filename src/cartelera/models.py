@@ -35,6 +35,8 @@ class Sesion(BaseModel):
     url: str | None = None  # compra o ficha
     poster: str | None = None
     duracion_min: int | None = None
+    precio: float | None = None  # € de la entrada general, si la cadena lo publica en la sesión
+    gratis: bool = False  # sesión de entrada libre/gratuita
 
     @field_validator("titulo")
     @classmethod
