@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T20:57",
+ "generado": "2026-12-07T21:01",
  "dias": [
   "2026-12-07",
   "2026-12-08",
@@ -10,82 +10,91 @@
   "2026-12-13"
  ],
  "estado": {
+  "Zoco": {
+   "ok": true,
+   "sesiones": 80,
+   "segundos": 0.3
+  },
+  "Berlanga": {
+   "ok": false,
+   "sesiones": 0,
+   "error": "0 sesiones",
+   "segundos": 0.6,
+   "reutilizadas": 2
+  },
   "Callao": {
    "ok": true,
    "sesiones": 7,
-   "segundos": 0.8
-  },
-  "Berlanga": {
-   "ok": true,
-   "sesiones": 2,
-   "segundos": 1.2
+   "segundos": 0.7
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 14,
-   "segundos": 1.2
+   "segundos": 1.1
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 27,
    "segundos": 1.9
   },
-  "Zoco": {
+  "Golem": {
    "ok": true,
-   "sesiones": 80,
-   "segundos": 2.7
+   "sesiones": 68,
+   "segundos": 2.2
   },
   "Renoir": {
    "ok": true,
    "sesiones": 298,
-   "segundos": 2.8
-  },
-  "Golem": {
-   "ok": true,
-   "sesiones": 68,
-   "segundos": 2.8
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 82,
-   "segundos": 3.0
+   "segundos": 2.6
   },
   "MK2": {
    "ok": true,
-   "sesiones": 234,
-   "segundos": 4.2
+   "sesiones": 233,
+   "segundos": 3.2
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 22,
-   "segundos": 4.5
+   "segundos": 4.3
+  },
+  "Palacio de la Prensa": {
+   "ok": true,
+   "sesiones": 5,
+   "segundos": 8.9
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 83,
-   "segundos": 9.4
+   "segundos": 9.5
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 96,
-   "segundos": 21.4
+   "segundos": 21.9
+  },
+  "Verdi": {
+   "ok": false,
+   "sesiones": 0,
+   "error": "0 sesiones",
+   "segundos": 61.0,
+   "reutilizadas": 76
   },
   "Ocine": {
    "ok": true,
    "sesiones": 532,
-   "segundos": 111.3
+   "segundos": 113.4
   },
   "Capitol": {
    "ok": true,
    "sesiones": 20,
-   "segundos": 183.8
+   "segundos": 181.9
   },
   "Yelmo": {
    "ok": true,
    "sesiones": 1445,
    "segundos": 127.7,
    "no_ejecutada": true,
-   "reutilizadas": 1391
+   "reutilizadas": 1389
   }
  },
  "cines": [
@@ -410,6 +419,16 @@
    "localidad": "Madrid (Centro)"
   },
   {
+   "id": "palacio-de-la-prensa",
+   "nombre": "Palacio de la Prensa",
+   "cadena": "Palacio de la Prensa",
+   "lat": 40.420696,
+   "lon": -3.705935,
+   "web": "https://palaciodelaprensa.com/",
+   "zona": "centro",
+   "localidad": "Madrid (Centro)"
+  },
+  {
    "id": "odeon-alcala-norte",
    "nombre": "Odeon Alcalá Norte",
    "cadena": "Odeon",
@@ -628,17 +647,6 @@
    "zona": "centro",
    "localidad": "Madrid (Moncloa-Aravaca)",
    "enlace": true
-  },
-  {
-   "id": "palacio-de-la-prensa",
-   "nombre": "Palacio de la Prensa",
-   "cadena": "Palacio de la Prensa",
-   "lat": 40.420696,
-   "lon": -3.705935,
-   "web": "https://palaciodelaprensa.com/",
-   "zona": "centro",
-   "localidad": "Madrid (Centro)",
-   "enlace": true
   }
  ],
  "otras_cadenas": [
@@ -653,10 +661,6 @@
   {
    "cadena": "Odeon",
    "web": "https://odeonmulticines.com/"
-  },
-  {
-   "cadena": "Palacio de la Prensa",
-   "web": "https://palaciodelaprensa.com/"
   }
  ],
  "peliculas": [
@@ -1070,7 +1074,7 @@
    "id": "hechizo-bienvenidos-a-hexe",
    "titulo": "Hechizo: Bienvenidos a Hexe",
    "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-   "duracion": 109,
+   "duracion": 90,
    "generos": [
     "Animación",
     "Aventura",
