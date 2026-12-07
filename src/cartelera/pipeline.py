@@ -25,6 +25,7 @@ from .cines import CINES, POR_ID
 from .fetch import Fetcher
 from .models import Sesion
 from .normalize import eventos_desde_texto, limpiar_titulo
+from .precios import APROX
 from .precios import aplicar as aplicar_precios
 from .timeutil import MADRID
 
@@ -203,7 +204,8 @@ def escribir(res: Resultado, out_dir: Path) -> dict:
     # Cines de cadenas que no se scrapean (o que se scrapean en local y aún no tienen datos,
     # p. ej. si el PC lleva días apagado): aparecen en mapa/listado con enlace a su web
     cines_out += [
-        {**c.model_dump(exclude_none=True), "enlace": True}
+        {**c.model_dump(exclude_none=True), "enlace": True,
+         **({"aprox": APROX[c.id].precio} if c.id in APROX else {})}
         for c in CINES
         if (c.cadena in SOLO_ENLACE or c.cadena in CADENAS_LOCALES) and c.id not in usados
     ]
