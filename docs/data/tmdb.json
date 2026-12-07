@@ -2805,5 +2805,535 @@
 "poster": "https://image.tmdb.org/t/p/w342/ncJXMB0MbDiXIpqCdNSN4MYRe3k.jpg",
 "fondo": "https://image.tmdb.org/t/p/w780/m3m3nONZLZnNuUiKpPZJOXENhet.jpg",
 "url": "https://www.themoviedb.org/movie/1744346"
+},
+"2-2": {
+"no": "2026-12-07"
+},
+"cartas-de-estado-yellow-letters": {
+"id": 1315657,
+"titulo": "Cartas de estado",
+"original": "Sarı Zarflar",
+"sinopsis": "Una reconocida actriz de teatro y su pareja, dramaturgo y profesor universitario, disfrutan de una vida acomodada en Ankara junto a su hija adolescente. Pero el estreno de una de sus obras los convierte en objetivo del Estado turco y desencadena una persecución que amenaza con arrebatárselo todo. Obligados a abandonar su vida y empezar de nuevo, tendrán que enfrentarse a una presión cada vez mayor que pondrá a prueba sus convicciones, su relación y el futuro de su familia.",
+"generos": [
+"Drama"
+],
+"director": [
+"İlker Çatak"
+],
+"reparto": [
+"Özgü Namal",
+"Tansu Biçer",
+"İpek Bilgin",
+"Leyla Smyrna Cabas",
+"Kerem Can",
+"Yusuf Akgün"
+],
+"estreno": "2026-03-05",
+"duracion": 128,
+"nota": 6.9,
+"poster": "https://image.tmdb.org/t/p/w342/r7bPLdUvv1q8NPz4Ddl6gINi0wk.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/jF0cgfoBkmJyknP2nii2NdhChWs.jpg",
+"url": "https://www.themoviedb.org/movie/1315657"
+},
+"citas": {
+"id": 26969,
+"titulo": "8 citas",
+"original": "8 citas",
+"sinopsis": "Parece que el amor es algo que surge sin que uno se dé cuenta, altera el ánimo, cambia la vida, pero acaba por hacerse monótono y, cuando se acaba, siempre duele. Esta la historia de una relación contada en clave de comedia a través de ocho momentos.",
+"generos": [
+"Comedia"
+],
+"director": [
+"Peris Romano",
+"Rodrigo Sorogoyen"
+],
+"reparto": [
+"Fernando Tejero",
+"José Luis García Pérez",
+"Belén López",
+"Cecilia Freire",
+"Raúl Arévalo",
+"Javier Rey"
+],
+"estreno": "2008-04-18",
+"duracion": 95,
+"poster": "https://image.tmdb.org/t/p/w342/72GJrAcO1ktIXusioMntAhkJsFQ.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/mjlECd8tuqZNoH0U7nBby0SUZg2.jpg",
+"url": "https://www.themoviedb.org/movie/26969"
+},
+"concierto-de-navidad-de-andre-rieu-2026": {
+"no": "2026-12-07"
+},
+"diversion-navidena-con-peppa-la-experiencia-en": {
+"id": 1778515,
+"titulo": "Diversión Navideña con Peppa: La Experiencia en Cines",
+"original": "Festive Fun with Peppa",
+"sinopsis": "Hay divas que no necesitan presentación y Peppa Pig es una de ellas. Esta vez, la popular cerdita y su familia se preparan para celebrar una ocasión muy especial: la primera Navidad de la pequeña Evie, la nueva integrante de la familia. Entre aventuras en la nieve, representaciones navideñas y los preparativos para decorar el árbol, Peppa, George y sus seres queridos compartirán algunos de sus momentos favoritos de estas fiestas navideñas.",
+"generos": [
+"Animación",
+"Familia"
+],
+"reparto": [
+"Morwenna Banks",
+"Richard Ridings",
+"Amelie Bea Smith"
+],
+"estreno": "2026-11-14",
+"duracion": 60,
+"poster": "https://image.tmdb.org/t/p/w342/rkoVLCKCqVCo3c7u4QktJf2ATEM.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/cetFNvBn6N5JkdjeJB18xRUHvFg.jpg",
+"url": "https://www.themoviedb.org/movie/1778515"
+},
+"dune-parte-1": {
+"no": "2026-12-07"
+},
+"dune-parte-2": {
+"id": 693134,
+"titulo": "Dune: Parte dos",
+"original": "Dune: Part Two",
+"sinopsis": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
+"generos": [
+"Ciencia ficción",
+"Aventura"
+],
+"director": [
+"Denis Villeneuve"
+],
+"reparto": [
+"Timothée Chalamet",
+"Zendaya",
+"Rebecca Ferguson",
+"Javier Bardem",
+"Josh Brolin",
+"Austin Butler"
+],
+"estreno": "2024-02-27",
+"duracion": 167,
+"nota": 8.1,
+"poster": "https://image.tmdb.org/t/p/w342/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
+"url": "https://www.themoviedb.org/movie/693134"
+},
+"eduardo-manostijeras": {
+"id": 162,
+"titulo": "Eduardo Manostijeras",
+"original": "Edward Scissorhands",
+"sinopsis": "Érase una vez... un castillo donde vivía un inventor que dedicó parte de su vida a crear una criatura perfecta a la que llamó Edward. Pero el inventor murió de repente y dejó incompleta su creación, ya que en vez de dedos tenía unas horribles manos con hojas de tijera. El pobre Edward vivía sólo en el castillo hasta que una encantadora joven, que trabajaba para la firma Avon, lo llevó a su casa junto con su familia. Pero una criatura tan especial como Edward no estaba preparada para vivir en una ciudad tan extravagante y falsa como Suburbia.",
+"generos": [
+"Fantasía",
+"Drama",
+"Romance"
+],
+"director": [
+"Tim Burton"
+],
+"reparto": [
+"Johnny Depp",
+"Winona Ryder",
+"Dianne Wiest",
+"Anthony Michael Hall",
+"Kathy Baker",
+"Robert Oliveri"
+],
+"estreno": "1990-12-07",
+"duracion": 98,
+"nota": 7.7,
+"poster": "https://image.tmdb.org/t/p/w342/vd8tCekihFx82bzmENaASvbhNmx.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/uNLIMPxknsV4n3IAEDpS1iqF5dm.jpg",
+"url": "https://www.themoviedb.org/movie/162"
+},
+"eetha": {
+"no": "2026-12-07"
+},
+"el-activista": {
+"no": "2026-12-07"
+},
+"el-diario-de-bridget-jones": {
+"id": 634,
+"titulo": "El diario de Bridget Jones",
+"original": "Bridget Jones's Diary",
+"sinopsis": "Bridget Jones está decidida a superarse a sí misma al mismo tiempo que busca al amor de su vida dejando constancia de todo ello en su diario personal.",
+"generos": [
+"Comedia",
+"Romance",
+"Drama"
+],
+"director": [
+"Sharon Maguire"
+],
+"reparto": [
+"Renée Zellweger",
+"Colin Firth",
+"Hugh Grant",
+"Jim Broadbent",
+"Gemma Jones",
+"James Callis"
+],
+"estreno": "2001-04-13",
+"duracion": 100,
+"nota": 6.7,
+"poster": "https://image.tmdb.org/t/p/w342/t31yI8BKUhepkgtofUBrffgPiE9.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/9rSpxsMhG1FnFtUDdvSAXdtLtb3.jpg",
+"url": "https://www.themoviedb.org/movie/634"
+},
+"entre-fronteras": {
+"id": 1310171,
+"titulo": "Entre Fronteras",
+"original": "Between Borders",
+"sinopsis": "En pleno colapso de la Unión Soviética, la familia Petrosyan se ve obligada a abandonar su hogar en Azerbaiyán debido a la persecución que sufre por sus raíces armenias. Ivan, Violetta y sus dos hijas buscan comenzar una nueva vida en Rusia, pero allí vuelven a enfrentarse al rechazo y la discriminación.  Cuando encuentran apoyo en una iglesia fundada por misioneros estadounidenses, descubren en la fe una esperanza capaz de sostenerlos frente a la adversidad. Sin embargo, la hostilidad que los rodea los empuja a emprender un nuevo camino en busca de refugio en Estados Unidos, con el anhelo de vivir en paz y ofrecer un futuro mejor a sus hijas.  Basada en una extraordinaria historia real, Entre Fronteras es un conmovedor drama sobre la persecución, el exilio y la fuerza de una familia que, incluso cuando lo ha perdido todo, encuentra en la fe la esperanza de un nuevo hogar.",
+"generos": [
+"Drama"
+],
+"director": [
+"Mark Freiburger"
+],
+"reparto": [
+"Elizabeth Tabish",
+"Elizabeth Mitchell",
+"Ana Ularu",
+"Patrick Sabongui",
+"Michael Paul Chan",
+"Stelio Savante"
+],
+"estreno": "2025-01-26",
+"duracion": 87,
+"poster": "https://image.tmdb.org/t/p/w342/rWyekw9Aqr4EeLlaK3Syt7Rd65j.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/lmQNQ45Ynoo98Cttls0N0yjQf6m.jpg",
+"url": "https://www.themoviedb.org/movie/1310171"
+},
+"godzilla-minus-zero": {
+"id": 1381071,
+"titulo": "Godzilla Minus Zero",
+"original": "ゴジラ-0.0",
+"sinopsis": "La guerra dejó a Japón en la ruina, y Godzilla lo sumió en una situación aún peor. Han pasado dos años desde entonces, y el país ha librado una lucha ardua por recuperarse y finalmente retomar su vida cotidiana. Justo cuando la humanidad lograba aferrarse a una paz duramente conquistada, una nueva amenaza irrumpe, aplastando la esperanza en un instante.",
+"generos": [
+"Ciencia ficción",
+"Terror",
+"Acción"
+],
+"director": [
+"Takashi Yamazaki"
+],
+"reparto": [
+"Ryunosuke Kamiki",
+"Minami Hamabe",
+"吉岡秀隆",
+"田中泯",
+"Masami Nagasawa",
+"山田裕貴"
+],
+"estreno": "2026-11-03",
+"duracion": 135,
+"nota": 7.6,
+"poster": "https://image.tmdb.org/t/p/w342/2B7ZSUutCgwUAE5U0X7WlD8yiun.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
+"url": "https://www.themoviedb.org/movie/1381071"
+},
+"guru": {
+"id": 1259983,
+"titulo": "Gurú",
+"original": "Gourou",
+"sinopsis": "El ascenso de un gurú de la autoayuda que resulta ser una personalidad tóxica. Matt Vasseur es el hombre del momento. Tras abandonar la escuela secundaria, Matt es ahora el exitoso fundador de su empresa de coaching personal, \"Expand\". Atrae a grandes multitudes que esperan cada palabra suya, deseosas de recuperar el control de sus vidas. Con su impresionante trabajo, su novia comprensiva y sus innumerables fans fieles, Matt es la persona que todos aspiran a ser. Sin embargo, cuando un senador empieza a amenazar su negocio y algunos de sus seguidores empiezan a mostrar una obsesión intensa, incluso peligrosa, el mundo de Matt empieza a desmoronarse, revelando la oscuridad que se esconde tras su vida aparentemente perfecta.",
+"generos": [
+"Drama",
+"Suspense"
+],
+"director": [
+"Yann Gozlan"
+],
+"reparto": [
+"Pierre Niney",
+"Marion Barbeau",
+"Anthony Bajon",
+"Christophe Montenez",
+"Jonathan Turnbull",
+"Raphaëlle Simon"
+],
+"estreno": "2026-01-28",
+"duracion": 126,
+"nota": 6.0,
+"poster": "https://image.tmdb.org/t/p/w342/jyApsgqoJrvV9O3xpNyCYjl9qc6.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/t77v17Y74eIQDSITsBHtiySOGPr.jpg",
+"url": "https://www.themoviedb.org/movie/1259983"
+},
+"la-otra-madre": {
+"id": 1400837,
+"titulo": "La otra madre",
+"original": "Other Mommy",
+"sinopsis": "Bela, una niña de ocho años que vive en un hogar con problemas matrimoniales, enfrenta a una entidad siniestra que sale de su armario. La presencia, a quien llama «otra mamá», se vuelve cada vez más amenazante para ella y su familia.",
+"generos": [
+"Terror"
+],
+"director": [
+"Rob Savage"
+],
+"reparto": [
+"Jessica Chastain",
+"Jay Duplass",
+"Arabella Olivia Clark",
+"Karen Allen",
+"Arian Moayed",
+"Dichen Lachman"
+],
+"estreno": "2026-10-07",
+"duracion": 93,
+"nota": 6.6,
+"poster": "https://image.tmdb.org/t/p/w342/USCOKXrHBCeeK96qXmS0NyDHYL.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/smZ8BT4Vzw4iCEppTLCnN8jNYtn.jpg",
+"url": "https://www.themoviedb.org/movie/1400837"
+},
+"la-oveja-shaun-mision-calabaza": {
+"id": 1477104,
+"titulo": "La oveja Shaun: Misión calabaza",
+"original": "Shaun the Sheep: The Beast of Mossy Bottom",
+"sinopsis": "En la víspera de Halloween en la granja Mossy Bottom, la emoción se convierte en consternación cuando el torpe granjero arruina el huerto de calabazas. Shaun intenta arreglarlo mediante experimentos científicos, pero las cosas se tuercen cuando aparece una bestia salvaje en el bosque.",
+"generos": [
+"Animación",
+"Ciencia ficción",
+"Comedia",
+"Familia"
+],
+"director": [
+"Steve Cox",
+"Matthew Walker"
+],
+"reparto": [
+"Justin Fletcher",
+"John Sparkes",
+"Nina Sosanya",
+"Kate Harbour",
+"Rich Webber",
+"Emma Tate"
+],
+"estreno": "2026-09-17",
+"duracion": 81,
+"nota": 7.3,
+"poster": "https://image.tmdb.org/t/p/w342/ajiSFBxo1h0MNbu7q9I5aSVHUgE.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/v5iz2XlNDAy6Skhe4xRZcapuA1X.jpg",
+"url": "https://www.themoviedb.org/movie/1477104"
+},
+"las-nuevas-desventuras-de-cliff-booth": {
+"id": 1457866,
+"titulo": "Las nuevas desventuras de Cliff Booth",
+"original": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+"sinopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
+"generos": [
+"Suspense",
+"Crimen",
+"Comedia"
+],
+"director": [
+"David Fincher"
+],
+"reparto": [
+"Brad Pitt",
+"Elizabeth Debicki",
+"Scott Caan",
+"Yahya Abdul-Mateen II",
+"Carla Gugino",
+"Peter Weller"
+],
+"estreno": "2026-11-25",
+"duracion": 141,
+"nota": 7.8,
+"poster": "https://image.tmdb.org/t/p/w342/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
+"url": "https://www.themoviedb.org/movie/1457866"
+},
+"momonsters-pelicula-de-navidad": {
+"id": 1855050,
+"titulo": "Momonsters. La película de Navidad",
+"original": "Momonsters. La película de Navidad",
+"sinopsis": "¡Los Momonsters van a conocer a Papá Noel! Les ha invitado a Laponia para que presencien la creación de nuevos Momonsters, pero algo sale mal y, en vez de ser los mejores amigos de los niños, los nuevos Momonsters se convierten en los peores amigos de los niños y, tras capturar a Papá Noel, planean acabar con la Navidad. Haha, Hehe, Hihi, Hoho y Huhu consiguen escapar y emprenden un peligroso camino para encontrar El Primer Árbol de Navidad, su única posibilidad de rescatar a Papá Noel y salvar la Navidad.",
+"generos": [
+"Animación"
+],
+"director": [
+"Javier Martínez",
+"Christian Garnez"
+],
+"reparto": [
+"Jana Massot",
+"Melania Pérez",
+"Elisabet Bargalló",
+"Meritxell Ané",
+"Miguel Ángel Jenner",
+"Jenny Beacraft"
+],
+"estreno": "2026-12-04",
+"duracion": 70,
+"poster": "https://image.tmdb.org/t/p/w342/dDKCYmcYHnFKP4deVlW1eI1gzHe.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/k9Ho8sMz3gqcwysMMY8KzX2PHJo.jpg",
+"url": "https://www.themoviedb.org/movie/1855050"
+},
+"ooh-la-la-quien-lo-hubiera-pensado": {
+"id": 1437939,
+"titulo": "Ooh la la! ¿Quién lo hubiera pensado?",
+"original": "Cocorico 2",
+"sinopsis": "Tras descubrir la verdad sobre sus orígenes gracias a unas pruebas de ADN con resultados bastante sorprendentes, las familias Bouvier-Sauvage y Martin deciden hacer las paces para poder planear la boda de sus hijos. Pero no contaban con un acontecimiento inesperado: un primo de Frédéric aparece gracias a las pruebas, revelando que los resultados eran erróneos. ¡Las dos familias están a punto de descubrir que sus antepasados les tienen reservadas más sorpresas!",
+"generos": [
+"Comedia"
+],
+"director": [
+"Julien Hervé"
+],
+"reparto": [
+"Christian Clavier",
+"Didier Bourdon",
+"Marianne Denicourt",
+"Sylvie Testud",
+"Chloé Coulloud",
+"Julien Pestel"
+],
+"estreno": "2026-04-08",
+"duracion": 91,
+"nota": 5.3,
+"poster": "https://image.tmdb.org/t/p/w342/fVztyvgDbR8cjlend1dUCNM4Ygx.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/4dN9kXTNqvssrbF81viFoPnW2pt.jpg",
+"url": "https://www.themoviedb.org/movie/1437939"
+},
+"pesadilla-antes-de-navidad-de-tim-burton": {
+"id": 9479,
+"titulo": "Pesadilla antes de Navidad",
+"original": "The Nightmare Before Christmas",
+"sinopsis": "Cuando Jack Skellington, el Señor de Halloween, descubre la Navidad, se queda fascinado y decide mejorarla. Sin embargo, su visión de la festividad es totalmente contraria al espíritu navideño. Sus planes incluyen el secuestro de Santa Claus y la introducción de cambios bastante macabros. Sólo su novia Sally es consciente del error que está cometiendo.",
+"generos": [
+"Fantasía",
+"Animación",
+"Familia"
+],
+"director": [
+"Henry Selick"
+],
+"reparto": [
+"Danny Elfman",
+"Chris Sarandon",
+"Catherine O'Hara",
+"William Hickey",
+"Glenn Shadix",
+"Paul Reubens"
+],
+"estreno": "1993-10-09",
+"duracion": 75,
+"nota": 7.9,
+"poster": "https://image.tmdb.org/t/p/w342/pqFPpQ77VZ0moRgRRsxx7p39CS3.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/dSfrsjhqC6lYe7LYDYnzWeXZmEl.jpg",
+"url": "https://www.themoviedb.org/movie/9479"
+},
+"polar-express": {
+"id": 5255,
+"titulo": "Polar Express",
+"original": "The Polar Express",
+"sinopsis": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
+"generos": [
+"Aventura",
+"Animación",
+"Familia",
+"Fantasía"
+],
+"director": [
+"Robert Zemeckis"
+],
+"reparto": [
+"Tom Hanks",
+"Leslie Zemeckis",
+"Eddie Deezen",
+"Nona Gaye",
+"Peter Scolari",
+"Michael Jeter"
+],
+"estreno": "2004-11-10",
+"duracion": 100,
+"nota": 6.7,
+"poster": "https://image.tmdb.org/t/p/w342/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
+"url": "https://www.themoviedb.org/movie/5255"
+},
+"ramayana-el-nacimiento-de-una-leyenda": {
+"id": 656908,
+"titulo": "Ramayana: El Nacimiento de una Leyenda",
+"original": "रामायणम्",
+"sinopsis": "Una antigua epopeya sigue a un joven príncipe y a una princesa, cuyo matrimonio y posterior exilio marcan el comienzo de un viaje legendario. Su historia de amor, deber y destino prepara el terreno para desafíos aún mayores.",
+"generos": [
+"Acción",
+"Aventura",
+"Drama"
+],
+"director": [
+"Nitesh Tiwari"
+],
+"reparto": [
+"Ranbir Kapoor",
+"Yash",
+"Sai Pallavi",
+"Ravi Dubey",
+"अरुण गोविल",
+"Shobana"
+],
+"estreno": "2026-11-05",
+"duracion": 201,
+"nota": 7.4,
+"poster": "https://image.tmdb.org/t/p/w342/nzL1ySE6vdmR6RxXhE7gLggkp41.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
+"url": "https://www.themoviedb.org/movie/656908"
+},
+"salen-las-lobas": {
+"id": 1430010,
+"titulo": "Salen las lobas",
+"original": "Salen las lobas",
+"sinopsis": "Luna es una adolescente rebelde y enérgica que se ve injustamente encerrada en un centro penitenciario juvenil. Allí, encuentra en «Las Lobas» un grupo de amigas con quienes comparte una pasión por la música trap. Juntas, tienen un objetivo claro: escapar del centro para participar en un concurso de trap en Barcelona.",
+"generos": [
+"Drama"
+],
+"director": [
+"Claudia Estrada Tarascó"
+],
+"reparto": [
+"Valeria Estrada Tarascó",
+"Huda",
+"Vanessa Aisha",
+"Sara Martínez",
+"Àlex Brendemühl",
+"Rosa Boladeras"
+],
+"estreno": "2026-12-11",
+"duracion": 94,
+"poster": "https://image.tmdb.org/t/p/w342/5IFDmqIFPWefoqEtb9ETbXIRb9l.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/dtnOzrajpAzudGRahzEaFHRL2tF.jpg",
+"url": "https://www.themoviedb.org/movie/1430010"
+},
+"spider-man-brand-new-day-re": {
+"no": "2026-12-07"
+},
+"the-holiday-vacaciones-re": {
+"no": "2026-12-07"
+},
+"umamusume-pretty-derby-beginning-of-a-new-er": {
+"id": 1223178,
+"titulo": "Umamusume: Pretty Derby – Beginning of a New Era",
+"original": "ウマ娘 プリティーダービー 新時代の扉",
+"sinopsis": "Jungle Pocket, también conocida como Pokke, es una chica de Umamusume que ha estado corriendo libre en carreras de estilo libre, con el objetivo de ser la más fuerte. Por capricho, Pokke ve una carrera en la Serie Twinkle. Ella está sorprendida por el desempeño de Fuji Kiseki en la carrera y decide competir ella misma por la Serie Twinkle. Pokke ingresa a la 'Academia Toresen', donde se reúnen las chicas de Umamusume, y bajo la guía del entrenador Tanabe, quien crió a Fuji Kiseki, participa en la 'Carrera Clásica de la Triple Corona', una carrera que solo puede participar una vez en su vida. Lo que le esperaba eran rivales de la misma generación que eran incluso más talentosos que Pokke.",
+"generos": [
+"Animación",
+"Comedia",
+"Fantasía"
+],
+"director": [
+"山本健"
+],
+"reparto": [
+"藤本侑里",
+"Sumire Uesaka",
+"Yui Ogura",
+"Fukushima Haruna",
+"徳井青空",
+"Eriko Matsui"
+],
+"estreno": "2024-05-24",
+"duracion": 108,
+"nota": 8.6,
+"poster": "https://image.tmdb.org/t/p/w342/esAgvmvwh6dincWHr057iyPAtQR.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/dXI7HXKQ1xeVUAaWMT67onX7XXJ.jpg",
+"url": "https://www.themoviedb.org/movie/1223178"
 }
 }
