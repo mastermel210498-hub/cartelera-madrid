@@ -76,6 +76,7 @@ jobs:
             -d "${{ github.event.inputs.dias || '7' }}" \
             -o docs/data \
             --debug-html debug/ \
+            --git-pull \
             --check 2>&1 | tee scrape.log || echo "ALGUNA_CADENA_FALLO=1" >> "$GITHUB_ENV"
 
       # Resumen visible en la página pública del run (sin iniciar sesión)
