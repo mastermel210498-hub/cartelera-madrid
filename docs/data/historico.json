@@ -5,13 +5,13 @@
 "la-bola-negra": {
 "primera": "2026-11-16",
 "titulo": "La bola negra",
-"ultima": "2026-12-10",
+"ultima": "2026-12-13",
 "poster": "https://image.tmdb.org/t/p/w342/t1azKLExwUxKj6v6m2L535evuRa.jpg"
 },
 "ruega-por-nosotras": {
 "primera": "2026-11-16",
 "titulo": "Ruega por nosotras",
-"ultima": "2026-12-10",
+"ultima": "2026-12-13",
 "poster": "https://image.tmdb.org/t/p/w342/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg"
 },
 "washington-el-origen-de-un-lider": {
@@ -29,13 +29,13 @@
 "el-gato-con-sombrero": {
 "primera": "2026-11-16",
 "titulo": "El gato con sombrero",
-"ultima": "2026-12-10",
+"ultima": "2026-12-13",
 "poster": "https://image.tmdb.org/t/p/w342/8TW5oOMZbxaMFVgletpW0bxd2Aa.jpg"
 },
 "scrooge-y-los-fantasmas-de-la-navidad": {
 "primera": "2026-11-16",
 "titulo": "Scrooge y los fantasmas de la navidad",
-"ultima": "2026-12-10",
+"ultima": "2026-12-13",
 "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg"
 },
 "sentido-y-sensibilidad": {
@@ -89,7 +89,8 @@
 "superthings-la-pelicula": {
 "primera": "2026-11-16",
 "titulo": "Superthings: La película",
-"ultima": "2026-11-22"
+"ultima": "2026-12-13",
+"poster": "https://image.tmdb.org/t/p/w342/ncJXMB0MbDiXIpqCdNSN4MYRe3k.jpg"
 },
 "chopin": {
 "primera": "2026-11-16",
@@ -130,7 +131,7 @@
 "ratones-al-ataque-operacion-navidad": {
 "primera": "2026-11-16",
 "titulo": "Ratones al ataque: Operación Navidad",
-"ultima": "2026-12-10",
+"ultima": "2026-12-13",
 "poster": "https://image.tmdb.org/t/p/w342/tEpDFz33WclWa0c1rxLhqM2DNFE.jpg"
 },
 "me-entiendes-o-te-lo-explico": {
@@ -181,7 +182,7 @@
 "en-el-corazon-de-la-bestia": {
 "primera": "2026-11-16",
 "titulo": "En el corazón de la bestia",
-"ultima": "2026-12-10",
+"ultima": "2026-12-13",
 "poster": "https://image.tmdb.org/t/p/w342/ya8iLCNyoVpBO7B7JrNJVj3g7tK.jpg"
 },
 "la-otra-madre": {
@@ -244,7 +245,7 @@
 "el-mal-padre": {
 "primera": "2026-11-17",
 "titulo": "El mal padre",
-"ultima": "2026-12-10",
+"ultima": "2026-12-13",
 "poster": "https://image.tmdb.org/t/p/w342/6mkvrIjJ7913uXrUuTpaER7cijQ.jpg"
 },
 "dersu-uzala-el-cazador": {
@@ -274,7 +275,7 @@
 "club-kid": {
 "primera": "2026-11-18",
 "titulo": "Club kid",
-"ultima": "2026-12-12",
+"ultima": "2026-12-13",
 "poster": "https://image.tmdb.org/t/p/w342/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg"
 },
 "el-extranjero": {
@@ -298,7 +299,7 @@
 "los-juegos-del-hambre-amanecer-en-la-cosecha": {
 "primera": "2026-11-20",
 "titulo": "Los juegos del hambre: Amanecer en la cosecha",
-"ultima": "2026-12-10",
+"ultima": "2026-12-13",
 "poster": "https://image.tmdb.org/t/p/w342/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg"
 },
 "cecilia-una-luz-de-manana": {
@@ -310,7 +311,7 @@
 "el-director": {
 "primera": "2026-11-20",
 "titulo": "El director",
-"ultima": "2026-12-10",
+"ultima": "2026-12-13",
 "poster": "https://image.tmdb.org/t/p/w342/4yzE44Sx99RF8z7PJW0JXdhsgNt.jpg"
 },
 "diversion-navidena-con-peppa-la-experiencia-en-cines": {
@@ -362,8 +363,9 @@
 },
 "la-odisea": {
 "primera": "2026-11-21",
-"titulo": "La Odisea",
-"ultima": "2026-11-22"
+"titulo": "La odisea",
+"ultima": "2026-12-13",
+"poster": "https://image.tmdb.org/t/p/w342/wLSZhzbKI2lwYkS1uRjHyfi8CPQ.jpg"
 },
 "diarios-de-ozu": {
 "primera": "2026-11-20",
@@ -422,7 +424,7 @@
 "fatherland": {
 "primera": "2026-11-25",
 "titulo": "Fatherland",
-"ultima": "2026-12-10",
+"ultima": "2026-12-13",
 "poster": "https://image.tmdb.org/t/p/w342/mb1lrVrsCumVG9MApkTJLu58CZC.jpg"
 },
 "con-la-muerte-en-los-talones": {
@@ -506,7 +508,7 @@
 "ahora-los-suegros-son-ellos": {
 "primera": "2026-11-27",
 "titulo": "Ahora los suegros son ellos",
-"ultima": "2026-12-10",
+"ultima": "2026-12-13",
 "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg"
 },
 "haz-que-pare": {
@@ -536,7 +538,7 @@
 "sanguine": {
 "primera": "2026-11-27",
 "titulo": "Sanguine",
-"ultima": "2026-12-10",
+"ultima": "2026-12-13",
 "poster": "https://image.tmdb.org/t/p/w342/dAOiih0oNEYWYGmBaXryakDtsDI.jpg"
 },
 "un-hombre-en-un-puente": {
@@ -560,7 +562,7 @@
 "primavera": {
 "primera": "2026-12-01",
 "titulo": "Primavera",
-"ultima": "2026-12-10",
+"ultima": "2026-12-13",
 "poster": "https://image.tmdb.org/t/p/w342/yjIJHYc3jkpP9lIJvRsxWxTbzlo.jpg"
 },
 "fanny-y-alexander": {
@@ -619,7 +621,7 @@
 "desposados": {
 "primera": "2026-12-04",
 "titulo": "Desposados",
-"ultima": "2026-12-10",
+"ultima": "2026-12-13",
 "poster": "https://image.tmdb.org/t/p/w342/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg"
 },
 "trinidad": {
@@ -654,19 +656,19 @@
 "burundanga": {
 "primera": "2026-12-04",
 "titulo": "Burundanga",
-"ultima": "2026-12-10",
+"ultima": "2026-12-13",
 "poster": "https://image.tmdb.org/t/p/w342/dooIbNThUhVNzhZoIw1INzttev.jpg"
 },
 "momonsters-la-pelicula-de-navidad": {
 "primera": "2026-12-04",
 "titulo": "Momonsters. La película de navidad",
-"ultima": "2026-12-10",
+"ultima": "2026-12-13",
 "poster": "https://image.tmdb.org/t/p/w342/dDKCYmcYHnFKP4deVlW1eI1gzHe.jpg"
 },
 "noche-de-paz-2": {
 "primera": "2026-12-04",
 "titulo": "Noche de paz 2",
-"ultima": "2026-12-10",
+"ultima": "2026-12-13",
 "poster": "https://image.tmdb.org/t/p/w342/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg"
 },
 "spider-man-brand-new-day": {
@@ -714,7 +716,7 @@
 "meditar": {
 "primera": "2026-12-11",
 "titulo": "Meditar",
-"ultima": "2026-12-12",
+"ultima": "2026-12-13",
 "poster": "https://image.tmdb.org/t/p/w342/opxZAzG8pg6NOSugqt3qgWIMtGC.jpg"
 },
 "ghost-in-the-shell-2-innocence": {
@@ -1286,5 +1288,35 @@
 "titulo": "Islandia",
 "ultima": "2026-12-13",
 "poster": "https://image.tmdb.org/t/p/w342/xKk0CrI6dPqyvtwceccqIEiDE0c.jpg"
+},
+"spider-man-brand-new-brand-new-day": {
+"primera": "2026-12-07",
+"titulo": "Spider-Man Brand New Brand New Day",
+"ultima": "2026-12-13",
+"poster": "https://image.tmdb.org/t/p/w342/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg"
+},
+"la-maleta-de-alex": {
+"primera": "2026-12-08",
+"titulo": "La maleta de Álex",
+"ultima": "2026-12-08",
+"poster": "https://image.tmdb.org/t/p/w342/nxMM8F0KPry73M8HqR5hGJEfasu.jpg"
+},
+"madoka-magica": {
+"primera": "2026-12-08",
+"titulo": "Madoka Magica",
+"ultima": "2026-12-13",
+"poster": "https://image.tmdb.org/t/p/w342/r3WUbqbWwnkuHn8gcIfXwGuzVNf.jpg"
+},
+"jueves-divergente-sesion-de-cortos": {
+"primera": "2026-12-10",
+"titulo": "Jueves Divergente Sesión de Cortos",
+"ultima": "2026-12-10",
+"poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/JuevesDivergenteSesiondeCortos/Es/720x1022_2__1.jpg"
+},
+"charlie-el-superperro": {
+"primera": "2026-12-11",
+"titulo": "Charlie, el superperro",
+"ultima": "2026-12-13",
+"poster": "https://image.tmdb.org/t/p/w342/4EQZV1gne05R8UT217BBu59WeJr.jpg"
 }
 }
