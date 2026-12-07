@@ -145,9 +145,9 @@ def test_solo_enlace_fuera_del_run_y_en_el_indice(tmp_path):
     from cartelera.chains import ACTIVAS, CADENAS_LOCALES, EN_ACTIONS, SOLO_ENLACE, SOLO_LOCAL
     from cartelera.pipeline import Resultado, escribir
 
-    assert not {"cinesa", "kinepolis", "odeon"} & set(ACTIVAS)
-    # Las cadenas que se scrapean en local (Yelmo) no las ejecuta Actions
-    assert "yelmo" in SOLO_LOCAL and not SOLO_LOCAL & set(EN_ACTIONS)
+    assert not {"kinepolis", "odeon"} & set(ACTIVAS)
+    # Las cadenas que se scrapean en local (Yelmo, Cinesa...) no las ejecuta Actions
+    assert {"yelmo", "cinesa"} <= SOLO_LOCAL and not SOLO_LOCAL & set(EN_ACTIONS)
     idx = escribir(Resultado(), tmp_path)
     enl = [c for c in idx["cines"] if c.get("enlace")]
     # Sin datos, los cines de cadenas locales también salen con enlace
