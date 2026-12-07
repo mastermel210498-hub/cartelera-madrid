@@ -328,7 +328,7 @@
 "iron-boy": {
 "primera": "2026-11-20",
 "titulo": "Iron Boy",
-"ultima": "2026-12-07",
+"ultima": "2026-12-13",
 "poster": "https://cinesembajadores.es/wp-content/uploads/2026/11/le_corset-464938699-large-280x400.jpg"
 },
 "hechos-probados": {
@@ -464,7 +464,7 @@
 "hechizo-bienvenidos-a-hexe": {
 "primera": "2026-11-27",
 "titulo": "Hechizo: Bienvenidos a Hexe",
-"ultima": "2026-12-10",
+"ultima": "2026-12-13",
 "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg"
 },
 "porco-rosso": {
@@ -820,7 +820,7 @@
 "sesion-3-animario-26": {
 "primera": "2026-12-11",
 "titulo": "Sesión 3 / ANIMARIO 26",
-"ultima": "2026-12-11"
+"ultima": "2026-12-13"
 },
 "amor-azar-y-otras-anomalias-priit-y-olga-parn": {
 "primera": "2026-12-11",
@@ -959,7 +959,7 @@
 "salta-conmigo": {
 "primera": "2026-12-06",
 "titulo": "Salta Conmigo",
-"ultima": "2026-12-08",
+"ultima": "2026-12-13",
 "poster": "https://cinescallao.es/wp-content/uploads/2026/11/Salta-conmigo-imagen.jpeg"
 },
 "la-differenza-tra-otto-e-nove": {
@@ -1025,7 +1025,7 @@
 "cuando-el-guion-impulsa-la-tecnologia-seminario-impartido-por-priit-y-olga-parn": {
 "primera": "2026-12-12",
 "titulo": "Cuando el guion impulsa la tecnología: Seminario impartido por Priit y Olga Pärn",
-"ultima": "2026-12-12"
+"ultima": "2026-12-13"
 },
 "el-personaje-animado-taller-para-familias": {
 "primera": "2026-12-12",
@@ -1074,7 +1074,7 @@
 "sesion-2-animario-26": {
 "primera": "2026-12-12",
 "titulo": "Sesión 2 / ANIMARIO 26",
-"ultima": "2026-12-12"
+"ultima": "2026-12-13"
 },
 "contemporaneos-cuerpos-instintos-y-otros-monstruos": {
 "primera": "2026-12-12",
@@ -1194,5 +1194,97 @@
 "titulo": "Gipsy Queen",
 "ultima": "2026-12-12",
 "poster": "https://image.tmdb.org/t/p/w342/42sMDFQxsHra3OZT55J78jjOWuw.jpg"
+},
+"el-personaje-animado-taller-para-jovenes": {
+"primera": "2026-12-13",
+"titulo": "El personaje animado: Taller para jóvenes",
+"ultima": "2026-12-13"
+},
+"excalibur": {
+"primera": "2026-12-13",
+"titulo": "Excalibur",
+"ultima": "2026-12-13",
+"poster": "https://image.tmdb.org/t/p/w342/oPAC1Bso6KsViv8YhzJ60pl9y04.jpg"
+},
+"animacion-de-estonia-clasicos-deliciosos-para-peques": {
+"primera": "2026-12-13",
+"titulo": "Animación de Estonia: Clásicos deliciosos para peques",
+"ultima": "2026-12-13"
+},
+"domingo-de-clasicos-salvar-al-soldado-ryan": {
+"primera": "2026-12-13",
+"titulo": "Domingo de clásicos: Salvar al soldado Ryan",
+"ultima": "2026-12-13",
+"poster": "https://cinesembajadores.es/wp-content/uploads/2026/10/unnamed-1-280x400.jpg"
+},
+"haz-que-pare-navidad-cinefila": {
+"primera": "2026-12-13",
+"titulo": "HAZ QUE PARE Navidad cinefila",
+"ultima": "2026-12-13",
+"poster": "https://www.cinepazmadrid.es/data/fotos/carte-haz-que-pare--navidad-cin63.png"
+},
+"taranta": {
+"primera": "2026-12-13",
+"titulo": "Taranta",
+"ultima": "2026-12-13",
+"poster": "https://image.tmdb.org/t/p/w342/9oHDLGUSM3oCncBvNGrxn5Pe4Pb.jpg"
+},
+"fuga": {
+"primera": "2026-12-13",
+"titulo": "Fuga",
+"ultima": "2026-12-13",
+"poster": "https://image.tmdb.org/t/p/w342/niqdMprsDT7O7P1m2zDiYvVI0AX.jpg"
+},
+"teatro-infantil-la-principita": {
+"primera": "2026-12-13",
+"titulo": "Teatro infantil: La principita",
+"ultima": "2026-12-13",
+"poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004g1.jpg"
+},
+"naquerar": {
+"primera": "2026-12-13",
+"titulo": "Naquerar",
+"ultima": "2026-12-13",
+"poster": "https://image.tmdb.org/t/p/w342/fCr4wSJKrsPJcyucydxzTKe2bkI.jpg"
+},
+"mirando-al-futuro": {
+"primera": "2026-12-13",
+"titulo": "Mirando al futuro",
+"ultima": "2026-12-13"
+},
+"el-corazon-del-lobo": {
+"primera": "2026-12-13",
+"titulo": "El corazón del lobo",
+"ultima": "2026-12-13",
+"poster": "https://image.tmdb.org/t/p/w342/5UJEZkSp9G58KXgyHtQFnmRTmah.jpg"
+},
+"clausura-blaise-cuatro-perros": {
+"primera": "2026-12-13",
+"titulo": "Clausura: Blaise + Cuatro perros",
+"ultima": "2026-12-13"
+},
+"mientras-dure-la-guerra": {
+"primera": "2026-12-13",
+"titulo": "Mientras dure la guerra",
+"ultima": "2026-12-13",
+"poster": "https://image.tmdb.org/t/p/w342/AojRnYAdJEScffAOlFpOHs5iy0i.jpg"
+},
+"the-rocky-horror-picture-show": {
+"primera": "2026-12-13",
+"titulo": "The Rocky Horror Picture Show",
+"ultima": "2026-12-13",
+"poster": "https://image.tmdb.org/t/p/w342/dsmzcTYLKrHLeZZZXiLPN0uUuYH.jpg"
+},
+"xiii-aniversario-czm-concierto-agape-exclusivo-para-socios-con-el-trio-7thjazz": {
+"primera": "2026-12-13",
+"titulo": "XIII ANIVERSARIO CZM. CONCIERTO + ÁGAPE (exclusivo para socios) con el Trío 7thJAZZ",
+"ultima": "2026-12-13",
+"poster": "https://cineszocomajadahonda.org/wp-content/uploads/CARTEL-CANC-OSCAR-CINES-ZOCO-131226.jpg"
+},
+"islandia": {
+"primera": "2026-12-13",
+"titulo": "Islandia",
+"ultima": "2026-12-13",
+"poster": "https://image.tmdb.org/t/p/w342/xKk0CrI6dPqyvtwceccqIEiDE0c.jpg"
 }
 }

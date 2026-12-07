@@ -1,88 +1,88 @@
 {
- "generado": "2026-12-06T23:28",
+ "generado": "2026-12-07T14:29",
  "dias": [
-  "2026-12-06",
   "2026-12-07",
   "2026-12-08",
   "2026-12-09",
   "2026-12-10",
   "2026-12-11",
-  "2026-12-12"
+  "2026-12-12",
+  "2026-12-13"
  ],
  "estado": {
   "Zoco": {
    "ok": true,
-   "sesiones": 67,
-   "segundos": 0.7
+   "sesiones": 50,
+   "segundos": 0.3
   },
   "Berlanga": {
    "ok": false,
    "sesiones": 0,
    "error": "0 sesiones",
-   "segundos": 1.1,
+   "segundos": 0.7,
    "reutilizadas": 2
   },
   "Callao": {
    "ok": true,
-   "sesiones": 11,
-   "segundos": 1.4
+   "sesiones": 7,
+   "segundos": 0.8
   },
   "Filmoteca Española": {
    "ok": true,
-   "sesiones": 12,
-   "segundos": 1.6
+   "sesiones": 14,
+   "segundos": 1.4
   },
   "Cineteca": {
    "ok": true,
-   "sesiones": 21,
-   "segundos": 2.7
+   "sesiones": 27,
+   "segundos": 1.7
   },
   "Golem": {
    "ok": true,
-   "sesiones": 85,
-   "segundos": 3.1
+   "sesiones": 68,
+   "segundos": 2.0
   },
   "MK2": {
    "ok": true,
-   "sesiones": 300,
-   "segundos": 3.3
+   "sesiones": 284,
+   "segundos": 2.5
   },
   "Renoir": {
    "ok": true,
-   "sesiones": 374,
-   "segundos": 3.9
+   "sesiones": 298,
+   "segundos": 2.8
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 22,
-   "segundos": 5.6
+   "segundos": 3.0
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 100,
-   "segundos": 14.2
+   "segundos": 9.9
   },
   "Embajadores": {
    "ok": true,
-   "sesiones": 124,
-   "segundos": 36.1
+   "sesiones": 98,
+   "segundos": 29.0
   },
   "Verdi": {
    "ok": false,
    "sesiones": 0,
    "error": "0 sesiones",
-   "segundos": 61.4,
-   "reutilizadas": 96
+   "segundos": 61.0,
+   "reutilizadas": 91
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 614,
-   "segundos": 143.9
+   "sesiones": 473,
+   "segundos": 112.8
   },
   "Capitol": {
    "ok": true,
    "sesiones": 24,
-   "segundos": 184.4
+   "segundos": 183.5
   }
  },
  "cines": [
@@ -722,18 +722,14 @@
    ]
   },
   {
+   "id": "animacion-de-estonia-clasicos-deliciosos-para-peques",
+   "titulo": "Animación de Estonia: Clásicos deliciosos para peques",
+   "duracion": 58
+  },
+  {
    "id": "aspettando-mr-hyde",
    "titulo": "Aspettando Mr. Hyde",
    "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/cine-1920x600-20.png"
-  },
-  {
-   "id": "bailar-la-muerte",
-   "titulo": "Bailar la muerte",
-   "poster": "https://image.tmdb.org/t/p/w342/qbA4Nv3XOYu06TODlFjta3ED4tT.jpg",
-   "duracion": 80,
-   "generos": [
-    "Documental"
-   ]
   },
   {
    "id": "burundanga",
@@ -755,6 +751,11 @@
    ]
   },
   {
+   "id": "clausura-blaise-cuatro-perros",
+   "titulo": "Clausura: Blaise + Cuatro perros",
+   "duracion": 120
+  },
+  {
    "id": "club-kid",
    "titulo": "Club kid",
    "poster": "https://image.tmdb.org/t/p/w342/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg",
@@ -774,10 +775,6 @@
    "titulo": "Colores primarios",
    "duracion": 47,
    "poster": "https://image.tmdb.org/t/p/w342/mt3nitsowjx3mytiIuWM553i55F.jpg"
-  },
-  {
-   "id": "concierto-de-navidad-de-andre-rieu-2026-let-it-snow",
-   "titulo": "Concierto de Navidad de André Rieu 2026: \"Let It Snow\""
   },
   {
    "id": "contemporaneos-cuerpos-instintos-y-otros-monstruos",
@@ -828,21 +825,10 @@
    "poster": "https://cineszocomajadahonda.org/wp-content/uploads/el_milagro-594142968-large.jpg"
   },
   {
-   "id": "domingo-de-clasicos-ladron-de-bicicletas",
-   "titulo": "Domingo de clásicos: Ladrón de bicicletas",
-   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/10/ladri_di_biciclette-422447043-large-280x400.jpg",
-   "duracion": 93
-  },
-  {
-   "id": "donnie-darko",
-   "titulo": "Donnie Darko",
-   "poster": "https://image.tmdb.org/t/p/w342/fK9jj2umCO52GFFoux8tDdrUipK.jpg",
-   "duracion": 113,
-   "generos": [
-    "Fantasía",
-    "Drama",
-    "Misterio"
-   ]
+   "id": "domingo-de-clasicos-salvar-al-soldado-ryan",
+   "titulo": "Domingo de clásicos: Salvar al soldado Ryan",
+   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/10/unnamed-1-280x400.jpg",
+   "duracion": 170
   },
   {
    "id": "dune",
@@ -878,21 +864,21 @@
    ]
   },
   {
-   "id": "el-blasco",
-   "titulo": "El Blasco",
-   "poster": "https://image.tmdb.org/t/p/w342/1imO3E9ly3plWkwNFDbsrSJy04L.jpg",
-   "duracion": 73,
-   "generos": [
-    "Documental"
-   ]
-  },
-  {
    "id": "el-coleccionista-danes",
    "titulo": "El coleccionista danés",
    "poster": "https://image.tmdb.org/t/p/w342/lYt0QlFQk3aySKuUypkYcfcdWv9.jpg",
    "duracion": 82,
    "generos": [
     "Documental"
+   ]
+  },
+  {
+   "id": "el-corazon-del-lobo",
+   "titulo": "El corazón del lobo",
+   "poster": "https://image.tmdb.org/t/p/w342/5UJEZkSp9G58KXgyHtQFnmRTmah.jpg",
+   "duracion": 100,
+   "generos": [
+    "Drama"
    ]
   },
   {
@@ -970,6 +956,10 @@
    "titulo": "El personaje animado: Taller para familias"
   },
   {
+   "id": "el-personaje-animado-taller-para-jovenes",
+   "titulo": "El personaje animado: Taller para jóvenes"
+  },
+  {
    "id": "el-ser-querido",
    "titulo": "El ser querido",
    "poster": "https://image.tmdb.org/t/p/w342/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
@@ -986,6 +976,16 @@
    "generos": [
     "Aventura",
     "Suspense"
+   ]
+  },
+  {
+   "id": "excalibur",
+   "titulo": "Excalibur",
+   "poster": "https://image.tmdb.org/t/p/w342/oPAC1Bso6KsViv8YhzJ60pl9y04.jpg",
+   "duracion": 140,
+   "generos": [
+    "Aventura",
+    "Fantasía"
    ]
   },
   {
@@ -1028,6 +1028,16 @@
    ]
   },
   {
+   "id": "fuga",
+   "titulo": "Fuga",
+   "poster": "https://image.tmdb.org/t/p/w342/niqdMprsDT7O7P1m2zDiYvVI0AX.jpg",
+   "duracion": 103,
+   "generos": [
+    "Suspense",
+    "Drama"
+   ]
+  },
+  {
    "id": "ghost-in-the-shell-2-innocence",
    "titulo": "Ghost in the Shell 2: Innocence",
    "poster": "https://image.tmdb.org/t/p/w342/ltaWpzIbNWUnGlPLLre4tDi0PU8.jpg",
@@ -1048,9 +1058,9 @@
    ]
   },
   {
-   "id": "hadoota",
-   "titulo": "Hadoota",
-   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/11/Captura-de-pantalla-2026-11-06-121644-280x400.png",
+   "id": "haz-que-pare-navidad-cinefila",
+   "titulo": "HAZ QUE PARE Navidad cinefila",
+   "poster": "https://www.cinepazmadrid.es/data/fotos/carte-haz-que-pare--navidad-cin63.png",
    "duracion": 120
   },
   {
@@ -1109,6 +1119,16 @@
    "duracion": 90
   },
   {
+   "id": "islandia",
+   "titulo": "Islandia",
+   "poster": "https://image.tmdb.org/t/p/w342/xKk0CrI6dPqyvtwceccqIEiDE0c.jpg",
+   "duracion": 93,
+   "generos": [
+    "Música",
+    "Documental"
+   ]
+  },
+  {
    "id": "la-bola-negra",
    "titulo": "La bola negra",
    "poster": "https://image.tmdb.org/t/p/w342/t1azKLExwUxKj6v6m2L535evuRa.jpg",
@@ -1116,16 +1136,6 @@
    "generos": [
     "Drama",
     "Bélica"
-   ]
-  },
-  {
-   "id": "la-carn",
-   "titulo": "La Carn",
-   "duracion": 83,
-   "poster": "https://image.tmdb.org/t/p/w342/7OrOyDGt5WlzvTiRX4U2Lx9eCYg.jpg",
-   "generos": [
-    "Drama",
-    "Documental"
    ]
   },
   {
@@ -1231,16 +1241,6 @@
    ]
   },
   {
-   "id": "leones-en-invierno",
-   "titulo": "Leones en Invierno",
-   "poster": "https://image.tmdb.org/t/p/w342/ozr5OyKt1whnfuLei2viZsS38Kp.jpg",
-   "duracion": 117,
-   "generos": [
-    "Acción",
-    "Suspense"
-   ]
-  },
-  {
    "id": "los-cangrejos",
    "titulo": "Los Cangrejos",
    "poster": "https://image.tmdb.org/t/p/w342/7K0MnVbSp4MWppbDfY37n4oNvyx.jpg",
@@ -1290,6 +1290,22 @@
    ]
   },
   {
+   "id": "mientras-dure-la-guerra",
+   "titulo": "Mientras dure la guerra",
+   "poster": "https://image.tmdb.org/t/p/w342/AojRnYAdJEScffAOlFpOHs5iy0i.jpg",
+   "duracion": 108,
+   "generos": [
+    "Drama",
+    "Historia",
+    "Bélica"
+   ]
+  },
+  {
+   "id": "mirando-al-futuro",
+   "titulo": "Mirando al futuro",
+   "duracion": 76
+  },
+  {
    "id": "momonsters-la-pelicula-de-navidad",
    "titulo": "Momonsters. La película de navidad",
    "poster": "https://image.tmdb.org/t/p/w342/dDKCYmcYHnFKP4deVlW1eI1gzHe.jpg",
@@ -1307,6 +1323,15 @@
     "Animación",
     "Aventura",
     "Música"
+   ]
+  },
+  {
+   "id": "naquerar",
+   "titulo": "Naquerar",
+   "poster": "https://image.tmdb.org/t/p/w342/fCr4wSJKrsPJcyucydxzTKe2bkI.jpg",
+   "duracion": 78,
+   "generos": [
+    "Documental"
    ]
   },
   {
@@ -1437,11 +1462,6 @@
    "titulo": "Primavera (2026)",
    "poster": "https://www.condeduquemorasol.com/obj/LCinesD_dat/eventos/JPg001nc.jpg",
    "duracion": 111
-  },
-  {
-   "id": "perdida-de-equilibrio",
-   "titulo": "Pérdida de equilibrio",
-   "duracion": 94
   },
   {
    "id": "ratones-al-ataque-operacion-navidad",
@@ -1606,6 +1626,18 @@
    ]
   },
   {
+   "id": "taranta",
+   "titulo": "Taranta",
+   "poster": "https://image.tmdb.org/t/p/w342/9oHDLGUSM3oCncBvNGrxn5Pe4Pb.jpg",
+   "duracion": 74
+  },
+  {
+   "id": "teatro-infantil-la-principita",
+   "titulo": "Teatro infantil: La principita",
+   "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004g1.jpg",
+   "duracion": 60
+  },
+  {
    "id": "the-holiday-vacaciones",
    "titulo": "The Holiday (Vacaciones)",
    "poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
@@ -1613,6 +1645,15 @@
    "generos": [
     "Comedia",
     "Romance"
+   ]
+  },
+  {
+   "id": "the-rocky-horror-picture-show",
+   "titulo": "The Rocky Horror Picture Show",
+   "poster": "https://image.tmdb.org/t/p/w342/dsmzcTYLKrHLeZZZXiLPN0uUuYH.jpg",
+   "duracion": 100,
+   "generos": [
+    "Documental"
    ]
   },
   {
@@ -1642,17 +1683,6 @@
    "duracion": 106,
    "generos": [
     "Documental"
-   ]
-  },
-  {
-   "id": "tommy-tom-en-busca-del-peluche-perdido",
-   "titulo": "Tommy Tom: En busca del peluche perdido",
-   "poster": "https://image.tmdb.org/t/p/w342/xjWvtjBo41axJZjVu6WVxhJAOqC.jpg",
-   "duracion": 62,
-   "generos": [
-    "Animación",
-    "Familia",
-    "Aventura"
    ]
   },
   {
@@ -1721,6 +1751,11 @@
     "Aventura",
     "Fantasía"
    ]
+  },
+  {
+   "id": "xiii-aniversario-czm-concierto-agape-exclusivo-para-socios-con-el-trio-7thjazz",
+   "titulo": "XIII ANIVERSARIO CZM. CONCIERTO + ÁGAPE (exclusivo para socios) con el Trío 7thJAZZ",
+   "poster": "https://cineszocomajadahonda.org/wp-content/uploads/CARTEL-CANC-OSCAR-CINES-ZOCO-131226.jpg"
   },
   {
    "id": "quien-engano-a-roger-rabbit",

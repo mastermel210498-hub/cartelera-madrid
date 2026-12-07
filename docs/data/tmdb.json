@@ -2452,5 +2452,215 @@
 "poster": "https://image.tmdb.org/t/p/w342/lJppmgJTTr91Dnm1QmD1NF9lYHo.jpg",
 "fondo": "https://image.tmdb.org/t/p/w780/tI0XbH8FhvVXLz8UDzEbr7ud4Ma.jpg",
 "url": "https://www.themoviedb.org/movie/1378791"
+},
+"animacion-de-estonia-clasicos-deliciosos-para-peques": {
+"no": "2026-12-07"
+},
+"clausura-blaise-cuatro-perros": {
+"no": "2026-12-07"
+},
+"domingo-de-clasicos-salvar-al-soldado-ryan": {
+"no": "2026-12-07"
+},
+"el-corazon-del-lobo": {
+"id": 1517690,
+"titulo": "El corazón del lobo",
+"original": "El corazón del lobo",
+"generos": [
+"Drama"
+],
+"director": [
+"Francisco J. Lombardi"
+],
+"reparto": [
+"Víctor Acurio",
+"Jared Vicente Sánchez",
+"Silvana Díaz Goicochea",
+"Martín Martínez",
+"Alberick García",
+"Martín Velásquez"
+],
+"estreno": "2025-10-02",
+"duracion": 100,
+"poster": "https://image.tmdb.org/t/p/w342/5UJEZkSp9G58KXgyHtQFnmRTmah.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/vANADelHt39mMIilfXPgizsC4XE.jpg",
+"url": "https://www.themoviedb.org/movie/1517690"
+},
+"el-personaje-animado-taller-para-jovenes": {
+"no": "2026-12-07"
+},
+"excalibur": {
+"id": 11527,
+"titulo": "Excalibur",
+"original": "Excalibur",
+"sinopsis": "En los bosques que rodean el castillo de Tintagel, Uther Pendragon, tras una larga y cruenta guerra, le ruega al mago Merlín que le haga propicia la seducción de la novia de su nuevo aliado, el Duque de Cornwall. Merlín accede a sus deseos, pero con la condición de que el fruto de su lujuria sea para él. Esa misma noche, Arturo es concebido y, dieciocho años después, los nobles de un reino cuyo trono está vacío compiten para hacerse con el derecho de liberar la espada encantada, llamada Excalibur, de la piedra en la que fue incrustada al morir Uther.",
+"generos": [
+"Aventura",
+"Fantasía"
+],
+"director": [
+"John Boorman"
+],
+"reparto": [
+"Nigel Terry",
+"Nicol Williamson",
+"Helen Mirren",
+"Nicholas Clay",
+"Paul Geoffrey",
+"Cherie Lunghi"
+],
+"estreno": "1981-04-10",
+"duracion": 140,
+"nota": 7.0,
+"poster": "https://image.tmdb.org/t/p/w342/oPAC1Bso6KsViv8YhzJ60pl9y04.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/qrnNj4lCPcBzmeOaHb7pLV9JKyg.jpg",
+"url": "https://www.themoviedb.org/movie/11527"
+},
+"fuga": {
+"id": 493775,
+"titulo": "Fuga",
+"original": "Fuga",
+"sinopsis": "Del túnel de una estación de metro, aparece una mujer, que se planta en el andén y orina ante la mirada atónita de los demás pasajeros. No sabe ni quién es ni dónde está. Dos años más tarde, su familia la encuentra, forzándola a recuperar su lugar como madre, esposa e hija, y sumándola así a la fascinante nómina de mujeres en crisis que nos ha brindado el cine de terror reciente.",
+"generos": [
+"Suspense",
+"Drama"
+],
+"director": [
+"Agnieszka Smoczyńska"
+],
+"reparto": [
+"Gabriela Muskała",
+"Łukasz Simlat",
+"Halina Rasiakówna",
+"Zbigniew Waleryś",
+"Małgorzata Buczkowska",
+"Piotr Skiba"
+],
+"estreno": "2018-10-01",
+"duracion": 103,
+"nota": 6.0,
+"poster": "https://image.tmdb.org/t/p/w342/niqdMprsDT7O7P1m2zDiYvVI0AX.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/2MIzIgZ7j3K2XyHsEO1aFtubKWc.jpg",
+"url": "https://www.themoviedb.org/movie/493775"
+},
+"haz-que-pare-navidad-cinefila": {
+"no": "2026-12-07"
+},
+"islandia": {
+"id": 1462708,
+"titulo": "Iceland",
+"original": "Islandia",
+"sinopsis": "Abatido por la muerte de su padre y por un presente teñido de sinsentido y melancolía, un joven adulto se deshace de sus pertenencias y se embarca en un viaje a Islandia.",
+"generos": [
+"Música",
+"Documental"
+],
+"director": [
+"Leandro Cerro"
+],
+"reparto": [
+"Leandro Cerro",
+"Katja Moltgen",
+"Erin Elizabeth Evans",
+"Georg Hólm",
+"María Huld Markan Sigfúsdóttir",
+"Sigtryggur Baldursson"
+],
+"estreno": "2025-04-28",
+"duracion": 93,
+"poster": "https://image.tmdb.org/t/p/w342/xKk0CrI6dPqyvtwceccqIEiDE0c.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/6rZ5M9qJPrUIMAHEb9Jsr2kEOy4.jpg",
+"url": "https://www.themoviedb.org/movie/1462708"
+},
+"mientras-dure-la-guerra": {
+"id": 542921,
+"titulo": "Mientras dure la guerra",
+"original": "Mientras dure la guerra",
+"sinopsis": "Salamanca, España, 1936. En los primeros días de la rebelión militar que causó el estallido de la guerra civil española (1936-39), el escritor Miguel de Unamuno apoya el levantamiento con la esperanza de que termine el caos político imperante. Pero cuando el enfrentamiento se vuelve sangriento, Unamuno comienza a cuestionar su posición inicial.",
+"generos": [
+"Drama",
+"Historia",
+"Bélica"
+],
+"director": [
+"Alejandro Amenábar"
+],
+"reparto": [
+"Karra Elejalde",
+"Eduard Fernández",
+"Santi Prego",
+"Nathalie Poza",
+"Luis Bermejo",
+"Tito Valverde"
+],
+"estreno": "2019-09-27",
+"duracion": 108,
+"nota": 7.1,
+"poster": "https://image.tmdb.org/t/p/w342/AojRnYAdJEScffAOlFpOHs5iy0i.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/ab2Yq3VoDMy0MoamCUcJq3OIzZY.jpg",
+"url": "https://www.themoviedb.org/movie/542921"
+},
+"mirando-al-futuro": {
+"no": "2026-12-07"
+},
+"naquerar": {
+"id": 1623163,
+"titulo": "Naquerar",
+"original": "Naquerar",
+"generos": [
+"Documental"
+],
+"director": [
+"José Romero",
+"Patricio Hidalgo"
+],
+"estreno": "2026-09-23",
+"duracion": 78,
+"poster": "https://image.tmdb.org/t/p/w342/fCr4wSJKrsPJcyucydxzTKe2bkI.jpg",
+"url": "https://www.themoviedb.org/movie/1623163"
+},
+"taranta": {
+"id": 1788686,
+"titulo": "Taranta",
+"original": "Taranta",
+"sinopsis": "Taranta es el retrato del mundo alrededor de la fábrica Santana en Linares que sigue a sus habitantes cuando la ciudad experimenta un insólito proceso de re-industrialización. La película acompaña a cuatro jóvenes —dos linarenses y dos ingenieros chinos— justo cuando la antigua fábrica Santana, símbolo de la ciudad, se reabre en ese contexto, los protagonistas debaten entre quedarse y apostar por la nueva era industrial o marcharse, arrastrando con ellos el orgullo obrero, la memoria de decadencia y la desconfianza generacional.",
+"director": [
+"Samuel Nacar"
+],
+"estreno": "2026-11-10",
+"duracion": 74,
+"poster": "https://image.tmdb.org/t/p/w342/9oHDLGUSM3oCncBvNGrxn5Pe4Pb.jpg",
+"url": "https://www.themoviedb.org/movie/1788686"
+},
+"teatro-infantil-la-principita": {
+"no": "2026-12-07"
+},
+"the-rocky-horror-picture-show": {
+"id": 1422600,
+"titulo": "The Rocky Horror Picture Show, el extraño viaje",
+"original": "Strange Journey: The Story of Rocky Horror",
+"sinopsis": "Una obra de teatro londinense se convierte en un innovador fenómeno de culto, con canciones icónicas e interpretaciones que celebran la individualidad. Su legado perdura a través de proyecciones a medianoche y un público devoto que abarca generaciones.",
+"generos": [
+"Documental"
+],
+"director": [
+"Linus O'Brien"
+],
+"reparto": [
+"Richard O'Brien",
+"Susan Sarandon",
+"Tim Curry",
+"Barry Bostwick",
+"Nell Campbell",
+"Patricia Quinn"
+],
+"estreno": "2025-09-26",
+"duracion": 90,
+"poster": "https://image.tmdb.org/t/p/w342/dsmzcTYLKrHLeZZZXiLPN0uUuYH.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/xECsOzFPiX7vQWO32yyhUHA4Zli.jpg",
+"url": "https://www.themoviedb.org/movie/1422600"
+},
+"xiii-aniversario-czm-concierto-agape-exclusivo-para-socios-con-el-trio-7thjazz": {
+"no": "2026-12-07"
 }
 }
