@@ -1,7 +1,7 @@
 /* Cartelera Madrid — web estática sin build.
  * Datos: data/index.json (cines, películas, días, estado) + data/dias/YYYY-MM-DD.json
  * Sesión compacta: {p: película, c: cine, t: "YYYY-MM-DDTHH:MM", v: versión, f: [formatos], s: sala, u: url, prev: 1,
- *                   pr: precio €, px: 1 si es exacto (si no, según tarifa publicada), r: rebaja}
+ *                   pr: precio €, px: 1 si es exacto, pa: 1 si es aproximado (no oficial), r: rebaja}
  */
 "use strict";
 
@@ -104,7 +104,7 @@ function filtrar(sesiones) {
     if (st.cine && s.c !== st.cine) return false;
     if (st.cadenas.size && !st.cadenas.has(cine.cadena)) return false;
     if (st.vose && !(s.v === "VOSE" || s.v === "VO")) return false;
-    if (st.barato && !(s.pr != null && s.pr <= BARATO)) return false;
+    if (st.barato && !(s.pr != null && !s.pa && s.pr <= BARATO)) return false;
     if (st.evento === "*" && !(s.e && s.e.length)) return false;
     if (st.evento && st.evento !== "*" && !(s.e || []).includes(st.evento)) return false;
     if (quedadaLista() && !(cine.lat && (st.quedada.radio > 30 || puntuacion(cine) <= st.quedada.radio))) return false;
@@ -127,11 +127,13 @@ function htmlPase(s) {
   (s.e || []).forEach((e) => tags.push(`<span class="tag e">${esc(e)}</span>`));
   (s.f || []).forEach((f) => tags.push(`<span class="tag">${esc(f)}</span>`));
   if (s.r) tags.push(`<span class="tag r">${esc(s.r)}</span>`);
-  if (s.pr != null) tags.push(`<span class="tag pr">${esc(precioTxt(s.pr))}</span>`);
+  if (s.pr != null) tags.push(s.pa ? `<span class="tag pr aprox">≈ ${esc(precioTxt(s.pr))} aprox.</span>`
+    : `<span class="tag pr">${esc(precioTxt(s.pr))}</span>`);
   const pasada = s.t < ahoraISO() ? " pasada" : "";
   const prev = s.prev ? " prev" : "";
   const title = [s.s ? `Sala ${s.s}` : "",
-    s.pr != null ? (s.px ? "precio publicado por el cine" : "precio según la tarifa que publica el cine (entrada general)") : "",
+    s.pr != null ? (s.px ? "precio publicado por el cine" : s.pa ? "precio aproximado, NO oficial: confírmalo en la web del cine"
+      : "precio según la tarifa que publica el cine (entrada general)") : "",
     s.prev ? "dato de la ejecución anterior" : ""]
     .filter(Boolean).join(" · ");
   const u = urlSegura(s.u);
