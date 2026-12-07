@@ -84,6 +84,8 @@ def eventos_ld(ses: list[tuple[dict, dict, dict]], c: dict, limite: int = 60) ->
             ev["subtitleLanguage"] = "es"
         if str(s.get("u", "")).startswith("http"):
             ev["offers"] = {"@type": "Offer", "url": s["u"], "availability": "https://schema.org/InStock"}
+            if s.get("pr") is not None and not s.get("pa"):  # solo precio oficial, nunca el aproximado
+                ev["offers"].update(price=f"{s['pr']:.2f}", priceCurrency="EUR")
         if p.get("poster"):
             ev["image"] = p["poster"]
         out.append(ev)
@@ -226,21 +228,60 @@ def titulo_peli(titulo: str, ncines: int, vose: bool, maximo: int = 62) -> str:
     return f"Horarios {titulo} en Madrid"  # títulos muy largos: "Horarios" delante, que no se corte
 
 
+def _desde(desde: float | None) -> str:
+    if desde is None:
+        return ""
+    return ", con pases gratis" if desde == 0 else f", desde {precio_txt(desde)}"
+
+
 def desc_peli(titulo: str, director: str | None, pases_cine: dict[str, int], nombres: dict[str, str],
-              nvose: int, maximo: int = 158) -> str:
-    """Meta description: datos concretos (pases, cines, VOSE y los cines con más pases) en vez de
-    una frase genérica. Se recorta quitando partes, nunca a media palabra si se puede evitar."""
+              nvose: int, desde: float | None = None, maximo: int = 158) -> str:
+    """Meta description: datos concretos (pases, cines, VOSE, precio más barato oficial y los cines
+    con más pases) en vez de una frase genérica. Se recorta quitando partes, de menos a más útil."""
     total, ncines = sum(pases_cine.values()), len(pases_cine)
     top = [nombres[c] for c, _ in sorted(pases_cine.items(), key=lambda kv: (-kv[1], nombres[kv[0]]))[:3]]
     cab = (f"{titulo}{f' de {director}' if director else ''} en Madrid: {total} pase{'s' if total != 1 else ''} "
            f"esta semana en {ncines} cine{'s' if ncines != 1 else ''}")
     vose = f", {nvose} en VOSE" if nvose else ""
+    pr = _desde(desde)
     lista = f" ({', '.join(top)}{'…' if ncines > 3 else ''})" if top else ""
     cola = ". Horas, salas y entradas."
-    for d in (cab + vose + lista + cola, cab + vose + cola, cab + cola):
+    for d in (cab + vose + pr + lista + cola, cab + vose + pr + cola, cab + pr + cola, cab + vose + cola, cab + cola):
         if len(d) <= maximo:
             return d
     return (cab + vose + cola)[: maximo - 1].rsplit(" ", 1)[0] + "…"
+
+
+def titulo_cine(nombre: str, con_precio: bool, maximo: int = 62) -> str:
+    for t in ((f"{nombre}: cartelera, horarios y precios | Cartelera Madrid",
+               f"{nombre}: cartelera, horarios y precios") if con_precio else ()) + (
+              f"{nombre}: cartelera y horarios hoy | Cartelera Madrid",
+              f"{nombre}: cartelera y horarios hoy"):
+        if len(t) <= maximo:
+            return t
+    return f"{nombre}: cartelera"
+
+
+def desc_cine(nombre: str, loc: str, npel: int, precios: list[float], aprox: float | None,
+              rebajas: list[str], maximo: int = 158) -> str:
+    """Meta description de la ficha de un cine con sesiones: nº de películas, rango de precios
+    oficiales (o el aproximado, marcado como tal) y la rebaja principal (día del espectador…)."""
+    cab = f"Cartelera de {nombre} ({loc}) hoy: {npel} película{'s' if npel != 1 else ''}"
+    if precios:
+        lo, hi = min(precios), max(precios)
+        pr = f", entradas de {precio_txt(lo)} a {precio_txt(hi)}" if hi > lo else f", entrada {precio_txt(lo)}"
+        if lo == 0 and hi > 0:
+            pr = f", entradas hasta {precio_txt(hi)} y pases gratis"
+    elif aprox is not None:
+        pr = f", entrada ≈ {precio_txt(aprox)} (aprox.)"
+    else:
+        pr = ""
+    rb = f" ({', '.join(rebajas[:2])})" if rebajas else ""
+    cola = ". Horarios de la semana y entradas."
+    for d in (cab + pr + rb + cola, cab + pr + cola, cab + cola):
+        if len(d) <= maximo:
+            return d
+    return (cab + cola)[: maximo - 1].rsplit(" ", 1)[0] + "…"
 
 
 # --------------------------------------------------------------------------- generar
@@ -300,8 +341,10 @@ def generar(docs: Path) -> dict:
         nvose = sum(1 for d in porDia.values() for ss in d.values() for x in ss if x.get("v") in ("VOSE", "VO"))
         _t = tmdb.get(pid) or {}
         pases_cine = Counter(cid for d in porDia.values() for cid, ss in d.items() for _ in ss)
+        desde = min((x["pr"] for d in porDia.values() for ss in d.values() for x in ss
+                     if x.get("pr") is not None and not x.get("pa")), default=None)
         desc = desc_peli(p["titulo"], (_t.get("director") or [None])[0], pases_cine,
-                         {cid: cines[cid]["nombre"] for cid in pases_cine}, nvose)
+                         {cid: cines[cid]["nombre"] for cid in pases_cine}, nvose, desde)
         bloques = []
         for d in dias:
             if d not in porDia:
@@ -425,8 +468,11 @@ La vimos en cartelera por última vez el {e(fecha_larga(h['ultima']))}.</p>
                 )
                 bloques.append(f"<section><h3>{e(fecha_larga(d)).capitalize()}</h3>{filas}</section>")
             npel = len({pid for d in porDia.values() for pid in d})
-            desc = (f"Cartelera de {cine['nombre']} ({loc}) hoy: {npel} películas, horarios de esta semana, "
-                    f"sesiones en VOSE y enlace a la compra de entradas.")
+            todas = [x for d in porDia.values() for ss in d.values() for x in ss]
+            exactos = [x["pr"] for x in todas if x.get("pr") is not None and not x.get("pa")]
+            aproxs = [x["pr"] for x in todas if x.get("pr") is not None and x.get("pa")]
+            rebajas = [r for r, _ in Counter(x["r"] for x in todas if x.get("r")).most_common()]
+            desc = desc_cine(cine["nombre"], loc, npel, exactos, min(aproxs) if aproxs else None, rebajas)
             cuerpo = f"""{nav}<article class="card ficha"><div><h2>Cartelera de {e(cine['nombre'])}</h2>
 <p class="meta">{e(cine['cadena'])} · {e(loc)} · {npel} películas · <a href="{e(web)}" rel="noopener" target="_blank">web del cine ↗</a></p>
 {promos_html(promos_de(cid, cine['cadena']))}
@@ -445,7 +491,7 @@ La vimos en cartelera por última vez el {e(fecha_larga(h['ultima']))}.</p>
         out = docs / "cine" / cid
         out.mkdir(parents=True, exist_ok=True)
         (out / "index.html").write_text(
-            pagina(c, f"{cine['nombre']}: cartelera y horarios hoy | Cartelera Madrid", desc, cuerpo,
+            pagina(c, titulo_cine(cine["nombre"], any(x[0].get("pr") is not None for x in evs)), desc, cuerpo,
                    f"cine/{cid}/", lds, anuncios=bool(evs)), "utf-8")
         urls.append(f"cine/{cid}/")
 
