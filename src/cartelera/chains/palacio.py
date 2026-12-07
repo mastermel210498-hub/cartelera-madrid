@@ -1,5 +1,7 @@
 """Palacio de la Prensa (Callao) — web SPA de Janto. La propia web pide los datos a una API JSON
-pública, sin claves ni sesión; se usan las mismas dos llamadas que hace el navegador:
+pública, sin claves ni sesión. Fuera del navegador esa API responde HTTP 500 (también desde una IP
+española): el scraper abre la web con Playwright, como cualquier visitante, y lee las respuestas
+que recibe la propia página (no se fabrican peticiones ni cabeceras):
 
 https://apiw5.janto.es/v5/events/01?combinedsalesentities=20,99,105
   events.<id>: name, type.text ("cine", "cine v.o.s.e.", "pases especiales", "monÓlogos"…),
@@ -82,22 +84,34 @@ def parse_sesiones(texto: str, cine: Cine, ev: dict) -> list[Sesion]:
 
 class Palacio(Scraper):
     cadena = "Palacio de la Prensa"
+    usa_navegador = True
     puede_estar_vacia = True
+
+    async def _json(self, page, url: str, trozo: str) -> str:
+        """Abre `url` y devuelve el cuerpo de la respuesta de la API (pedida por la página) cuya URL
+        contiene `trozo`."""
+        async with page.expect_response(lambda r: trozo in r.url, timeout=45_000) as info:
+            await page.goto(url, wait_until="domcontentloaded", timeout=60_000)
+        r = await info.value
+        if r.status != 200:
+            raise RuntimeError(f"{trozo}: HTTP {r.status}")
+        return await r.text()
 
     async def scrape(self, ctx: Ctx) -> list[Sesion]:
         (cine,) = self.cines
-        eventos = parse_eventos(await ctx.fetch.get_text(EVENTOS))
         desde, hasta = ctx.fechas()[0], ctx.fechas()[-1]
         res: list[Sesion] = []
-        for ev in eventos:
-            # sólo los que caen en la semana: menos peticiones
-            if ev["fin"] and ev["fin"].date() < desde or ev["inicio"] and ev["inicio"].date() > hasta:
-                continue
-            try:
-                txt = await ctx.fetch.get_text(f"{API}/sessions/{ev['id']}/short/01")
-            except Exception as e:
-                self.log.warning("%s: %s", ev["id"], e)
-                continue
-            res += [s for s in parse_sesiones(txt, cine, ev) if ctx.en_rango(s.inicio.date())]
+        async with ctx.fetch.page() as page:
+            eventos = parse_eventos(await self._json(page, WEB + "/", "/v5/events/"))
+            for ev in eventos:
+                # sólo las fichas que caen en la semana: menos páginas
+                if ev["fin"] and ev["fin"].date() < desde or ev["inicio"] and ev["inicio"].date() > hasta:
+                    continue
+                try:
+                    txt = await self._json(page, ev["url"], f"/v5/sessions/{ev['id']}/")
+                except Exception as e:
+                    self.log.warning("%s: %s", ev["id"], e)
+                    continue
+                res += [s for s in parse_sesiones(txt, cine, ev) if ctx.en_rango(s.inicio.date())]
         self.log.info("%s: %d sesiones (%d títulos de cine)", cine.nombre, len(res), len(eventos))
         return res
