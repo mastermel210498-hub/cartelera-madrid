@@ -25,7 +25,8 @@ tests/             tests de parsers con HTML de ejemplo
 | MK2 (2) | `/es/cartelera` (todos los días en una página) | HTML estático (httpx) |
 | Kinépolis (2) | `Drupal.settings` incrustado en el HTML público | JSON (httpx) |
 | Ocine (4) | taquilla `tickets.<dominio>` | Playwright |
-| Cinesa (14), Kinépolis (2), Odeon (4) | **bloquean el acceso automatizado** (nov-2026) | sólo enlace a su web (`SOLO_ENLACE` en `chains/__init__.py`); el scraper se conserva por si dan permiso |
+| Cinesa (14) | Cloudflare bloquea la IP de GitHub Actions; desde una IP española va bien | cadena local (`SOLO_LOCAL`): la ejecuta `scripts/yelmo_local.ps1` desde un PC |
+| Kinépolis (2), Odeon (4) | **bloquean el acceso automatizado** (403 al cliente automático también desde IP española, dic-2026) | sólo enlace a su web (`SOLO_ENLACE` en `chains/__init__.py`); el scraper se conserva por si dan permiso |
 | ~~Yelmo~~ | ahora cineyelmo.com (Cinépolis) | **pendiente** |
 
 Regla: sólo páginas públicas, nada de APIs internas; User-Agent identificable; concurrencia limitada.
