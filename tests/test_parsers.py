@@ -492,3 +492,27 @@ def test_run_parcial_conserva_las_demas_cadenas(tmp_path):
     assert {s["c"] for s in dia} == {"verdi-madrid", "yelmo-ideal"}
     assert idx["estado"]["Verdi"]["no_ejecutada"] and idx["estado"]["Verdi"]["ok"]
     assert {p["titulo"] for p in idx["peliculas"]} == {"Hamnet", "Avatar"}
+
+
+def test_cli_check_ignora_no_ejecutadas_y_git_pull(tmp_path, monkeypatch):
+    import json as _j
+
+    from cartelera import cli
+    from cartelera.pipeline import Resultado
+
+    out = tmp_path / "data"
+    out.mkdir()
+    # Estado heredado: una cadena local que falló en su último run
+    (out / "index.json").write_text(_j.dumps({"estado": {"Berlanga": {"ok": False, "sesiones": 0}},
+                                              "peliculas": []}), encoding="utf-8")
+
+    async def falso_ejecutar(cadenas, dias=7, debug_dir=None):
+        return Resultado(estado={"Renoir": {"ok": True, "sesiones": 0}})
+
+    llamadas = []
+    monkeypatch.setattr(cli, "ejecutar", falso_ejecutar)
+    monkeypatch.setattr(cli, "_git_pull", lambda: llamadas.append(1))
+    assert cli.main(["-c", "renoir", "-o", str(out), "--solo-datos", "--check", "--git-pull"]) == 0
+    assert llamadas == [1]
+    estado = _j.loads((out / "index.json").read_text("utf-8"))["estado"]
+    assert estado["Berlanga"]["no_ejecutada"] and not estado["Berlanga"]["ok"]
