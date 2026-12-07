@@ -34,7 +34,7 @@
 },
 "scrooge-y-los-fantasmas-de-la-navidad": {
 "primera": "2026-11-16",
-"titulo": "Scrooge y los fantasmas de la navidad",
+"titulo": "Scrooge y los fantasmas de la Navidad",
 "ultima": "2026-12-13",
 "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg"
 },
@@ -278,7 +278,7 @@
 "club-kid": {
 "primera": "2026-11-18",
 "titulo": "Club kid",
-"ultima": "2026-12-13",
+"ultima": "2026-12-14",
 "poster": "https://image.tmdb.org/t/p/w342/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg"
 },
 "el-extranjero": {
@@ -314,7 +314,7 @@
 "el-director": {
 "primera": "2026-11-20",
 "titulo": "El director",
-"ultima": "2026-12-13",
+"ultima": "2026-12-14",
 "poster": "https://image.tmdb.org/t/p/w342/4yzE44Sx99RF8z7PJW0JXdhsgNt.jpg"
 },
 "diversion-navidena-con-peppa-la-experiencia-en-cines": {
@@ -427,7 +427,7 @@
 "fatherland": {
 "primera": "2026-11-25",
 "titulo": "Fatherland",
-"ultima": "2026-12-13",
+"ultima": "2026-12-14",
 "poster": "https://image.tmdb.org/t/p/w342/mb1lrVrsCumVG9MApkTJLu58CZC.jpg"
 },
 "con-la-muerte-en-los-talones": {
@@ -469,7 +469,7 @@
 "hechizo-bienvenidos-a-hexe": {
 "primera": "2026-11-27",
 "titulo": "Hechizo: Bienvenidos a Hexe",
-"ultima": "2026-12-13",
+"ultima": "2026-12-14",
 "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg"
 },
 "porco-rosso": {
@@ -511,7 +511,7 @@
 "ahora-los-suegros-son-ellos": {
 "primera": "2026-11-27",
 "titulo": "Ahora los suegros son ellos",
-"ultima": "2026-12-13",
+"ultima": "2026-12-14",
 "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg"
 },
 "haz-que-pare": {
@@ -565,7 +565,7 @@
 "primavera": {
 "primera": "2026-12-01",
 "titulo": "Primavera",
-"ultima": "2026-12-13",
+"ultima": "2026-12-14",
 "poster": "https://image.tmdb.org/t/p/w342/yjIJHYc3jkpP9lIJvRsxWxTbzlo.jpg"
 },
 "fanny-y-alexander": {
@@ -624,7 +624,7 @@
 "desposados": {
 "primera": "2026-12-04",
 "titulo": "Desposados",
-"ultima": "2026-12-13",
+"ultima": "2026-12-14",
 "poster": "https://image.tmdb.org/t/p/w342/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg"
 },
 "trinidad": {
@@ -941,7 +941,7 @@
 "primera": "2026-12-11",
 "titulo": "We Are Aliens",
 "ultima": "2026-12-13",
-"poster": "https://cinesembajadores.es/wp-content/uploads/2026/12/we_are_aliens-464171267-large-280x400.jpg"
+"poster": "https://image.tmdb.org/t/p/w342/kAdUvzdNEgacFJ8O35uA64wl2Q1.jpg"
 },
 "los-cangrejos": {
 "primera": "2026-12-05",
@@ -1441,5 +1441,35 @@
 "titulo": "Salen las Lobas",
 "ultima": "2026-12-11",
 "poster": "https://image.tmdb.org/t/p/w342/5IFDmqIFPWefoqEtb9ETbXIRb9l.jpg"
+},
+"kinra": {
+"primera": "2026-12-14",
+"titulo": "Kinra",
+"ultima": "2026-12-14",
+"poster": "https://image.tmdb.org/t/p/w342/vsoKrN6TCfvjQQjuVBAEpzvKI9J.jpg"
+},
+"un-mundo-para-julius": {
+"primera": "2026-12-14",
+"titulo": "Un mundo para Julius",
+"ultima": "2026-12-14",
+"poster": "https://image.tmdb.org/t/p/w342/tcXyHceQxSvViCKgI8XvGV8rDqp.jpg"
+},
+"el-bazar-de-las-sorpresas": {
+"primera": "2026-12-14",
+"titulo": "El bazar de las sorpresas",
+"ultima": "2026-12-14",
+"poster": "https://image.tmdb.org/t/p/w342/ylExFY65lH1WIg7KQrTa8Zqz6nc.jpg"
+},
+"cortos-en-el-cine-el-dia-mas-corto": {
+"primera": "2026-12-14",
+"titulo": "Cortos en el cine: el día más corto",
+"ultima": "2026-12-14",
+"poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004tn.jpg"
+},
+"cuentos-inmorales": {
+"primera": "2026-12-14",
+"titulo": "Cuentos inmorales",
+"ultima": "2026-12-14",
+"poster": "https://image.tmdb.org/t/p/w342/7avkPYSXPhl2G0FH4lLQozWo1Pl.jpg"
 }
 }

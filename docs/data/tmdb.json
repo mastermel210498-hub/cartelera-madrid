@@ -187,7 +187,7 @@
 "url": "https://www.themoviedb.org/movie/693134"
 },
 "dune-parte-uno": {
-"no": "2026-12-05"
+"no": "2026-12-08"
 },
 "el-coleccionista-danes": {
 "id": 906141,
@@ -766,7 +766,7 @@
 "url": "https://www.themoviedb.org/movie/1433583"
 },
 "oro-sin-ley-el-peso-de-la-libertad": {
-"no": "2026-12-05"
+"no": "2026-12-08"
 },
 "primavera": {
 "id": 1365683,
@@ -1014,7 +1014,7 @@
 "url": "https://www.themoviedb.org/movie/969681"
 },
 "spider-man-brand-new-day-reestreno": {
-"no": "2026-12-05"
+"no": "2026-12-08"
 },
 "tiempos-de-ilusion": {
 "id": 1404684,
@@ -1145,7 +1145,7 @@
 "url": "https://www.themoviedb.org/movie/791523"
 },
 "7th-jazz-canciones-de-oscar": {
-"no": "2026-12-05"
+"no": "2026-12-08"
 },
 "fargo": {
 "id": 275,
@@ -1203,10 +1203,10 @@
 "no": "2026-12-05"
 },
 "vikingos-turcos-tarkan-vs-the-vikings-1971": {
-"no": "2026-12-05"
+"no": "2026-12-08"
 },
 "amor-azar-y-otras-anomalias-priit-y-olga-parn": {
-"no": "2026-12-05"
+"no": "2026-12-08"
 },
 "colores-primarios": {
 "id": 1584722,
@@ -1221,7 +1221,7 @@
 "url": "https://www.themoviedb.org/movie/1584722"
 },
 "contemporaneos-nuevas-voces": {
-"no": "2026-12-05"
+"no": "2026-12-08"
 },
 "el-dia-que-ella-volvio": {
 "id": 1498915,
@@ -1271,7 +1271,7 @@
 "url": "https://www.themoviedb.org/movie/1770715"
 },
 "inauguracion-viva-carmen-daughters-of-the-late-colonel": {
-"no": "2026-12-05"
+"no": "2026-12-08"
 },
 "la-carn": {
 "id": 1567485,
@@ -1399,10 +1399,10 @@
 "no": "2026-12-05"
 },
 "sesion-1-animario-26": {
-"no": "2026-12-05"
+"no": "2026-12-08"
 },
 "sesion-3-animario-26": {
-"no": "2026-12-05"
+"no": "2026-12-08"
 },
 "sonata": {
 "id": 1403687,
@@ -1430,7 +1430,7 @@
 "url": "https://www.themoviedb.org/movie/1403687"
 },
 "trazando-el-camino": {
-"no": "2026-12-05"
+"no": "2026-12-08"
 },
 "2046": {
 "id": 844,
@@ -1582,7 +1582,7 @@
 "no": "2026-12-05"
 },
 "iron-boy": {
-"no": "2026-12-05"
+"no": "2026-12-08"
 },
 "la-ciudad-de-las-estrellas-la-la-land": {
 "id": 313369,
@@ -1722,10 +1722,33 @@
 "url": "https://www.themoviedb.org/movie/1301059"
 },
 "universo-villenueve-prisioneros": {
-"no": "2026-12-05"
+"no": "2026-12-08"
 },
 "we-are-aliens": {
-"no": "2026-12-05"
+"id": 1496928,
+"titulo": "We are Aliens",
+"original": "我々は宇宙人",
+"sinopsis": "En un pequeño pueblo japonés, una traición entre dos mejores amigos desencadena un suceso traumático que les perseguirá durante más de treinta años.",
+"generos": [
+"Animación",
+"Drama"
+],
+"director": [
+"門脇康平"
+],
+"reparto": [
+"坂東龍汰",
+"岡山天音",
+"Yūto Maki",
+"Tasuku Nakagome",
+"Ten Yamasaki",
+"松井ケムリ"
+],
+"estreno": "2026-09-25",
+"duracion": 117,
+"poster": "https://image.tmdb.org/t/p/w342/kAdUvzdNEgacFJ8O35uA64wl2Q1.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/qwpEXIdiyoRo5kVdVEq22vEQEmt.jpg",
+"url": "https://www.themoviedb.org/movie/1496928"
 },
 "wildwood-el-bosque-salvaje": {
 "id": 791523,
@@ -1756,13 +1779,13 @@
 "url": "https://www.themoviedb.org/movie/791523"
 },
 "aspettando-mr-hyde": {
-"no": "2026-12-05"
+"no": "2026-12-08"
 },
 "cortometraje-el-adios-largometraje-viaje-al-cuarto-de-una-madre-cima-20-anos": {
-"no": "2026-12-05"
+"no": "2026-12-08"
 },
 "cortometraje-la-boda-largometraje-los-ninos-salvajes-cima-20-anos": {
-"no": "2026-12-05"
+"no": "2026-12-08"
 },
 "dal-mio-punto-di-vista": {
 "id": 1682906,
@@ -1813,7 +1836,7 @@
 "url": "https://www.themoviedb.org/movie/41799"
 },
 "il-mut-il-cuet-e-il-vuarp": {
-"no": "2026-12-05"
+"no": "2026-12-08"
 },
 "in-un-battito": {
 "id": 1795686,
@@ -3335,5 +3358,113 @@
 "poster": "https://image.tmdb.org/t/p/w342/esAgvmvwh6dincWHr057iyPAtQR.jpg",
 "fondo": "https://image.tmdb.org/t/p/w780/dXI7HXKQ1xeVUAaWMT67onX7XXJ.jpg",
 "url": "https://www.themoviedb.org/movie/1223178"
+},
+"cortos-en-el-cine-el-dia-mas-corto": {
+"no": "2026-12-08"
+},
+"cuentos-inmorales": {
+"id": 46581,
+"titulo": "Cuentos inmorales",
+"original": "Contes immoraux",
+"sinopsis": "Cuatro relatos eróticos que tienen lugar en distintas épocas históricas. En el primero, \"La marea\", una estudiante y su prima quedan aisladas en una playa desierta. \"Teresa filósofa\" cuenta la historia de una joven que, encerrada en su habitación, busca llegar al éxtasis tanto místico como sexual. \"Erzsebet Bathory\" es un retrato de la condesa del siglo XVI famosa por bañarse en la sangre de vírgenes, mientras que \"Lucrecia Borgia\" nos muestra una visión incestuosa de la mítica familia.",
+"generos": [
+"Drama",
+"Romance"
+],
+"director": [
+"Walerian Borowczyk"
+],
+"reparto": [
+"Lise Danvers",
+"Fabrice Luchini",
+"Charlotte Alexandra",
+"Lisbeth Hummel",
+"Paloma Picasso",
+"Pascale Christophe"
+],
+"estreno": "1974-08-28",
+"duracion": 125,
+"nota": 5.9,
+"poster": "https://image.tmdb.org/t/p/w342/7avkPYSXPhl2G0FH4lLQozWo1Pl.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/lv7bRurrhBo3vjcwJNztb2ZkDu9.jpg",
+"url": "https://www.themoviedb.org/movie/46581"
+},
+"el-bazar-de-las-sorpresas": {
+"id": 20334,
+"titulo": "El bazar de las sorpresas",
+"original": "The Shop Around the Corner",
+"sinopsis": "Alfred Kralik es el tímido jefe de vendedores de Matuschek y Compañía, una tienda de Budapest. Todas las mañanas, los empleados esperan juntos la llegada de su jefe, Hugo Matuschek. A pesar de su timidez, Alfred responde al anuncio de un periódico y mantiene un romance por carta. Su jefe decide contratar a una tal Klara Novak en contra de la opinión de Alfred. En el trabajo, Alfred discute constantemente con ella, sin sospechar que es su corresponsal secreta.",
+"generos": [
+"Comedia",
+"Drama",
+"Romance"
+],
+"director": [
+"Ernst Lubitsch"
+],
+"reparto": [
+"Margaret Sullavan",
+"James Stewart",
+"Frank Morgan",
+"Joseph Schildkraut",
+"Sara Haden",
+"Felix Bressart"
+],
+"estreno": "1940-01-12",
+"duracion": 94,
+"nota": 8.0,
+"poster": "https://image.tmdb.org/t/p/w342/ylExFY65lH1WIg7KQrTa8Zqz6nc.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/wqgZSvgoctaadgwUdPYVsksivxn.jpg",
+"url": "https://www.themoviedb.org/movie/20334"
+},
+"kinra": {
+"id": 1196247,
+"titulo": "Kinra",
+"original": "Kinra",
+"generos": [
+"Drama"
+],
+"director": [
+"Marco Panatonic"
+],
+"reparto": [
+"Raúl Challa",
+"Tomasa Sivincha",
+"Yuri Choa",
+"Marcosa Huamani",
+"Lisbeth Cabrera",
+"Aurelio Quispe Cusihuaman"
+],
+"estreno": "2024-11-14",
+"duracion": 157,
+"poster": "https://image.tmdb.org/t/p/w342/vsoKrN6TCfvjQQjuVBAEpzvKI9J.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/1Ncs9sIpGo5hnJSJ6nYEhDIH5WK.jpg",
+"url": "https://www.themoviedb.org/movie/1196247"
+},
+"un-mundo-para-julius": {
+"id": 877669,
+"titulo": "Un mundo para Julius",
+"original": "Un mundo para Julius",
+"sinopsis": "Julius es un niño de clase alta en la Lima de los años 50 que empieza a conocer desigualdades dentro de su palacio y sufre la muerte de su padre.",
+"generos": [
+"Drama"
+],
+"director": [
+"Rossana Díaz Costa"
+],
+"reparto": [
+"Augusto Linares",
+"Pamela Saco",
+"Mayella Lloclla",
+"Nacho Fresneda",
+"Antonieta Pari",
+"Matías Raygada"
+],
+"estreno": "2021-10-14",
+"duracion": 104,
+"nota": 7.3,
+"poster": "https://image.tmdb.org/t/p/w342/tcXyHceQxSvViCKgI8XvGV8rDqp.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/1lJjoYzUucQjSI19o7UpSj9bebi.jpg",
+"url": "https://www.themoviedb.org/movie/877669"
 }
 }

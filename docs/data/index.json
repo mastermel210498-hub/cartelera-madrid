@@ -1,93 +1,79 @@
 {
- "generado": "2026-12-07T23:51",
+ "generado": "2026-12-08T00:04",
  "dias": [
-  "2026-12-07",
   "2026-12-08",
   "2026-12-09",
   "2026-12-10",
   "2026-12-11",
   "2026-12-12",
-  "2026-12-13"
+  "2026-12-13",
+  "2026-12-14"
  ],
  "estado": {
   "Zoco": {
    "ok": true,
-   "sesiones": 80,
+   "sesiones": 70,
    "segundos": 0.6
   },
-  "Filmoteca Española": {
+  "Callao": {
    "ok": true,
-   "sesiones": 14,
-   "segundos": 2.1
+   "sesiones": 5,
+   "segundos": 1.4
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 27,
-   "segundos": 2.1
+   "segundos": 1.7
   },
-  "Callao": {
+  "Filmoteca Española": {
    "ok": true,
-   "sesiones": 7,
-   "segundos": 2.8
+   "sesiones": 14,
+   "segundos": 1.7
   },
-  "Renoir": {
+  "MK2": {
    "ok": true,
-   "sesiones": 298,
-   "segundos": 3.8
+   "sesiones": 221,
+   "segundos": 2.9
   },
   "Golem": {
    "ok": true,
-   "sesiones": 68,
-   "segundos": 4.6
+   "sesiones": 51,
+   "segundos": 3.0
+  },
+  "Renoir": {
+   "ok": true,
+   "sesiones": 222,
+   "segundos": 3.1
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 22,
-   "segundos": 5.6
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 217,
-   "segundos": 7.7
+   "segundos": 4.9
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 5,
-   "segundos": 9.3
+   "segundos": 10.1
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 75,
-   "segundos": 10.9
+   "segundos": 13.2
   },
   "Embajadores": {
    "ok": true,
-   "sesiones": 96,
-   "segundos": 20.0
-  },
-  "Ocine": {
-   "ok": true,
-   "sesiones": 532,
-   "segundos": 113.0
+   "sesiones": 66,
+   "segundos": 35.9
   },
   "Capitol": {
    "ok": true,
-   "sesiones": 20,
-   "segundos": 183.0
+   "sesiones": 18,
+   "segundos": 182.8
   },
-  "Cinesa": {
+  "Ocine": {
    "ok": true,
-   "sesiones": 2743,
-   "segundos": 154.7,
-   "no_ejecutada": true,
-   "reutilizadas": 2661
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 82,
-   "segundos": 1.8,
-   "no_ejecutada": true,
-   "reutilizadas": 72
+   "sesiones": 350,
+   "segundos": 258.4
   },
   "Yelmo": {
    "ok": true,
@@ -102,6 +88,20 @@
    "segundos": 0.8,
    "no_ejecutada": true,
    "reutilizadas": 2
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 82,
+   "segundos": 1.8,
+   "no_ejecutada": true,
+   "reutilizadas": 72
+  },
+  "Cinesa": {
+   "ok": true,
+   "sesiones": 2743,
+   "segundos": 154.7,
+   "no_ejecutada": true,
+   "reutilizadas": 2661
   }
  },
  "cines": [
@@ -825,8 +825,24 @@
    "duracion": 112
   },
   {
+   "id": "cortos-en-el-cine-el-dia-mas-corto",
+   "titulo": "Cortos en el cine: el día más corto",
+   "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004tn.jpg",
+   "duracion": 125
+  },
+  {
    "id": "cuando-el-guion-impulsa-la-tecnologia-seminario-impartido-por-priit-y-olga-parn",
    "titulo": "Cuando el guion impulsa la tecnología: Seminario impartido por Priit y Olga Pärn"
+  },
+  {
+   "id": "cuentos-inmorales",
+   "titulo": "Cuentos inmorales",
+   "poster": "https://image.tmdb.org/t/p/w342/7avkPYSXPhl2G0FH4lLQozWo1Pl.jpg",
+   "duracion": 125,
+   "generos": [
+    "Drama",
+    "Romance"
+   ]
   },
   {
    "id": "dal-mio-punto-di-vista",
@@ -936,6 +952,17 @@
    ]
   },
   {
+   "id": "el-bazar-de-las-sorpresas",
+   "titulo": "El bazar de las sorpresas",
+   "poster": "https://image.tmdb.org/t/p/w342/ylExFY65lH1WIg7KQrTa8Zqz6nc.jpg",
+   "duracion": 94,
+   "generos": [
+    "Comedia",
+    "Drama",
+    "Romance"
+   ]
+  },
+  {
    "id": "el-coleccionista-danes",
    "titulo": "El coleccionista danés",
    "poster": "https://image.tmdb.org/t/p/w342/lYt0QlFQk3aySKuUypkYcfcdWv9.jpg",
@@ -1022,15 +1049,6 @@
    ]
   },
   {
-   "id": "el-odio",
-   "titulo": "El odio",
-   "poster": "https://image.tmdb.org/t/p/w342/cRhjRtGfUvm9pOVid2BrrNUnjR5.jpg",
-   "duracion": 95,
-   "generos": [
-    "Drama"
-   ]
-  },
-  {
    "id": "el-personaje-animado-taller-dirigido-a-adultos",
    "titulo": "El personaje animado: Taller dirigido a adultos"
   },
@@ -1078,15 +1096,6 @@
    "generos": [
     "Aventura",
     "Fantasía"
-   ]
-  },
-  {
-   "id": "fallen-angels",
-   "titulo": "Fallen angels",
-   "poster": "https://image.tmdb.org/t/p/w342/sWKGtoDXyQmzz3bEE6REzSkiEFd.jpg",
-   "duracion": 92,
-   "generos": [
-    "Terror"
    ]
   },
   {
@@ -1180,7 +1189,7 @@
    "id": "hechizo-bienvenidos-a-hexe",
    "titulo": "Hechizo: Bienvenidos a Hexe",
    "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-   "duracion": 90,
+   "duracion": 109,
    "generos": [
     "Animación",
     "Aventura",
@@ -1228,8 +1237,7 @@
   {
    "id": "iron-boy",
    "titulo": "Iron Boy",
-   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/11/le_corset-464938699-large-280x400.jpg",
-   "duracion": 90
+   "duracion": 89
   },
   {
    "id": "islandia",
@@ -1248,6 +1256,15 @@
    "duracion": 100
   },
   {
+   "id": "kinra",
+   "titulo": "Kinra",
+   "poster": "https://image.tmdb.org/t/p/w342/vsoKrN6TCfvjQQjuVBAEpzvKI9J.jpg",
+   "duracion": 157,
+   "generos": [
+    "Drama"
+   ]
+  },
+  {
    "id": "la-bola-negra",
    "titulo": "La bola negra",
    "poster": "https://image.tmdb.org/t/p/w342/t1azKLExwUxKj6v6m2L535evuRa.jpg",
@@ -1256,11 +1273,6 @@
     "Drama",
     "Bélica"
    ]
-  },
-  {
-   "id": "la-differenza-tra-otto-e-nove",
-   "titulo": "La differenza tra otto e nove",
-   "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/45-1.jpg"
   },
   {
    "id": "la-herencia-de-flora",
@@ -1594,12 +1606,6 @@
    "duracion": 113
   },
   {
-   "id": "palestina-en-pantalla-pon-tu-alma-en-la-mano-y-anda",
-   "titulo": "Palestina en pantalla: Pon tu alma en la mano y anda",
-   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/11/put_your_soul_on_your_hand_and_walk-569028723-large-280x400.jpg",
-   "duracion": 113
-  },
-  {
    "id": "panorama-de-animacion-espanola-animario-26",
    "titulo": "Panorama de animación española / ANIMARIO 26",
    "duracion": 85
@@ -1725,17 +1731,6 @@
    ]
   },
   {
-   "id": "resident-evil",
-   "titulo": "Resident Evil",
-   "poster": "https://image.tmdb.org/t/p/w342/4HI2hDsr0wFCvdl4ujh9Iyp53Mj.jpg",
-   "duracion": 94,
-   "generos": [
-    "Terror",
-    "Ciencia ficción",
-    "Aventura"
-   ]
-  },
-  {
    "id": "romancero-marroqui",
    "titulo": "Romancero marroquí",
    "poster": "https://image.tmdb.org/t/p/w342/lehQ5VTmBRiROaQa6x0KTfZph5S.jpg",
@@ -1796,7 +1791,7 @@
   },
   {
    "id": "scrooge-y-los-fantasmas-de-la-navidad",
-   "titulo": "Scrooge y los fantasmas de la navidad",
+   "titulo": "Scrooge y los fantasmas de la Navidad",
    "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
    "duracion": 115,
    "generos": [
@@ -1869,15 +1864,6 @@
    "duracion": 77,
    "generos": [
     "Comedia"
-   ]
-  },
-  {
-   "id": "storie-per-sandro",
-   "titulo": "Storie per Sandro",
-   "poster": "https://image.tmdb.org/t/p/w342/rwYNv2cOi308K9f5cRAeKjEAODa.jpg",
-   "duracion": 81,
-   "generos": [
-    "Documental"
    ]
   },
   {
@@ -1984,6 +1970,15 @@
    ]
   },
   {
+   "id": "un-mundo-para-julius",
+   "titulo": "Un mundo para Julius",
+   "poster": "https://image.tmdb.org/t/p/w342/tcXyHceQxSvViCKgI8XvGV8rDqp.jpg",
+   "duracion": 104,
+   "generos": [
+    "Drama"
+   ]
+  },
+  {
    "id": "universo-villenueve-prisioneros",
    "titulo": "Universo Villenueve: Prisioneros",
    "poster": "https://cinesembajadores.es/wp-content/uploads/2026/11/prisoners-483443820-large-280x400.jpg",
@@ -1998,8 +1993,12 @@
   {
    "id": "we-are-aliens",
    "titulo": "We Are Aliens",
-   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/12/we_are_aliens-464171267-large-280x400.jpg",
-   "duracion": 116
+   "poster": "https://image.tmdb.org/t/p/w342/kAdUvzdNEgacFJ8O35uA64wl2Q1.jpg",
+   "duracion": 116,
+   "generos": [
+    "Animación",
+    "Drama"
+   ]
   },
   {
    "id": "wild-horse-nine",
@@ -2085,6 +2084,11 @@
   "Conde Duque": {
    "ok": true,
    "faltan": [],
+   "verificado": "2026-12-07"
+  },
+  "Embajadores": {
+   "ok": null,
+   "manual": true,
    "verificado": "2026-12-07"
   },
   "Ocine X-Madrid": {
