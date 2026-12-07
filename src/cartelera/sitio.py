@@ -24,7 +24,7 @@ from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 from pathlib import Path
 
-from .precios import BARATO
+from .precios import APROX, BARATO
 
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 MESES = ["", "enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
@@ -161,6 +161,16 @@ def otras_cadenas(idx: dict) -> list[tuple[str, str]]:
 def zonas_links(raiz: str) -> str:
     from .cines import ZONAS
     return " · ".join(f'<a href="{raiz}zona/{z}/">{e(corto)}</a>' for z, (corto, _f, _b) in ZONAS.items())
+
+
+def aprox_cine(cid: str) -> str:
+    """Párrafo con el precio aproximado (no oficial) de un cine sin sesiones en la web."""
+    ap = APROX.get(cid)
+    if not ap:
+        return ""
+    return (f'\n<p>Entrada general: <span class="tag pr aprox">≈ {e(precio_txt(ap.precio))} aprox.</span> '
+            f'<small class="muted">Precio aproximado, no oficial ({e(ap.fuente)}, consultado el '
+            f'{e(ap.consultado)}). Confírmalo en su web.</small></p>')
 
 
 def precio_txt(x: float) -> str:
@@ -384,7 +394,7 @@ La vimos en cartelera por última vez el {e(fecha_larga(h['ultima']))}.</p>
             cuerpo = f"""{nav}<article class="card ficha"><div><h2>{e(cine['nombre'])}</h2>
 <p class="meta">{e(cine['cadena'])} · {e(loc)}</p>
 <p>Consulta la cartelera y los horarios de {e(cine['nombre'])} directamente en
-<a href="{e(web)}" rel="noopener" target="_blank">la web de {e(cine['cadena'])} ↗</a>.</p>
+<a href="{e(web)}" rel="noopener" target="_blank">la web de {e(cine['cadena'])} ↗</a>.</p>{aprox_cine(cid)}
 <p>Otros cines cerca: <a href="../../zona/{e(cine.get('zona', ''))}/">cines en {e(zona)}</a>.</p></div></article>"""
             desc = f"Cartelera y horarios de {cine['nombre']} ({cine['cadena']}) en {loc}."
             evs = []
