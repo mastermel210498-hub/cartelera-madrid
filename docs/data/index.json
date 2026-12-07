@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T21:10",
+ "generado": "2026-12-07T21:15",
  "dias": [
   "2026-12-07",
   "2026-12-08",
@@ -11,76 +11,83 @@
  ],
  "estado": {
   "Zoco": {
-   "ok": false,
-   "sesiones": 0,
-   "error": "0 sesiones",
-   "segundos": 0.2,
-   "reutilizadas": 68
+   "ok": true,
+   "sesiones": 80,
+   "segundos": 0.7
   },
   "Callao": {
    "ok": true,
    "sesiones": 7,
-   "segundos": 0.8
-  },
-  "Cineteca": {
-   "ok": true,
-   "sesiones": 27,
-   "segundos": 1.2
+   "segundos": 1.6
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 14,
-   "segundos": 1.3
+   "segundos": 1.7
   },
-  "MK2": {
+  "Cineteca": {
    "ok": true,
-   "sesiones": 166,
-   "segundos": 2.4
-  },
-  "Renoir": {
-   "ok": true,
-   "sesiones": 298,
-   "segundos": 2.5
+   "sesiones": 27,
+   "segundos": 2.1
   },
   "Golem": {
    "ok": true,
    "sesiones": 68,
-   "segundos": 3.2
+   "segundos": 3.1
   },
-  "Verdi": {
+  "MK2": {
    "ok": true,
-   "sesiones": 82,
+   "sesiones": 233,
    "segundos": 3.3
+  },
+  "Renoir": {
+   "ok": true,
+   "sesiones": 298,
+   "segundos": 3.4
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 22,
-   "segundos": 4.8
+   "segundos": 6.5
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 5,
-   "segundos": 9.1
+   "segundos": 11.0
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 81,
-   "segundos": 9.3
+   "segundos": 13.6
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 96,
-   "segundos": 23.4
+   "segundos": 37.9
   },
   "Ocine": {
    "ok": true,
    "sesiones": 532,
-   "segundos": 113.8
+   "segundos": 121.3
   },
   "Capitol": {
    "ok": true,
    "sesiones": 20,
-   "segundos": 182.0
+   "segundos": 182.9
+  },
+  "Yelmo": {
+   "ok": true,
+   "sesiones": 1445,
+   "segundos": 127.7,
+   "no_ejecutada": true,
+   "reutilizadas": 1385
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 82,
+   "segundos": 3.3,
+   "no_ejecutada": true,
+   "reutilizadas": 77
   },
   "Berlanga": {
    "ok": false,
@@ -89,13 +96,6 @@
    "segundos": 0.6,
    "reutilizadas": 2,
    "no_ejecutada": true
-  },
-  "Yelmo": {
-   "ok": true,
-   "sesiones": 1445,
-   "segundos": 127.7,
-   "no_ejecutada": true,
-   "reutilizadas": 1387
   }
  },
  "cines": [
@@ -138,6 +138,16 @@
    "web": "https://www.mk2palaciodehielo.es/es/cartelera",
    "zona": "este",
    "localidad": "Madrid (Hortaleza)"
+  },
+  {
+   "id": "mk2-cine-paz",
+   "nombre": "MK2 Cine Paz",
+   "cadena": "MK2",
+   "lat": 40.430995,
+   "lon": -3.702535,
+   "web": "https://www.cinepazmadrid.es/es/cartelera",
+   "zona": "centro",
+   "localidad": "Madrid (Chamberí)"
   },
   {
    "id": "verdi-madrid",
@@ -674,15 +684,24 @@
   },
   {
    "id": "adolescencia-sexo-y-muerte-en-campamento-miasma",
-   "titulo": "Adolescencia, sexo y muerte en Campamento Miasma",
-   "poster": "https://pimcore-content.cinepolis.com/assets/Argentina/Tickets/Movies/AdelescenciaSexoYMuerteEnElCampamentoMiasma/Es/720x1022_poster_Adolescencia_sexo_y_muerte_en_Campamento_Miasma.jpg",
-   "duracion": 111
+   "titulo": "Adolescencia sexo y muerte en campamento miasma",
+   "poster": "https://image.tmdb.org/t/p/w342/8UTCpwvHxWPllCJ7YnaCbffmYyD.jpg",
+   "duracion": 111,
+   "generos": [
+    "Comedia",
+    "Terror",
+    "Romance"
+   ]
   },
   {
    "id": "ahora-los-suegros-son-ellos",
    "titulo": "Ahora los suegros son ellos",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/AhoraLosSuegrosSonEllos/Es/720x1022_2__1.jpg",
-   "duracion": 120
+   "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
+   "duracion": 105,
+   "generos": [
+    "Comedia",
+    "Romance"
+   ]
   },
   {
    "id": "amor-azar-y-otras-anomalias-priit-y-olga-parn",
@@ -712,14 +731,23 @@
   {
    "id": "burundanga",
    "titulo": "Burundanga",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/Burundanga/Es/720x1022_1__4.jpg",
-   "duracion": 88
+   "poster": "https://image.tmdb.org/t/p/w342/dooIbNThUhVNzhZoIw1INzttev.jpg",
+   "duracion": 88,
+   "generos": [
+    "Comedia",
+    "Romance"
+   ]
   },
   {
    "id": "charlie-el-superperro",
    "titulo": "Charlie, el superperro",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/CharlieElSuperperro/Es/720x1022_1__4.jpg",
-   "duracion": 98
+   "poster": "https://image.tmdb.org/t/p/w342/4EQZV1gne05R8UT217BBu59WeJr.jpg",
+   "duracion": 98,
+   "generos": [
+    "Animación",
+    "Acción",
+    "Aventura"
+   ]
   },
   {
    "id": "ciudad-sin-sueno",
@@ -737,9 +765,13 @@
   },
   {
    "id": "club-kid",
-   "titulo": "Club Kid",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/ClubKid/Es/720x1022_28.jpg",
-   "duracion": 121
+   "titulo": "Club kid",
+   "poster": "https://image.tmdb.org/t/p/w342/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg",
+   "duracion": 126,
+   "generos": [
+    "Comedia",
+    "Drama"
+   ]
   },
   {
    "id": "clasicos-al-detalle-el-apartamento",
@@ -789,8 +821,11 @@
   {
    "id": "desposados",
    "titulo": "Desposados",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/Desposados/Es/720x1022_28.jpg",
-   "duracion": 120
+   "poster": "https://image.tmdb.org/t/p/w342/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
+   "duracion": 87,
+   "generos": [
+    "Comedia"
+   ]
   },
   {
    "id": "directores-en-el-zoco-david-varela-presenta-el-milagro",
@@ -806,14 +841,22 @@
   {
    "id": "dune",
    "titulo": "Dune",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/ReDune/Es/720x1022_2__1.jpg",
-   "duracion": 165
+   "poster": "https://image.tmdb.org/t/p/w342/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
+   "duracion": 155,
+   "generos": [
+    "Ciencia ficción",
+    "Aventura"
+   ]
   },
   {
    "id": "dune-parte-dos",
-   "titulo": "Dune Parte Dos",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/ReDuneParteDos/Es/720x1022_1__5.jpg",
-   "duracion": 175
+   "titulo": "Dune: Parte Dos",
+   "poster": "https://image.tmdb.org/t/p/w342/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
+   "duracion": 166,
+   "generos": [
+    "Ciencia ficción",
+    "Aventura"
+   ]
   },
   {
    "id": "dune-parte-uno",
@@ -849,8 +892,11 @@
   {
    "id": "el-director",
    "titulo": "El director",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/ElDirector/Es/720x1022_4_.jpg",
-   "duracion": 120
+   "poster": "https://image.tmdb.org/t/p/w342/4yzE44Sx99RF8z7PJW0JXdhsgNt.jpg",
+   "duracion": 115,
+   "generos": [
+    "Drama"
+   ]
   },
   {
    "id": "el-dulce-porvenir",
@@ -873,8 +919,13 @@
   {
    "id": "el-gato-con-sombrero",
    "titulo": "El gato con sombrero",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/ElGatoConSombrero/Es/720x1022_copia_7.jpg",
-   "duracion": 90
+   "poster": "https://image.tmdb.org/t/p/w342/8TW5oOMZbxaMFVgletpW0bxd2Aa.jpg",
+   "duracion": 105,
+   "generos": [
+    "Animación",
+    "Fantasía",
+    "Aventura"
+   ]
   },
   {
    "id": "el-hombre-robado",
@@ -892,6 +943,15 @@
    "duracion": 120,
    "generos": [
     "Comedia",
+    "Drama"
+   ]
+  },
+  {
+   "id": "el-odio",
+   "titulo": "El odio",
+   "poster": "https://image.tmdb.org/t/p/w342/cRhjRtGfUvm9pOVid2BrrNUnjR5.jpg",
+   "duracion": 95,
+   "generos": [
     "Drama"
    ]
   },
@@ -919,8 +979,12 @@
   {
    "id": "en-el-corazon-de-la-bestia",
    "titulo": "En el corazón de la bestia",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/EnElCorazondeLaBestia/Es/720x1022_copia_5.jpg",
-   "duracion": 101
+   "poster": "https://image.tmdb.org/t/p/w342/ya8iLCNyoVpBO7B7JrNJVj3g7tK.jpg",
+   "duracion": 101,
+   "generos": [
+    "Aventura",
+    "Suspense"
+   ]
   },
   {
    "id": "excalibur",
@@ -955,14 +1019,21 @@
   {
    "id": "fatherland",
    "titulo": "Fatherland",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/Fatherland/Es/720x1022_28.jpg",
-   "duracion": 82
+   "poster": "https://image.tmdb.org/t/p/w342/mb1lrVrsCumVG9MApkTJLu58CZC.jpg",
+   "duracion": 82,
+   "generos": [
+    "Drama",
+    "Historia"
+   ]
   },
   {
    "id": "forque-el-oficio-de-hacer-cine",
    "titulo": "Forqué. El oficio de hacer cine",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/ForqueEloficiodehacercine/Es/720x1022_1__4.jpg",
-   "duracion": 102
+   "poster": "https://image.tmdb.org/t/p/w342/xaJ67tGcPNzjrHugxWc11cqz7Rf.jpg",
+   "duracion": 103,
+   "generos": [
+    "Documental"
+   ]
   },
   {
    "id": "fuga",
@@ -995,10 +1066,16 @@
    ]
   },
   {
+   "id": "haz-que-pare-navidad-cinefila",
+   "titulo": "HAZ QUE PARE Navidad cinefila",
+   "poster": "https://www.cinepazmadrid.es/data/fotos/carte-haz-que-pare--navidad-cin63.png",
+   "duracion": 120
+  },
+  {
    "id": "hechizo-bienvenidos-a-hexe",
    "titulo": "Hechizo: Bienvenidos a Hexe",
    "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-   "duracion": 109,
+   "duracion": 90,
    "generos": [
     "Animación",
     "Aventura",
@@ -1068,8 +1145,17 @@
   {
    "id": "la-bola-negra",
    "titulo": "La bola negra",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/LaBolaNegra/Es/720x1022_28.jpg",
-   "duracion": 159
+   "poster": "https://image.tmdb.org/t/p/w342/t1azKLExwUxKj6v6m2L535evuRa.jpg",
+   "duracion": 155,
+   "generos": [
+    "Drama",
+    "Bélica"
+   ]
+  },
+  {
+   "id": "la-differenza-tra-otto-e-nove",
+   "titulo": "La differenza tra otto e nove",
+   "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/45-1.jpg"
   },
   {
    "id": "la-herencia-de-flora",
@@ -1114,8 +1200,11 @@
   {
    "id": "la-maleta-de-alex",
    "titulo": "La maleta de Álex",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/LaMaletaDeAlex/Es/720x1022_1__4.jpg",
-   "duracion": 94
+   "poster": "https://image.tmdb.org/t/p/w342/nxMM8F0KPry73M8HqR5hGJEfasu.jpg",
+   "duracion": 94,
+   "generos": [
+    "Documental"
+   ]
   },
   {
    "id": "la-muerte-tenia-un-precio",
@@ -1129,8 +1218,13 @@
   {
    "id": "la-odisea",
    "titulo": "La odisea",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/LaOdisea/Es/720x1022_copia_2__6.jpg",
-   "duracion": 173
+   "poster": "https://image.tmdb.org/t/p/w342/wLSZhzbKI2lwYkS1uRjHyfi8CPQ.jpg",
+   "duracion": 173,
+   "generos": [
+    "Aventura",
+    "Acción",
+    "Fantasía"
+   ]
   },
   {
    "id": "la-tumba-de-las-luciernagas",
@@ -1202,14 +1296,22 @@
   {
    "id": "los-juegos-del-hambre-amanecer-en-la-cosecha",
    "titulo": "Los juegos del hambre: Amanecer en la cosecha",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/LosJuegosDelHambreAmanecerEnLaCosecha/Es/720x1022_copia_5.jpg",
-   "duracion": 160
+   "poster": "https://image.tmdb.org/t/p/w342/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
+   "duracion": 157,
+   "generos": [
+    "Ciencia ficción",
+    "Acción",
+    "Aventura"
+   ]
   },
   {
    "id": "madoka-magica",
    "titulo": "Madoka Magica",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/MadokaMagica/Es/720X1022_madoka_masquecine_2.jpg",
-   "duracion": 120
+   "poster": "https://image.tmdb.org/t/p/w342/r3WUbqbWwnkuHn8gcIfXwGuzVNf.jpg",
+   "duracion": 120,
+   "generos": [
+    "Música"
+   ]
   },
   {
    "id": "mala-junta",
@@ -1248,9 +1350,12 @@
   },
   {
    "id": "momonsters-la-pelicula-de-navidad",
-   "titulo": "Momonsters. La película de Navidad",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/MomonstersLapeliculadeNavidad/Es/720x1022_28.jpg",
-   "duracion": 70
+   "titulo": "Momonsters. La película de navidad",
+   "poster": "https://image.tmdb.org/t/p/w342/dDKCYmcYHnFKP4deVlW1eI1gzHe.jpg",
+   "duracion": 70,
+   "generos": [
+    "Animación"
+   ]
   },
   {
    "id": "mu-ki-ra",
@@ -1284,8 +1389,18 @@
   {
    "id": "noche-de-paz-2",
    "titulo": "Noche de paz 2",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/Nochedepaz2/Es/720x1022_2__1.jpg",
-   "duracion": 110
+   "poster": "https://image.tmdb.org/t/p/w342/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
+   "duracion": 110,
+   "generos": [
+    "Acción",
+    "Comedia"
+   ]
+  },
+  {
+   "id": "nuevas-miradas-de-cine-asiatico-edjop",
+   "titulo": "Nuevas miradas de cine asiático: Edjop",
+   "poster": "https://www.cinepazmadrid.es/data/fotos/afiches-casaasia-edjop.png",
+   "duracion": 122
   },
   {
    "id": "o-filho-da-puta",
@@ -1322,6 +1437,12 @@
    "id": "oro-sin-ley-el-peso-de-la-libertad",
    "titulo": "Oro sin ley: El peso de la libertad",
    "poster": "https://media.pillalas.com/imagenes/38827a7f8fdbd2896d7346ba4823848e8e9185446a5dcc7b8022ca14.jpg",
+   "duracion": 113
+  },
+  {
+   "id": "palestina-en-pantalla-pon-tu-alma-en-la-mano-y-anda",
+   "titulo": "Palestina en pantalla: Pon tu alma en la mano y anda",
+   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/11/put_your_soul_on_your_hand_and_walk-569028723-large-280x400.jpg",
    "duracion": 113
   },
   {
@@ -1387,9 +1508,14 @@
   },
   {
    "id": "ratones-al-ataque-operacion-navidad",
-   "titulo": "Ratones al ataque Operación navidad",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/RatonesAlAtaque/Es/720x1022_2__2.jpg",
-   "duracion": 80
+   "titulo": "Ratones al ataque: Operación Navidad",
+   "poster": "https://image.tmdb.org/t/p/w342/tEpDFz33WclWa0c1rxLhqM2DNFE.jpg",
+   "duracion": 80,
+   "generos": [
+    "Familia",
+    "Animación",
+    "Comedia"
+   ]
   },
   {
    "id": "ray-gunn",
@@ -1445,8 +1571,11 @@
   {
    "id": "ruega-por-nosotras",
    "titulo": "Ruega por nosotras",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/Ruegapornosotras/Es/ruega_por_nosotras720X1022_2.jpg",
-   "duracion": 136
+   "poster": "https://image.tmdb.org/t/p/w342/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg",
+   "duracion": 136,
+   "generos": [
+    "Drama"
+   ]
   },
   {
    "id": "salta-conmigo",
@@ -1457,8 +1586,12 @@
   {
    "id": "sanguine",
    "titulo": "Sanguine",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/Sanguine/Es/720x1022_1__4.jpg",
-   "duracion": 101
+   "poster": "https://image.tmdb.org/t/p/w342/dAOiih0oNEYWYGmBaXryakDtsDI.jpg",
+   "duracion": 103,
+   "generos": [
+    "Ciencia ficción",
+    "Terror"
+   ]
   },
   {
    "id": "screening-lav-37-jardin-para-el-devenir",
@@ -1467,9 +1600,13 @@
   },
   {
    "id": "scrooge-y-los-fantasmas-de-la-navidad",
-   "titulo": "Scrooge y los fantasmas de la Navidad",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/ScroogeYLosFantasmasDeLaNavidad/Es/720x1022_copia_7.jpg",
-   "duracion": 117
+   "titulo": "Scrooge y los fantasmas de la navidad",
+   "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+   "duracion": 115,
+   "generos": [
+    "Fantasía",
+    "Comedia"
+   ]
   },
   {
    "id": "sentido-y-sensibilidad",
@@ -1499,8 +1636,13 @@
   {
    "id": "spider-man-brand-new-brand-new-day",
    "titulo": "Spider-Man Brand New Brand New Day",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/SpiderManBrandNewBrandNewDay/Es/720x1022_28.jpg",
-   "duracion": 153
+   "poster": "https://image.tmdb.org/t/p/w342/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+   "duracion": 153,
+   "generos": [
+    "Ciencia ficción",
+    "Acción",
+    "Aventura"
+   ]
   },
   {
    "id": "spider-man-brand-new-day",
@@ -1529,10 +1671,30 @@
    ]
   },
   {
+   "id": "storie-per-sandro",
+   "titulo": "Storie per Sandro",
+   "poster": "https://image.tmdb.org/t/p/w342/rwYNv2cOi308K9f5cRAeKjEAODa.jpg",
+   "duracion": 81,
+   "generos": [
+    "Documental"
+   ]
+  },
+  {
    "id": "superthings-la-pelicula",
    "titulo": "Superthings: La película",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/SuperthingsLaPelicula/Es/720x1022_copia_7.jpg",
-   "duracion": 93
+   "poster": "https://image.tmdb.org/t/p/w342/ncJXMB0MbDiXIpqCdNSN4MYRe3k.jpg",
+   "duracion": 93,
+   "generos": [
+    "Animación",
+    "Acción",
+    "Familia"
+   ]
+  },
+  {
+   "id": "taranta",
+   "titulo": "Taranta",
+   "poster": "https://image.tmdb.org/t/p/w342/9oHDLGUSM3oCncBvNGrxn5Pe4Pb.jpg",
+   "duracion": 74
   },
   {
    "id": "teatro-infantil-la-principita",
@@ -1596,14 +1758,25 @@
   {
    "id": "trinidad",
    "titulo": "Trinidad",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/Trinidad/Es/720x1022_28.jpg",
-   "duracion": 115
+   "poster": "https://image.tmdb.org/t/p/w342/lNwmSbMqUTGisUb6U9FMbZdAbzl.jpg",
+   "duracion": 115,
+   "generos": [
+    "Western",
+    "Acción",
+    "Crimen"
+   ]
   },
   {
    "id": "universo-villenueve-prisioneros",
    "titulo": "Universo Villenueve: Prisioneros",
    "poster": "https://cinesembajadores.es/wp-content/uploads/2026/11/prisoners-483443820-large-280x400.jpg",
    "duracion": 153
+  },
+  {
+   "id": "vikingos-turcos-tarkan-vs-the-vikings-1971",
+   "titulo": "VIKINGOS TURCOS: Tarkan vs the vikings (1971)",
+   "poster": "https://www.cinepazmadrid.es/data/fotos/tarkan-viking-kani-original-poster.jpg",
+   "duracion": 86
   },
   {
    "id": "we-are-aliens",
@@ -1613,9 +1786,14 @@
   },
   {
    "id": "wild-horse-nine",
-   "titulo": "Wild Horse Nine",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/WildHorseNine/Es/720x1022_copia_5.jpg",
-   "duracion": 100
+   "titulo": "Wild horse nine",
+   "poster": "https://image.tmdb.org/t/p/w342/bLDrHn76oiNYiELv1qw3Tfdkqc8.jpg",
+   "duracion": 116,
+   "generos": [
+    "Comedia",
+    "Crimen",
+    "Suspense"
+   ]
   },
   {
    "id": "wildwood",
@@ -1630,14 +1808,30 @@
   },
   {
    "id": "wildwood-el-bosque-salvaje",
-   "titulo": "Wildwood: El bosque salvaje",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/WildwoodElBosqueSalvaje/Es/720x1022_copia_2__7.jpg",
-   "duracion": 120
+   "titulo": "Wildwood (El bosque salvaje)",
+   "poster": "https://image.tmdb.org/t/p/w342/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg",
+   "duracion": 130,
+   "generos": [
+    "Animación",
+    "Aventura",
+    "Fantasía"
+   ]
   },
   {
    "id": "xiii-aniversario-czm-concierto-agape-exclusivo-para-socios-con-el-trio-7thjazz",
    "titulo": "XIII ANIVERSARIO CZM. CONCIERTO + ÁGAPE (exclusivo para socios) con el Trío 7thJAZZ",
    "poster": "https://cineszocomajadahonda.org/wp-content/uploads/CARTEL-CANC-OSCAR-CINES-ZOCO-131226.jpg"
+  },
+  {
+   "id": "quien-engano-a-roger-rabbit",
+   "titulo": "¿Quién engañó a Roger Rabbit?",
+   "poster": "https://image.tmdb.org/t/p/w342/nXqhkF0tJ1K2fglVMgimVZd5kMH.jpg",
+   "duracion": 219,
+   "generos": [
+    "Fantasía",
+    "Animación",
+    "Comedia"
+   ]
   },
   {
    "id": "ulo-pikkov-objetos-contra-el-olvido",
