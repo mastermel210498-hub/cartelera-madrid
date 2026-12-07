@@ -5,6 +5,7 @@
   cartelera --debug-html debug/   # guarda el HTML descargado (para arreglar selectores)
   cartelera --check               # falla (exit 1) si alguna cadena devuelve 0 sesiones
   cartelera -c yelmo --solo-datos # PC local: sólo docs/data (sin TMDB ni páginas)
+  cartelera --git-pull            # git pull justo antes de escribir (no pisar otro run)
 """
 
 from __future__ import annotations
@@ -13,6 +14,7 @@ import argparse
 import asyncio
 import json
 import logging
+import subprocess
 import sys
 from pathlib import Path
 
@@ -34,6 +36,9 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--solo-datos", action="store_true",
                     help="sólo escribe los JSON de datos: sin TMDB ni páginas estáticas "
                          "(las páginas las genera Actions, que tiene ADSENSE_CLIENT y demás)")
+    ap.add_argument("--git-pull", action="store_true",
+                    help="git pull --rebase justo antes de escribir, para partir de lo último "
+                         "publicado (Actions y el PC local escriben los mismos JSON)")
     ap.add_argument("-v", "--verbose", action="store_true")
     args = ap.parse_args(argv)
 
@@ -50,6 +55,8 @@ def main(argv: list[str] | None = None) -> int:
         ap.error(f"cadenas desconocidas: {desconocidas}")
 
     res = asyncio.run(ejecutar(cadenas, dias=args.dias, debug_dir=args.debug_html))
+    if args.git_pull:
+        _git_pull()
     index = escribir(res, args.out)
     if args.out.name == "data" and not args.solo_datos:  # docs/data → TMDB + páginas de docs/
         from .tmdb import enriquecer
@@ -62,9 +69,28 @@ def main(argv: list[str] | None = None) -> int:
     print(f"\n{total} sesiones · {len(index['peliculas'])} películas · "
           f"{len(index['cines'])} cines · días {index['dias'][:1]}…{index['dias'][-1:]}")
 
-    if args.check and any(not e.get("ok") for e in index["estado"].values()):
+    # Las cadenas no ejecutadas (p. ej. las locales vistas desde Actions) arrastran su estado
+    # anterior: no cuentan para --check, ya avisa el run que sí las ejecuta.
+    if args.check and any(
+        not e.get("ok") and not e.get("no_ejecutada") for e in index["estado"].values()
+    ):
         return 1
     return 0
+
+
+def _git_pull() -> None:
+    """Trae lo último de main antes de escribir.
+
+    `escribir` conserva los datos de las cadenas que no se ejecutan en esta pasada leyéndolos
+    del disco. Si otro run (Actions o el PC local) ha publicado mientras se scrapeaba, sin este
+    pull se reescribirían sus datos con la versión vieja.
+    """
+    log = logging.getLogger("cartelera")
+    r = subprocess.run(["git", "pull", "--rebase", "--autostash"], capture_output=True, text=True)
+    if r.returncode:
+        log.warning("git pull falló (%s); escribo con los datos que hay", r.stderr.strip()[-300:])
+    else:
+        log.info("git pull: %s", r.stdout.strip().splitlines()[-1] if r.stdout.strip() else "ok")
 
 
 if __name__ == "__main__":
