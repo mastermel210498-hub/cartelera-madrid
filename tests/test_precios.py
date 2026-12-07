@@ -124,3 +124,13 @@ def test_yelmo_aproximado_salvo_luxury():
     aplicar(s)
     assert s[0]["pr"] == 12.40 and s[0]["pa"] == 1
     assert "pr" not in s[1]
+
+
+def test_cines_solo_enlace_llevan_precio_aproximado(tmp_path):
+    from cartelera.pipeline import Resultado, escribir
+
+    idx = escribir(Resultado(), tmp_path)
+    por_id = {c["id"]: c for c in idx["cines"]}
+    assert por_id["odeon-alcala-norte"]["enlace"] and por_id["odeon-alcala-norte"]["aprox"] == 7.50
+    assert por_id["kinepolis-ciudad-de-la-imagen"]["aprox"] == 12.20
+    assert "aprox" not in por_id["odeon-sambil"]
