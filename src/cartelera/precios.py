@@ -18,6 +18,7 @@ En la sesión compacta: "pr" precio en €, "px": 1 si es exacto (lo publica la 
 
 from __future__ import annotations
 
+import html
 import logging
 import re
 from collections import defaultdict
@@ -186,6 +187,7 @@ _NUM = re.compile(r"(\d{1,3}(?:[.,]\d{1,2})?)\s*€")
 
 
 def importes_en(texto: str) -> set[float]:
+    texto = html.unescape(texto)  # Golem escribe el euro como &#8364;
     return {float(n.replace(",", ".")) for n in _NUM.findall(texto)}
 
 
