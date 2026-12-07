@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T22:44",
+ "generado": "2026-12-07T22:48",
  "dias": [
   "2026-12-07",
   "2026-12-08",
@@ -13,88 +13,88 @@
   "Zoco": {
    "ok": true,
    "sesiones": 80,
-   "segundos": 0.6
+   "segundos": 0.3
   },
   "Callao": {
    "ok": true,
    "sesiones": 7,
-   "segundos": 1.2
-  },
-  "Filmoteca Española": {
-   "ok": true,
-   "sesiones": 14,
-   "segundos": 1.7
+   "segundos": 0.8
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 27,
-   "segundos": 2.1
-  },
-  "Renoir": {
-   "ok": true,
-   "sesiones": 298,
-   "segundos": 3.3
+   "segundos": 1.6
   },
   "Golem": {
    "ok": true,
    "sesiones": 68,
-   "segundos": 3.8
+   "segundos": 2.0
+  },
+  "Renoir": {
+   "ok": true,
+   "sesiones": 298,
+   "segundos": 2.5
   },
   "MK2": {
    "ok": true,
    "sesiones": 217,
-   "segundos": 4.1
+   "segundos": 3.1
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 22,
-   "segundos": 4.1
+   "segundos": 4.8
+  },
+  "Filmoteca Española": {
+   "ok": true,
+   "sesiones": 14,
+   "segundos": 5.6
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 5,
-   "segundos": 11.1
+   "segundos": 8.0
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 75,
-   "segundos": 12.9
+   "segundos": 8.9
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 96,
-   "segundos": 32.4
+   "segundos": 23.3
   },
   "Ocine": {
    "ok": true,
    "sesiones": 532,
-   "segundos": 115.6
+   "segundos": 113.0
   },
   "Capitol": {
    "ok": true,
    "sesiones": 20,
-   "segundos": 182.8
-  },
-  "Yelmo": {
-   "ok": true,
-   "sesiones": 1544,
-   "segundos": 113.9,
-   "no_ejecutada": true,
-   "reutilizadas": 1495
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 82,
-   "segundos": 1.8,
-   "no_ejecutada": true,
-   "reutilizadas": 73
+   "segundos": 182.0
   },
   "Cinesa": {
    "ok": true,
    "sesiones": 2743,
    "segundos": 154.7,
    "no_ejecutada": true,
-   "reutilizadas": 2669
+   "reutilizadas": 2661
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 82,
+   "segundos": 1.8,
+   "no_ejecutada": true,
+   "reutilizadas": 72
+  },
+  "Yelmo": {
+   "ok": true,
+   "sesiones": 1544,
+   "segundos": 113.9,
+   "no_ejecutada": true,
+   "reutilizadas": 1489
   },
   "Berlanga": {
    "ok": true,
@@ -2053,5 +2053,42 @@
    "titulo": "Ülo Pikkov: Objetos contra el olvido",
    "duracion": 45
   }
- ]
+ ],
+ "tarifas": {
+  "Renoir": {
+   "ok": true,
+   "faltan": [],
+   "verificado": "2026-12-07"
+  },
+  "Golem": {
+   "ok": false,
+   "faltan": [
+    5.9,
+    6.9,
+    8.3,
+    9.5
+   ],
+   "verificado": "2026-12-07"
+  },
+  "MK2": {
+   "ok": true,
+   "faltan": [],
+   "verificado": "2026-12-07"
+  },
+  "Callao": {
+   "ok": true,
+   "faltan": [],
+   "verificado": "2026-12-07"
+  },
+  "Zoco": {
+   "ok": true,
+   "faltan": [],
+   "verificado": "2026-12-07"
+  },
+  "Conde Duque": {
+   "ok": true,
+   "faltan": [],
+   "verificado": "2026-12-07"
+  }
+ }
 }
