@@ -1,16 +1,18 @@
 /* Cartelera Madrid — web estática sin build.
  * Datos: data/index.json (cines, películas, días, estado) + data/dias/YYYY-MM-DD.json
- * Sesión compacta: {p: película, c: cine, t: "YYYY-MM-DDTHH:MM", v: versión, f: [formatos], s: sala, u: url, prev: 1}
+ * Sesión compacta: {p: película, c: cine, t: "YYYY-MM-DDTHH:MM", v: versión, f: [formatos], s: sala, u: url, prev: 1,
+ *                   pr: precio €, px: 1 si es exacto (si no, según tarifa publicada), r: rebaja}
  */
 "use strict";
 
 const $ = (s, el = document) => el.querySelector(s);
 const DIAS_SEM = ["dom", "lun", "mar", "mié", "jue", "vie", "sáb"];
 const MAX_PASES_COLAPSADO = 12;
+const BARATO = 6; // € (igual que precios.BARATO)
 
 const st = {
   vista: "peliculas", dia: null, q: "", cine: "", cadenas: new Set(),
-  vose: false, ocultarPasadas: true, desde: 10, hasta: 24, pos: null, evento: "",
+  vose: false, barato: false, ocultarPasadas: true, desde: 10, hasta: 24, pos: null, evento: "",
   quedada: null, // {paso: "a"|"b"|"listo", a: {lat,lon}, b: {lat,lon}, radio: km}
 };
 let IDX = null, PELIS = new Map(), CINES = new Map(), CADENAS = [], ENLACES = [], OTRAS = [];
@@ -58,6 +60,7 @@ function leerHash() {
   st.cine = h.get("cine") || "";
   st.cadenas = new Set((h.get("cadenas") || "").split(",").filter(Boolean));
   st.vose = h.get("vose") === "1";
+  st.barato = h.get("barato") === "1";
   st.evento = h.get("evento") || "";
 }
 function escribirHash() {
@@ -68,6 +71,7 @@ function escribirHash() {
   if (st.cine) h.set("cine", st.cine);
   if (st.cadenas.size) h.set("cadenas", [...st.cadenas].join(","));
   if (st.vose) h.set("vose", "1");
+  if (st.barato) h.set("barato", "1");
   if (st.evento) h.set("evento", st.evento);
   history.replaceState(null, "", "#" + h.toString());
 }
@@ -100,6 +104,7 @@ function filtrar(sesiones) {
     if (st.cine && s.c !== st.cine) return false;
     if (st.cadenas.size && !st.cadenas.has(cine.cadena)) return false;
     if (st.vose && !(s.v === "VOSE" || s.v === "VO")) return false;
+    if (st.barato && !(s.pr != null && s.pr <= BARATO)) return false;
     if (st.evento === "*" && !(s.e && s.e.length)) return false;
     if (st.evento && st.evento !== "*" && !(s.e || []).includes(st.evento)) return false;
     if (quedadaLista() && !(cine.lat && (st.quedada.radio > 30 || puntuacion(cine) <= st.quedada.radio))) return false;
@@ -114,14 +119,20 @@ function filtrar(sesiones) {
 }
 
 // ------------------------------------------------------------------ pintar
+const precioTxt = (x) => (x === 0 ? "Gratis" : `${x.toFixed(2).replace(".", ",").replace(",00", "")} €`);
+
 function htmlPase(s) {
   const tags = [];
   if (s.v) tags.push(`<span class="tag v">${esc(s.v)}</span>`);
   (s.e || []).forEach((e) => tags.push(`<span class="tag e">${esc(e)}</span>`));
   (s.f || []).forEach((f) => tags.push(`<span class="tag">${esc(f)}</span>`));
+  if (s.r) tags.push(`<span class="tag r">${esc(s.r)}</span>`);
+  if (s.pr != null) tags.push(`<span class="tag pr">${esc(precioTxt(s.pr))}</span>`);
   const pasada = s.t < ahoraISO() ? " pasada" : "";
   const prev = s.prev ? " prev" : "";
-  const title = [s.s ? `Sala ${s.s}` : "", s.prev ? "dato de la ejecución anterior" : ""]
+  const title = [s.s ? `Sala ${s.s}` : "",
+    s.pr != null ? (s.px ? "precio publicado por el cine" : "precio según la tarifa que publica el cine (entrada general)") : "",
+    s.prev ? "dato de la ejecución anterior" : ""]
     .filter(Boolean).join(" · ");
   const u = urlSegura(s.u);
   const tag = u ? "a" : "span";
@@ -410,6 +421,8 @@ function montarUI() {
   montarQuedada();
   $("#vose").checked = st.vose;
   $("#vose").onchange = (e) => { st.vose = e.target.checked; render(); };
+  $("#barato").checked = st.barato;
+  $("#barato").onchange = (e) => { st.barato = e.target.checked; render(); };
   $("#pasadas").onchange = (e) => { st.ocultarPasadas = e.target.checked; render(); };
   const franja = () => {
     let d = +$("#desde").value, h = +$("#hasta").value;
@@ -422,7 +435,7 @@ function montarUI() {
   $("#limpiar").onclick = () => {
     Object.assign(st, { q: "", cine: "", vose: false, desde: 10, hasta: 24, evento: "" });
     st.cadenas.clear();
-    $("#q").value = ""; $("#cine").value = ""; $("#vose").checked = false;
+    $("#q").value = ""; $("#cine").value = ""; $("#vose").checked = false; $("#barato").checked = false; st.barato = false;
     $("#desde").value = 10; $("#hasta").value = 24; franja();
     document.querySelectorAll(".chip").forEach((x) => x.setAttribute("aria-pressed", false));
     render();
