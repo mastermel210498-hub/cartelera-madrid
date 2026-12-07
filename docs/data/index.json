@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T21:46",
+ "generado": "2026-12-07T21:52",
  "dias": [
   "2026-12-07",
   "2026-12-08",
@@ -10,70 +10,77 @@
   "2026-12-13"
  ],
  "estado": {
-  "Zoco": {
+  "Callao": {
    "ok": true,
-   "sesiones": 80,
-   "segundos": 0.3
-  },
-  "Cineteca": {
-   "ok": true,
-   "sesiones": 27,
-   "segundos": 1.3
+   "sesiones": 7,
+   "segundos": 1.2
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 14,
-   "segundos": 1.3
+   "segundos": 1.7
+  },
+  "Zoco": {
+   "ok": true,
+   "sesiones": 80,
+   "segundos": 1.9
+  },
+  "Cineteca": {
+   "ok": true,
+   "sesiones": 27,
+   "segundos": 1.9
   },
   "Golem": {
    "ok": true,
    "sesiones": 68,
-   "segundos": 2.0
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 233,
-   "segundos": 2.5
-  },
-  "Callao": {
-   "ok": true,
-   "sesiones": 7,
-   "segundos": 2.5
+   "segundos": 2.6
   },
   "Renoir": {
    "ok": true,
    "sesiones": 298,
-   "segundos": 2.6
+   "segundos": 3.7
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 22,
-   "segundos": 4.7
+   "segundos": 5.2
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 232,
+   "segundos": 7.6
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 5,
-   "segundos": 9.3
+   "segundos": 9.7
   },
   "Conde Duque": {
    "ok": true,
-   "sesiones": 77,
-   "segundos": 9.4
+   "sesiones": 76,
+   "segundos": 12.0
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 96,
-   "segundos": 36.0
+   "segundos": 21.1
   },
   "Ocine": {
    "ok": true,
    "sesiones": 532,
-   "segundos": 112.9
+   "segundos": 112.2
   },
   "Capitol": {
    "ok": true,
    "sesiones": 20,
-   "segundos": 182.0
+   "segundos": 183.6
+  },
+  "Yelmo": {
+   "ok": true,
+   "sesiones": 1445,
+   "segundos": 127.7,
+   "no_ejecutada": true,
+   "reutilizadas": 1365
   },
   "Verdi": {
    "ok": true,
@@ -89,13 +96,6 @@
    "segundos": 0.6,
    "reutilizadas": 2,
    "no_ejecutada": true
-  },
-  "Yelmo": {
-   "ok": true,
-   "sesiones": 1445,
-   "segundos": 127.7,
-   "no_ejecutada": true,
-   "reutilizadas": 1371
   }
  },
  "cines": [
