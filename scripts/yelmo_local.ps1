@@ -30,8 +30,8 @@ try {
     # Partir de lo ultimo publicado (el clon es solo para esto)
     Invoke-Git pull --rebase --autostash -X theirs
 
-    # Solo Yelmo y solo datos: las demas cadenas conservan lo que publico Actions
-    & $py -m cartelera -c yelmo -o docs/data --solo-datos
+    # Solo las cadenas locales (Yelmo, Berlanga) y solo datos: las demas conservan lo que publico Actions
+    & $py -m cartelera -c yelmo,berlanga -o docs/data --solo-datos
     if ($LASTEXITCODE -ne 0) { throw "cartelera fallo (codigo $LASTEXITCODE)" }
 
     Invoke-Git add docs/data
