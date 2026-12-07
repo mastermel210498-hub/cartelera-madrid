@@ -12,8 +12,12 @@ no publica precio para ese tipo de sesión, NO se pone precio (puede costar dist
 Precio = entrada general para un adulto, sin carnés ni socios. Las cadenas que no publican
 precio fuera de la compra (Cinesa, Yelmo, Ocine…) quedan sin precio.
 
+3. Aproximado (`APROX`): cines que no publican precio fuera de la compra. Importe de referencia
+   de la entrada general, mirado a mano en una fecha concreta. Se muestra como «≈ X € aprox.»,
+   marcado como NO oficial; no cuenta para «Más baratas» ni /cine-barato/ y no lleva rebaja.
+
 En la sesión compacta: "pr" precio en €, "px": 1 si es exacto (lo publica la sesión),
-"r": etiqueta de rebaja ("Día del espectador", "Primera sesión", "Gratis"…).
+"pa": 1 si es aproximado (no oficial), "r": etiqueta de rebaja ("Día del espectador", "Gratis"…).
 """
 
 from __future__ import annotations
@@ -143,6 +147,20 @@ TARIFAS: dict[str, Tarifa] = {
 _POR_CINE: dict[str, Tarifa] = {cid: t for t in TARIFAS.values() for cid in t.cines}
 
 
+@dataclass
+class Aprox:
+    precio: float
+    fuente: str      # de dónde sale el importe
+    consultado: str  # fecha en que se miró
+
+
+# Por id de cine. Sólo importes que alguien ha visto de verdad; si no, mejor sin precio.
+APROX: dict[str, Aprox] = {
+    "mk2-palacio-de-hielo": Aprox(10.90, "tarifa general de MK2 Cine Paz (mismo grupo)", "2026-12-07"),
+    "cine-estudio-cba": Aprox(5.50, "entrada general publicada en la web del Cine Estudio", "2026-12-07"),
+}
+
+
 def _dia_cartelera(t: datetime) -> date:
     return (t - timedelta(days=1)).date() if t.hour < 6 else t.date()
 
@@ -161,11 +179,16 @@ def aplicar(compactas: list[dict]) -> None:
             por_cine_dia[(c["c"], _dia_cartelera(t))].append(_minutos(t))
     for c in compactas:
         if "pr" in c:
+            if c.get("pa"):
+                continue
             if c["pr"] <= BARATO and "r" not in c:
                 c["r"] = "Gratis" if c["pr"] == 0 else "Precio reducido"
             continue
         tarifa = _POR_CINE.get(c["c"])
         if not tarifa:
+            ap = APROX.get(c["c"])
+            if ap and not c.get("e"):
+                c["pr"], c["pa"] = ap.precio, 1
             continue
         t = datetime.fromisoformat(c["t"])
         d = _dia_cartelera(t)
