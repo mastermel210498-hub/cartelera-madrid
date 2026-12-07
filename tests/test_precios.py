@@ -71,6 +71,7 @@ def test_precio_exacto_se_respeta_y_marca_rebaja():
 def test_importes_en_paginas_de_tarifas():
     assert importes_en("Día del espectador\tLunes y Miércoles\t5.50 €\t5.40 € *") == {5.50, 5.40}
     assert importes_en("Miércoles (No Festivos) | 4,50€ | 3D … | 9€ | Gafas 3D: 1,80€") == {4.50, 9.0, 1.80}
+    assert importes_en("Día del espectador:</strong> (excepto festivo)  5,90 &#8364;<br />") == {5.90}
 
 
 def test_unificar_lleva_precio_exacto_y_gratis():
