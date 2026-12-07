@@ -8,11 +8,16 @@ https://www.cinesa.es/cines/<cine>/
         .v-showtime-button__screen-name        → "Sala 1"
         img[alt]  dentro de la lista de atributos → "Vose", "3D", "iSens"...
   button.v-date-picker-date__button             → selector de día
+
+Precio: la propia página pide /api/omnia/v1/ticket-prices?businessDate=…&siteId=… para pintar la
+cartelera; la respuesta trae la entrada de adulto de cada pase por showtimeId (el mismo que va en el
+enlace de compra). No se hace ninguna petición extra: se leen las respuestas que recibe la página.
 """
 
 from __future__ import annotations
 
 import asyncio
+import re
 from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
@@ -105,6 +110,32 @@ async def _cerrar_popup(page) -> None:
         pass
 
 
+_PRECIOS_URL = "/api/omnia/v1/ticket-prices"
+_SHOWTIME = re.compile(r"showtimeId=([\w-]+)")
+
+
+def precios_de_respuesta(data) -> dict[str, float]:
+    """{showtimeId: precio de la entrada de adulto} de una respuesta de ticket-prices."""
+    out: dict[str, float] = {}
+    if not isinstance(data, dict):
+        return out
+    for sid, tarifas in data.items():
+        try:
+            precio = float((tarifas or {}).get("adult", {}).get("price"))
+        except (TypeError, ValueError, AttributeError):
+            continue
+        if 0 < precio < 50:
+            out[sid] = precio
+    return out
+
+
+def poner_precios(sesiones: list[Sesion], precios: dict[str, float]) -> None:
+    for s in sesiones:
+        m = _SHOWTIME.search(s.url or "")
+        if m and m.group(1) in precios:
+            s.precio = precios[m.group(1)]
+
+
 class Cinesa(Scraper):
     cadena = "Cinesa"
     usa_navegador = True
@@ -112,7 +143,19 @@ class Cinesa(Scraper):
 
     async def _cine(self, ctx: Ctx, cine: Cine) -> list[Sesion]:
         res: list[Sesion] = []
-        async with ctx.fetch.page(cine.web) as page:
+        precios: dict[str, float] = {}
+        lecturas: list[asyncio.Task] = []
+
+        async def _leer(resp) -> None:
+            try:
+                precios.update(precios_de_respuesta(await resp.json()))
+            except Exception:  # sin precio no pasa nada: la sesión sale igual
+                pass
+
+        async with ctx.fetch.page() as page:
+            page.on("response", lambda r: lecturas.append(asyncio.ensure_future(_leer(r)))
+                    if _PRECIOS_URL in r.url and r.ok else None)
+            await page.goto(cine.web, wait_until="domcontentloaded", timeout=60_000)
             await _rechazar_cookies(page)
             await _cerrar_popup(page)
             try:
@@ -134,6 +177,9 @@ class Cinesa(Scraper):
                 except Exception as e:
                     self.log.warning("%s día %d: %s", cine.nombre, i, e)
             await ctx.fetch.dump_page(page, f"cinesa_{cine.id}")
+            if lecturas:
+                await asyncio.gather(*lecturas, return_exceptions=True)
+        poner_precios(res, precios)
         return res
 
     async def scrape(self, ctx: Ctx) -> list[Sesion]:
