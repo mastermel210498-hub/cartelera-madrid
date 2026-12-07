@@ -31,7 +31,7 @@ try {
     Invoke-Git pull --rebase --autostash -X theirs
 
     # Solo las cadenas locales (Yelmo, Berlanga, Verdi, Cinesa) y solo datos: las demas conservan lo que publico Actions
-    & $py -m cartelera -c yelmo,berlanga,verdi,cinesa -o docs/data --solo-datos
+    & $py -m cartelera -c yelmo,berlanga,verdi,cinesa -o docs/data --solo-datos --git-pull
     if ($LASTEXITCODE -ne 0) { throw "cartelera fallo (codigo $LASTEXITCODE)" }
 
     Invoke-Git add docs/data
