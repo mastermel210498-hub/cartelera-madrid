@@ -60,8 +60,9 @@ ACTIVAS: dict[str, type[Scraper]] = {
 # CloudFront 403 a Azure/EE. UU., dic-2026; ver diagnostico-yelmo.yml). Un PC con IP española
 # ejecuta scripts/yelmo_local.ps1 (`cartelera -c yelmo --solo-datos` + push de docs/data); los
 # runs de Actions no las ejecutan y conservan sus datos previos.
-# Berlanga: desde Actions devuelve 0 pases desde el 6-dic (su web tiene pases; en local sale bien).
-SOLO_LOCAL: set[str] = {"yelmo", "berlanga"}
+# Berlanga y Verdi: desde Actions devuelven 0 pases (Verdi, timeouts de 60 s); en local salen bien
+# (Berlanga 2, Verdi 82 en 1,7 s; 7-dic).
+SOLO_LOCAL: set[str] = {"yelmo", "berlanga", "verdi"}
 CADENAS_LOCALES: set[str] = {TODAS[k].cadena for k in SOLO_LOCAL}
 
 # Lo que ejecuta `cartelera` sin -c (es decir, Actions)
