@@ -53,7 +53,7 @@ def test_callao_3d_y_miercoles():
 def test_sesiones_especiales_y_cadenas_sin_tabla_quedan_sin_precio():
     s = [ses("renoir-retiro", "2026-12-09T18:00", e=["Coloquio"]),
          ses("cinesa-proyecciones", "2026-12-09T18:00"),
-         ses("yelmo-ideal", "2026-12-09T18:00")]
+         ses("yelmo-palafox-luxury", "2026-12-09T18:00")]
     aplicar(s)
     assert all("pr" not in x for x in s)
 
@@ -117,3 +117,10 @@ def test_precio_aproximado_no_oficial():
     assert s[0]["pr"] == 10.90 and s[0]["pa"] == 1 and "r" not in s[0]
     assert "pr" not in s[1]
     assert s[2]["pa"] == 1 and "r" not in s[2]  # aunque sea ≤ 6 €, no es rebaja oficial
+
+
+def test_yelmo_aproximado_salvo_luxury():
+    s = [ses("yelmo-ideal", "2026-12-09T18:00"), ses("yelmo-luxury-lesix", "2026-12-09T18:00")]
+    aplicar(s)
+    assert s[0]["pr"] == 12.40 and s[0]["pa"] == 1
+    assert "pr" not in s[1]
