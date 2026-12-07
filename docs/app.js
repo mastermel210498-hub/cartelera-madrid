@@ -223,7 +223,8 @@ function htmlCinesEnlace() {
   const ord = ordenCines(lista.map((c) => c.id)).map((id) => CINES.get(id));
   const items = ord.map((c) => {
     const u = urlSegura(c.web);
-    return `<li>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(c.nombre)} ↗</a>` : esc(c.nombre)}<small>${distTxt(c).replace(" · ", "")}</small></li>`;
+    const ap = c.aprox != null ? ` <span class="tag pr aprox" title="Precio aproximado, NO oficial: confírmalo en su web">≈ ${esc(precioTxt(c.aprox))} aprox.</span>` : "";
+    return `<li>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(c.nombre)} ↗</a>` : esc(c.nombre)}${ap}<small>${distTxt(c).replace(" · ", "")}</small></li>`;
   }).join("");
   return `<article class="card sin-poster enlaces"><div>
     <h2>Más cines (horarios en su web)</h2>
