@@ -25,6 +25,7 @@ from .cines import CINES, POR_ID
 from .fetch import Fetcher
 from .models import Sesion
 from .normalize import eventos_desde_texto, limpiar_titulo
+from .precios import aplicar as aplicar_precios
 from .timeutil import MADRID
 
 log = logging.getLogger("cartelera")
@@ -110,7 +111,12 @@ def unificar(sesiones: list[Sesion]) -> tuple[list[dict], list[dict]]:
             c["s"] = s.sala
         if s.url:
             c["u"] = s.url
+        if s.gratis:
+            c["pr"], c["px"], c["r"] = 0, 1, "Gratis"
+        elif s.precio is not None:
+            c["pr"], c["px"] = round(s.precio, 2), 1
         compactas.append(c)
+    aplicar_precios(compactas)
 
     peliculas = []
     for slug, tits in raw_titulos.items():
