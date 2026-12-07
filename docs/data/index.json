@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T00:26",
+ "generado": "2026-12-08T00:31",
  "dias": [
   "2026-12-08",
   "2026-12-09",
@@ -13,67 +13,74 @@
   "Zoco": {
    "ok": true,
    "sesiones": 70,
-   "segundos": 0.9
+   "segundos": 0.5
   },
   "Callao": {
    "ok": true,
    "sesiones": 5,
-   "segundos": 1.5
+   "segundos": 1.0
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 14,
-   "segundos": 1.9
+   "segundos": 1.5
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 27,
-   "segundos": 2.1
+   "segundos": 1.6
   },
   "Renoir": {
    "ok": true,
    "sesiones": 222,
-   "segundos": 4.1
+   "segundos": 3.2
   },
   "Golem": {
    "ok": true,
    "sesiones": 51,
    "segundos": 4.2
   },
-  "MK2": {
-   "ok": true,
-   "sesiones": 221,
-   "segundos": 6.6
-  },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 22,
-   "segundos": 6.6
+   "segundos": 4.8
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 5,
-   "segundos": 11.2
+   "segundos": 9.7
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 75,
-   "segundos": 13.0
+   "segundos": 10.2
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 221,
+   "segundos": 11.3
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 66,
-   "segundos": 30.4
+   "segundos": 19.8
   },
   "Ocine": {
    "ok": true,
    "sesiones": 421,
-   "segundos": 101.8
+   "segundos": 101.2
   },
   "Capitol": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 183.6
+   "segundos": 182.9
+  },
+  "Berlanga": {
+   "ok": true,
+   "sesiones": 2,
+   "segundos": 1.2,
+   "no_ejecutada": true,
+   "reutilizadas": 2
   },
   "Yelmo": {
    "ok": true,
@@ -82,13 +89,6 @@
    "no_ejecutada": true,
    "reutilizadas": 1596
   },
-  "Cinesa": {
-   "ok": true,
-   "sesiones": 2837,
-   "segundos": 150.0,
-   "no_ejecutada": true,
-   "reutilizadas": 2837
-  },
   "Verdi": {
    "ok": true,
    "sesiones": 72,
@@ -96,12 +96,12 @@
    "no_ejecutada": true,
    "reutilizadas": 72
   },
-  "Berlanga": {
+  "Cinesa": {
    "ok": true,
-   "sesiones": 2,
-   "segundos": 1.2,
+   "sesiones": 2837,
+   "segundos": 150.0,
    "no_ejecutada": true,
-   "reutilizadas": 2
+   "reutilizadas": 2837
   }
  },
  "cines": [
