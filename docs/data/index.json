@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T23:33",
+ "generado": "2026-12-07T23:38",
  "dias": [
   "2026-12-07",
   "2026-12-08",
@@ -23,64 +23,64 @@
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 14,
-   "segundos": 1.5
+   "segundos": 1.6
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 27,
-   "segundos": 2.1
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 217,
-   "segundos": 2.8
+   "segundos": 1.8
   },
   "Golem": {
    "ok": true,
    "sesiones": 68,
-   "segundos": 2.9
+   "segundos": 3.0
   },
   "Renoir": {
    "ok": true,
    "sesiones": 298,
-   "segundos": 3.5
+   "segundos": 3.1
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 217,
+   "segundos": 4.0
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 22,
-   "segundos": 4.9
+   "segundos": 4.8
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 5,
-   "segundos": 11.1
+   "segundos": 9.3
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 75,
-   "segundos": 13.1
+   "segundos": 12.9
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 96,
-   "segundos": 25.6
+   "segundos": 26.0
   },
   "Ocine": {
    "ok": true,
    "sesiones": 532,
-   "segundos": 120.2
+   "segundos": 119.2
   },
   "Capitol": {
    "ok": true,
    "sesiones": 20,
    "segundos": 182.8
   },
-  "Cinesa": {
+  "Verdi": {
    "ok": true,
-   "sesiones": 2743,
-   "segundos": 154.7,
+   "sesiones": 82,
+   "segundos": 1.8,
    "no_ejecutada": true,
-   "reutilizadas": 2661
+   "reutilizadas": 72
   },
   "Berlanga": {
    "ok": true,
@@ -89,19 +89,19 @@
    "no_ejecutada": true,
    "reutilizadas": 2
   },
+  "Cinesa": {
+   "ok": true,
+   "sesiones": 2743,
+   "segundos": 154.7,
+   "no_ejecutada": true,
+   "reutilizadas": 2661
+  },
   "Yelmo": {
    "ok": true,
    "sesiones": 1544,
    "segundos": 113.9,
    "no_ejecutada": true,
-   "reutilizadas": 1466
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 82,
-   "segundos": 1.8,
-   "no_ejecutada": true,
-   "reutilizadas": 72
+   "reutilizadas": 1465
   }
  },
  "cines": [
