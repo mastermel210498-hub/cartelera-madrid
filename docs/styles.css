@@ -143,6 +143,10 @@ footer { padding: 1.5rem 1.25rem 2rem; font-size: .8rem; text-align: center; }
 
 /* ---------- sesiones especiales ---------- */
 .pase .tag.e { background: color-mix(in srgb, var(--accent) 22%, transparent); color: #fde68a; }
+
+/* ---------- precio y rebajas ---------- */
+.pase .tag.pr { background: transparent; color: var(--muted); border: 1px solid var(--line); }
+.pase .tag.r { background: color-mix(in srgb, #22c55e 22%, transparent); color: #bbf7d0; }
 .filtros select#evento { min-width: 200px; }
 
 /* ---------- quedada ---------- */
