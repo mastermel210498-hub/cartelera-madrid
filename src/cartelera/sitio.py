@@ -19,7 +19,7 @@ import html
 import json
 import os
 import shutil
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 from pathlib import Path
@@ -173,6 +173,37 @@ def pases_html(ses: list[dict]) -> str:
     return "".join(out)
 
 
+def titulo_peli(titulo: str, ncines: int, vose: bool, maximo: int = 62) -> str:
+    """<title> de la ficha de película. Google corta hacia los 60 caracteres: se usa la variante
+    más completa que cabe (con el nº de cines y VOSE, que es lo que hace pinchar)."""
+    v = " (VOSE)" if vose else ""
+    n = f"{ncines} cine{'s' if ncines != 1 else ''}"
+    for t in (f"{titulo}: horarios hoy en {n} de Madrid{v} | Cartelera Madrid",
+              f"{titulo}: horarios hoy en {n} de Madrid{v}",
+              f"{titulo}: horarios en {n} de Madrid",
+              f"{titulo}: horarios en Madrid"):
+        if len(t) <= maximo:
+            return t
+    return f"Horarios {titulo} en Madrid"  # títulos muy largos: "Horarios" delante, que no se corte
+
+
+def desc_peli(titulo: str, director: str | None, pases_cine: dict[str, int], nombres: dict[str, str],
+              nvose: int, maximo: int = 158) -> str:
+    """Meta description: datos concretos (pases, cines, VOSE y los cines con más pases) en vez de
+    una frase genérica. Se recorta quitando partes, nunca a media palabra si se puede evitar."""
+    total, ncines = sum(pases_cine.values()), len(pases_cine)
+    top = [nombres[c] for c, _ in sorted(pases_cine.items(), key=lambda kv: (-kv[1], nombres[kv[0]]))[:3]]
+    cab = (f"{titulo}{f' de {director}' if director else ''} en Madrid: {total} pase{'s' if total != 1 else ''} "
+           f"esta semana en {ncines} cine{'s' if ncines != 1 else ''}")
+    vose = f", {nvose} en VOSE" if nvose else ""
+    lista = f" ({', '.join(top)}{'…' if ncines > 3 else ''})" if top else ""
+    cola = ". Horas, salas y entradas."
+    for d in (cab + vose + lista + cola, cab + vose + cola, cab + cola):
+        if len(d) <= maximo:
+            return d
+    return (cab + vose + cola)[: maximo - 1].rsplit(" ", 1)[0] + "…"
+
+
 # --------------------------------------------------------------------------- generar
 def generar(docs: Path) -> dict:
     c = cfg()
@@ -229,10 +260,9 @@ def generar(docs: Path) -> dict:
         ncines = len({cid for d in porDia.values() for cid in d})
         nvose = sum(1 for d in porDia.values() for ss in d.values() for x in ss if x.get("v") in ("VOSE", "VO"))
         _t = tmdb.get(pid) or {}
-        _dir = f" de {_t['director'][0]}" if _t.get("director") else ""
-        desc = (f"Horarios de {p['titulo']}{_dir} hoy en {ncines} cine{'s' if ncines > 1 else ''} de Madrid"
-                f"{f' ({nvose} sesiones en VOSE)' if nvose else ''}: sesiones de esta semana, salas y "
-                f"enlace a la compra de entradas.")
+        pases_cine = Counter(cid for d in porDia.values() for cid, ss in d.items() for _ in ss)
+        desc = desc_peli(p["titulo"], (_t.get("director") or [None])[0], pases_cine,
+                         {cid: cines[cid]["nombre"] for cid in pases_cine}, nvose)
         bloques = []
         for d in dias:
             if d not in porDia:
@@ -302,7 +332,7 @@ entradas en la web del cine.</p>
         out = docs / "pelicula" / pid
         out.mkdir(parents=True, exist_ok=True)
         (out / "index.html").write_text(
-            pagina(c, f"{p['titulo']}: horarios hoy en cines de Madrid | Cartelera Madrid", desc, cuerpo,
+            pagina(c, titulo_peli(p["titulo"], ncines, bool(nvose)), desc, cuerpo,
                    f"pelicula/{pid}/", [movie, bc, lista], imagen=p.get("poster")), "utf-8")
         urls.append(f"pelicula/{pid}/")
 
