@@ -40,6 +40,7 @@ TODAS: dict[str, type[Scraper]] = {
     "zoco": Zoco,
     "filmoteca": Filmoteca,
     "capitol": Capitol,  # robots.txt: Crawl-delay 60 → una petición por minuto
+    "palacio": Palacio,  # Playwright: abre su web y lee lo que recibe la página
 }
 
 # Cadenas que bloquean el acceso automatizado (Cloudflare "you have been blocked" / 403
@@ -49,9 +50,6 @@ SOLO_ENLACE: dict[str, str] = {
     "Cinesa": "https://www.cinesa.es/peliculas/",
     "Kinépolis": "https://kinepolis.es/",
     "Odeon": "https://odeonmulticines.com/",
-    # Palacio de la Prensa: chains/palacio.py lee la API JSON de Janto que usa su web; en el
-    # navegador responde, pero desde Actions da HTTP 500 (dic-2026). Se reactiva quitándolo de aquí.
-    "Palacio de la Prensa": "https://palaciodelaprensa.com/",
 }
 
 ACTIVAS: dict[str, type[Scraper]] = {
