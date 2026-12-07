@@ -37,6 +37,14 @@ def parse_portada(html: str) -> list[dict]:
     return list(pelis.values())
 
 
+def _precio(v) -> float | None:
+    try:
+        x = float(str(v).replace(",", "."))
+    except (TypeError, ValueError):
+        return None
+    return x if 0 <= x < 100 else None
+
+
 def parse_eventos(
     html: str, cine: Cine, poster: str | None = None, titulo: str | None = None
 ) -> list[Sesion]:
@@ -61,6 +69,7 @@ def parse_eventos(
                 url=oferta.get("url") or peli.get("@id"),
                 poster=poster or jsonld.imagen(peli),
                 duracion_min=jsonld.duracion_min(peli.get("duration")),
+                precio=_precio(oferta.get("price")),
             )
         )
     return out
