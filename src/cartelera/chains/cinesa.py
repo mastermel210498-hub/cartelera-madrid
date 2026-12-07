@@ -25,6 +25,8 @@ from .base import Ctx, Scraper
 BASE = "https://www.cinesa.es"
 FILM = "li.v-showtime-picker-film-list__item"
 DATE_BTN = "button.v-date-picker-date__button"
+# Días aún sin venta: la web los pinta con --inactive y no se pueden pulsar (timeouts de 15 s).
+DATE_BTN_ACTIVO = f"{DATE_BTN}:not(.v-date-picker-date__button--inactive)"
 
 
 def parse_pagina(html: str, cine: Cine) -> list[Sesion]:
@@ -119,12 +121,12 @@ class Cinesa(Scraper):
                 self.log.warning("%s: no carga el selector de fechas", cine.nombre)
                 await ctx.fetch.dump_page(page, f"cinesa_{cine.id}_error")
                 return res
-            n = min(await page.locator(DATE_BTN).count(), ctx.dias)
+            n = min(await page.locator(DATE_BTN_ACTIVO).count(), ctx.dias)
             for i in range(n):
                 try:
                     if i:
                         await _cerrar_popup(page)
-                        await page.locator(DATE_BTN).nth(i).click(timeout=15_000)
+                        await page.locator(DATE_BTN_ACTIVO).nth(i).click(timeout=15_000)
                     await page.wait_for_load_state("networkidle", timeout=20_000)
                     await page.wait_for_timeout(600)
                     html = await page.content()
