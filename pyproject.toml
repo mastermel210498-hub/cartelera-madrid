@@ -12,6 +12,7 @@ dependencies = [
   "beautifulsoup4>=4.12",
   "lxml>=5",
   "pydantic>=2.6",
+  "tzdata; sys_platform == 'win32'",
 ]
 
 [project.optional-dependencies]
