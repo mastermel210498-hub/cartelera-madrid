@@ -10,7 +10,10 @@ Dos fuentes, en este orden:
 Reglas conservadoras: si una sesión es especial (ópera, coloquio, sesión especial…) y la cadena
 no publica precio para ese tipo de sesión, NO se pone precio (puede costar distinto).
 Precio = entrada general para un adulto, sin carnés ni socios. Las cadenas que no publican
-precio fuera de la compra (Cinesa, Yelmo, Ocine…) quedan sin precio.
+precio fuera de la compra (Yelmo, Kinépolis…) quedan sin precio (o con aproximado, abajo).
+
+4. Promociones (`PROMOS`): descuentos de cadena que no se pueden poner en cada sesión (sólo
+   en taquilla, para socios o colectivos). Se listan en la ficha del cine y en /cine-barato/.
 
 3. Aproximado (`APROX`): cines que no publican precio fuera de la compra. Importe de referencia
    de la entrada general, mirado a mano en una fecha concreta. Se muestra como «≈ X € aprox.»,
@@ -120,6 +123,27 @@ def _conde_duque(p: Pase):
     return 10.80, None
 
 
+def _ocine(laborable: float, miercoles: float, finde: float, matinal: float) -> Regla:
+    """Ocine: misma tabla en los 4 cines, distintos importes.
+
+    «Viernes, vísperas y festivos» (sábado = víspera de domingo); «Matinales» = pases de mañana
+    (en los datos todos empiezan antes de las 13:00 y los de tarde desde las 15:00: corte a las 14:00).
+    El precio de miércoles NO vale para películas que se estrenan ese miércoles: no lo sabemos
+    distinguir, así que se avisa en la etiqueta.
+    """
+    def regla(p: Pase):
+        if p.eventos:
+            return None
+        alto = p.festivo or p.vispera or p.wd in (V, S, D)
+        opciones = [(finde, None) if alto else (laborable, None)]
+        if p.wd == X and not alto:
+            opciones.append((miercoles, "Miércoles (salvo estrenos)"))
+        if p.minutos < 14 * 60:
+            opciones.append((matinal, "Matinal"))
+        return min(opciones, key=lambda o: o[0])
+    return regla
+
+
 @dataclass
 class Tarifa:
     regla: Regla
@@ -127,6 +151,7 @@ class Tarifa:
     url: str              # página donde la cadena publica la tabla
     importes: set[float]  # importes que deben seguir apareciendo en esa página
     verificado: str       # fecha de la última revisión a mano de las reglas
+    vigilar: bool = True  # False: la página es una SPA sin los importes en el HTML; se revisa a mano
 
 
 TARIFAS: dict[str, Tarifa] = {
@@ -143,6 +168,19 @@ TARIFAS: dict[str, Tarifa] = {
     "Conde Duque": Tarifa(_conde_duque, {"conde-duque-morasol"},
                           "https://www.condeduquemorasol.com/index?pag=promociones",
                           {10.80, 5.90, 7.90}, "2026-12-07"),
+    # Ocine: «Precios y promociones» de cada cine (SPA, los importes no están en el HTML → a mano).
+    "Ocine X-Madrid": Tarifa(_ocine(9.40, 7.20, 10.40, 7.90), {"ocine-urban-xmadrid"},
+                             "https://ocineurbanxmadrid.es/precios-y-promociones",
+                             {9.40, 7.20, 10.40, 7.90}, "2026-12-07", vigilar=False),
+    "Ocine Caleido": Tarifa(_ocine(11.70, 9.20, 12.70, 8.70), {"ocine-urban-caleido"},
+                            "https://ocineurbancaleido.es/precios-y-promociones",
+                            {11.70, 9.20, 12.70, 8.70}, "2026-12-07", vigilar=False),
+    "Ocine Quadernillos": Tarifa(_ocine(8.90, 5.50, 9.30, 6.50), {"ocine-quadernillos"},
+                                 "https://ocinequadernillos.es/precios-y-promociones",
+                                 {8.90, 5.50, 9.30, 6.50}, "2026-12-07", vigilar=False),
+    "Ocine Plaza Éboli": Tarifa(_ocine(7.90, 5.50, 8.80, 6.50), {"ocine-plaza-eboli"},
+                                "https://ocineplazaeboli.es/precios-y-promociones",
+                                {7.90, 5.50, 8.80, 6.50}, "2026-12-07", vigilar=False),
 }
 _POR_CINE: dict[str, Tarifa] = {cid: t for t in TARIFAS.values() for cid in t.cines}
 
@@ -233,6 +271,9 @@ async def verificar(fetch) -> dict[str, dict]:
     """
     out: dict[str, dict] = {}
     for cadena, tarifa in TARIFAS.items():
+        if not tarifa.vigilar:
+            out[cadena] = {"ok": None, "manual": True, "verificado": tarifa.verificado}
+            continue
         try:
             texto = re.sub(r"<[^>]+>", " ", await fetch.get_text(tarifa.url))
         except Exception as e:  # la web caída no es un cambio de tarifas
@@ -244,3 +285,58 @@ async def verificar(fetch) -> dict[str, dict]:
             log.warning("Tarifas %s: la web ya no muestra %s € (%s). Revisa la regla en precios.py",
                         cadena, ", ".join(f"{x:.2f}" for x in faltan), tarifa.url)
     return out
+
+
+@dataclass
+class Promo:
+    texto: str        # qué es y cuánto cuesta
+    condiciones: str  # quién / cuándo / dónde
+    url: str
+    para: str         # "todos" (cualquiera), "socios" (registro/club) o "colectivo" (+65, estudiantes…)
+
+
+_SENIOR = "Programa Cine Sénior del Ministerio de Cultura, hasta jul-2027 o fin de la subvención"
+# Por cadena (o por id de cine, para lo que sólo vale en un cine). Revisado a mano: 2026-12-07.
+PROMOS: dict[str, list[Promo]] = {
+    "Odeon": [
+        Promo("Odeon Days: miércoles a 5,50 €", "Sólo en taquilla. No festivos ni películas que se estrenan ese "
+              "miércoles; no acumulable; 3D y suplementos aparte", "https://odeonmulticines.com/promotions", "todos"),
+        Promo("Mayores de 65: 4 €", "De lunes a jueves", "https://odeonmulticines.com/promotions", "colectivo"),
+    ],
+    "Yelmo": [
+        Promo("Miércoles movieyelmo: 6,90 €", "Hay que ser cliente movieyelmo (registro gratuito)",
+              "https://cineyelmo.com/es", "socios"),
+        Promo("Martes a 2 € para mayores de 65", _SENIOR, "https://cineyelmo.com/es", "colectivo"),
+    ],
+    "Cinesa": [
+        Promo("Martes a 2 € para mayores de 65", _SENIOR, "https://www.cinesa.es/promociones/", "colectivo"),
+        Promo("Lunes universitarios: 6 €", "Con carné universitario", "https://www.cinesa.es/promociones/",
+              "colectivo"),
+        Promo("1 € menos por entrada comprando online", "Web y app (ya incluido en el precio que mostramos)",
+              "https://www.cinesa.es/promociones/", "todos"),
+        Promo("Día del socio myCINESA: lunes, martes y jueves con descuento", "Socios myCINESA (registro "
+              "gratuito); hasta el 10-dic-2026", "https://www.cinesa.es/promociones/", "socios"),
+    ],
+    "Kinépolis": [
+        Promo("Martes a 2 € para mayores de 65", _SENIOR + ". No en IMAX, 4DX ni ScreenX",
+              "https://kinepolis.es/content/martes-2eu-con-cine-senior/", "colectivo"),
+    ],
+    "mk2-palacio-de-hielo": [
+        Promo("Martes a 2 € para mayores de 65", "Con DNI. No en preestrenos, coloquios ni 3D",
+              "https://www.mk2palaciodehielo.es/es/promos", "colectivo"),
+    ],
+    "Ocine": [
+        Promo("Tarjeta Fidelity: hasta 2 € menos por entrada", "Registro gratuito; importe según el cine",
+              "https://ocineurbanxmadrid.es/fidelity/ventajas-fidelity", "socios"),
+    ],
+    "ocine-quadernillos": [
+        Promo("Lunes a 3,90 €", "Selección de películas y horarios que el cine publica cada semana "
+              "(los marcamos en la cartelera)", "https://ocinequadernillos.es/lunes-a-3-90", "todos"),
+        Promo("Fidelity: todos los días 6,50 €", "Registro gratuito",
+              "https://ocinequadernillos.es/precios-y-promociones", "socios"),
+    ],
+}
+
+
+def promos_de(cine_id: str, cadena: str) -> list[Promo]:
+    return PROMOS.get(cadena, []) + PROMOS.get(cine_id, [])

@@ -116,6 +116,8 @@ def unificar(sesiones: list[Sesion]) -> tuple[list[dict], list[dict]]:
             c["pr"], c["px"], c["r"] = 0, 1, "Gratis"
         elif s.precio is not None:
             c["pr"], c["px"] = round(s.precio, 2), 1
+            if s.rebaja:
+                c["r"] = s.rebaja
         compactas.append(c)
     aplicar_precios(compactas)
 

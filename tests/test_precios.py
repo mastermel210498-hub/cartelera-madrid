@@ -134,3 +134,62 @@ def test_cines_solo_enlace_llevan_precio_aproximado(tmp_path):
     assert por_id["odeon-alcala-norte"]["enlace"] and por_id["odeon-alcala-norte"]["aprox"] == 7.50
     assert por_id["kinepolis-ciudad-de-la-imagen"]["aprox"] == 12.20
     assert "aprox" not in por_id["odeon-sambil"]
+
+
+def test_ocine_tabla_por_cine_matinal_miercoles_y_visperas():
+    x = "ocine-urban-xmadrid"
+    s = [ses(x, "2026-12-09T12:00"),   # miércoles matinal: gana el más barato (miércoles 7,20)
+         ses(x, "2026-12-09T18:00"),   # miércoles tarde
+         ses(x, "2026-12-10T18:00"),   # jueves laborable
+         ses(x, "2026-12-11T18:00"),   # viernes
+         ses(x, "2026-12-12T12:00"),   # sábado matinal
+         ses(x, "2026-12-24T18:00")]   # jueves víspera de Navidad
+    aplicar(s)
+    assert [(c["pr"], c.get("r")) for c in s] == [
+        (7.20, "Miércoles (salvo estrenos)"), (7.20, "Miércoles (salvo estrenos)"), (9.40, None),
+        (10.40, None), (7.90, "Matinal"), (10.40, None)]
+    q = [ses("ocine-quadernillos", "2026-12-09T18:00"), ses("ocine-plaza-eboli", "2026-12-10T18:00"),
+         ses("ocine-urban-caleido", "2026-12-13T12:00")]
+    aplicar(q)
+    assert [c["pr"] for c in q] == [5.50, 7.90, 8.70]
+
+
+def test_ocine_lunes_a_390_quadernillos():
+    from datetime import datetime
+
+    from cartelera.chains.ocine import parse_lunes, poner_lunes
+    from cartelera.models import Sesion
+    texto = """Lunes a 3'90€ en Ocine Quadernillos
+Películas disponibles el 14 de diciembre, PRÓXIMAMENTE
+Películas y horarios para el lunes 7 de diciembre de 2026
+Ratones al ataque
+Género: infantil / apta
+Una familia de ratones…
+15:40h
+Spider-Man: Brand New Day
+(versión especial con contenido adicional)
+Género: acción / 12 años
+Han pasado cuatro años…
+16:10h"""
+    dia, pases = parse_lunes(texto)
+    assert dia == date(2026, 12, 7)
+    assert pases == [("Ratones al ataque", "15:40"), ("Spider-Man: Brand New Day", "16:10")]
+    c = "ocine-quadernillos"
+    ss = [Sesion(cine_id=c, titulo="Ratones al ataque: Operación Navidad", inicio=datetime(2026, 12, 7, 15, 40)),
+          Sesion(cine_id=c, titulo="Ahora los suegros son ellos", inicio=datetime(2026, 12, 7, 15, 40)),
+          Sesion(cine_id=c, titulo="SPIDER-MAN: BRAND NEW DAY", inicio=datetime(2026, 12, 7, 16, 10)),
+          Sesion(cine_id=c, titulo="Ratones al ataque", inicio=datetime(2026, 12, 14, 15, 40))]
+    assert poner_lunes(ss, dia, pases) == 2
+    assert [s.precio for s in ss] == [3.90, None, 3.90, None]
+    assert ss[0].rebaja == "Lunes a 3,90 €"
+
+
+def test_promos_en_ficha_y_cine_barato():
+    from cartelera.precios import promos_de
+    from cartelera.sitio import promos_html
+    p = promos_de("odeon-alcala-norte", "Odeon")
+    assert any("5,50" in x.texto and "taquilla" in x.condiciones.lower() for x in p)
+    h = promos_html(p)
+    assert "Odeon Days" in h and "para todos" in h and "odeonmulticines.com/promotions" in h
+    assert any("3,90" in x.texto for x in promos_de("ocine-quadernillos", "Ocine"))
+    assert promos_html([]) == ""

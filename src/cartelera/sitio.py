@@ -24,7 +24,7 @@ from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 from pathlib import Path
 
-from .precios import APROX, BARATO
+from .precios import APROX, BARATO, PROMOS, promos_de
 
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 MESES = ["", "enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
@@ -171,6 +171,21 @@ def aprox_cine(cid: str) -> str:
     return (f'\n<p>Entrada general: <span class="tag pr aprox">≈ {e(precio_txt(ap.precio))} aprox.</span> '
             f'<small class="muted">Precio aproximado, no oficial ({e(ap.fuente)}, consultado el '
             f'{e(ap.consultado)}). Confírmalo en su web.</small></p>')
+
+
+_PARA = {"todos": "para todos", "socios": "con registro/socio", "colectivo": "colectivos"}
+
+
+def promos_html(promos, h: str = "h3") -> str:
+    """Lista de promociones con sus condiciones (no se pueden poner en cada sesión)."""
+    if not promos:
+        return ""
+    lis = "".join(
+        f'<li><strong>{e(p.texto)}</strong> <span class="tag {"r" if p.para == "todos" else ""}">'
+        f'{e(_PARA[p.para])}</span><br><small class="muted">{e(p.condiciones)} · '
+        f'<a href="{e(p.url)}" rel="noopener" target="_blank">ver condiciones ↗</a></small></li>'
+        for p in sorted(promos, key=lambda p: (p.para != "todos", p.para)))
+    return f'\n<{h}>Promociones y descuentos</{h}>\n<ul class="glosario">{lis}</ul>'
 
 
 def precio_txt(x: float) -> str:
@@ -394,7 +409,7 @@ La vimos en cartelera por última vez el {e(fecha_larga(h['ultima']))}.</p>
             cuerpo = f"""{nav}<article class="card ficha"><div><h2>{e(cine['nombre'])}</h2>
 <p class="meta">{e(cine['cadena'])} · {e(loc)}</p>
 <p>Consulta la cartelera y los horarios de {e(cine['nombre'])} directamente en
-<a href="{e(web)}" rel="noopener" target="_blank">la web de {e(cine['cadena'])} ↗</a>.</p>{aprox_cine(cid)}
+<a href="{e(web)}" rel="noopener" target="_blank">la web de {e(cine['cadena'])} ↗</a>.</p>{aprox_cine(cid)}{promos_html(promos_de(cid, cine['cadena']))}
 <p>Otros cines cerca: <a href="../../zona/{e(cine.get('zona', ''))}/">cines en {e(zona)}</a>.</p></div></article>"""
             desc = f"Cartelera y horarios de {cine['nombre']} ({cine['cadena']}) en {loc}."
             evs = []
@@ -414,6 +429,7 @@ La vimos en cartelera por última vez el {e(fecha_larga(h['ultima']))}.</p>
                     f"sesiones en VOSE y enlace a la compra de entradas.")
             cuerpo = f"""{nav}<article class="card ficha"><div><h2>Cartelera de {e(cine['nombre'])}</h2>
 <p class="meta">{e(cine['cadena'])} · {e(loc)} · {npel} películas · <a href="{e(web)}" rel="noopener" target="_blank">web del cine ↗</a></p>
+{promos_html(promos_de(cid, cine['cadena']))}
 {''.join(bloques)}
 <p>Otros cines cerca: <a href="../../zona/{e(cine.get('zona', ''))}/">cines en {e(zona)}</a>.</p></div></article>"""
             evs = [(x, pelis[pid], cine) for d in porDia.values() for pid, ss in d.items() for x in ss]
@@ -547,6 +563,9 @@ reunimos todas: {e(", ".join(tipos)) or "—"}.</p>
             n_esp > 0,
         ),
     }
+    promos_cadenas = "".join(
+        f'<h4>{e(k if k not in cines else cines[k]["nombre"])}</h4>' + promos_html(v, "h5").split("</h5>", 1)[1]
+        for k, v in PROMOS.items())
     tematicas["cine-barato"] = (
         "Cine barato en Madrid: día del espectador y entradas a 6 € o menos",
         f"{n_barato} sesiones de cine a {precio_txt(BARATO)} o menos esta semana en Madrid: día del espectador, "
@@ -557,10 +576,13 @@ reunimos todas: {e(", ".join(tipos)) or "—"}.</p>
 sesiones gratuitas.</p>
 <p>El precio es el de la <strong>entrada general</strong> según la tarifa que publica cada cine (descuentos de
 carnés, socios o mayores aparte). Tenemos en cuenta los festivos de Madrid, pero confírmalo siempre en la web del
-cine antes de comprar. Cines con precio: {e(", ".join(cines_con_precio)) or "—"}. Cinesa, Yelmo, Ocine y otras
-cadenas no publican el precio fuera de la compra, así que aquí no aparecen.</p>
+cine antes de comprar. Cines con precio: {e(", ".join(cines_con_precio)) or "—"}. Yelmo, Kinépolis, Odeon y otras
+cadenas no publican el precio fuera de la compra, así que aquí no aparecen sus sesiones: mira abajo sus promociones.</p>
 <p>¿Quieres verlo por hora o cerca de ti? Usa la <a href="../#barato=1">cartelera con el filtro «Más baratas»</a>.</p>
-{barato_html or "<p>No hay sesiones baratas estos días.</p>"}""",
+{barato_html or "<p>No hay sesiones baratas estos días.</p>"}
+<h3>Promociones de las cadenas</h3>
+<p>Descuentos que no podemos poner sesión a sesión porque son sólo en taquilla, para socios (registro gratuito) o
+para colectivos. Revisados a mano; confirma las condiciones en cada enlace.</p>{promos_cadenas}""",
         n_barato > 0,
     )
     for ruta, (titulo, desc, cuerpo, con_ads) in tematicas.items():

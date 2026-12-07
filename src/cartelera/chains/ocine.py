@@ -17,7 +17,7 @@ from urllib.parse import urlparse
 from bs4 import BeautifulSoup
 
 from ..models import Cine, Sesion
-from ..normalize import limpiar_titulo
+from ..normalize import limpiar_titulo, slugify
 from ..timeutil import combine, parse_hhmm
 from .base import Ctx, Scraper
 
@@ -75,6 +75,50 @@ def parse_detalle(html: str, cine: Cine, dia: date, titulo: str, url: str) -> li
     return out
 
 
+_MESES = {m: i for i, m in enumerate(
+    "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split(), 1)}
+_LUNES_DIA = re.compile(r"horarios para el lunes (\d{1,2}) de (\w+) de (\d{4})", re.I)
+_HORA_H = re.compile(r"^(\d{1,2}):(\d{2})\s*h?$")
+LUNES_PRECIO = 3.90
+LUNES_ETIQUETA = "Lunes a 3,90 €"
+
+
+def parse_lunes(texto: str) -> tuple[date | None, list[tuple[str, str]]]:
+    """Página «Lunes a 3'90€» de Quadernillos (texto visible): día y [(título, "HH:MM")].
+
+    Cada película: título, «Género: …», sinopsis, «15:40h». El título es la línea antes de «Género:».
+    """
+    m = _LUNES_DIA.search(texto)
+    dia = None
+    if m and m.group(2).lower() in _MESES:
+        dia = date(int(m.group(3)), _MESES[m.group(2).lower()], int(m.group(1)))
+    lineas = [x.strip() for x in texto.splitlines() if x.strip()]
+    out, titulo = [], None
+    for i, ln in enumerate(lineas):
+        if ln.lower().startswith("género:") and i:
+            titulo = lineas[i - 1]
+            if titulo.startswith("(") and i > 1:  # «(versión especial…)» debajo del título
+                titulo = lineas[i - 2]
+        elif titulo and (h := _HORA_H.match(ln)):
+            out.append((titulo, f"{int(h.group(1)):02d}:{h.group(2)}"))
+    return dia, out
+
+
+def _clave(t: str) -> str:
+    return slugify(limpiar_titulo(t).titulo)[:12]
+
+
+def poner_lunes(sesiones: list[Sesion], dia: date, pases: list[tuple[str, str]]) -> int:
+    """Precio exacto 3,90 € a los pases de la lista (mismo día, misma hora y título parecido)."""
+    quiere = {(hhmm, _clave(t)) for t, hhmm in pases}
+    n = 0
+    for s in sesiones:
+        if s.inicio.date() == dia and (s.inicio.strftime("%H:%M"), _clave(s.titulo)) in quiere:
+            s.precio, s.rebaja = LUNES_PRECIO, LUNES_ETIQUETA
+            n += 1
+    return n
+
+
 class Ocine(Scraper):
     cadena = "Ocine"
     usa_navegador = True
@@ -115,7 +159,26 @@ class Ocine(Scraper):
                         res.extend(parse_detalle(await page.content(), cine, d, p["titulo"], url))
                 except Exception as e:
                     self.log.warning("%s / %s: %s", cine.nombre, p["titulo"], e)
+            if cine.id == "ocine-quadernillos":
+                await self._lunes(page, cine, res)
         return res
+
+    async def _lunes(self, page, cine: Cine, res: list[Sesion]) -> None:
+        """Quadernillos publica cada semana qué pases del lunes cuestan 3,90 €."""
+        url = cine.web.rstrip("/") + "/lunes-a-3-90"
+        try:
+            await page.goto(url, wait_until="domcontentloaded")
+            await page.wait_for_function("() => /horarios para el lunes/i.test(document.body.innerText)",
+                                         timeout=30_000)
+            dia, pases = parse_lunes(await page.inner_text("body"))
+        except Exception as e:
+            self.log.warning("%s: no se pudo leer «Lunes a 3,90»: %s", cine.nombre, e)
+            return
+        if dia and pases:
+            n = poner_lunes(res, dia, pases)
+            self.log.info("%s: lunes %s a 3,90 € → %d/%d pases", cine.nombre, dia, n, len(pases))
+            if n < len(pases):
+                self.log.warning("%s: %d pases de «Lunes a 3,90» sin casar", cine.nombre, len(pases) - n)
 
     async def scrape(self, ctx: Ctx) -> list[Sesion]:
         async def uno(c: Cine) -> list[Sesion]:

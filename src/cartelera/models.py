@@ -37,6 +37,7 @@ class Sesion(BaseModel):
     duracion_min: int | None = None
     precio: float | None = None  # € de la entrada general, si la cadena lo publica en la sesión
     gratis: bool = False  # sesión de entrada libre/gratuita
+    rebaja: str | None = None  # etiqueta de la promo que fija `precio` («Lunes a 3,90 €»…)
 
     @field_validator("titulo")
     @classmethod
