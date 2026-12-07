@@ -47,7 +47,6 @@ TODAS: dict[str, type[Scraper]] = {
 # desde nov-2026). No se scrapean: la web enlaza a sus horarios. Se reactivan quitándolas
 # de aquí si dan permiso o un feed.
 SOLO_ENLACE: dict[str, str] = {
-    "Cinesa": "https://www.cinesa.es/peliculas/",
     "Kinépolis": "https://kinepolis.es/",
     "Odeon": "https://odeonmulticines.com/",
 }
@@ -62,7 +61,10 @@ ACTIVAS: dict[str, type[Scraper]] = {
 # runs de Actions no las ejecutan y conservan sus datos previos.
 # Berlanga y Verdi: desde Actions devuelven 0 pases (Verdi, timeouts de 60 s); en local salen bien
 # (Berlanga 2, Verdi 82 en 1,7 s; 7-dic).
-SOLO_LOCAL: set[str] = {"yelmo", "berlanga", "verdi"}
+# Cinesa: Cloudflare bloquea al runner; desde la IP de RTVE sale bien (750 pases en 2 días, 7-dic)
+# y su robots.txt lo permite (Allow: /). Kinépolis y Odeon dan 403 al cliente automático también
+# desde la IP de RTVE (bloqueo por huella de bot, no por IP): siguen en SOLO_ENLACE.
+SOLO_LOCAL: set[str] = {"yelmo", "berlanga", "verdi", "cinesa"}
 CADENAS_LOCALES: set[str] = {TODAS[k].cadena for k in SOLO_LOCAL}
 
 # Lo que ejecuta `cartelera` sin -c (es decir, Actions)
