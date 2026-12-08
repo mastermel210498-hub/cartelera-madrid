@@ -248,7 +248,7 @@
 "el-mal-padre": {
 "primera": "2026-11-17",
 "titulo": "El mal padre",
-"ultima": "2026-12-13",
+"ultima": "2026-12-14",
 "poster": "https://image.tmdb.org/t/p/w342/6mkvrIjJ7913uXrUuTpaER7cijQ.jpg"
 },
 "dersu-uzala-el-cazador": {
@@ -713,7 +713,7 @@
 "todos-somos-gaza": {
 "primera": "2026-12-10",
 "titulo": "Todos somos gaza",
-"ultima": "2026-12-14",
+"ultima": "2026-12-10",
 "poster": "https://image.tmdb.org/t/p/w342/qVd2RjrpLLwTju9zjDxmsB5WZgV.jpg"
 },
 "meditar": {
@@ -1477,5 +1477,11 @@
 "titulo": "SECRET FLASHBACK (14 Diciembre 2026)",
 "ultima": "2026-12-14",
 "poster": "https://www.cinesa.es/media/bsdbv24z/star_icon-1.svg?width=24&height=24&rxy=0.5%2C0.5"
+},
+"palestina-en-pantalla-todos-somos-gaza": {
+"primera": "2026-12-14",
+"titulo": "Palestina en pantalla: Todos somos Gaza",
+"ultima": "2026-12-14",
+"poster": "https://cinesembajadores.es/wp-content/uploads/2026/12/CARTEL-TODOSOMOSGAZA-A3-scaled-1-280x400.jpg"
 }
 }
