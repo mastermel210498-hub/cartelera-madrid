@@ -5,7 +5,7 @@
 # Lo lanza la tarea programada "Cartelera Yelmo" (L-V 12:00), que crea
 # scripts\instalar_yelmo_local.ps1. Log: %LOCALAPPDATA%\cartelera\yelmo_AAAA-MM-DD.log
 #
-# TEMPORAL: ahora corre en el portatil de RTVE; pasara al PC personal.
+# Se puede lanzar a mano desde cualquier PC Windows con IP espanola.
 
 $ErrorActionPreference = 'Stop'
 $repo = Split-Path -Parent $PSScriptRoot
