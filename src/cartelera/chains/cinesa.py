@@ -158,12 +158,20 @@ class Cinesa(Scraper):
             await page.goto(cine.web, wait_until="domcontentloaded", timeout=60_000)
             await _rechazar_cookies(page)
             await _cerrar_popup(page)
-            try:
-                await page.wait_for_selector(DATE_BTN, timeout=45_000)
-            except Exception:
-                self.log.warning("%s: no carga el selector de fechas", cine.nombre)
-                await ctx.fetch.dump_page(page, f"cinesa_{cine.id}_error")
-                return res
+            for intento in (1, 2):
+                try:
+                    await page.wait_for_selector(DATE_BTN, timeout=45_000)
+                    break
+                except Exception:
+                    if intento == 2:
+                        self.log.warning("%s: no carga el selector de fechas", cine.nombre)
+                        await ctx.fetch.dump_page(page, f"cinesa_{cine.id}_error")
+                        return res
+                    # A veces la página se queda a medio cargar (La Gavia, La Moraleja): se recarga una vez
+                    self.log.info("%s: el selector de fechas no aparece, recargo", cine.nombre)
+                    await page.reload(wait_until="domcontentloaded", timeout=60_000)
+                    await _rechazar_cookies(page)
+                    await _cerrar_popup(page)
             n = min(await page.locator(DATE_BTN_ACTIVO).count(), ctx.dias)
             for i in range(n):
                 try:
@@ -175,7 +183,8 @@ class Cinesa(Scraper):
                         except Exception:
                             # En algunos cines el carrusel de días queda tapado por el bloque de horarios
                             # o fuera de la pantalla (días 4-6): se centra el botón y se pulsa por JS.
-                            await btn.evaluate("b => { b.scrollIntoView({block: 'center', inline: 'center'}); b.click(); }")
+                            await btn.evaluate("b => { b.scrollIntoView({block: 'center', inline: 'center'}); b.click(); }",
+                                               timeout=10_000)  # si el botón ya no existe, no esperar 30 s
                     await page.wait_for_load_state("networkidle", timeout=20_000)
                     await page.wait_for_timeout(600)
                     html = await page.content()
