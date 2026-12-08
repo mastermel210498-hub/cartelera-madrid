@@ -7,7 +7,7 @@
 # La lista de cadenas sale de chains.SOLO_LOCAL: si se añade una, no hay que tocar este script.
 # Log: ~/.local/state/cartelera/locales_AAAA-MM-DD.log
 #
-# TEMPORAL: servidor .97 del equipo de datos hasta tener una Raspberry Pi en casa.
+# Corre en una máquina Linux con IP española (temporal hasta tener una Raspberry Pi en casa).
 
 set -euo pipefail
 
@@ -36,7 +36,7 @@ git add docs/data
 if git diff --cached --quiet; then
     echo "Sin cambios en los datos"
 else
-    git commit -m "datos: locales ($(hostname -s)) $(date '+%F %H:%M')"
+    git commit -m "datos: locales $(date '+%F %H:%M')"
     git pull --rebase --autostash -X theirs   # si Actions tocó los mismos JSON, gana este run
     git push
 fi
