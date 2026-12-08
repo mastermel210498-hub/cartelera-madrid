@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T01:25",
+ "generado": "2026-12-08T05:32",
  "dias": [
   "2026-12-08",
   "2026-12-09",
@@ -13,74 +13,67 @@
   "Zoco": {
    "ok": true,
    "sesiones": 42,
-   "segundos": 0.3
+   "segundos": 0.5
   },
   "Callao": {
    "ok": true,
    "sesiones": 5,
-   "segundos": 0.8
+   "segundos": 1.1
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 14,
-   "segundos": 1.4
+   "segundos": 1.9
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 27,
-   "segundos": 1.9
+   "segundos": 2.7
   },
   "Renoir": {
    "ok": true,
    "sesiones": 222,
-   "segundos": 2.6
-  },
-  "Círculo de Bellas Artes": {
-   "ok": true,
-   "sesiones": 22,
-   "segundos": 3.6
+   "segundos": 3.1
   },
   "Golem": {
    "ok": true,
    "sesiones": 51,
-   "segundos": 5.1
+   "segundos": 3.4
   },
-  "Conde Duque": {
+  "Círculo de Bellas Artes": {
    "ok": true,
-   "sesiones": 75,
-   "segundos": 9.3
+   "sesiones": 22,
+   "segundos": 5.4
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 221,
+   "segundos": 7.1
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 5,
-   "segundos": 9.5
+   "segundos": 9.1
+  },
+  "Conde Duque": {
+   "ok": true,
+   "sesiones": 75,
+   "segundos": 10.1
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 68,
-   "segundos": 22.1
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 66,
-   "segundos": 102.2
+   "segundos": 28.7
   },
   "Ocine": {
    "ok": true,
    "sesiones": 421,
-   "segundos": 106.4
+   "segundos": 95.7
   },
   "Capitol": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 182.1
-  },
-  "Cinesa": {
-   "ok": true,
-   "sesiones": 2837,
-   "segundos": 96.4,
-   "no_ejecutada": true,
-   "reutilizadas": 2837
+   "segundos": 184.2
   },
   "Verdi": {
    "ok": true,
@@ -89,12 +82,12 @@
    "no_ejecutada": true,
    "reutilizadas": 72
   },
-  "Berlanga": {
+  "Cinesa": {
    "ok": true,
-   "sesiones": 2,
-   "segundos": 0.6,
+   "sesiones": 2837,
+   "segundos": 96.4,
    "no_ejecutada": true,
-   "reutilizadas": 2
+   "reutilizadas": 2837
   },
   "Yelmo": {
    "ok": true,
@@ -102,6 +95,13 @@
    "segundos": 100.3,
    "no_ejecutada": true,
    "reutilizadas": 1596
+  },
+  "Berlanga": {
+   "ok": true,
+   "sesiones": 2,
+   "segundos": 0.6,
+   "no_ejecutada": true,
+   "reutilizadas": 2
   }
  },
  "cines": [
@@ -134,6 +134,16 @@
    "web": "https://www.cinesrenoir.com/cine/renoir-plaza-de-espana/cartelera/",
    "zona": "centro",
    "localidad": "Madrid (Moncloa-Aravaca)"
+  },
+  {
+   "id": "mk2-palacio-de-hielo",
+   "nombre": "MK2 Palacio de Hielo",
+   "cadena": "MK2",
+   "lat": 40.463319,
+   "lon": -3.635767,
+   "web": "https://www.mk2palaciodehielo.es/es/cartelera",
+   "zona": "este",
+   "localidad": "Madrid (Hortaleza)"
   },
   {
    "id": "mk2-cine-paz",
@@ -662,6 +672,12 @@
    ]
   },
   {
+   "id": "7th-jazz-canciones-de-oscar",
+   "titulo": "7th JAZZ: Canciones de oscar",
+   "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004hn.jpg",
+   "duracion": 90
+  },
+  {
    "id": "adolescencia-sexo-y-muerte-en-campamento-miasma",
    "titulo": "Adolescencia sexo y muerte en campamento miasma",
    "poster": "https://image.tmdb.org/t/p/w342/8UTCpwvHxWPllCJ7YnaCbffmYyD.jpg",
@@ -809,6 +825,12 @@
    "duracion": 112
   },
   {
+   "id": "cortos-en-el-cine-el-dia-mas-corto",
+   "titulo": "Cortos en el cine: el día más corto",
+   "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004tn.jpg",
+   "duracion": 125
+  },
+  {
    "id": "cuando-el-guion-impulsa-la-tecnologia-seminario-impartido-por-priit-y-olga-parn",
    "titulo": "Cuando el guion impulsa la tecnología: Seminario impartido por Priit y Olga Pärn"
   },
@@ -834,6 +856,7 @@
    "id": "desposados",
    "titulo": "Desposados",
    "poster": "https://image.tmdb.org/t/p/w342/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
+   "duracion": 87,
    "generos": [
     "Comedia"
    ]
@@ -999,7 +1022,7 @@
    "id": "el-gato-con-sombrero",
    "titulo": "El gato con sombrero",
    "poster": "https://image.tmdb.org/t/p/w342/8TW5oOMZbxaMFVgletpW0bxd2Aa.jpg",
-   "duracion": 108,
+   "duracion": 105,
    "generos": [
     "Animación",
     "Fantasía",
@@ -1422,7 +1445,7 @@
    "id": "los-juegos-del-hambre-amanecer-en-la-cosecha",
    "titulo": "Los juegos del hambre: Amanecer en la cosecha",
    "poster": "https://image.tmdb.org/t/p/w342/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
-   "duracion": 150,
+   "duracion": 157,
    "generos": [
     "Ciencia ficción",
     "Acción",
@@ -1845,6 +1868,12 @@
    "poster": "https://film-cdn.moviexchange.com/api/cdn/release/ffb7c620-9f8b-48a5-b9c2-c483150d1351/media/Poster?width=400"
   },
   {
+   "id": "spider-man-brand-new-day-reestreno",
+   "titulo": "Spider-Man: Brand New Day (reestreno)",
+   "poster": "https://www.mk2palaciodehielo.es/data/fotos/spider.png",
+   "duracion": 154
+  },
+  {
    "id": "still-game",
    "titulo": "Still Game",
    "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/cine-1920x600-2026-12-03T161730.868.jpg",
@@ -1869,6 +1898,12 @@
    "titulo": "Taranta",
    "poster": "https://image.tmdb.org/t/p/w342/9oHDLGUSM3oCncBvNGrxn5Pe4Pb.jpg",
    "duracion": 74
+  },
+  {
+   "id": "teatro-infantil-la-principita",
+   "titulo": "Teatro infantil: La principita",
+   "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004g1.jpg",
+   "duracion": 60
   },
   {
    "id": "the-holiday-vacaciones",
@@ -1916,7 +1951,7 @@
   },
   {
    "id": "todos-somos-gaza",
-   "titulo": "Todos somos Gaza",
+   "titulo": "Todos somos gaza",
    "poster": "https://image.tmdb.org/t/p/w342/qVd2RjrpLLwTju9zjDxmsB5WZgV.jpg",
    "duracion": 106,
    "generos": [
