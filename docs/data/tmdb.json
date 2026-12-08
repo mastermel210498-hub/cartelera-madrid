@@ -3472,5 +3472,120 @@
 },
 "palestina-en-pantalla-todos-somos-gaza": {
 "no": "2026-12-08"
+},
+"cineforum-portico-de-la-cultura-emilio-peral-vega-presenta-la-bola-negra": {
+"no": "2026-12-08"
+},
+"clayface": {
+"id": 1400940,
+"titulo": "Clayface",
+"original": "Clayface",
+"sinopsis": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
+"generos": [
+"Terror",
+"Suspense",
+"Ciencia ficción"
+],
+"director": [
+"James Watkins"
+],
+"reparto": [
+"Tom Rhys Harries",
+"Naomi Ackie",
+"Eddie Marsan",
+"Max Minghella",
+"David Dencik",
+"Tim Faraday"
+],
+"estreno": "2026-10-19",
+"duracion": 109,
+"nota": 7.7,
+"poster": "https://image.tmdb.org/t/p/w342/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+"url": "https://www.themoviedb.org/movie/1400940"
+},
+"dos-dos": {
+"id": 27581,
+"titulo": "Los otros dos",
+"original": "The Other Guys",
+"sinopsis": "Allen Gamble y Terry Hoitz son un par de policías de Nueva York que viven a la sombra de los héroes del cuerpo, los superagentes Christopher Danson y P.K. Highsmith. Pero cuando las cosas se tuerzan en la gran manzana, esta peculiar pareja tendrá que levantar sus traseros del despacho de la comisaría y entrar en acción.",
+"generos": [
+"Comedia",
+"Acción",
+"Crimen"
+],
+"director": [
+"Adam McKay"
+],
+"reparto": [
+"Will Ferrell",
+"Mark Wahlberg",
+"Eva Mendes",
+"Michael Keaton",
+"Steve Coogan",
+"Ray Stevenson"
+],
+"estreno": "2010-08-06",
+"duracion": 107,
+"nota": 6.3,
+"poster": "https://image.tmdb.org/t/p/w342/bICF08SgTCMqqyDcTXBlupnEKQL.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/nHyri67CN6juBR6hmOefCn9oGf8.jpg",
+"url": "https://www.themoviedb.org/movie/27581"
+},
+"super-charlie": {
+"id": 1218032,
+"titulo": "Super Charlie",
+"original": "Super Charlie",
+"sinopsis": "Wille, de diez años, siempre ha soñado con convertirse en superhéroe y acabar con criminales junto a su padre policía. Sin embargo, su sueño se ve truncado con el nacimiento de su hermano pequeño, Charlie. El pequeño no solo acapara toda la atención, sino que Wille también descubre que Charlie tiene superpoderes...",
+"generos": [
+"Animación",
+"Familia",
+"Acción",
+"Comedia"
+],
+"director": [
+"Jon Holmberg"
+],
+"reparto": [
+"Orlando Wahlsteen",
+"Silas Strand",
+"Tuva Novotny",
+"Sven Björklund",
+"Joakim Jennefors",
+"Ulla Skoog"
+],
+"estreno": "2024-12-25",
+"duracion": 78,
+"nota": 6.7,
+"poster": "https://image.tmdb.org/t/p/w342/5Q9HC4MGRdDprlO8yMPQVKbwAwg.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/o1j7fmpHPV38u0rkFOfPyRZjToZ.jpg",
+"url": "https://www.themoviedb.org/movie/1218032"
+},
+"the-holiday": {
+"id": 1581,
+"titulo": "The Holiday (Vacaciones)",
+"original": "The Holiday",
+"sinopsis": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
+"generos": [
+"Comedia",
+"Romance"
+],
+"director": [
+"Nancy Meyers"
+],
+"reparto": [
+"Cameron Diaz",
+"Kate Winslet",
+"Jude Law",
+"Jack Black",
+"Eli Wallach",
+"Edward Burns"
+],
+"estreno": "2006-12-05",
+"duracion": 135,
+"nota": 7.1,
+"poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+"url": "https://www.themoviedb.org/movie/1581"
 }
 }
