@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T01:09",
+ "generado": "2026-12-08T01:15",
  "dias": [
   "2026-12-08",
   "2026-12-09",
@@ -13,50 +13,29 @@
   "Berlanga": {
    "ok": true,
    "sesiones": 2,
-   "segundos": 0.7
+   "segundos": 0.6
   },
   "Verdi": {
    "ok": true,
    "sesiones": 72,
-   "segundos": 1.4
+   "segundos": 1.3
+  },
+  "Cinesa": {
+   "ok": true,
+   "sesiones": 2837,
+   "segundos": 96.4
   },
   "Yelmo": {
    "ok": true,
    "sesiones": 1596,
-   "segundos": 96.4
+   "segundos": 100.3
   },
-  "Cinesa": {
+  "Ocine": {
    "ok": true,
-   "sesiones": 2598,
-   "segundos": 182.7
-  },
-  "Zoco": {
-   "ok": true,
-   "sesiones": 70,
-   "segundos": 0.5,
+   "sesiones": 421,
+   "segundos": 101.2,
    "no_ejecutada": true,
-   "reutilizadas": 70
-  },
-  "Renoir": {
-   "ok": true,
-   "sesiones": 222,
-   "segundos": 3.2,
-   "no_ejecutada": true,
-   "reutilizadas": 222
-  },
-  "Capitol": {
-   "ok": true,
-   "sesiones": 18,
-   "segundos": 182.9,
-   "no_ejecutada": true,
-   "reutilizadas": 18
-  },
-  "Conde Duque": {
-   "ok": true,
-   "sesiones": 75,
-   "segundos": 10.2,
-   "no_ejecutada": true,
-   "reutilizadas": 75
+   "reutilizadas": 421
   },
   "Palacio de la Prensa": {
    "ok": true,
@@ -65,40 +44,12 @@
    "no_ejecutada": true,
    "reutilizadas": 5
   },
-  "Cineteca": {
-   "ok": true,
-   "sesiones": 27,
-   "segundos": 1.6,
-   "no_ejecutada": true,
-   "reutilizadas": 27
-  },
-  "Círculo de Bellas Artes": {
-   "ok": true,
-   "sesiones": 22,
-   "segundos": 4.8,
-   "no_ejecutada": true,
-   "reutilizadas": 22
-  },
   "Golem": {
    "ok": true,
    "sesiones": 51,
    "segundos": 4.2,
    "no_ejecutada": true,
    "reutilizadas": 51
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 221,
-   "segundos": 11.3,
-   "no_ejecutada": true,
-   "reutilizadas": 221
-  },
-  "Filmoteca Española": {
-   "ok": true,
-   "sesiones": 14,
-   "segundos": 1.5,
-   "no_ejecutada": true,
-   "reutilizadas": 14
   },
   "Callao": {
    "ok": true,
@@ -114,12 +65,61 @@
    "no_ejecutada": true,
    "reutilizadas": 66
   },
-  "Ocine": {
+  "Círculo de Bellas Artes": {
    "ok": true,
-   "sesiones": 421,
-   "segundos": 101.2,
+   "sesiones": 22,
+   "segundos": 4.8,
    "no_ejecutada": true,
-   "reutilizadas": 421
+   "reutilizadas": 22
+  },
+  "Cineteca": {
+   "ok": true,
+   "sesiones": 27,
+   "segundos": 1.6,
+   "no_ejecutada": true,
+   "reutilizadas": 27
+  },
+  "Renoir": {
+   "ok": true,
+   "sesiones": 222,
+   "segundos": 3.2,
+   "no_ejecutada": true,
+   "reutilizadas": 222
+  },
+  "Zoco": {
+   "ok": true,
+   "sesiones": 70,
+   "segundos": 0.5,
+   "no_ejecutada": true,
+   "reutilizadas": 70
+  },
+  "Filmoteca Española": {
+   "ok": true,
+   "sesiones": 14,
+   "segundos": 1.5,
+   "no_ejecutada": true,
+   "reutilizadas": 14
+  },
+  "Conde Duque": {
+   "ok": true,
+   "sesiones": 75,
+   "segundos": 10.2,
+   "no_ejecutada": true,
+   "reutilizadas": 75
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 221,
+   "segundos": 11.3,
+   "no_ejecutada": true,
+   "reutilizadas": 221
+  },
+  "Capitol": {
+   "ok": true,
+   "sesiones": 18,
+   "segundos": 182.9,
+   "no_ejecutada": true,
+   "reutilizadas": 18
   }
  },
  "cines": [
@@ -202,6 +202,26 @@
    "web": "https://www.cinesa.es/cines/xanadu/",
    "zona": "sur",
    "localidad": "Arroyomolinos"
+  },
+  {
+   "id": "cinesa-la-gavia",
+   "nombre": "Cinesa La Gavia",
+   "cadena": "Cinesa",
+   "lat": 40.368221,
+   "lon": -3.596682,
+   "web": "https://www.cinesa.es/cines/la-gavia/",
+   "zona": "este",
+   "localidad": "Madrid (Villa de Vallecas)"
+  },
+  {
+   "id": "cinesa-la-moraleja",
+   "nombre": "Cinesa La Moraleja",
+   "cadena": "Cinesa",
+   "lat": 40.518697,
+   "lon": -3.654512,
+   "web": "https://www.cinesa.es/cines/la-moraleja/",
+   "zona": "norte",
+   "localidad": "Alcobendas"
   },
   {
    "id": "cinesa-las-rosas",
@@ -637,28 +657,6 @@
    "lat": 40.530245,
    "lon": -3.639238,
    "web": "https://kinepolis.es/movies/overview/?complex=KALCO",
-   "zona": "norte",
-   "localidad": "Alcobendas",
-   "enlace": true
-  },
-  {
-   "id": "cinesa-la-gavia",
-   "nombre": "Cinesa La Gavia",
-   "cadena": "Cinesa",
-   "lat": 40.368221,
-   "lon": -3.596682,
-   "web": "https://www.cinesa.es/cines/la-gavia/",
-   "zona": "este",
-   "localidad": "Madrid (Villa de Vallecas)",
-   "enlace": true
-  },
-  {
-   "id": "cinesa-la-moraleja",
-   "nombre": "Cinesa La Moraleja",
-   "cadena": "Cinesa",
-   "lat": 40.518697,
-   "lon": -3.654512,
-   "web": "https://www.cinesa.es/cines/la-moraleja/",
    "zona": "norte",
    "localidad": "Alcobendas",
    "enlace": true
