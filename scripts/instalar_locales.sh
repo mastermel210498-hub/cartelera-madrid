@@ -11,7 +11,7 @@ cd "$REPO"
 echo "1/4 Entorno virtual e instalación del paquete"
 python3 -m venv .venv
 .venv/bin/python -m pip install -q --upgrade pip
-.venv/bin/python -m pip install -q -e .
+.venv/bin/python -m pip install -q -e ".[browser]"   # playwright va en el extra [browser]
 
 echo "2/4 Chromium para Playwright (sin sudo)"
 .venv/bin/python -m playwright install chromium
