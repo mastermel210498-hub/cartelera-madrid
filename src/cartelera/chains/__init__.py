@@ -61,9 +61,9 @@ ACTIVAS: dict[str, type[Scraper]] = {
 # runs de Actions no las ejecutan y conservan sus datos previos.
 # Berlanga y Verdi: desde Actions devuelven 0 pases (Verdi, timeouts de 60 s); en local salen bien
 # (Berlanga 2, Verdi 82 en 1,7 s; 7-dic).
-# Cinesa: Cloudflare bloquea al runner; desde la IP de RTVE sale bien (750 pases en 2 días, 7-dic)
+# Cinesa: Cloudflare bloquea al runner; desde una IP española sale bien (750 pases en 2 días, 7-dic)
 # y su robots.txt lo permite (Allow: /). Kinépolis y Odeon dan 403 al cliente automático también
-# desde la IP de RTVE (bloqueo por huella de bot, no por IP): siguen en SOLO_ENLACE.
+# desde una IP española (bloqueo por huella de bot, no por IP): siguen en SOLO_ENLACE.
 SOLO_LOCAL: set[str] = {"yelmo", "berlanga", "verdi", "cinesa"}
 CADENAS_LOCALES: set[str] = {TODAS[k].cadena for k in SOLO_LOCAL}
 
