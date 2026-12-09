@@ -210,3 +210,9 @@ def test_embajadores_tarifa_2026():
     assert [(x.get("pr"), x.get("r")) for x in s] == [
         (5.90, "Lunes y miércoles"), (7.50, None), (9.50, None), (7.50, "Matinal"), (7.50, "Primera sesión"),
         (9.50, None), (7.50, "Primera sesión"), (7.50, "Última sesión"), (None, None)]
+
+
+def test_festivos_2027_bocm():
+    assert es_festivo(date(2027, 3, 19)) and es_festivo(date(2027, 8, 16))
+    assert not es_festivo(date(2027, 5, 3))  # el 2 de mayo (domingo) no se traslada
+    assert es_vispera(date(2027, 3, 18))
