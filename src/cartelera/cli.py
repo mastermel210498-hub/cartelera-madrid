@@ -57,7 +57,12 @@ def main(argv: list[str] | None = None) -> int:
     res = asyncio.run(ejecutar(cadenas, dias=args.dias, debug_dir=args.debug_html))
     if args.git_pull:
         _git_pull()
+    previo = args.out / "index.json"
+    tarifas_previas = (json.loads(previo.read_text("utf-8")).get("tarifas") if previo.exists() else None)
     index = escribir(res, args.out)
+    if args.solo_datos and tarifas_previas and "tarifas" not in index:  # run local: conservar la última vigilancia
+        index["tarifas"] = tarifas_previas
+        (args.out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), "utf-8")
     if args.out.name == "data" and not args.solo_datos:  # Actions: ¿siguen las webs con los importes de las reglas?
         index["tarifas"] = asyncio.run(_verificar_tarifas())
         (args.out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), "utf-8")
