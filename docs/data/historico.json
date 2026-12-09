@@ -230,7 +230,7 @@
 "resident-evil": {
 "primera": "2026-11-16",
 "titulo": "Resident Evil",
-"ultima": "2026-12-10",
+"ultima": "2026-12-15",
 "poster": "https://image.tmdb.org/t/p/w342/4HI2hDsr0wFCvdl4ujh9Iyp53Mj.jpg"
 },
 "ramayana-el-nacimiento-de-una-leyenda": {
@@ -271,7 +271,7 @@
 },
 "wildwood-el-bosque-salvaje": {
 "primera": "2026-11-18",
-"titulo": "Wildwood: El bosque salvaje",
+"titulo": "Wildwood (El bosque salvaje)",
 "ultima": "2026-12-13",
 "poster": "https://image.tmdb.org/t/p/w342/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg"
 },
@@ -677,7 +677,7 @@
 "spider-man-brand-new-day": {
 "primera": "2026-12-04",
 "titulo": "Spider-man: Brand New Day",
-"ultima": "2026-12-10",
+"ultima": "2026-12-15",
 "poster": "https://image.tmdb.org/t/p/w342/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg"
 },
 "luciano-pavarotti-live-from-central-park": {
@@ -719,7 +719,7 @@
 "meditar": {
 "primera": "2026-12-11",
 "titulo": "Meditar",
-"ultima": "2026-12-13",
+"ultima": "2026-12-15",
 "poster": "https://image.tmdb.org/t/p/w342/opxZAzG8pg6NOSugqt3qgWIMtGC.jpg"
 },
 "ghost-in-the-shell-2-innocence": {
@@ -743,7 +743,7 @@
 "la-invasio-dels-barbars": {
 "primera": "2026-12-06",
 "titulo": "La invasió dels bàrbars",
-"ultima": "2026-12-11",
+"ultima": "2026-12-12",
 "poster": "https://image.tmdb.org/t/p/w342/a3mzC5xB7ipXx3jEgrGPFHs3Ynv.jpg"
 },
 "7th-jazz-canciones-de-oscar": {
@@ -862,7 +862,7 @@
 "hadoota": {
 "primera": "2026-12-05",
 "titulo": "Hadoota",
-"ultima": "2026-12-06",
+"ultima": "2026-12-13",
 "poster": "https://cinesembajadores.es/wp-content/uploads/2026/11/Captura-de-pantalla-2026-11-06-121644-280x400.png"
 },
 "tommy-tom-en-busca-del-peluche-perdido": {
@@ -934,12 +934,12 @@
 "the-holiday-vacaciones": {
 "primera": "2026-12-11",
 "titulo": "The Holiday (Vacaciones)",
-"ultima": "2026-12-11",
+"ultima": "2026-12-13",
 "poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg"
 },
 "we-are-aliens": {
 "primera": "2026-12-11",
-"titulo": "We Are Aliens",
+"titulo": "We are aliens",
 "ultima": "2026-12-15",
 "poster": "https://image.tmdb.org/t/p/w342/kAdUvzdNEgacFJ8O35uA64wl2Q1.jpg"
 },
@@ -1318,7 +1318,7 @@
 },
 "charlie-el-superperro": {
 "primera": "2026-12-11",
-"titulo": "Charlie el Superperro",
+"titulo": "Charlie el superperro",
 "ultima": "2026-12-15",
 "poster": "https://image.tmdb.org/t/p/w342/4EQZV1gne05R8UT217BBu59WeJr.jpg"
 },
@@ -1493,13 +1493,13 @@
 "dos-dos": {
 "primera": "2026-12-11",
 "titulo": "Dos +Dos",
-"ultima": "2026-12-11",
+"ultima": "2026-12-15",
 "poster": "https://image.tmdb.org/t/p/w342/bICF08SgTCMqqyDcTXBlupnEKQL.jpg"
 },
 "the-holiday": {
 "primera": "2026-12-11",
 "titulo": "The holiday",
-"ultima": "2026-12-11",
+"ultima": "2026-12-15",
 "poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg"
 },
 "cineforum-portico-de-la-cultura-emilio-peral-vega-presenta-la-bola-negra": {
@@ -1565,5 +1565,65 @@
 "titulo": "Cortometrajes: Disonancia + Espejismos",
 "ultima": "2026-12-15",
 "poster": "https://salaberlanga.com/wp-content/uploads/2026/11/CINE-Y-DERECHOS-HUMANOS-2026-DISPLAY-300x169.png"
+},
+"directores-en-el-zoco-david-varela-y-lola-martinez-rojo-presentan-el-milagro": {
+"primera": "2026-12-10",
+"titulo": "DIRECTORES EN EL ZOCO. DAVID VARELA y LOLA MARTÍNEZ ROJO presentan: «El milagro»",
+"ultima": "2026-12-10",
+"poster": "https://cineszocomajadahonda.org/wp-content/uploads/el_milagro-594142968-large.jpg"
+},
+"cartas-de-estado": {
+"primera": "2026-12-11",
+"titulo": "Cartas de Estado",
+"ultima": "2026-12-15",
+"poster": "https://image.tmdb.org/t/p/w342/r7bPLdUvv1q8NPz4Ddl6gINi0wk.jpg"
+},
+"the-holiday-vacaciones-reestreno": {
+"primera": "2026-12-11",
+"titulo": "The Holiday (Vacaciones) (reestreno)",
+"ultima": "2026-12-14",
+"poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004ue.jpg"
+},
+"la-invasion-de-los-barbaros": {
+"primera": "2026-12-11",
+"titulo": "La invasión de los bárbaros",
+"ultima": "2026-12-15",
+"poster": "https://image.tmdb.org/t/p/w342/5AukJWy9GMeFUOS0L6ls3bYJlJk.jpg"
+},
+"la-odisea-reestreno": {
+"primera": "2026-12-11",
+"titulo": "La odisea (reestreno)",
+"ultima": "2026-12-15",
+"poster": "https://www.mk2palaciodehielo.es/data/fotos/la-odisea-10733849.jpg"
+},
+"hansel-y-gretel-mision-bella-durmiente": {
+"primera": "2026-12-12",
+"titulo": "Hansel y Gretel: Misión Bella Durmiente",
+"ultima": "2026-12-13",
+"poster": "https://image.tmdb.org/t/p/w342/zkxuUmyKYirrtzhasEHYCRIEDOv.jpg"
+},
+"andrea-chenier-festival-bregenz": {
+"primera": "2026-12-13",
+"titulo": "Andrea Chénier (Festival Bregenz)",
+"ultima": "2026-12-13",
+"poster": "https://image.tmdb.org/t/p/w342/63QMQZ0rCkXsU0OrJrXOmkReiaJ.jpg"
+},
+"cine-para-perdedores-club-kid": {
+"primera": "2026-12-13",
+"titulo": "Cine para perdedores: Club Kid",
+"ultima": "2026-12-13",
+"poster": "https://cinesembajadores.es/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-09-a-las-13.12.07-280x400.png"
+},
+"chungking-express": {
+"primera": "2026-12-14",
+"titulo": "Chungking express",
+"ultima": "2026-12-14",
+"poster": "https://image.tmdb.org/t/p/w342/nl246bqCp6lmRF4mHF293F9w42O.jpg"
+},
+"mysterious-skin": {
+"primera": "2026-12-15",
+"titulo": "Mysterious skin",
+"ultima": "2026-12-15",
+"poster": "https://image.tmdb.org/t/p/w342/55S6U4F9nZWoYxsUMu59uWSV4Q.jpg"
 }
 }

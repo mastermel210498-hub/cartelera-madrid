@@ -1579,7 +1579,7 @@
 "url": "https://www.themoviedb.org/movie/303005"
 },
 "hadoota": {
-"no": "2026-12-05"
+"no": "2026-12-09"
 },
 "iron-boy": {
 "no": "2026-12-08"
@@ -3731,6 +3731,169 @@
 "no": "2026-12-09"
 },
 "the-holiday-cinema-crochet": {
+"no": "2026-12-09"
+},
+"andrea-chenier-festival-bregenz": {
+"id": 1050847,
+"titulo": "Andrea Chénier",
+"original": "Andrea Chénier",
+"director": [
+"Keith Warner"
+],
+"reparto": [
+"Héctor Sandoval",
+"Scott Hendricks",
+"Norma Fantini",
+"Tania Kross",
+"Rosalind Plowright"
+],
+"estreno": "2011-07-27",
+"duracion": 130,
+"poster": "https://image.tmdb.org/t/p/w342/63QMQZ0rCkXsU0OrJrXOmkReiaJ.jpg",
+"url": "https://www.themoviedb.org/movie/1050847"
+},
+"cartas-de-estado": {
+"id": 1315657,
+"titulo": "Cartas de estado",
+"original": "Sarı Zarflar",
+"sinopsis": "Una reconocida actriz de teatro y su pareja, dramaturgo y profesor universitario, disfrutan de una vida acomodada en Ankara junto a su hija adolescente. Pero el estreno de una de sus obras los convierte en objetivo del Estado turco y desencadena una persecución que amenaza con arrebatárselo todo. Obligados a abandonar su vida y empezar de nuevo, tendrán que enfrentarse a una presión cada vez mayor que pondrá a prueba sus convicciones, su relación y el futuro de su familia.",
+"generos": [
+"Drama"
+],
+"director": [
+"İlker Çatak"
+],
+"reparto": [
+"Özgü Namal",
+"Tansu Biçer",
+"İpek Bilgin",
+"Leyla Smyrna Cabas",
+"Kerem Can",
+"Yusuf Akgün"
+],
+"estreno": "2026-03-05",
+"duracion": 128,
+"nota": 7.0,
+"poster": "https://image.tmdb.org/t/p/w342/r7bPLdUvv1q8NPz4Ddl6gINi0wk.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/jF0cgfoBkmJyknP2nii2NdhChWs.jpg",
+"url": "https://www.themoviedb.org/movie/1315657"
+},
+"chungking-express": {
+"id": 11104,
+"titulo": "Chungking Express",
+"original": "重慶森林",
+"sinopsis": "Dos historias de amor independientes que se desarrollan en el popular barrio turístico de Tsimhatsui, en Hong Kong. La primera describe el fugaz encuentro entre un joven policía en plena crisis amorosa y una misteriosa mujer fatal traficante de drogas. La segunda se centra en el singular romance entre un solitario y sencillo agente de policia y la joven camarera del pobre bar donde aquél suele comer.",
+"generos": [
+"Drama",
+"Comedia",
+"Romance"
+],
+"director": [
+"Wong Kar-wai"
+],
+"reparto": [
+"林青霞",
+"金城武",
+"Tony Leung Chiu-Wai",
+"Faye Wong",
+"周嘉玲",
+"陳錦泉"
+],
+"estreno": "1994-07-14",
+"duracion": 98,
+"nota": 8.0,
+"poster": "https://image.tmdb.org/t/p/w342/nl246bqCp6lmRF4mHF293F9w42O.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/8e6avmXiqurj5LHkmdHBq6rc5jm.jpg",
+"url": "https://www.themoviedb.org/movie/11104"
+},
+"cine-para-perdedores-club-kid": {
+"no": "2026-12-09"
+},
+"directores-en-el-zoco-david-varela-y-lola-martinez-rojo-presentan-el-milagro": {
+"no": "2026-12-09"
+},
+"hansel-y-gretel-mision-bella-durmiente": {
+"id": 1448857,
+"titulo": "Hansel y Gretel: Misión \"La Bella Durmiente\"",
+"original": "Ганзель и Гретель: Миссия «Спящая красавица»",
+"generos": [
+"Animación"
+],
+"director": [
+"Владимир Николаев"
+],
+"reparto": [
+"Полина Авдеенко",
+"Александр Васильев",
+"Ольга Иванова",
+"Артём Крылов",
+"Андрей Левин",
+"Алексей Макрецкий"
+],
+"estreno": "2025-05-22",
+"duracion": 96,
+"poster": "https://image.tmdb.org/t/p/w342/zkxuUmyKYirrtzhasEHYCRIEDOv.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/xlve23Xezg4WQ1LgKZCKVK9tjMw.jpg",
+"url": "https://www.themoviedb.org/movie/1448857"
+},
+"la-invasion-de-los-barbaros": {
+"id": 217497,
+"titulo": "La invasión de los bárbaros",
+"original": "Kampf um Rom – 1. Teil",
+"sinopsis": "Cethegus (Laurence Harvey), líder de la nobleza romana, viaja a Bizancio para reunirse con el emperador Justiniano (Orson Welles) y reunir un ejército que pueda frenar el avance de los godos. Su propósito es aprovecharse de este enfrentamiento para adueñarse del poder.",
+"generos": [
+"Aventura",
+"Drama",
+"Historia"
+],
+"director": [
+"Robert Siodmak",
+"Sergiu Nicolaescu"
+],
+"reparto": [
+"Laurence Harvey",
+"Orson Welles",
+"Sylva Koscina",
+"Harriet Andersson",
+"Honor Blackman",
+"Robert Hoffmann"
+],
+"estreno": "1968-12-17",
+"duracion": 103,
+"poster": "https://image.tmdb.org/t/p/w342/5AukJWy9GMeFUOS0L6ls3bYJlJk.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/caHAJjW1F46YeNdULKjsw6g92cU.jpg",
+"url": "https://www.themoviedb.org/movie/217497"
+},
+"la-odisea-reestreno": {
+"no": "2026-12-09"
+},
+"mysterious-skin": {
+"id": 11171,
+"titulo": "Mysterious Skin (Oscura inocencia)",
+"original": "Mysterious Skin",
+"sinopsis": "En 1981, Brian tenía ocho años y estaba sentado en el banquillo durante un partido de la liga juvenil de béisbol. Cinco horas después despierta en el sótano de su casa con una hemorragia nasal y sin recuerdos. Brian moja la cama y tiene pesadillas, también inventa: fue abducido por extraterrestres. Y pasa el tiempo, Brian llega a la adolescencia, torpe, acomplejado y entregado a la causa OVNI, también Neil, su compañero de infancia, se ha hecho mayor. Neil es la antítesis de Brian, él es sexy, jugador estrella y experto en juegos con hombres adultos con los que nunca se compromete. Mientras Brian encuentra en Avalyn Friesen, una discapacitada obsesionada con sus experiencias en la tercera fase, la posibilidad de asumir sus experiencias inhibidas, Neil huye a nueva York a rozar el lado peligroso.",
+"generos": [
+"Drama"
+],
+"director": [
+"Gregg Araki"
+],
+"reparto": [
+"Joseph Gordon-Levitt",
+"Brady Corbet",
+"Michelle Trachtenberg",
+"Jeffrey Licon",
+"Mary Lynn Rajskub",
+"Elisabeth Shue"
+],
+"estreno": "2005-03-30",
+"duracion": 99,
+"nota": 7.7,
+"poster": "https://image.tmdb.org/t/p/w342/55S6U4F9nZWoYxsUMu59uWSV4Q.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/fg7n4tQTPnUV5JLjlkI0daeLbbn.jpg",
+"url": "https://www.themoviedb.org/movie/11171"
+},
+"the-holiday-vacaciones-reestreno": {
 "no": "2026-12-09"
 }
 }
