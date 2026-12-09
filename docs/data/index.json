@@ -1,93 +1,86 @@
 {
- "generado": "2026-12-08T22:40",
+ "generado": "2026-12-09T02:25",
  "dias": [
-  "2026-12-08",
   "2026-12-09",
   "2026-12-10",
   "2026-12-11",
   "2026-12-12",
   "2026-12-13",
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "estado": {
   "Zoco": {
    "ok": true,
-   "sesiones": 44,
+   "sesiones": 63,
    "segundos": 0.7
   },
   "Callao": {
    "ok": true,
-   "sesiones": 5,
+   "sesiones": 1,
    "segundos": 1.4
   },
   "Filmoteca Española": {
    "ok": true,
-   "sesiones": 14,
-   "segundos": 1.8
-  },
-  "Golem": {
-   "ok": true,
-   "sesiones": 48,
-   "segundos": 2.7
+   "sesiones": 16,
+   "segundos": 1.5
   },
   "Cineteca": {
    "ok": true,
-   "sesiones": 27,
-   "segundos": 3.6
+   "sesiones": 28,
+   "segundos": 2.2
   },
-  "Renoir": {
+  "Golem": {
    "ok": true,
-   "sesiones": 454,
-   "segundos": 4.2
-  },
-  "Círculo de Bellas Artes": {
-   "ok": true,
-   "sesiones": 22,
-   "segundos": 4.4
+   "sesiones": 34,
+   "segundos": 3.0
   },
   "MK2": {
    "ok": true,
-   "sesiones": 139,
-   "segundos": 6.1
+   "sesiones": 144,
+   "segundos": 3.0
   },
-  "Conde Duque": {
+  "Renoir": {
    "ok": true,
-   "sesiones": 50,
-   "segundos": 11.3
+   "sesiones": 433,
+   "segundos": 4.3
+  },
+  "Círculo de Bellas Artes": {
+   "ok": true,
+   "sesiones": 19,
+   "segundos": 5.9
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 5,
-   "segundos": 11.9
+   "segundos": 10.9
+  },
+  "Conde Duque": {
+   "ok": true,
+   "sesiones": 51,
+   "segundos": 13.1
   },
   "Embajadores": {
    "ok": true,
-   "sesiones": 68,
-   "segundos": 23.8
+   "sesiones": 49,
+   "segundos": 35.2
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 450,
-   "segundos": 97.1
+   "sesiones": 346,
+   "segundos": 123.5
   },
   "Capitol": {
    "ok": true,
-   "sesiones": 14,
-   "segundos": 185.1
-  },
-  "Cinesa": {
-   "ok": true,
-   "sesiones": 2595,
-   "segundos": 83.7,
-   "no_ejecutada": true,
-   "reutilizadas": 2217
+   "sesiones": 12,
+   "segundos": 184.1
   },
   "Yelmo": {
    "ok": true,
    "sesiones": 1882,
    "segundos": 112.2,
    "no_ejecutada": true,
-   "reutilizadas": 1625
+   "reutilizadas": 1611
   },
   "Berlanga": {
    "ok": true,
@@ -96,12 +89,19 @@
    "no_ejecutada": true,
    "reutilizadas": 1
   },
+  "Cinesa": {
+   "ok": true,
+   "sesiones": 2595,
+   "segundos": 83.7,
+   "no_ejecutada": true,
+   "reutilizadas": 2200
+  },
   "Verdi": {
    "ok": true,
    "sesiones": 67,
    "segundos": 2.2,
    "no_ejecutada": true,
-   "reutilizadas": 50
+   "reutilizadas": 47
   }
  },
  "cines": [
@@ -856,14 +856,6 @@
    ]
   },
   {
-   "id": "dal-mio-punto-di-vista",
-   "titulo": "Dal mio punto di vista",
-   "poster": "https://image.tmdb.org/t/p/w342/oQalsmaVkiml9JjHY6lqFqIwE2K.jpg",
-   "generos": [
-    "Documental"
-   ]
-  },
-  {
    "id": "desposados",
    "titulo": "Desposados",
    "poster": "https://image.tmdb.org/t/p/w342/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
@@ -876,6 +868,11 @@
    "id": "directores-en-el-zoco-david-varela-presenta-el-milagro",
    "titulo": "DIRECTORES EN EL ZOCO. DAVID VARELA presenta: «El milagro»",
    "poster": "https://cineszocomajadahonda.org/wp-content/uploads/el_milagro-594142968-large.jpg"
+  },
+  {
+   "id": "directores-en-el-zoco-juanjo-castro-presenta-29-o-dana",
+   "titulo": "Directores en el zoco. Juanjo castro presenta: «29-o dana»",
+   "poster": "https://cineszocomajadahonda.org/wp-content/uploads/Cartel-29-O-DANA.jpg"
   },
   {
    "id": "domingo-de-clasicos-salvar-al-soldado-ryan",
@@ -924,6 +921,16 @@
    "titulo": "Dune: Parte Dos",
    "poster": "https://image.tmdb.org/t/p/w342/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
    "duracion": 166,
+   "generos": [
+    "Ciencia ficción",
+    "Aventura"
+   ]
+  },
+  {
+   "id": "dune-parte-tres",
+   "titulo": "Dune: parte tres",
+   "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+   "duracion": 145,
    "generos": [
     "Ciencia ficción",
     "Aventura"
@@ -1061,6 +1068,15 @@
    ]
   },
   {
+   "id": "el-perro-que-no-calla",
+   "titulo": "El perro que no calla",
+   "poster": "https://image.tmdb.org/t/p/w342/r4wsVyNnQZTV1pnymzr4bW5uDkq.jpg",
+   "duracion": 73,
+   "generos": [
+    "Drama"
+   ]
+  },
+  {
    "id": "el-personaje-animado-taller-dirigido-a-adultos",
    "titulo": "El personaje animado: Taller dirigido a adultos"
   },
@@ -1151,6 +1167,15 @@
    ]
   },
   {
+   "id": "funcion-de-noche",
+   "titulo": "Función de noche",
+   "poster": "https://image.tmdb.org/t/p/w342/1P5TfVURGXWJqN1O1BEIM75bFNN.jpg",
+   "duracion": 90,
+   "generos": [
+    "Drama"
+   ]
+  },
+  {
    "id": "ghost-in-the-shell-2-innocence",
    "titulo": "Ghost in the Shell 2: Innocence",
    "poster": "https://image.tmdb.org/t/p/w342/ltaWpzIbNWUnGlPLLre4tDi0PU8.jpg",
@@ -1190,7 +1215,7 @@
    "id": "hechizo-bienvenidos-a-hexe",
    "titulo": "Hechizo: Bienvenidos a Hexe",
    "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-   "duracion": 90,
+   "duracion": 109,
    "generos": [
     "Animación",
     "Aventura",
@@ -1221,14 +1246,6 @@
    "id": "il-mut-il-cuet-e-il-vuarp",
    "titulo": "Il mut, il çuet e il vuarp",
    "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/cine-1920x600-2026-12-03T162944.420-1.jpg"
-  },
-  {
-   "id": "in-un-battito",
-   "titulo": "In un battito",
-   "poster": "https://image.tmdb.org/t/p/w342/cuYB8P1i9iySjMop9HJaGlMywE6.jpg",
-   "generos": [
-    "Documental"
-   ]
   },
   {
    "id": "inauguracion-viva-carmen-daughters-of-the-late-colonel",
@@ -1380,15 +1397,6 @@
    "titulo": "La voz quebrada",
    "poster": "https://image.tmdb.org/t/p/w342/4cPhWQu79dUJnVrxJRAtVp94Bda.jpg",
    "duracion": 88,
-   "generos": [
-    "Documental"
-   ]
-  },
-  {
-   "id": "las-casas-en-mi",
-   "titulo": "Las casas en mí",
-   "duracion": 92,
-   "poster": "https://image.tmdb.org/t/p/w342/k4vBytB6iP5FmADWtMTtr0tvfvw.jpg",
    "generos": [
     "Documental"
    ]
@@ -1718,6 +1726,10 @@
    ]
   },
   {
+   "id": "relatos-de-los-relatos-historias-y-genealogias-de-las-musicas-experimentales-y-el-arte-sonoro-en-espana",
+   "titulo": "Relatos de los relatos. Historias y genealogías de las músicas experimentales y el arte sonoro en España"
+  },
+  {
    "id": "resident-evil",
    "titulo": "Resident Evil",
    "poster": "https://image.tmdb.org/t/p/w342/4HI2hDsr0wFCvdl4ujh9Iyp53Mj.jpg",
@@ -1870,6 +1882,17 @@
    ]
   },
   {
+   "id": "sucedera-esta-noche",
+   "titulo": "Sucederá esta noche",
+   "poster": "https://image.tmdb.org/t/p/w342/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
+   "duracion": 90,
+   "generos": [
+    "Drama",
+    "Romance",
+    "Comedia"
+   ]
+  },
+  {
    "id": "super-charlie",
    "titulo": "Super Charlie",
    "poster": "https://image.tmdb.org/t/p/w342/5Q9HC4MGRdDprlO8yMPQVKbwAwg.jpg",
@@ -2003,12 +2026,6 @@
    ]
   },
   {
-   "id": "universo-villenueve-prisioneros",
-   "titulo": "Universo Villenueve: Prisioneros",
-   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/11/prisoners-483443820-large-280x400.jpg",
-   "duracion": 153
-  },
-  {
    "id": "vikingos-turcos-tarkan-vs-the-vikings-1971",
    "titulo": "VIKINGOS TURCOS: Tarkan vs the vikings (1971)",
    "poster": "https://www.cinepazmadrid.es/data/fotos/tarkan-viking-kani-original-poster.jpg",
@@ -2061,6 +2078,17 @@
    "id": "xiii-aniversario-czm-concierto-agape-exclusivo-para-socios-con-el-trio-7thjazz",
    "titulo": "XIII ANIVERSARIO CZM. CONCIERTO + ÁGAPE (exclusivo para socios) con el Trío 7thJAZZ",
    "poster": "https://cineszocomajadahonda.org/wp-content/uploads/CARTEL-CANC-OSCAR-CINES-ZOCO-131226.jpg"
+  },
+  {
+   "id": "que-bello-es-vivir",
+   "titulo": "¡qué bello es vivir!",
+   "poster": "https://image.tmdb.org/t/p/w342/63W4MsB8e5whhPNyxhRVTzSsCje.jpg",
+   "duracion": 130,
+   "generos": [
+    "Drama",
+    "Familia",
+    "Fantasía"
+   ]
   },
   {
    "id": "quien-engano-a-roger-rabbit",

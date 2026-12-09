@@ -1972,19 +1972,19 @@
 "url": "https://www.themoviedb.org/movie/1657477"
 },
 "clasicos-al-detalle-el-apartamento": {
-"no": "2026-12-06"
+"no": "2026-12-09"
 },
 "contemporaneos-cuerpos-instintos-y-otros-monstruos": {
-"no": "2026-12-06"
+"no": "2026-12-09"
 },
 "cuando-el-guion-impulsa-la-tecnologia-seminario-impartido-por-priit-y-olga-parn": {
-"no": "2026-12-06"
+"no": "2026-12-09"
 },
 "el-personaje-animado-taller-dirigido-a-adultos": {
-"no": "2026-12-06"
+"no": "2026-12-09"
 },
 "el-personaje-animado-taller-para-familias": {
-"no": "2026-12-06"
+"no": "2026-12-09"
 },
 "la-herencia-de-flora": {
 "id": 1230641,
@@ -2037,7 +2037,7 @@
 "url": "https://www.themoviedb.org/movie/1446898"
 },
 "nuevas-miradas-de-cine-asiatico-edjop": {
-"no": "2026-12-06"
+"no": "2026-12-09"
 },
 "o-filho-da-puta": {
 "id": 1263313,
@@ -2067,7 +2067,7 @@
 "url": "https://www.themoviedb.org/movie/1263313"
 },
 "panorama-de-animacion-espanola-animario-26": {
-"no": "2026-12-06"
+"no": "2026-12-09"
 },
 "raiz": {
 "id": 1670138,
@@ -2089,10 +2089,10 @@
 "url": "https://www.themoviedb.org/movie/1670138"
 },
 "screening-lav-37-jardin-para-el-devenir": {
-"no": "2026-12-06"
+"no": "2026-12-09"
 },
 "sesion-2-animario-26": {
-"no": "2026-12-06"
+"no": "2026-12-09"
 },
 "quien-engano-a-roger-rabbit": {
 "id": 856,
@@ -2124,7 +2124,7 @@
 "url": "https://www.themoviedb.org/movie/856"
 },
 "ulo-pikkov-objetos-contra-el-olvido": {
-"no": "2026-12-06"
+"no": "2026-12-09"
 },
 "angelina-o-el-honor-de-un-brigadier": {
 "id": 476702,
@@ -2179,7 +2179,7 @@
 "url": "https://www.themoviedb.org/movie/1313032"
 },
 "directores-en-el-zoco-david-varela-presenta-el-milagro": {
-"no": "2026-12-06"
+"no": "2026-12-09"
 },
 "el-amor-solfeando": {
 "id": 925251,
@@ -2404,7 +2404,7 @@
 "url": "https://www.themoviedb.org/movie/391"
 },
 "primavera-2026": {
-"no": "2026-12-06"
+"no": "2026-12-09"
 },
 "ray-gunn": {
 "id": 940009,
@@ -3587,5 +3587,141 @@
 "poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
 "fondo": "https://image.tmdb.org/t/p/w780/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
 "url": "https://www.themoviedb.org/movie/1581"
+},
+"directores-en-el-zoco-juanjo-castro-presenta-29-o-dana": {
+"no": "2026-12-09"
+},
+"dune-parte-tres": {
+"id": 1170608,
+"titulo": "Dune: Parte tres",
+"original": "Dune: Part Three",
+"sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+"generos": [
+"Ciencia ficción",
+"Aventura"
+],
+"director": [
+"Denis Villeneuve"
+],
+"reparto": [
+"Timothée Chalamet",
+"Zendaya",
+"Jason Momoa",
+"Florence Pugh",
+"Rebecca Ferguson",
+"Isaach de Bankolé"
+],
+"estreno": "2026-12-15",
+"duracion": 150,
+"poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+"url": "https://www.themoviedb.org/movie/1170608"
+},
+"el-perro-que-no-calla": {
+"id": 638784,
+"titulo": "El perro que no calla",
+"original": "El perro que no calla",
+"sinopsis": "Sebastián, un joven de treinta y tantos años, tiene varios trabajos temporales que van y vienen y lo presionan, y abraza el amor cada vez que encuentra la oportunidad. A través de pequeños hechos puntuales, su transformación se retrata en el contexto de un mundo que también se transforma y coquetea con un posible apocalipsis.",
+"generos": [
+"Drama"
+],
+"director": [
+"Ana Katz"
+],
+"reparto": [
+"Daniel Katz",
+"Julieta Zylberberg",
+"Mirella Pascual",
+"Valeria Lois",
+"Carlos Portaluppi",
+"Susana Varela"
+],
+"estreno": "2021-08-19",
+"duracion": 73,
+"nota": 6.4,
+"poster": "https://image.tmdb.org/t/p/w342/r4wsVyNnQZTV1pnymzr4bW5uDkq.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/eVplgJ8VVisSeOEYUSkauK99eId.jpg",
+"url": "https://www.themoviedb.org/movie/638784"
+},
+"funcion-de-noche": {
+"id": 320037,
+"titulo": "Función de noche",
+"original": "Función de noche",
+"sinopsis": "En un camerino del teatro donde representa una obra de Miguel Delibes, la actriz Lola Herrera mantiene una larga conversación con el actor Daniel Dicenta, del que lleva varios años separada.",
+"generos": [
+"Drama"
+],
+"director": [
+"Josefina Molina"
+],
+"reparto": [
+"Lola Herrera",
+"Daniel Dicenta",
+"Natalia Dicenta",
+"Rafael del Pino"
+],
+"estreno": "1981-09-26",
+"duracion": 90,
+"poster": "https://image.tmdb.org/t/p/w342/1P5TfVURGXWJqN1O1BEIM75bFNN.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/11Oz72oLTIj2z5Xal4tKWHa5QZU.jpg",
+"url": "https://www.themoviedb.org/movie/320037"
+},
+"relatos-de-los-relatos-historias-y-genealogias-de-las-musicas-experimentales-y-el-arte-sonoro-en-espana": {
+"no": "2026-12-09"
+},
+"sucedera-esta-noche": {
+"id": 1499546,
+"titulo": "Sucederá esta noche",
+"original": "Succederà questa notte",
+"sinopsis": "En Oslo, Thea y Matteo están esperando el nacimiento de su hijo. Mientras, en Bombay, Carlo le propone matrimonio a Greta en público. Siete años después, en Roma, Matteo juega al tenis cuando aparece Greta a jugar un set con él vestida de novia. Para él es amor a primera vista, pero ella acaba de casarse. La vida continúa, Matteo no logra olvidar a Greta, siete años después, se encuentran por casualidad. Ambos están casados y tienen hijos con otras personas. El amor siempre les reúne en el momento equivocado.  Basado libremente en el libro de relatos \"Legami\" de Eshkol Nevo.",
+"generos": [
+"Drama",
+"Romance",
+"Comedia"
+],
+"director": [
+"Nanni Moretti"
+],
+"reparto": [
+"Louis Garrel",
+"Jasmine Trinca",
+"Angela Finocchiaro",
+"Elena Lietti",
+"Antonio De Matteo",
+"Andrea Lattanzi"
+],
+"estreno": "2026-12-03",
+"duracion": 103,
+"poster": "https://image.tmdb.org/t/p/w342/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/psE6lXFajtD6btvuEdWYfAhDPP7.jpg",
+"url": "https://www.themoviedb.org/movie/1499546"
+},
+"que-bello-es-vivir": {
+"id": 1585,
+"titulo": "¡Qué bello es vivir!",
+"original": "It's a Wonderful Life",
+"sinopsis": "George Bailey es un honrado y modesto ciudadano que dirige y mantiene a flote un pequeño banco familiar, a pesar de los intentos de un poderoso banquero por arruinarlo. El dia de Nochebuena de 1945, abrumado por la repentina desaparición de una importante suma de dinero, que supondría no solo la quiebra de su banco sino también un gran escándalo, decide suicidarse, pero cuando está a punto de hacerlo ocurre algo extraordinario.",
+"generos": [
+"Drama",
+"Familia",
+"Fantasía"
+],
+"director": [
+"Frank Capra"
+],
+"reparto": [
+"James Stewart",
+"Donna Reed",
+"Lionel Barrymore",
+"Thomas Mitchell",
+"Henry Travers",
+"Beulah Bondi"
+],
+"estreno": "1946-12-20",
+"duracion": 129,
+"nota": 8.3,
+"poster": "https://image.tmdb.org/t/p/w342/63W4MsB8e5whhPNyxhRVTzSsCje.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
+"url": "https://www.themoviedb.org/movie/1585"
 }
 }
