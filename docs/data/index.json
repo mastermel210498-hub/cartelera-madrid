@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T09:41",
+ "generado": "2026-12-09T09:45",
  "dias": [
   "2026-12-09",
   "2026-12-10",
@@ -13,74 +13,67 @@
   "Zoco": {
    "ok": true,
    "sesiones": 65,
-   "segundos": 0.7
-  },
-  "Filmoteca Española": {
-   "ok": true,
-   "sesiones": 16,
-   "segundos": 1.4
+   "segundos": 0.3
   },
   "Callao": {
    "ok": true,
    "sesiones": 1,
-   "segundos": 1.4
+   "segundos": 0.8
+  },
+  "Filmoteca Española": {
+   "ok": true,
+   "sesiones": 16,
+   "segundos": 1.2
+  },
+  "Cineteca": {
+   "ok": true,
+   "sesiones": 28,
+   "segundos": 1.7
   },
   "Golem": {
    "ok": true,
    "sesiones": 34,
    "segundos": 3.0
   },
-  "Cineteca": {
-   "ok": true,
-   "sesiones": 28,
-   "segundos": 3.6
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 144,
-   "segundos": 4.0
-  },
   "Renoir": {
    "ok": true,
    "sesiones": 433,
-   "segundos": 4.1
+   "segundos": 3.4
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 19,
-   "segundos": 5.3
+   "segundos": 3.9
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 5,
-   "segundos": 10.2
+   "segundos": 6.1
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 144,
+   "segundos": 6.5
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 51,
-   "segundos": 17.7
+   "segundos": 8.6
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 49,
-   "segundos": 116.0
+   "segundos": 16.6
   },
   "Ocine": {
    "ok": true,
    "sesiones": 347,
-   "segundos": 118.9
+   "segundos": 83.4
   },
   "Capitol": {
    "ok": true,
    "sesiones": 12,
-   "segundos": 184.1
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 48,
-   "segundos": 1.3,
-   "no_ejecutada": true,
-   "reutilizadas": 48
+   "segundos": 182.5
   },
   "Cinesa": {
    "ok": true,
@@ -95,6 +88,13 @@
    "segundos": 0.7,
    "no_ejecutada": true,
    "reutilizadas": 2
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 48,
+   "segundos": 1.3,
+   "no_ejecutada": true,
+   "reutilizadas": 48
   },
   "Yelmo": {
    "ok": true,
