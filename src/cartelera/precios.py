@@ -330,7 +330,23 @@ class Promo:
 
 _SENIOR = "Programa Cine Sénior del Ministerio de Cultura, hasta jul-2027 o fin de la subvención"
 # Por cadena (o por id de cine, para lo que sólo vale en un cine). Revisado a mano: 2026-12-07.
+# Cine Sénior: sólo donde la web del propio cine lo anuncia (revisado 2026-12-09).
 PROMOS: dict[str, list[Promo]] = {
+    "Renoir": [
+        Promo("Martes a 2 € para mayores de 65", _SENIOR + ". Con acreditación",
+              "https://www.cinesrenoir.com/precios/madrid/", "colectivo"),
+        Promo("Mayores de 65: primera sesión del viernes a 7 €", "Con acreditación; no festivos",
+              "https://www.cinesrenoir.com/precios/madrid/", "colectivo"),
+    ],
+    "Golem": [
+        Promo("Martes a 2 € para mayores de 65", _SENIOR,
+              "https://www.golem.es/golem/ofertas/golem-madrid", "colectivo"),
+        Promo("Mayores de 65: 7 €", "Resto de días", "https://www.golem.es/golem/golem-madrid", "colectivo"),
+    ],
+    "mk2-cine-paz": [
+        Promo("Martes a 2 € para mayores de 65", "Con DNI (programa Cine Sénior)",
+              "https://www.cinepazmadrid.es/es/promos", "colectivo"),
+    ],
     "Odeon": [
         Promo("Odeon Days: miércoles a 5,50 €", "Sólo en taquilla. No festivos ni películas que se estrenan ese "
               "miércoles; no acumulable; 3D y suplementos aparte", "https://odeonmulticines.com/promotions", "todos"),

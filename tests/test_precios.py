@@ -216,3 +216,11 @@ def test_festivos_2027_bocm():
     assert es_festivo(date(2027, 3, 19)) and es_festivo(date(2027, 8, 16))
     assert not es_festivo(date(2027, 5, 3))  # el 2 de mayo (domingo) no se traslada
     assert es_vispera(date(2027, 3, 18))
+
+
+def test_cine_senior_confirmados():
+    from cartelera.precios import promos_de
+    for cid, cad in [("renoir-retiro", "Renoir"), ("golem-madrid", "Golem"), ("mk2-cine-paz", "MK2"),
+                     ("cinesa-proyecciones", "Cinesa"), ("yelmo-ideal", "Yelmo")]:
+        assert any("2 €" in p.texto and "65" in p.texto for p in promos_de(cid, cad)), cid
+    assert not any("2 €" in p.texto for p in promos_de("verdi-madrid", "Verdi"))
