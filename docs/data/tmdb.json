@@ -4010,5 +4010,52 @@
 },
 "xiii-aniversario-czm-exclusivo-para-socios-concierto-con-el-trio-7thjazz-coctel-navideno": {
 "no": "2026-12-10"
+},
+"ensayos-para-una-revolucion": {
+"id": 1666864,
+"titulo": "Ensayos para una revolución",
+"original": "تمرین‌هایی برای یک انقلاب",
+"generos": [
+"Documental"
+],
+"director": [
+"Pegah Ahangarani"
+],
+"reparto": [
+"Pegah Ahangarani",
+"Jamshid Ahangarani",
+"Manijeh Hekmat"
+],
+"estreno": "2026-12-09",
+"duracion": 101,
+"poster": "https://image.tmdb.org/t/p/w342/mzocxy2wpTGoStwUlqcfHaNSxm2.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/vMZSG9ppXdHHSW7zXoThi4EvU6o.jpg",
+"url": "https://www.themoviedb.org/movie/1666864"
+},
+"positivo-25-con-coloquio-cine-y-derechos-humanos-2026": {
+"no": "2026-12-10"
+},
+"tabu-egon-schiele": {
+"id": 1657234,
+"titulo": "Tabù - Egon Schiele",
+"original": "Tabù - Egon Schiele",
+"generos": [
+"Documental"
+],
+"director": [
+"Michele Mally"
+],
+"reparto": [
+"Jane Kallir",
+"Ralph Gleis",
+"Kerstin Jesse",
+"Elio Grazioli",
+"Maddalena Mazzocut-Mis",
+"Micaela Riboldi"
+],
+"estreno": "2026-04-20",
+"poster": "https://image.tmdb.org/t/p/w342/6OFnyiyjT27hddDD0sBnWW9o6YR.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/plRXMbvxxZtGrfOiKO089zgG0a5.jpg",
+"url": "https://www.themoviedb.org/movie/1657234"
 }
 }
