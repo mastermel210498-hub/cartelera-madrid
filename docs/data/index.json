@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T09:08",
+ "generado": "2026-12-10T17:08",
  "dias": [
   "2026-12-10",
   "2026-12-11",
@@ -13,29 +13,50 @@
   "Berlanga": {
    "ok": true,
    "sesiones": 2,
-   "segundos": 0.5
+   "segundos": 0.6
   },
   "Verdi": {
    "ok": true,
-   "sesiones": 163,
+   "sesiones": 160,
    "segundos": 1.4
   },
   "Cinesa": {
    "ok": true,
-   "sesiones": 3736,
-   "segundos": 71.5
+   "sesiones": 3597,
+   "segundos": 71.3
   },
   "Yelmo": {
    "ok": true,
-   "sesiones": 2259,
-   "segundos": 107.0
+   "sesiones": 2229,
+   "segundos": 105.9
   },
-  "Filmoteca Española": {
+  "Embajadores": {
    "ok": true,
-   "sesiones": 16,
-   "segundos": 1.4,
+   "sesiones": 138,
+   "segundos": 22.1,
    "no_ejecutada": true,
-   "reutilizadas": 16
+   "reutilizadas": 137
+  },
+  "Círculo de Bellas Artes": {
+   "ok": true,
+   "sesiones": 19,
+   "segundos": 4.0,
+   "no_ejecutada": true,
+   "reutilizadas": 18
+  },
+  "Zoco": {
+   "ok": true,
+   "sesiones": 50,
+   "segundos": 0.3,
+   "no_ejecutada": true,
+   "reutilizadas": 46
+  },
+  "Golem": {
+   "ok": true,
+   "sesiones": 85,
+   "segundos": 3.2,
+   "no_ejecutada": true,
+   "reutilizadas": 80
   },
   "Cineteca": {
    "ok": true,
@@ -44,26 +65,40 @@
    "no_ejecutada": true,
    "reutilizadas": 31
   },
-  "Conde Duque": {
+  "Renoir": {
    "ok": true,
-   "sesiones": 26,
-   "segundos": 8.4,
+   "sesiones": 509,
+   "segundos": 3.2,
    "no_ejecutada": true,
-   "reutilizadas": 26
+   "reutilizadas": 489
   },
   "Ocine": {
    "ok": true,
    "sesiones": 842,
    "segundos": 172.2,
    "no_ejecutada": true,
-   "reutilizadas": 842
+   "reutilizadas": 807
   },
-  "Golem": {
+  "Filmoteca Española": {
    "ok": true,
-   "sesiones": 85,
-   "segundos": 3.2,
+   "sesiones": 16,
+   "segundos": 1.4,
    "no_ejecutada": true,
-   "reutilizadas": 85
+   "reutilizadas": 16
+  },
+  "Conde Duque": {
+   "ok": true,
+   "sesiones": 26,
+   "segundos": 8.4,
+   "no_ejecutada": true,
+   "reutilizadas": 20
+  },
+  "Capitol": {
+   "ok": true,
+   "sesiones": 25,
+   "segundos": 183.6,
+   "no_ejecutada": true,
+   "reutilizadas": 23
   },
   "Palacio de la Prensa": {
    "ok": false,
@@ -73,13 +108,6 @@
    "reutilizadas": 5,
    "no_ejecutada": true
   },
-  "Círculo de Bellas Artes": {
-   "ok": true,
-   "sesiones": 19,
-   "segundos": 4.0,
-   "no_ejecutada": true,
-   "reutilizadas": 19
-  },
   "Callao": {
    "ok": true,
    "sesiones": 1,
@@ -87,40 +115,12 @@
    "no_ejecutada": true,
    "reutilizadas": 1
   },
-  "Capitol": {
-   "ok": true,
-   "sesiones": 25,
-   "segundos": 183.6,
-   "no_ejecutada": true,
-   "reutilizadas": 25
-  },
   "MK2": {
    "ok": true,
    "sesiones": 431,
    "segundos": 2.7,
    "no_ejecutada": true,
-   "reutilizadas": 431
-  },
-  "Zoco": {
-   "ok": true,
-   "sesiones": 50,
-   "segundos": 0.3,
-   "no_ejecutada": true,
-   "reutilizadas": 50
-  },
-  "Renoir": {
-   "ok": true,
-   "sesiones": 509,
-   "segundos": 3.2,
-   "no_ejecutada": true,
-   "reutilizadas": 509
-  },
-  "Embajadores": {
-   "ok": true,
-   "sesiones": 138,
-   "segundos": 22.1,
-   "no_ejecutada": true,
-   "reutilizadas": 138
+   "reutilizadas": 414
   }
  },
  "cines": [
@@ -957,11 +957,6 @@
    "poster": "https://film-cdn.moviexchange.com/api/cdn/release/ff55ba76-6f24-42df-b031-2b4457e12191/media/Poster?width=400"
   },
   {
-   "id": "eetha",
-   "titulo": "Eetha",
-   "poster": "https://film-cdn.moviexchange.com/api/cdn/release/9d7eb6d7-04e6-40e1-aacf-b7c4ce8bc918/media/Poster?width=400"
-  },
-  {
    "id": "el-activista",
    "titulo": "El Activista",
    "poster": "https://film-cdn.moviexchange.com/api/cdn/release/79b12a15-834f-440d-8fa6-c0399dea7188/media/Poster?width=400"
@@ -1068,11 +1063,6 @@
    "titulo": "En el corazón de la bestia",
    "poster": "https://film-cdn.moviexchange.com/api/cdn/release/54ee3d12-af5d-4824-8e1b-c0c0db15cd29/media/Poster?width=400",
    "duracion": 101
-  },
-  {
-   "id": "entre-fronteras",
-   "titulo": "Entre Fronteras",
-   "poster": "https://film-cdn.moviexchange.com/api/cdn/release/2cd1dbb5-2073-4404-8ffc-d684fec1f18a/media/Poster?width=400"
   },
   {
    "id": "excalibur",
@@ -1496,15 +1486,6 @@
    ]
   },
   {
-   "id": "naza",
-   "titulo": "Naza",
-   "poster": "https://image.tmdb.org/t/p/w342/urM4MnCGIsCxowqDnwExSUtVKAg.jpg",
-   "duracion": 77,
-   "generos": [
-    "Documental"
-   ]
-  },
-  {
    "id": "noche-de-paz-2",
    "titulo": "Noche de paz 2",
    "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/Nochedepaz2/Es/720x1022_2__1.jpg",
@@ -1536,11 +1517,6 @@
     "Drama",
     "Suspense"
    ]
-  },
-  {
-   "id": "ooh-la-la-quien-lo-hubiera-pensado",
-   "titulo": "Ooh La La! ¿Quién lo hubiera pensado?",
-   "poster": "https://film-cdn.moviexchange.com/api/cdn/release/d21fafae-e1a1-439c-b50e-3dcf95ef8b99/media/Poster?width=400"
   },
   {
    "id": "oro-sin-ley",
@@ -1777,15 +1753,6 @@
    "id": "spider-man-brand-new-day-re",
    "titulo": "Spider-Man: Brand New Day (re)",
    "poster": "https://film-cdn.moviexchange.com/api/cdn/release/ffb7c620-9f8b-48a5-b9c2-c483150d1351/media/Poster?width=400"
-  },
-  {
-   "id": "still-game",
-   "titulo": "Still Game",
-   "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/cine-1920x600-2026-12-03T161730.868.jpg",
-   "duracion": 77,
-   "generos": [
-    "Comedia"
-   ]
   },
   {
    "id": "sucedera-esta-noche",
