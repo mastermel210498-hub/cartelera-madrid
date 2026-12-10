@@ -1,107 +1,109 @@
 {
- "generado": "2026-12-09T17:47",
+ "generado": "2026-12-10T01:28",
  "dias": [
-  "2026-12-09",
   "2026-12-10",
   "2026-12-11",
   "2026-12-12",
   "2026-12-13",
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16"
  ],
  "estado": {
-  "Zoco": {
-   "ok": true,
-   "sesiones": 65,
-   "segundos": 0.5
-  },
   "Callao": {
    "ok": true,
    "sesiones": 1,
-   "segundos": 1.2
+   "segundos": 1.3
+  },
+  "Zoco": {
+   "ok": true,
+   "sesiones": 50,
+   "segundos": 1.7
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 16,
-   "segundos": 1.6
-  },
-  "Golem": {
-   "ok": true,
-   "sesiones": 33,
-   "segundos": 2.4
+   "segundos": 1.7
   },
   "Cineteca": {
    "ok": true,
-   "sesiones": 28,
-   "segundos": 3.3
+   "sesiones": 31,
+   "segundos": 2.2
   },
-  "Renoir": {
+  "Golem": {
    "ok": true,
-   "sesiones": 510,
-   "segundos": 3.8
+   "sesiones": 85,
+   "segundos": 3.0
+  },
+  "Palacio de la Prensa": {
+   "ok": false,
+   "sesiones": 0,
+   "error": "Error('Page.goto: net::ERR_CERT_DATE_INVALID at https://palaciodelaprensa.com/\\nCall log:\\n  - navigating to \"https://palaciodelaprensa.com/\", waiting until \"domcontentloaded\"\\n')",
+   "segundos": 4.0,
+   "reutilizadas": 5
   },
   "MK2": {
    "ok": true,
-   "sesiones": 417,
-   "segundos": 6.7
+   "sesiones": 431,
+   "segundos": 4.1
+  },
+  "Renoir": {
+   "ok": true,
+   "sesiones": 509,
+   "segundos": 4.2
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 19,
-   "segundos": 7.4
-  },
-  "Palacio de la Prensa": {
-   "ok": true,
-   "sesiones": 5,
-   "segundos": 7.9
+   "segundos": 5.5
   },
   "Conde Duque": {
    "ok": true,
-   "sesiones": 43,
-   "segundos": 10.2
+   "sesiones": 26,
+   "segundos": 12.6
   },
   "Embajadores": {
    "ok": true,
-   "sesiones": 146,
-   "segundos": 27.1
+   "sesiones": 138,
+   "segundos": 33.0
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 761,
-   "segundos": 169.6
+   "sesiones": 842,
+   "segundos": 176.1
   },
   "Capitol": {
    "ok": true,
-   "sesiones": 23,
-   "segundos": 184.4
-  },
-  "Yelmo": {
-   "ok": true,
-   "sesiones": 2244,
-   "segundos": 106.3,
-   "no_ejecutada": true,
-   "reutilizadas": 2177
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 158,
-   "segundos": 1.6,
-   "no_ejecutada": true,
-   "reutilizadas": 153
+   "sesiones": 25,
+   "segundos": 184.5
   },
   "Cinesa": {
    "ok": true,
    "sesiones": 2413,
    "segundos": 68.4,
    "no_ejecutada": true,
-   "reutilizadas": 2375
+   "reutilizadas": 2024
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 158,
+   "segundos": 1.6,
+   "no_ejecutada": true,
+   "reutilizadas": 140
+  },
+  "Yelmo": {
+   "ok": true,
+   "sesiones": 2244,
+   "segundos": 106.3,
+   "no_ejecutada": true,
+   "reutilizadas": 1974
   },
   "Berlanga": {
    "ok": true,
    "sesiones": 2,
    "segundos": 0.6,
    "no_ejecutada": true,
-   "reutilizadas": 2
+   "reutilizadas": 1
   }
  },
  "cines": [
@@ -726,6 +728,11 @@
    "duracion": 58
   },
   {
+   "id": "ashima-ashima",
+   "titulo": "Ashima (阿诗玛, Āshīmǎ)",
+   "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/11/cine-1920x600-2026-11-26T114845.235.jpg"
+  },
+  {
    "id": "aspettando-mr-hyde",
    "titulo": "Aspettando Mr. Hyde",
    "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/cine-1920x600-20.png"
@@ -744,7 +751,7 @@
    "id": "cartas-de-estado",
    "titulo": "Cartas de Estado",
    "poster": "https://image.tmdb.org/t/p/w342/r7bPLdUvv1q8NPz4Ddl6gINi0wk.jpg",
-   "duracion": 127,
+   "duracion": 128,
    "generos": [
     "Drama"
    ]
@@ -770,6 +777,11 @@
    ]
   },
   {
+   "id": "chinatown-cha-cha-nuren-shijie",
+   "titulo": "Chinatown Cha-Cha (女人世界, Nǚrén Shìjiè)",
+   "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/11/cine-1920x600-2026-11-26T120936.308.jpg"
+  },
+  {
    "id": "chungking-express",
    "titulo": "Chungking express",
    "poster": "https://image.tmdb.org/t/p/w342/nl246bqCp6lmRF4mHF293F9w42O.jpg",
@@ -779,6 +791,10 @@
     "Comedia",
     "Romance"
    ]
+  },
+  {
+   "id": "cima-conversa-fuera-de-campo-edadismo-y-genero-en-el-audiovisual",
+   "titulo": "CIMA Conversa: Fuera de campo, Edadismo y género en el audiovisual"
   },
   {
    "id": "cine-para-perdedores-club-kid",
@@ -836,15 +852,15 @@
    ]
   },
   {
+   "id": "clasicos-al-detalle-taller-de-analisis-filmico-y-metacine-sobre-amor-en-el-trabajo",
+   "titulo": "Clásicos al detalle – taller de análisis fílmico y metacine sobre amor en el trabajo",
+   "poster": "https://media.pillalas.com/imagenes/e79f1122d179db78c37cf5a76e9eeb8f721447a928db053ef6d408f8.jpg",
+   "duracion": 270
+  },
+  {
    "id": "clasicos-al-detalle-el-apartamento",
    "titulo": "Clásicos al detalle: El Apartamento",
    "poster": "https://cinesembajadores.es/wp-content/uploads/2024/11/APARTAMENTO_DETALLE-280x400.jpg"
-  },
-  {
-   "id": "colores-primarios",
-   "titulo": "Colores primarios",
-   "duracion": 47,
-   "poster": "https://image.tmdb.org/t/p/w342/mt3nitsowjx3mytiIuWM553i55F.jpg"
   },
   {
    "id": "concierto-de-navidad-de-andre-rieu-2026",
@@ -860,12 +876,6 @@
    "id": "contemporaneos-nuevas-voces",
    "titulo": "Contemporáneos: Nuevas voces",
    "duracion": 80
-  },
-  {
-   "id": "cortometraje-el-adios-largometraje-viaje-al-cuarto-de-una-madre-cima-20-anos",
-   "titulo": "Cortometraje: El adiós + Largometraje: Viaje al cuarto de una madre – CIMA 20 años",
-   "poster": "https://salaberlanga.com/wp-content/uploads/2026/11/9dic-IG-Berlanga-CIMA-240x300.jpg",
-   "duracion": 109
   },
   {
    "id": "cortometrajes-disonancia-espejismos",
@@ -901,6 +911,11 @@
    "generos": [
     "Comedia"
    ]
+  },
+  {
+   "id": "directores-en-el-zoco-david-varela-presenta-el-milagro",
+   "titulo": "DIRECTORES EN EL ZOCO. DAVID VARELA presenta: «El milagro»",
+   "poster": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4NTYiIGhlaWdodD0iMTIwMCIgdmlld0JveD0iMCAwIDg1NiAxMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg=="
   },
   {
    "id": "directores-en-el-zoco-david-varela-y-lola-martinez-rojo-presentan-el-milagro",
@@ -958,7 +973,7 @@
    "id": "dune-parte-dos",
    "titulo": "Dune: Parte Dos",
    "poster": "https://image.tmdb.org/t/p/w342/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
-   "duracion": 166,
+   "duracion": 167,
    "generos": [
     "Ciencia ficción",
     "Aventura"
@@ -973,10 +988,6 @@
     "Ciencia ficción",
     "Aventura"
    ]
-  },
-  {
-   "id": "dune-parte-uno",
-   "titulo": "Dune: Parte Uno"
   },
   {
    "id": "eduardo-manostijeras",
@@ -1000,15 +1011,6 @@
    "poster": "https://film-cdn.moviexchange.com/api/cdn/release/79b12a15-834f-440d-8fa6-c0399dea7188/media/Poster?width=400"
   },
   {
-   "id": "el-amor-solfeando",
-   "titulo": "El amor solfeando",
-   "poster": "https://cdn.tenemosplan.com/tiendas/0_1795716602.7864_9579dbd0ef00d57567b50fdbf8b198b0",
-   "duracion": 85,
-   "generos": [
-    "Comedia"
-   ]
-  },
-  {
    "id": "el-bazar-de-las-sorpresas",
    "titulo": "El bazar de las sorpresas",
    "poster": "https://image.tmdb.org/t/p/w342/ylExFY65lH1WIg7KQrTa8Zqz6nc.jpg",
@@ -1017,15 +1019,6 @@
     "Comedia",
     "Drama",
     "Romance"
-   ]
-  },
-  {
-   "id": "el-coleccionista-danes",
-   "titulo": "El coleccionista danés",
-   "poster": "https://image.tmdb.org/t/p/w342/lYt0QlFQk3aySKuUypkYcfcdWv9.jpg",
-   "duracion": 82,
-   "generos": [
-    "Documental"
    ]
   },
   {
@@ -1087,15 +1080,6 @@
    ]
   },
   {
-   "id": "el-hombre-robado",
-   "titulo": "El hombre robado",
-   "poster": "https://image.tmdb.org/t/p/w342/6cQ95glVXQGtYnbrEFfVB5cNJs8.jpg",
-   "duracion": 90,
-   "generos": [
-    "Drama"
-   ]
-  },
-  {
    "id": "el-mal-padre",
    "titulo": "El mal padre",
    "poster": "https://image.tmdb.org/t/p/w342/6mkvrIjJ7913uXrUuTpaER7cijQ.jpg",
@@ -1103,6 +1087,15 @@
    "generos": [
     "Comedia",
     "Drama"
+   ]
+  },
+  {
+   "id": "el-milagro",
+   "titulo": "El milagro",
+   "duracion": 80,
+   "poster": "https://image.tmdb.org/t/p/w342/vyj3z50rdOnjhILJSJh84kS3RqL.jpg",
+   "generos": [
+    "Documental"
    ]
   },
   {
@@ -1317,6 +1310,16 @@
    "duracion": 99
   },
   {
+   "id": "ink-el-escandalo-es-noticia",
+   "titulo": "Ink. El escándalo es noticia",
+   "poster": "https://image.tmdb.org/t/p/w342/szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
+   "duracion": 116,
+   "generos": [
+    "Drama",
+    "Historia"
+   ]
+  },
+  {
    "id": "iron-boy",
    "titulo": "Iron Boy",
    "poster": "https://cinesembajadores.es/wp-content/uploads/2026/11/le_corset-464938699-large-280x400.jpg",
@@ -1404,6 +1407,15 @@
    "titulo": "La lengua de las mariposas",
    "poster": "https://image.tmdb.org/t/p/w342/cKnzNCvKrgRpREHTuj2JODg21ZE.jpg",
    "duracion": 92,
+   "generos": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "la-libertad",
+   "titulo": "La libertad",
+   "poster": "https://image.tmdb.org/t/p/w342/eJwrCjeHCu3hLYveVHM9Do5HLBF.jpg",
+   "duracion": 100,
    "generos": [
     "Drama"
    ]
@@ -1560,6 +1572,15 @@
    "duracion": 83,
    "generos": [
     "Documental"
+   ]
+  },
+  {
+   "id": "memorias-del-subdesarrollo",
+   "titulo": "Memorias del subdesarrollo",
+   "poster": "https://image.tmdb.org/t/p/w342/xViL8NUM9E9PXA71cr5BXBlXOfs.jpg",
+   "duracion": 99,
+   "generos": [
+    "Drama"
    ]
   },
   {
@@ -1760,15 +1781,6 @@
    ]
   },
   {
-   "id": "por-un-punado-de-dolares",
-   "titulo": "Por un puñado de dólares",
-   "poster": "https://image.tmdb.org/t/p/w342/la1A6gknPnZd0bZgL6C7poN11v.jpg",
-   "duracion": 99,
-   "generos": [
-    "Western"
-   ]
-  },
-  {
    "id": "primavera",
    "titulo": "Primavera",
    "poster": "https://image.tmdb.org/t/p/w342/yjIJHYc3jkpP9lIJvRsxWxTbzlo.jpg",
@@ -1873,7 +1885,7 @@
   },
   {
    "id": "salen-las-lobas",
-   "titulo": "Salen las Lobas",
+   "titulo": "Salen las lobas",
    "poster": "https://image.tmdb.org/t/p/w342/5IFDmqIFPWefoqEtb9ETbXIRb9l.jpg",
    "duracion": 94,
    "generos": [
@@ -1948,6 +1960,10 @@
    "duracion": 75
   },
   {
+   "id": "sostener-el-ruido-estrategias-para-el-apoyo-y-la-difusion-del-arte-sonoro-y-las-musicas-experimentales-en-espana",
+   "titulo": "Sostener el ruido. Estrategias para el apoyo y la difusión del arte sonoro y las músicas experimentales en España"
+  },
+  {
    "id": "spider-man-brand-new-brand-new-day",
    "titulo": "Spider-Man Brand New Brand New Day",
    "poster": "https://image.tmdb.org/t/p/w342/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
@@ -1973,12 +1989,6 @@
    "id": "spider-man-brand-new-day-re",
    "titulo": "Spider-Man: Brand New Day (re)",
    "poster": "https://film-cdn.moviexchange.com/api/cdn/release/ffb7c620-9f8b-48a5-b9c2-c483150d1351/media/Poster?width=400"
-  },
-  {
-   "id": "spider-man-brand-new-day-reestreno",
-   "titulo": "Spider-Man: Brand New Day (reestreno)",
-   "poster": "https://www.mk2palaciodehielo.es/data/fotos/spider.png",
-   "duracion": 154
   },
   {
    "id": "still-game",
@@ -2193,8 +2203,8 @@
    ]
   },
   {
-   "id": "xiii-aniversario-czm-concierto-agape-exclusivo-para-socios-con-el-trio-7thjazz",
-   "titulo": "XIII ANIVERSARIO CZM. CONCIERTO + ÁGAPE (exclusivo para socios) con el Trío 7thJAZZ",
+   "id": "xiii-aniversario-czm-exclusivo-para-socios-concierto-con-el-trio-7thjazz-coctel-navideno",
+   "titulo": "XIII ANIVERSARIO CZM (exclusivo para socios). CONCIERTO con el Trío 7thJAZZ + CÓCTEL NAVIDEÑO",
    "poster": "https://cineszocomajadahonda.org/wp-content/uploads/CARTEL-CANC-OSCAR-CINES-ZOCO-131226.jpg"
   },
   {
