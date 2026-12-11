@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T04:00",
+ "generado": "2026-12-11T08:44",
  "dias": [
   "2026-12-11",
   "2026-12-12",
@@ -12,70 +12,77 @@
  "estado": {
   "Zoco": {
    "ok": true,
-   "sesiones": 84,
-   "segundos": 0.8
+   "sesiones": 89,
+   "segundos": 0.7
   },
   "Callao": {
    "ok": false,
    "sesiones": 0,
    "error": "0 sesiones",
-   "segundos": 1.6,
+   "segundos": 1.5,
    "reutilizadas": 1
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 16,
-   "segundos": 1.7
+   "segundos": 1.6
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 33,
-   "segundos": 3.6
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 384,
-   "segundos": 4.1
-  },
-  "Renoir": {
-   "ok": true,
-   "sesiones": 492,
-   "segundos": 4.8
+   "segundos": 2.5
   },
   "Golem": {
    "ok": true,
    "sesiones": 119,
-   "segundos": 5.1
+   "segundos": 3.4
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 384,
+   "segundos": 4.0
+  },
+  "Renoir": {
+   "ok": true,
+   "sesiones": 492,
+   "segundos": 4.6
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 19,
-   "segundos": 8.0
+   "segundos": 5.2
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 16,
-   "segundos": 9.6
+   "segundos": 10.2
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 26,
-   "segundos": 12.7
+   "segundos": 12.5
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 139,
-   "segundos": 36.0
+   "segundos": 32.5
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 803,
-   "segundos": 172.1
+   "sesiones": 810,
+   "segundos": 179.2
   },
   "Capitol": {
    "ok": true,
    "sesiones": 25,
-   "segundos": 184.2
+   "segundos": 184.7
+  },
+  "Yelmo": {
+   "ok": true,
+   "sesiones": 2229,
+   "segundos": 105.9,
+   "no_ejecutada": true,
+   "reutilizadas": 1963
   },
   "Berlanga": {
    "ok": true,
@@ -84,13 +91,6 @@
    "no_ejecutada": true,
    "reutilizadas": 2
   },
-  "Cinesa": {
-   "ok": true,
-   "sesiones": 3597,
-   "segundos": 71.3,
-   "no_ejecutada": true,
-   "reutilizadas": 3211
-  },
   "Verdi": {
    "ok": true,
    "sesiones": 160,
@@ -98,12 +98,12 @@
    "no_ejecutada": true,
    "reutilizadas": 141
   },
-  "Yelmo": {
+  "Cinesa": {
    "ok": true,
-   "sesiones": 2229,
-   "segundos": 105.9,
+   "sesiones": 3597,
+   "segundos": 71.3,
    "no_ejecutada": true,
-   "reutilizadas": 1963
+   "reutilizadas": 3211
   }
  },
  "cines": [
@@ -975,7 +975,7 @@
   },
   {
    "id": "dune-parte-tres",
-   "titulo": "Dune: parte tres",
+   "titulo": "Dune Parte Tres",
    "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
    "duracion": 145,
    "generos": [
@@ -2164,12 +2164,8 @@
    "verificado": "2026-12-07"
   },
   "Conde Duque": {
-   "ok": false,
-   "faltan": [
-    5.9,
-    7.9,
-    10.8
-   ],
+   "ok": true,
+   "faltan": [],
    "verificado": "2026-12-07"
   },
   "Embajadores": {
