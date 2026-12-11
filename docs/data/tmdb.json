@@ -4287,5 +4287,111 @@
 },
 "vengadores-doomsday-infinity-vision": {
 "no": "2026-12-11"
+},
+"el-chico": {
+"id": 10098,
+"titulo": "El chico",
+"original": "The Kid",
+"sinopsis": "Una mujer londinense, sumamente pobre, se ve en la necesidad de abandonar a su hijo en una casa de millonarios, aunque por una serie de circustancias el niño terminará siendo cuidado por un vagabundo que se convierte así en su padre. Cinco años después, y con la madre convertida en una popular cantante, el destino tratará de separarlos...",
+"generos": [
+"Comedia",
+"Drama"
+],
+"director": [
+"Charlie Chaplin"
+],
+"reparto": [
+"Charlie Chaplin",
+"Jackie Coogan",
+"Carl Miller",
+"Edna Purviance",
+"Albert Austin",
+"Beulah Bains"
+],
+"estreno": "1921-01-21",
+"duracion": 68,
+"nota": 8.1,
+"poster": "https://image.tmdb.org/t/p/w342/we8AMv9ufyoXgmOlfX0SmubKOrd.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/4H81TyAvjt7WOLXl7km34ZZQGl6.jpg",
+"url": "https://www.themoviedb.org/movie/10098"
+},
+"la-noche-mas-larga": {
+"id": 679908,
+"titulo": "La noche más larga",
+"original": "La noche más larga",
+"sinopsis": "Basado en hechos reales, el film narra la historia de quien fuera el más prolífico violador serial de la historia de Argentina, que atacó a más de 93 mujeres en la ciudad de Córdoba entre los años 1985 y 2004, mientras paralelamente aparentaba ser un padre y esposo ejemplar.",
+"generos": [
+"Drama",
+"Suspense",
+"Terror"
+],
+"director": [
+"Moroco Colman"
+],
+"reparto": [
+"Daniel Aráoz",
+"Camila Murias",
+"Sabrina Nuñez",
+"Constanza Villarruel",
+"Sofia Bono Prado",
+"Rocío Figueroa Sobrero"
+],
+"estreno": "2021-01-21",
+"duracion": 70,
+"poster": "https://image.tmdb.org/t/p/w342/bNvjvbQ1238migXDeyEMM3VJ2mA.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/k2dl4YZO0kAdQZH9dSvuJ23kctA.jpg",
+"url": "https://www.themoviedb.org/movie/679908"
+},
+"las-truchas": {
+"id": 162438,
+"titulo": "Las truchas",
+"original": "Las truchas",
+"sinopsis": "Una mañana cualquiera de un día veraniego, en un apartado restaurante de una ciudad cualquiera, medio centenar de personas se van a reunir a celebrar su banquete anual conmemorativo. Se trata de una agrupación deportiva de pescadores de caña. Parece como si, desde le primer momento, las circunstancias se conjurasen en contra de los comensales e intentasen boicotear el acto. Primero, porque varios centenares de gorrones incontrolados hacen irrupción en el local, obligando a los directivos de la peña a emplear la violencia para expulsar a los advenedizos, Después, una vez instalados en sus mesas, porque los empleados de la cocina han declarado la huelga. El maitre, y a la vez dueño del restaurante consigue de sus empleados una tregua de sus reivindicaciones: se trata exclusivamente de freir unas truchas, capturadas por uno de los comensales. (FILMAFFINITY)",
+"generos": [
+"Comedia"
+],
+"director": [
+"José Luis García Sánchez"
+],
+"reparto": [
+"Héctor Alterio",
+"Juan Amigo",
+"Ofelia Angélica",
+"Lautaro Murúa",
+"Carmen Arévalo",
+"Walter Vidarte"
+],
+"estreno": "1978-02-01",
+"duracion": 99,
+"poster": "https://image.tmdb.org/t/p/w342/7hzEG7NJnKYAurCl9jQMZEpIXiO.jpg",
+"url": "https://www.themoviedb.org/movie/162438"
+},
+"vengadores-doomsday": {
+"id": 1003596,
+"titulo": "Vengadores: Doomsday",
+"original": "Avengers: Doomsday",
+"sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+"generos": [
+"Ciencia ficción",
+"Acción",
+"Aventura"
+],
+"director": [
+"Joe Russo",
+"Anthony Russo"
+],
+"reparto": [
+"Robert Downey Jr.",
+"Chris Evans",
+"Chris Hemsworth",
+"Pedro Pascal",
+"Paul Rudd",
+"Anthony Mackie"
+],
+"estreno": "2026-12-15",
+"duracion": 165,
+"poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/vEfc6KRianTgAw66NXxNtHX0zap.jpg",
+"url": "https://www.themoviedb.org/movie/1003596"
 }
 }

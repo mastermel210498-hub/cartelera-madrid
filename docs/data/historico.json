@@ -230,7 +230,7 @@
 "resident-evil": {
 "primera": "2026-11-16",
 "titulo": "Resident Evil",
-"ultima": "2026-12-17",
+"ultima": "2026-12-16",
 "poster": "https://image.tmdb.org/t/p/w342/4HI2hDsr0wFCvdl4ujh9Iyp53Mj.jpg"
 },
 "ramayana-el-nacimiento-de-una-leyenda": {
@@ -367,7 +367,7 @@
 "la-odisea": {
 "primera": "2026-11-21",
 "titulo": "La odisea",
-"ultima": "2026-12-16",
+"ultima": "2026-12-17",
 "poster": "https://image.tmdb.org/t/p/w342/wLSZhzbKI2lwYkS1uRjHyfi8CPQ.jpg"
 },
 "diarios-de-ozu": {
@@ -719,7 +719,7 @@
 "meditar": {
 "primera": "2026-12-11",
 "titulo": "Meditar",
-"ultima": "2026-12-16",
+"ultima": "2026-12-17",
 "poster": "https://image.tmdb.org/t/p/w342/opxZAzG8pg6NOSugqt3qgWIMtGC.jpg"
 },
 "ghost-in-the-shell-2-innocence": {
@@ -934,7 +934,7 @@
 "the-holiday-vacaciones": {
 "primera": "2026-12-11",
 "titulo": "The Holiday (Vacaciones)",
-"ultima": "2026-12-13",
+"ultima": "2026-12-12",
 "poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg"
 },
 "we-are-aliens": {
@@ -1113,7 +1113,7 @@
 "primavera-2026": {
 "primera": "2026-12-06",
 "titulo": "Primavera (2026)",
-"ultima": "2026-12-11",
+"ultima": "2026-12-14",
 "poster": "https://www.condeduquemorasol.com/obj/LCinesD_dat/eventos/JPg001nc.jpg"
 },
 "ray-gunn": {
@@ -1373,13 +1373,13 @@
 "dune-parte-1": {
 "primera": "2026-12-08",
 "titulo": "Dune Parte 1",
-"ultima": "2026-12-14",
+"ultima": "2026-12-17",
 "poster": "https://film-cdn.moviexchange.com/api/cdn/release/0519a39a-6f3e-4f3e-bc41-f588e9f75e69/media/Poster?width=400"
 },
 "dune-parte-2": {
 "primera": "2026-12-08",
 "titulo": "Dune Parte 2",
-"ultima": "2026-12-16",
+"ultima": "2026-12-17",
 "poster": "https://image.tmdb.org/t/p/w342/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg"
 },
 "eetha": {
@@ -1415,19 +1415,19 @@
 "polar-express": {
 "primera": "2026-12-11",
 "titulo": "Polar express",
-"ultima": "2026-12-16",
+"ultima": "2026-12-17",
 "poster": "https://image.tmdb.org/t/p/w342/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg"
 },
 "el-diario-de-bridget-jones": {
 "primera": "2026-12-11",
 "titulo": "El diario de bridget jones",
-"ultima": "2026-12-16",
+"ultima": "2026-12-17",
 "poster": "https://image.tmdb.org/t/p/w342/t31yI8BKUhepkgtofUBrffgPiE9.jpg"
 },
 "eduardo-manostijeras": {
 "primera": "2026-12-11",
 "titulo": "Eduardo manostijeras",
-"ultima": "2026-12-16",
+"ultima": "2026-12-17",
 "poster": "https://image.tmdb.org/t/p/w342/vd8tCekihFx82bzmENaASvbhNmx.jpg"
 },
 "2-2": {
@@ -1813,5 +1813,29 @@
 "titulo": "Mulholland Drive",
 "ultima": "2026-12-17",
 "poster": "https://image.tmdb.org/t/p/w342/kLpwkbimTwTbsYixCO3eAdNCQJ8.jpg"
+},
+"el-chico": {
+"primera": "2026-12-17",
+"titulo": "El chico",
+"ultima": "2026-12-17",
+"poster": "https://image.tmdb.org/t/p/w342/we8AMv9ufyoXgmOlfX0SmubKOrd.jpg"
+},
+"vengadores-doomsday": {
+"primera": "2026-12-17",
+"titulo": "Vengadores: Doomsday",
+"ultima": "2026-12-17",
+"poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg"
+},
+"la-noche-mas-larga": {
+"primera": "2026-12-17",
+"titulo": "La noche más larga",
+"ultima": "2026-12-17",
+"poster": "https://image.tmdb.org/t/p/w342/bNvjvbQ1238migXDeyEMM3VJ2mA.jpg"
+},
+"las-truchas": {
+"primera": "2026-12-17",
+"titulo": "Las truchas",
+"ultima": "2026-12-17",
+"poster": "https://image.tmdb.org/t/p/w342/7hzEG7NJnKYAurCl9jQMZEpIXiO.jpg"
 }
 }
