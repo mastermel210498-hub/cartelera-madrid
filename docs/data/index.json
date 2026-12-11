@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T09:08",
+ "generado": "2026-12-11T17:08",
  "dias": [
   "2026-12-11",
   "2026-12-12",
@@ -13,92 +13,71 @@
   "Berlanga": {
    "ok": true,
    "sesiones": 4,
-   "segundos": 0.5
+   "segundos": 1.1
   },
   "Verdi": {
    "ok": true,
-   "sesiones": 163,
-   "segundos": 1.5
+   "sesiones": 155,
+   "segundos": 1.6
   },
   "Cinesa": {
    "ok": true,
-   "sesiones": 3591,
-   "segundos": 67.9
+   "sesiones": 3458,
+   "segundos": 69.8
   },
   "Yelmo": {
    "ok": true,
-   "sesiones": 2222,
-   "segundos": 98.1
+   "sesiones": 2231,
+   "segundos": 101.4
   },
   "MK2": {
    "ok": true,
    "sesiones": 384,
    "segundos": 4.0,
    "no_ejecutada": true,
-   "reutilizadas": 384
-  },
-  "Renoir": {
-   "ok": true,
-   "sesiones": 492,
-   "segundos": 4.6,
-   "no_ejecutada": true,
-   "reutilizadas": 492
+   "reutilizadas": 368
   },
   "Ocine": {
    "ok": true,
    "sesiones": 810,
    "segundos": 179.2,
    "no_ejecutada": true,
-   "reutilizadas": 810
+   "reutilizadas": 777
+  },
+  "Renoir": {
+   "ok": true,
+   "sesiones": 492,
+   "segundos": 4.6,
+   "no_ejecutada": true,
+   "reutilizadas": 472
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 139,
    "segundos": 32.5,
    "no_ejecutada": true,
-   "reutilizadas": 139
-  },
-  "Golem": {
-   "ok": true,
-   "sesiones": 119,
-   "segundos": 3.4,
-   "no_ejecutada": true,
-   "reutilizadas": 119
-  },
-  "Zoco": {
-   "ok": true,
-   "sesiones": 89,
-   "segundos": 0.7,
-   "no_ejecutada": true,
-   "reutilizadas": 89
-  },
-  "Palacio de la Prensa": {
-   "ok": true,
-   "sesiones": 16,
-   "segundos": 10.2,
-   "no_ejecutada": true,
-   "reutilizadas": 16
-  },
-  "Cineteca": {
-   "ok": true,
-   "sesiones": 33,
-   "segundos": 2.5,
-   "no_ejecutada": true,
-   "reutilizadas": 33
-  },
-  "Círculo de Bellas Artes": {
-   "ok": true,
-   "sesiones": 19,
-   "segundos": 5.2,
-   "no_ejecutada": true,
-   "reutilizadas": 19
+   "reutilizadas": 137
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 26,
    "segundos": 12.5,
    "no_ejecutada": true,
-   "reutilizadas": 26
+   "reutilizadas": 20
+  },
+  "Zoco": {
+   "ok": true,
+   "sesiones": 89,
+   "segundos": 0.7,
+   "no_ejecutada": true,
+   "reutilizadas": 85
+  },
+  "Golem": {
+   "ok": true,
+   "sesiones": 119,
+   "segundos": 3.4,
+   "no_ejecutada": true,
+   "reutilizadas": 114
   },
   "Filmoteca Española": {
    "ok": true,
@@ -115,12 +94,33 @@
    "reutilizadas": 1,
    "no_ejecutada": true
   },
+  "Círculo de Bellas Artes": {
+   "ok": true,
+   "sesiones": 19,
+   "segundos": 5.2,
+   "no_ejecutada": true,
+   "reutilizadas": 18
+  },
+  "Cineteca": {
+   "ok": true,
+   "sesiones": 33,
+   "segundos": 2.5,
+   "no_ejecutada": true,
+   "reutilizadas": 31
+  },
   "Capitol": {
    "ok": true,
    "sesiones": 25,
    "segundos": 184.7,
    "no_ejecutada": true,
-   "reutilizadas": 25
+   "reutilizadas": 23
+  },
+  "Palacio de la Prensa": {
+   "ok": true,
+   "sesiones": 16,
+   "segundos": 10.2,
+   "no_ejecutada": true,
+   "reutilizadas": 16
   }
  },
  "cines": [
@@ -704,11 +704,6 @@
    "duracion": 120
   },
   {
-   "id": "amor-azar-y-otras-anomalias-priit-y-olga-parn",
-   "titulo": "Amor, azar y otras anomalías: Priit y Olga Pärn",
-   "duracion": 85
-  },
-  {
    "id": "andrea-chenier-festival-bregenz",
    "titulo": "Andrea Chénier (Festival Bregenz)",
    "poster": "https://www.bizcochito.es/img/tt111198-es-pos.webp",
@@ -773,7 +768,7 @@
   {
    "id": "charlie-el-superperro",
    "titulo": "Charlie el Superperro",
-   "poster": "https://film-cdn.moviexchange.com/api/cdn/release/3ebd2ae8-919c-4d1e-9662-3586457d0cae/media/Poster?width=400",
+   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/CharlieElSuperperro/Es/720x1022_1__4.jpg",
    "duracion": 98
   },
   {
@@ -1367,15 +1362,6 @@
    ]
   },
   {
-   "id": "los-cangrejos",
-   "titulo": "Los Cangrejos",
-   "poster": "https://image.tmdb.org/t/p/w342/7K0MnVbSp4MWppbDfY37n4oNvyx.jpg",
-   "duracion": 64,
-   "generos": [
-    "Documental"
-   ]
-  },
-  {
    "id": "los-juegos-del-hambre-amanecer-en-la-cosecha",
    "titulo": "Los juegos del hambre: Amanecer en la cosecha",
    "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/LosJuegosDelHambreAmanecerEnLaCosecha/Es/720x1022_copia_5.jpg",
@@ -1494,7 +1480,7 @@
   {
    "id": "noche-de-paz-2",
    "titulo": "Noche de paz 2",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/Nochedepaz2/Es/720x1022_2__1.jpg",
+   "poster": "https://film-cdn.moviexchange.com/api/cdn/release/554f82d7-c76c-4c84-a7ec-143f8fd4f546/media/Poster?width=400",
    "duracion": 110
   },
   {
