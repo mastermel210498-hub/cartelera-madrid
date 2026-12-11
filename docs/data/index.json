@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T21:33",
+ "generado": "2026-12-11T21:53",
  "dias": [
   "2026-12-11",
   "2026-12-12",
@@ -11,79 +11,73 @@
  ],
  "estado": {
   "Zoco": {
-   "ok": true,
-   "sesiones": 89,
-   "segundos": 0.7
-  },
-  "Callao": {
-   "ok": true,
+   "ok": false,
    "sesiones": 0,
-   "aviso": "0 sesiones",
-   "segundos": 1.4
+   "error": "0 sesiones",
+   "segundos": 0.5,
+   "reutilizadas": 77
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 16,
-   "segundos": 1.5
-  },
-  "Cineteca": {
-   "ok": true,
-   "sesiones": 33,
-   "segundos": 2.2
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 337,
-   "segundos": 4.0
-  },
-  "Renoir": {
-   "ok": true,
-   "sesiones": 492,
-   "segundos": 4.2
+   "segundos": 1.6
   },
   "Golem": {
    "ok": true,
    "sesiones": 119,
-   "segundos": 5.2
+   "segundos": 3.1
+  },
+  "Callao": {
+   "ok": true,
+   "sesiones": 20,
+   "segundos": 3.4
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 239,
+   "segundos": 3.9
+  },
+  "Renoir": {
+   "ok": true,
+   "sesiones": 492,
+   "segundos": 4.0
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 19,
-   "segundos": 5.7
+   "segundos": 4.9
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 19,
-   "segundos": 10.6
+   "segundos": 10.8
+  },
+  "Conde Duque": {
+   "ok": true,
+   "sesiones": 73,
+   "segundos": 13.3
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 138,
-   "segundos": 32.5
+   "segundos": 25.6
   },
-  "Conde Duque": {
+  "Cineteca": {
    "ok": false,
    "sesiones": 0,
-   "error": "FetchError('No pude descargar https://www.condeduquemorasol.com/index?pag=cartelera: ')",
+   "error": "0 sesiones",
    "segundos": 99.1,
-   "reutilizadas": 74
+   "reutilizadas": 28
   },
   "Ocine": {
    "ok": true,
    "sesiones": 812,
-   "segundos": 180.1
+   "segundos": 181.0
   },
   "Capitol": {
    "ok": true,
    "sesiones": 22,
-   "segundos": 182.6
-  },
-  "Yelmo": {
-   "ok": true,
-   "sesiones": 2231,
-   "segundos": 101.4,
-   "no_ejecutada": true,
-   "reutilizadas": 2032
+   "segundos": 183.9
   },
   "Berlanga": {
    "ok": true,
@@ -92,12 +86,12 @@
    "no_ejecutada": true,
    "reutilizadas": 4
   },
-  "Cinesa": {
+  "Yelmo": {
    "ok": true,
-   "sesiones": 3458,
-   "segundos": 69.8,
+   "sesiones": 2231,
+   "segundos": 101.4,
    "no_ejecutada": true,
-   "reutilizadas": 3180
+   "reutilizadas": 2019
   },
   "Verdi": {
    "ok": true,
@@ -105,6 +99,13 @@
    "segundos": 1.6,
    "no_ejecutada": true,
    "reutilizadas": 145
+  },
+  "Cinesa": {
+   "ok": true,
+   "sesiones": 3458,
+   "segundos": 69.8,
+   "no_ejecutada": true,
+   "reutilizadas": 3149
   }
  },
  "cines": [
@@ -147,16 +148,6 @@
    "web": "https://www.mk2palaciodehielo.es/es/cartelera",
    "zona": "este",
    "localidad": "Madrid (Hortaleza)"
-  },
-  {
-   "id": "mk2-cine-paz",
-   "nombre": "MK2 Cine Paz",
-   "cadena": "MK2",
-   "lat": 40.430995,
-   "lon": -3.702535,
-   "web": "https://www.cinepazmadrid.es/es/cartelera",
-   "zona": "centro",
-   "localidad": "Madrid (Chamberí)"
   },
   {
    "id": "verdi-madrid",
@@ -519,6 +510,16 @@
    "localidad": "Madrid (Centro)"
   },
   {
+   "id": "cines-callao",
+   "nombre": "Cines Callao",
+   "cadena": "Callao",
+   "lat": 40.419948,
+   "lon": -3.706065,
+   "web": "https://cinescallao.es/cartelera-de-cine/",
+   "zona": "centro",
+   "localidad": "Madrid (Centro)"
+  },
+  {
    "id": "conde-duque-morasol",
    "nombre": "Cines Conde Duque Morasol",
    "cadena": "Conde Duque",
@@ -679,11 +680,6 @@
     "Comedia",
     "Romance"
    ]
-  },
-  {
-   "id": "amor-azar-y-otras-anomalias-priit-y-olga-parn",
-   "titulo": "Amor, azar y otras anomalías: Priit y Olga Pärn",
-   "duracion": 85
   },
   {
    "id": "andrea-chenier-festival-bregenz",
@@ -875,11 +871,6 @@
    "id": "contemporaneos-cuerpos-instintos-y-otros-monstruos",
    "titulo": "Contemporáneos: Cuerpos, instintos y otros monstruos",
    "duracion": 73
-  },
-  {
-   "id": "contemporaneos-nuevas-voces",
-   "titulo": "Contemporáneos: Nuevas voces",
-   "duracion": 80
   },
   {
    "id": "cortometrajes-disonancia-espejismos",
@@ -1250,12 +1241,6 @@
    ]
   },
   {
-   "id": "haz-que-pare-navidad-cinefila",
-   "titulo": "HAZ QUE PARE Navidad cinefila",
-   "poster": "https://www.cinepazmadrid.es/data/fotos/carte-haz-que-pare--navidad-cin63.png",
-   "duracion": 120
-  },
-  {
    "id": "hechizo-bienvenidos-a-hexe",
    "titulo": "Hechizo: Bienvenidos a Hexe",
    "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
@@ -1290,16 +1275,6 @@
    "id": "il-mut-il-cuet-e-il-vuarp",
    "titulo": "Il mut, il çuet e il vuarp",
    "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/cine-1920x600-2026-12-03T162944.420-1.jpg"
-  },
-  {
-   "id": "ink-el-escandalo-es-noticia",
-   "titulo": "Ink. El escándalo es noticia",
-   "poster": "https://image.tmdb.org/t/p/w342/szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
-   "duracion": 116,
-   "generos": [
-    "Drama",
-    "Historia"
-   ]
   },
   {
    "id": "iron-boy",
@@ -1358,17 +1333,6 @@
    "duracion": 117,
    "generos": [
     "Drama"
-   ]
-  },
-  {
-   "id": "la-invasion-de-los-barbaros",
-   "titulo": "La invasión de los bárbaros",
-   "poster": "https://image.tmdb.org/t/p/w342/5AukJWy9GMeFUOS0L6ls3bYJlJk.jpg",
-   "duracion": 117,
-   "generos": [
-    "Aventura",
-    "Drama",
-    "Historia"
    ]
   },
   {
@@ -1628,12 +1592,6 @@
     "Acción",
     "Comedia"
    ]
-  },
-  {
-   "id": "nuevas-miradas-de-cine-asiatico-edjop",
-   "titulo": "Nuevas miradas de cine asiático: Edjop",
-   "poster": "https://www.cinepazmadrid.es/data/fotos/afiches-casaasia-edjop.png",
-   "duracion": 122
   },
   {
    "id": "o-filho-da-puta",
@@ -1928,7 +1886,7 @@
    "id": "sucedera-esta-noche",
    "titulo": "Sucederá esta noche",
    "poster": "https://image.tmdb.org/t/p/w342/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
-   "duracion": 103,
+   "duracion": 90,
    "generos": [
     "Drama",
     "Romance",
@@ -1954,12 +1912,6 @@
    "generos": [
     "Documental"
    ]
-  },
-  {
-   "id": "taranta",
-   "titulo": "Taranta",
-   "poster": "https://image.tmdb.org/t/p/w342/9oHDLGUSM3oCncBvNGrxn5Pe4Pb.jpg",
-   "duracion": 74
   },
   {
    "id": "teatro-infantil-la-principita",
@@ -2012,11 +1964,6 @@
    ]
   },
   {
-   "id": "trazando-el-camino",
-   "titulo": "Trazando el camino",
-   "duracion": 80
-  },
-  {
    "id": "trinidad",
    "titulo": "Trinidad",
    "poster": "https://image.tmdb.org/t/p/w342/lNwmSbMqUTGisUb6U9FMbZdAbzl.jpg",
@@ -2063,12 +2010,6 @@
    "titulo": "Vengadores: Doomsday (Infinity Visión)",
    "poster": "https://www.mk2palaciodehielo.es/data/fotos/17-dic-doom.jpg",
    "duracion": 165
-  },
-  {
-   "id": "vikingos-turcos-tarkan-vs-the-vikings-1971",
-   "titulo": "VIKINGOS TURCOS: Tarkan vs the vikings (1971)",
-   "poster": "https://www.cinepazmadrid.es/data/fotos/tarkan-viking-kani-original-poster.jpg",
-   "duracion": 86
   },
   {
    "id": "we-are-aliens",
@@ -2130,17 +2071,6 @@
    ]
   },
   {
-   "id": "quien-engano-a-roger-rabbit",
-   "titulo": "¿Quién engañó a Roger Rabbit?",
-   "poster": "https://image.tmdb.org/t/p/w342/nXqhkF0tJ1K2fglVMgimVZd5kMH.jpg",
-   "duracion": 219,
-   "generos": [
-    "Fantasía",
-    "Animación",
-    "Comedia"
-   ]
-  },
-  {
    "id": "ulo-pikkov-objetos-contra-el-olvido",
    "titulo": "Ülo Pikkov: Objetos contra el olvido",
    "duracion": 45
@@ -2158,8 +2088,11 @@
    "verificado": "2026-12-07"
   },
   "MK2": {
-   "ok": true,
-   "faltan": [],
+   "ok": false,
+   "faltan": [
+    8.0,
+    10.9
+   ],
    "verificado": "2026-12-07"
   },
   "Callao": {
@@ -2168,13 +2101,18 @@
    "verificado": "2026-12-07"
   },
   "Zoco": {
-   "ok": true,
-   "faltan": [],
+   "ok": false,
+   "faltan": [
+    5.5,
+    8.0,
+    9.0
+   ],
    "verificado": "2026-12-07"
   },
   "Conde Duque": {
-   "ok": null,
-   "error": "FetchError('No pude descargar https://www.condeduquemorasol.com/index?pag=promociones: ')"
+   "ok": true,
+   "faltan": [],
+   "verificado": "2026-12-07"
   },
   "Embajadores": {
    "ok": null,
