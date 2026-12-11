@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T20:37",
+ "generado": "2026-12-11T21:33",
  "dias": [
   "2026-12-11",
   "2026-12-12",
@@ -16,73 +16,74 @@
    "segundos": 0.7
   },
   "Callao": {
-   "ok": false,
+   "ok": true,
    "sesiones": 0,
-   "error": "0 sesiones",
-   "segundos": 1.1,
-   "reutilizadas": 1
+   "aviso": "0 sesiones",
+   "segundos": 1.4
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 16,
-   "segundos": 1.9
-  },
-  "Golem": {
-   "ok": true,
-   "sesiones": 118,
-   "segundos": 3.3
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 341,
-   "segundos": 4.8
-  },
-  "Renoir": {
-   "ok": true,
-   "sesiones": 492,
-   "segundos": 5.1
+   "segundos": 1.5
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 33,
+   "segundos": 2.2
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 337,
+   "segundos": 4.0
+  },
+  "Renoir": {
+   "ok": true,
+   "sesiones": 492,
+   "segundos": 4.2
+  },
+  "Golem": {
+   "ok": true,
+   "sesiones": 119,
    "segundos": 5.2
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 19,
-   "segundos": 6.8
-  },
-  "Conde Duque": {
-   "ok": true,
-   "sesiones": 80,
-   "segundos": 10.9
+   "segundos": 5.7
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 19,
-   "segundos": 11.1
+   "segundos": 10.6
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 138,
-   "segundos": 28.5
+   "segundos": 32.5
+  },
+  "Conde Duque": {
+   "ok": false,
+   "sesiones": 0,
+   "error": "FetchError('No pude descargar https://www.condeduquemorasol.com/index?pag=cartelera: ')",
+   "segundos": 99.1,
+   "reutilizadas": 74
   },
   "Ocine": {
    "ok": true,
    "sesiones": 812,
-   "segundos": 180.4
+   "segundos": 180.1
   },
   "Capitol": {
    "ok": true,
    "sesiones": 22,
-   "segundos": 184.3
+   "segundos": 182.6
   },
   "Yelmo": {
    "ok": true,
    "sesiones": 2231,
    "segundos": 101.4,
    "no_ejecutada": true,
-   "reutilizadas": 2047
+   "reutilizadas": 2032
   },
   "Berlanga": {
    "ok": true,
@@ -91,19 +92,19 @@
    "no_ejecutada": true,
    "reutilizadas": 4
   },
+  "Cinesa": {
+   "ok": true,
+   "sesiones": 3458,
+   "segundos": 69.8,
+   "no_ejecutada": true,
+   "reutilizadas": 3180
+  },
   "Verdi": {
    "ok": true,
    "sesiones": 155,
    "segundos": 1.6,
    "no_ejecutada": true,
    "reutilizadas": 145
-  },
-  "Cinesa": {
-   "ok": true,
-   "sesiones": 3458,
-   "segundos": 69.8,
-   "no_ejecutada": true,
-   "reutilizadas": 3233
   }
  },
  "cines": [
@@ -518,16 +519,6 @@
    "localidad": "Madrid (Centro)"
   },
   {
-   "id": "cines-callao",
-   "nombre": "Cines Callao",
-   "cadena": "Callao",
-   "lat": 40.419948,
-   "lon": -3.706065,
-   "web": "https://cinescallao.es/cartelera-de-cine/",
-   "zona": "centro",
-   "localidad": "Madrid (Centro)"
-  },
-  {
    "id": "conde-duque-morasol",
    "nombre": "Cines Conde Duque Morasol",
    "cadena": "Conde Duque",
@@ -662,12 +653,6 @@
    "titulo": "2+2",
    "poster": "https://media.pillalas.com/imagenes/b043e232806371dee3d56723ab222bff1f4648278b17b67b4b5277d5.jpg",
    "duracion": 85
-  },
-  {
-   "id": "7th-jazz-canciones-de-oscar",
-   "titulo": "7th JAZZ: Canciones de oscar",
-   "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004hn.jpg",
-   "duracion": 90
   },
   {
    "id": "a-long-shot-lao-qiang",
@@ -1842,12 +1827,6 @@
    ]
   },
   {
-   "id": "salta-conmigo",
-   "titulo": "Salta Conmigo",
-   "poster": "https://cinescallao.es/wp-content/uploads/2026/11/Salta-conmigo-imagen.jpeg",
-   "duracion": 7
-  },
-  {
    "id": "samson-et-dalila-saint-saens-grabado-met-26-27",
    "titulo": "SAMSON ET DALILA (Saint-Saëns) - GRABADO MET 26-27",
    "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/SAMSONETDALILASaintSaensGRABADOMET2627/Es/720x1022_copia_2__5.jpg",
@@ -2194,9 +2173,8 @@
    "verificado": "2026-12-07"
   },
   "Conde Duque": {
-   "ok": true,
-   "faltan": [],
-   "verificado": "2026-12-07"
+   "ok": null,
+   "error": "FetchError('No pude descargar https://www.condeduquemorasol.com/index?pag=promociones: ')"
   },
   "Embajadores": {
    "ok": null,
