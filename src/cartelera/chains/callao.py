@@ -77,6 +77,9 @@ def parse_cartelera(html: str, cine: Cine, hoy: date) -> list[Sesion]:
 
 class Callao(Scraper):
     cadena = "Callao"
+    # Su web a veces publica una cartelera vieja (dic-2026: fechas de mayo-junio): 0 pases válidos
+    # en la semana es un aviso, no un fallo que ponga el run en rojo.
+    puede_estar_vacia = True
 
     async def scrape(self, ctx: Ctx) -> list[Sesion]:
         (cine,) = self.cines
