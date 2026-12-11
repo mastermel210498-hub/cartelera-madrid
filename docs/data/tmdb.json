@@ -766,7 +766,7 @@
 "url": "https://www.themoviedb.org/movie/1433583"
 },
 "oro-sin-ley-el-peso-de-la-libertad": {
-"no": "2026-12-08"
+"no": "2026-12-11"
 },
 "primavera": {
 "id": 1365683,
@@ -1145,7 +1145,7 @@
 "url": "https://www.themoviedb.org/movie/791523"
 },
 "7th-jazz-canciones-de-oscar": {
-"no": "2026-12-08"
+"no": "2026-12-11"
 },
 "fargo": {
 "id": 275,
@@ -1203,10 +1203,10 @@
 "no": "2026-12-05"
 },
 "vikingos-turcos-tarkan-vs-the-vikings-1971": {
-"no": "2026-12-08"
+"no": "2026-12-11"
 },
 "amor-azar-y-otras-anomalias-priit-y-olga-parn": {
-"no": "2026-12-08"
+"no": "2026-12-11"
 },
 "colores-primarios": {
 "id": 1584722,
@@ -1221,7 +1221,7 @@
 "url": "https://www.themoviedb.org/movie/1584722"
 },
 "contemporaneos-nuevas-voces": {
-"no": "2026-12-08"
+"no": "2026-12-11"
 },
 "el-dia-que-ella-volvio": {
 "id": 1498915,
@@ -1399,10 +1399,10 @@
 "no": "2026-12-05"
 },
 "sesion-1-animario-26": {
-"no": "2026-12-08"
+"no": "2026-12-11"
 },
 "sesion-3-animario-26": {
-"no": "2026-12-08"
+"no": "2026-12-11"
 },
 "sonata": {
 "id": 1403687,
@@ -1430,7 +1430,7 @@
 "url": "https://www.themoviedb.org/movie/1403687"
 },
 "trazando-el-camino": {
-"no": "2026-12-08"
+"no": "2026-12-11"
 },
 "2046": {
 "id": 844,
@@ -1582,7 +1582,7 @@
 "no": "2026-12-09"
 },
 "iron-boy": {
-"no": "2026-12-08"
+"no": "2026-12-11"
 },
 "la-ciudad-de-las-estrellas-la-la-land": {
 "id": 313369,
@@ -1779,7 +1779,7 @@
 "url": "https://www.themoviedb.org/movie/791523"
 },
 "aspettando-mr-hyde": {
-"no": "2026-12-08"
+"no": "2026-12-11"
 },
 "cortometraje-el-adios-largometraje-viaje-al-cuarto-de-una-madre-cima-20-anos": {
 "no": "2026-12-08"
@@ -1836,7 +1836,7 @@
 "url": "https://www.themoviedb.org/movie/41799"
 },
 "il-mut-il-cuet-e-il-vuarp": {
-"no": "2026-12-08"
+"no": "2026-12-11"
 },
 "in-un-battito": {
 "id": 1795686,
@@ -3360,7 +3360,7 @@
 "url": "https://www.themoviedb.org/movie/1223178"
 },
 "cortos-en-el-cine-el-dia-mas-corto": {
-"no": "2026-12-08"
+"no": "2026-12-11"
 },
 "cuentos-inmorales": {
 "id": 46581,
@@ -3468,13 +3468,13 @@
 "url": "https://www.themoviedb.org/movie/877669"
 },
 "secret-flashback-14-diciembre-2026": {
-"no": "2026-12-08"
+"no": "2026-12-11"
 },
 "palestina-en-pantalla-todos-somos-gaza": {
-"no": "2026-12-08"
+"no": "2026-12-11"
 },
 "cineforum-portico-de-la-cultura-emilio-peral-vega-presenta-la-bola-negra": {
-"no": "2026-12-08"
+"no": "2026-12-11"
 },
 "clayface": {
 "id": 1400940,
@@ -4057,5 +4057,235 @@
 "poster": "https://image.tmdb.org/t/p/w342/6OFnyiyjT27hddDD0sBnWW9o6YR.jpg",
 "fondo": "https://image.tmdb.org/t/p/w780/plRXMbvxxZtGrfOiKO089zgG0a5.jpg",
 "url": "https://www.themoviedb.org/movie/1657234"
+},
+"a-long-shot-lao-qiang": {
+"no": "2026-12-11"
+},
+"bajo-sospecha-zokunentu": {
+"id": 1046243,
+"titulo": "Bajo sospecha: Zokunentu",
+"original": "Bajo sospecha: Zokunentu",
+"sinopsis": "Narrado en lengua mapuche, el documental es un viaje a través de las obras del reconocido artista contemporáneo Bernardo Oyarzún desde la perspectiva de su sobrino, Daniel Díaz, quien propone una reflexión sobre la identidad, espiritualidad, el territorio y la injusticia social en el Chile contemporáneo.",
+"generos": [
+"Documental"
+],
+"director": [
+"Daniel Díaz Oyarzún"
+],
+"estreno": "2022-04-29",
+"duracion": 68,
+"poster": "https://image.tmdb.org/t/p/w342/hXIZklZJ7LyGoHPvvlnlIEp5cta.jpg",
+"url": "https://www.themoviedb.org/movie/1046243"
+},
+"carefree-days-xiaoyao-you": {
+"no": "2026-12-11"
+},
+"christmas-in-versalles-recital-diferido-de-navidad": {
+"no": "2026-12-11"
+},
+"cometiendo-aciertos": {
+"no": "2026-12-11"
+},
+"concierto-christmas-in-versailles-sonya-yoncheva": {
+"no": "2026-12-11"
+},
+"directores-en-el-zoco-chema-de-la-pena-presenta-cecilia-una-luz-de-manana": {
+"no": "2026-12-11"
+},
+"el-bueno-el-feo-y-el-malo": {
+"id": 429,
+"titulo": "El bueno, el feo y el malo",
+"original": "Il buono, il brutto, il cattivo",
+"sinopsis": "Durante la Guerra de Secesión, tres cazadores de recompensas se lanzan a la búsqueda de un tesoro que ninguno de los tres truhanes puede localizar sin la ayuda de los otros dos. Tuco sabe que el tesoro se encuentra en un cementerio, mientras que Joe conoce el nombre inscrito en la tumba que lo esconde. Mientras tanto, Sentenza no duda en matar a mujeres y niños para conseguir su meta. De esta forma, los tres hombres colaboran en apariencia, pero al final intentarán eliminarse mutuamente.",
+"generos": [
+"Western"
+],
+"director": [
+"Sergio Leone"
+],
+"reparto": [
+"Clint Eastwood",
+"Eli Wallach",
+"Lee Van Cleef",
+"Aldo Giuffrè",
+"Luigi Pistilli",
+"Rada Rassimov"
+],
+"estreno": "1966-12-23",
+"duracion": 161,
+"nota": 8.5,
+"poster": "https://image.tmdb.org/t/p/w342/71HKV5F9bfm05ZZnjGmRuFpUVCo.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/x4biAVdPVCghBlsVIzB6NmbghIz.jpg",
+"url": "https://www.themoviedb.org/movie/429"
+},
+"el-dia-de-la-bestia": {
+"id": 10722,
+"titulo": "El día de la bestia",
+"original": "El día de la bestia",
+"sinopsis": "Un sacerdote cree haber encontrado el mensaje secreto del Apocalipsis según San Juan: El Anticristo nacerá el 25 de diciembre de 1995 en Madrid. Para detener este nacimiento satánico, el cura se une a un joven aficionado al death metal, José María, intentando por todos los medios descubrir en qué parte de Madrid tendrá lugar el apocalíptico evento. Con la ayuda del profesor Cavan, que presenta un programa de televisión sobre el mundo esotérico y sobrenatural, el cura y José Mari invocan al diablo en una extraña ceremonia.",
+"generos": [
+"Terror",
+"Comedia",
+"Acción"
+],
+"director": [
+"Álex de la Iglesia"
+],
+"reparto": [
+"Álex Angulo",
+"Santiago Segura",
+"Armando De Razza",
+"Terele Pávez",
+"Nathalie Seseña",
+"Maria Grazia Cucinotta"
+],
+"estreno": "1995-10-20",
+"duracion": 103,
+"nota": 7.3,
+"poster": "https://image.tmdb.org/t/p/w342/zSyv4UqdJIjyGZ5xBrpENET8MI.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/ijBx6WyNU94rKKmt1iTkD9N1ujn.jpg",
+"url": "https://www.themoviedb.org/movie/10722"
+},
+"en-la-trastienda-de-la-musica-jeff-buckley-live-in-chicago": {
+"no": "2026-12-11"
+},
+"gremlins": {
+"id": 1423577,
+"titulo": "Gremlins 3",
+"original": "Gremlins 3",
+"generos": [
+"Comedia",
+"Terror",
+"Fantasía"
+],
+"director": [
+"Chris Columbus"
+],
+"estreno": "2028-10-05",
+"poster": "https://image.tmdb.org/t/p/w342/i23drDYlMobxkRLRstynrfVkPqL.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/38IJRb3HJFBhe0e6z8dXkhOGcJj.jpg",
+"url": "https://www.themoviedb.org/movie/1423577"
+},
+"la-historia-por-venir-la-escucha-del-archivo-en-la-creacion-y-la-investigacion-artistica": {
+"no": "2026-12-11"
+},
+"las-bicicletas-son-para-el-verano": {
+"id": 82265,
+"titulo": "Las bicicletas son para el verano",
+"original": "Las bicicletas son para el verano",
+"sinopsis": "En el verano de 1936 estalla la Guerra Civil. En la ciudad de Madrid, la familia formada por don Luis, su esposa Dolores y sus hijos, Manolita y Luisito, comparten la cotidianidad de la guerra con la criada y los vecinos de la finca. Luisito, a pesar de haber sido suspendido, quiere que su padre le compre una bicicleta. Pero la situación va a obligar a postergar la compra. Y el retraso, como la propia guerra, durará mucho más de lo esperado.",
+"generos": [
+"Drama"
+],
+"director": [
+"Jaime Chávarri"
+],
+"reparto": [
+"Amparo Soler Leal",
+"Agustín González",
+"Victoria Abril",
+"Alicia Hermida",
+"Patricia Adriani",
+"Marisa Paredes"
+],
+"estreno": "1984-01-20",
+"duracion": 103,
+"nota": 6.9,
+"poster": "https://image.tmdb.org/t/p/w342/ifXEufNgsY00h96i6fk5jMYfxOQ.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/4LQFWRzw9B3kaX2TBcKqzwPJ1XE.jpg",
+"url": "https://www.themoviedb.org/movie/82265"
+},
+"los-ojos-sin-rostro": {
+"id": 31417,
+"titulo": "Los ojos sin rostro",
+"original": "Les Yeux sans visage",
+"sinopsis": "En París, un brillante y desquiciado cirujano rapta chicas con el fin de utilizar su piel para reconstruir la belleza de su hija, destrozada por un trágico accidente del que él se siente culpable.",
+"generos": [
+"Drama",
+"Terror",
+"Suspense"
+],
+"director": [
+"Georges Franju"
+],
+"reparto": [
+"Pierre Brasseur",
+"Alida Valli",
+"Édith Scob",
+"Juliette Mayniel",
+"Alexandre Rignault",
+"Béatrice Altariba"
+],
+"estreno": "1960-01-11",
+"duracion": 88,
+"nota": 7.6,
+"poster": "https://image.tmdb.org/t/p/w342/uV1rTX8m0tzbiO4WtcEJnwf02Oc.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/wlqwUNYHMuswEdGo3nSZ9i0LIlc.jpg",
+"url": "https://www.themoviedb.org/movie/31417"
+},
+"love-actually": {
+"id": 508,
+"titulo": "Love Actually",
+"original": "Love Actually",
+"sinopsis": "En Londres, poco antes de las Navidades, se entrelazan una serie de historias divertidas y conmovedoras. 'Love Actually' es una manera abreviada de decir 'Love Actually Is All Around' y éste es precisamente el argumento de la película: mires a donde mires, encontrarás el amor en todas partes. Todos los personajes, cada uno a su manera (un primer ministro, una vieja estrella del rock, una asistenta portuguesa que sólo habla su idioma), están relacionados con los aspectos más divertidos, tristes, ingenuos y estúpidos del amor.",
+"generos": [
+"Comedia",
+"Romance",
+"Drama"
+],
+"director": [
+"Richard Curtis"
+],
+"reparto": [
+"Hugh Grant",
+"Alan Rickman",
+"Emma Thompson",
+"Liam Neeson",
+"Martine McCutcheon",
+"Colin Firth"
+],
+"estreno": "2003-09-07",
+"duracion": 135,
+"nota": 7.1,
+"poster": "https://image.tmdb.org/t/p/w342/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
+"url": "https://www.themoviedb.org/movie/508"
+},
+"mulholland-drive": {
+"id": 1018,
+"titulo": "Mulholland Drive",
+"original": "Mulholland Drive",
+"sinopsis": "Betty, una joven aspirante a actriz, llega a Los Ángeles para convertirse en estrella de cine y se aloja en el apartamento de su tía. Allí conoce a Rita, una mujer que padece amnesia a causa de un accidente en Mulholland Drive. Las dos juntas deciden investigar quién es Rita y cómo llegó hasta allí.",
+"generos": [
+"Suspense",
+"Drama",
+"Misterio"
+],
+"director": [
+"David Lynch"
+],
+"reparto": [
+"Naomi Watts",
+"Laura Harring",
+"Justin Theroux",
+"Ann Miller",
+"Mark Pellegrino",
+"Robert Forster"
+],
+"estreno": "2001-06-06",
+"duracion": 147,
+"nota": 7.8,
+"poster": "https://image.tmdb.org/t/p/w342/kLpwkbimTwTbsYixCO3eAdNCQJ8.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/kxgrGGbifN60x5BopH4wk7T4Twe.jpg",
+"url": "https://www.themoviedb.org/movie/1018"
+},
+"pinito-del-oro-a-ras-de-cielo": {
+"no": "2026-12-11"
+},
+"sesion-de-cortometrajes-el-dia-mas-corto-ed-c-2026": {
+"no": "2026-12-11"
+},
+"vengadores-doomsday-infinity-vision": {
+"no": "2026-12-11"
 }
 }

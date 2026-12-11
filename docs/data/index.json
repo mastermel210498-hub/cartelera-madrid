@@ -1,95 +1,81 @@
 {
- "generado": "2026-12-10T19:14",
+ "generado": "2026-12-11T04:00",
  "dias": [
-  "2026-12-10",
   "2026-12-11",
   "2026-12-12",
   "2026-12-13",
   "2026-12-14",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
  "estado": {
   "Zoco": {
    "ok": true,
-   "sesiones": 54,
-   "segundos": 0.3
+   "sesiones": 84,
+   "segundos": 0.8
   },
   "Callao": {
    "ok": false,
    "sesiones": 0,
    "error": "0 sesiones",
-   "segundos": 0.7,
+   "segundos": 1.6,
    "reutilizadas": 1
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 16,
-   "segundos": 1.4
+   "segundos": 1.7
+  },
+  "Cineteca": {
+   "ok": true,
+   "sesiones": 33,
+   "segundos": 3.6
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 384,
+   "segundos": 4.1
+  },
+  "Renoir": {
+   "ok": true,
+   "sesiones": 492,
+   "segundos": 4.8
   },
   "Golem": {
    "ok": true,
    "sesiones": 119,
-   "segundos": 2.1
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 401,
-   "segundos": 2.6
-  },
-  "Renoir": {
-   "ok": true,
-   "sesiones": 520,
-   "segundos": 3.0
-  },
-  "Cineteca": {
-   "ok": true,
-   "sesiones": 31,
-   "segundos": 3.9
+   "segundos": 5.1
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 19,
-   "segundos": 5.3
+   "segundos": 8.0
   },
   "Palacio de la Prensa": {
    "ok": true,
-   "sesiones": 13,
-   "segundos": 9.1
+   "sesiones": 16,
+   "segundos": 9.6
+  },
+  "Conde Duque": {
+   "ok": true,
+   "sesiones": 26,
+   "segundos": 12.7
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 139,
-   "segundos": 34.4
-  },
-  "Conde Duque": {
-   "ok": true,
-   "sesiones": 13,
-   "segundos": 43.4
+   "segundos": 36.0
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 843,
-   "segundos": 173.8
+   "sesiones": 803,
+   "segundos": 172.1
   },
   "Capitol": {
    "ok": true,
-   "sesiones": 23,
-   "segundos": 183.7
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 160,
-   "segundos": 1.4,
-   "no_ejecutada": true,
-   "reutilizadas": 151
-  },
-  "Cinesa": {
-   "ok": true,
-   "sesiones": 3597,
-   "segundos": 71.3,
-   "no_ejecutada": true,
-   "reutilizadas": 3464
+   "sesiones": 25,
+   "segundos": 184.2
   },
   "Berlanga": {
    "ok": true,
@@ -98,12 +84,26 @@
    "no_ejecutada": true,
    "reutilizadas": 2
   },
+  "Cinesa": {
+   "ok": true,
+   "sesiones": 3597,
+   "segundos": 71.3,
+   "no_ejecutada": true,
+   "reutilizadas": 3211
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 160,
+   "segundos": 1.4,
+   "no_ejecutada": true,
+   "reutilizadas": 141
+  },
   "Yelmo": {
    "ok": true,
    "sesiones": 2229,
    "segundos": 105.9,
    "no_ejecutada": true,
-   "reutilizadas": 2119
+   "reutilizadas": 1963
   }
  },
  "cines": [
@@ -664,21 +664,15 @@
    "duracion": 85
   },
   {
-   "id": "2046",
-   "titulo": "2046",
-   "poster": "https://image.tmdb.org/t/p/w342/93i0MALIu2r1IxTOp4gLsWmgWrC.jpg",
-   "duracion": 128,
-   "generos": [
-    "Drama",
-    "Ciencia ficción",
-    "Romance"
-   ]
-  },
-  {
    "id": "7th-jazz-canciones-de-oscar",
    "titulo": "7th JAZZ: Canciones de oscar",
    "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004hn.jpg",
    "duracion": 90
+  },
+  {
+   "id": "a-long-shot-lao-qiang",
+   "titulo": "A Long Shot (老枪, Lǎo Qiāng)",
+   "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/11/cine-1920x600-2026-11-26T121644.949.jpg"
   },
   {
    "id": "adolescencia-sexo-y-muerte-en-campamento-miasma",
@@ -738,6 +732,15 @@
    "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/cine-1920x600-20.png"
   },
   {
+   "id": "bajo-sospecha-zokunentu",
+   "titulo": "Bajo sospecha: Zokunentu",
+   "poster": "https://image.tmdb.org/t/p/w342/hXIZklZJ7LyGoHPvvlnlIEp5cta.jpg",
+   "duracion": 68,
+   "generos": [
+    "Documental"
+   ]
+  },
+  {
    "id": "burundanga",
    "titulo": "Burundanga",
    "poster": "https://image.tmdb.org/t/p/w342/dooIbNThUhVNzhZoIw1INzttev.jpg",
@@ -746,6 +749,11 @@
     "Comedia",
     "Romance"
    ]
+  },
+  {
+   "id": "carefree-days-xiaoyao-you",
+   "titulo": "Carefree Days (逍遥游, Xiāoyáo Yóu)",
+   "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/11/cine-1920x600-2026-11-26T122317.940.jpg"
   },
   {
    "id": "cartas-de-estado",
@@ -780,6 +788,11 @@
    "id": "chinatown-cha-cha-nuren-shijie",
    "titulo": "Chinatown Cha-Cha (女人世界, Nǚrén Shìjiè)",
    "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/11/cine-1920x600-2026-11-26T120936.308.jpg"
+  },
+  {
+   "id": "christmas-in-versalles-recital-diferido-de-navidad",
+   "titulo": "Christmas in versalles. Recital diferido de navidad",
+   "poster": "https://www.condeduquemorasol.com/obj/LCinesD_dat/eventos/JPg001lw.jpg"
   },
   {
    "id": "chungking-express",
@@ -863,9 +876,15 @@
    "poster": "https://cinesembajadores.es/wp-content/uploads/2024/11/APARTAMENTO_DETALLE-280x400.jpg"
   },
   {
-   "id": "concierto-de-navidad-de-andre-rieu-2026",
-   "titulo": "Concierto de Navidad de André Rieu 2026",
-   "poster": "https://film-cdn.moviexchange.com/api/cdn/release/01698c43-5be6-4e6a-b235-1970a1d5048f/media/Poster?width=400"
+   "id": "cometiendo-aciertos",
+   "titulo": "Cometiendo aciertos",
+   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/12/cartel-oficial-COMETIENDO-ACIERTOS-280x400.png"
+  },
+  {
+   "id": "concierto-christmas-in-versailles-sonya-yoncheva",
+   "titulo": "Concierto Christmas In Versailles – Sonya Yoncheva",
+   "poster": "https://www.mk2palaciodehielo.es/data/fotos/captura-de-pantalla-2026-08-31-a-la.png",
+   "duracion": 65
   },
   {
    "id": "contemporaneos-cuerpos-instintos-y-otros-monstruos",
@@ -913,14 +932,9 @@
    ]
   },
   {
-   "id": "directores-en-el-zoco-david-varela-presenta-el-milagro",
-   "titulo": "DIRECTORES EN EL ZOCO. DAVID VARELA presenta: «El milagro»",
-   "poster": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4NTYiIGhlaWdodD0iMTIwMCIgdmlld0JveD0iMCAwIDg1NiAxMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg=="
-  },
-  {
-   "id": "directores-en-el-zoco-david-varela-y-lola-martinez-rojo-presentan-el-milagro",
-   "titulo": "DIRECTORES EN EL ZOCO. DAVID VARELA y LOLA MARTÍNEZ ROJO presentan: «El milagro»",
-   "poster": "https://cineszocomajadahonda.org/wp-content/uploads/el_milagro-594142968-large.jpg"
+   "id": "directores-en-el-zoco-chema-de-la-pena-presenta-cecilia-una-luz-de-manana",
+   "titulo": "DIRECTORES EN EL ZOCO. CHEMA DE LA PEÑA presenta: «Cecilia. Una luz de mañana»",
+   "poster": "https://cineszocomajadahonda.org/wp-content/uploads/cecilia_una_luz_de_manana-698050008-large.jpg"
   },
   {
    "id": "directores-en-el-zoco-juanjo-castro-presenta-29-o-dana",
@@ -945,16 +959,6 @@
    ]
   },
   {
-   "id": "dune",
-   "titulo": "Dune",
-   "poster": "https://image.tmdb.org/t/p/w342/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-   "duracion": 155,
-   "generos": [
-    "Ciencia ficción",
-    "Aventura"
-   ]
-  },
-  {
    "id": "dune-parte-1",
    "titulo": "Dune Parte 1",
    "poster": "https://film-cdn.moviexchange.com/api/cdn/release/0519a39a-6f3e-4f3e-bc41-f588e9f75e69/media/Poster?width=400"
@@ -962,16 +966,6 @@
   {
    "id": "dune-parte-2",
    "titulo": "Dune Parte 2",
-   "poster": "https://image.tmdb.org/t/p/w342/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
-   "duracion": 167,
-   "generos": [
-    "Ciencia ficción",
-    "Aventura"
-   ]
-  },
-  {
-   "id": "dune-parte-dos",
-   "titulo": "Dune: Parte Dos",
    "poster": "https://image.tmdb.org/t/p/w342/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
    "duracion": 167,
    "generos": [
@@ -1001,11 +995,6 @@
    ]
   },
   {
-   "id": "el-activista",
-   "titulo": "El Activista",
-   "poster": "https://film-cdn.moviexchange.com/api/cdn/release/79b12a15-834f-440d-8fa6-c0399dea7188/media/Poster?width=400"
-  },
-  {
    "id": "el-bazar-de-las-sorpresas",
    "titulo": "El bazar de las sorpresas",
    "poster": "https://image.tmdb.org/t/p/w342/ylExFY65lH1WIg7KQrTa8Zqz6nc.jpg",
@@ -1014,6 +1003,15 @@
     "Comedia",
     "Drama",
     "Romance"
+   ]
+  },
+  {
+   "id": "el-bueno-el-feo-y-el-malo",
+   "titulo": "El bueno, el feo y el malo",
+   "poster": "https://image.tmdb.org/t/p/w342/71HKV5F9bfm05ZZnjGmRuFpUVCo.jpg",
+   "duracion": 161,
+   "generos": [
+    "Western"
    ]
   },
   {
@@ -1046,12 +1044,14 @@
    ]
   },
   {
-   "id": "el-dulce-porvenir",
-   "titulo": "El dulce porvenir",
-   "poster": "https://image.tmdb.org/t/p/w342/gJy7LMq4b5qO5fsSUSoBgm24BHf.jpg",
-   "duracion": 112,
+   "id": "el-dia-de-la-bestia",
+   "titulo": "El día de la bestia",
+   "poster": "https://image.tmdb.org/t/p/w342/zSyv4UqdJIjyGZ5xBrpENET8MI.jpg",
+   "duracion": 103,
    "generos": [
-    "Drama"
+    "Terror",
+    "Comedia",
+    "Acción"
    ]
   },
   {
@@ -1134,6 +1134,12 @@
    ]
   },
   {
+   "id": "en-la-trastienda-de-la-musica-jeff-buckley-live-in-chicago",
+   "titulo": "En la trastienda de la música: Jeff Buckley – Live in Chicago",
+   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/12/Trastienda-Jeff-280x400.jpg",
+   "duracion": 125
+  },
+  {
    "id": "ensayos-para-una-revolucion",
    "titulo": "Ensayos para una revolución",
    "poster": "https://image.tmdb.org/t/p/w342/mzocxy2wpTGoStwUlqcfHaNSxm2.jpg",
@@ -1153,17 +1159,6 @@
    ]
   },
   {
-   "id": "fargo",
-   "titulo": "Fargo",
-   "poster": "https://image.tmdb.org/t/p/w342/e25EHAVCA16rnbeAYl8qrSrc942.jpg",
-   "duracion": 97,
-   "generos": [
-    "Crimen",
-    "Drama",
-    "Suspense"
-   ]
-  },
-  {
    "id": "fatherland",
    "titulo": "Fatherland",
    "poster": "https://image.tmdb.org/t/p/w342/mb1lrVrsCumVG9MApkTJLu58CZC.jpg",
@@ -1171,15 +1166,6 @@
    "generos": [
     "Drama",
     "Historia"
-   ]
-  },
-  {
-   "id": "forque-el-oficio-de-hacer-cine",
-   "titulo": "Forqué. El oficio de hacer cine",
-   "poster": "https://image.tmdb.org/t/p/w342/xaJ67tGcPNzjrHugxWc11cqz7Rf.jpg",
-   "duracion": 103,
-   "generos": [
-    "Documental"
    ]
   },
   {
@@ -1230,6 +1216,17 @@
     "Ciencia ficción",
     "Terror",
     "Acción"
+   ]
+  },
+  {
+   "id": "gremlins",
+   "titulo": "Gremlins",
+   "poster": "https://image.tmdb.org/t/p/w342/i23drDYlMobxkRLRstynrfVkPqL.jpg",
+   "duracion": 106,
+   "generos": [
+    "Comedia",
+    "Terror",
+    "Fantasía"
    ]
   },
   {
@@ -1300,11 +1297,6 @@
    "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/cine-1920x600-2026-12-03T162944.420-1.jpg"
   },
   {
-   "id": "inauguracion-viva-carmen-daughters-of-the-late-colonel",
-   "titulo": "Inauguración: ¡Viva Carmen! + Daughters of the Late Colonel",
-   "duracion": 99
-  },
-  {
    "id": "ink-el-escandalo-es-noticia",
    "titulo": "Ink. El escándalo es noticia",
    "poster": "https://image.tmdb.org/t/p/w342/szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
@@ -1329,12 +1321,6 @@
     "Música",
     "Documental"
    ]
-  },
-  {
-   "id": "jueves-divergente-sesion-de-cortos",
-   "titulo": "Jueves Divergente Sesión de Cortos",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/JuevesDivergenteSesiondeCortos/Es/720x1022_1__5.jpg",
-   "duracion": 100
   },
   {
    "id": "kinra",
@@ -1365,6 +1351,10 @@
     "Historia",
     "Romance"
    ]
+  },
+  {
+   "id": "la-historia-por-venir-la-escucha-del-archivo-en-la-creacion-y-la-investigacion-artistica",
+   "titulo": "La historia por venir. La escucha del archivo en la creación y la investigación artística"
   },
   {
    "id": "la-invasio-dels-barbars",
@@ -1416,15 +1406,6 @@
    ]
   },
   {
-   "id": "la-muerte-tenia-un-precio",
-   "titulo": "La muerte tenía un precio",
-   "poster": "https://image.tmdb.org/t/p/w342/1jYm6eU09zX3D5RlTGiCWbJzn5p.jpg",
-   "duracion": 132,
-   "generos": [
-    "Western"
-   ]
-  },
-  {
    "id": "la-odisea",
    "titulo": "La odisea",
    "poster": "https://image.tmdb.org/t/p/w342/wLSZhzbKI2lwYkS1uRjHyfi8CPQ.jpg",
@@ -1462,43 +1443,12 @@
    ]
   },
   {
-   "id": "la-tumba-de-las-luciernagas",
-   "titulo": "La tumba de las luciérnagas",
-   "poster": "https://image.tmdb.org/t/p/w342/dYWdJ1DLPZwL93yraPgfC3dpUJc.jpg",
-   "duracion": 93,
+   "id": "las-bicicletas-son-para-el-verano",
+   "titulo": "Las bicicletas son para el verano",
+   "poster": "https://image.tmdb.org/t/p/w342/ifXEufNgsY00h96i6fk5jMYfxOQ.jpg",
+   "duracion": 103,
    "generos": [
     "Drama"
-   ]
-  },
-  {
-   "id": "la-violinista",
-   "titulo": "La Violinista",
-   "duracion": 114,
-   "poster": "https://image.tmdb.org/t/p/w342/eS83uVLN6OAH5ZLrUPyoWDVXI2b.jpg",
-   "generos": [
-    "Animación",
-    "Historia",
-    "Música"
-   ]
-  },
-  {
-   "id": "la-voz-quebrada",
-   "titulo": "La voz quebrada",
-   "poster": "https://image.tmdb.org/t/p/w342/4cPhWQu79dUJnVrxJRAtVp94Bda.jpg",
-   "duracion": 88,
-   "generos": [
-    "Documental"
-   ]
-  },
-  {
-   "id": "las-nuevas-desventuras-de-cliff-booth",
-   "titulo": "Las nuevas desventuras de Cliff Booth",
-   "poster": "https://image.tmdb.org/t/p/w342/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
-   "duracion": 141,
-   "generos": [
-    "Suspense",
-    "Crimen",
-    "Comedia"
    ]
   },
   {
@@ -1521,16 +1471,6 @@
    ]
   },
   {
-   "id": "los-cazafantasmas",
-   "titulo": "Los cazafantasmas",
-   "poster": "https://image.tmdb.org/t/p/w342/7eZUL4fvjVkmNPbD8IxQT4X9emt.jpg",
-   "duracion": 105,
-   "generos": [
-    "Comedia",
-    "Fantasía"
-   ]
-  },
-  {
    "id": "los-juegos-del-hambre-amanecer-en-la-cosecha",
    "titulo": "Los juegos del hambre: Amanecer en la cosecha",
    "poster": "https://image.tmdb.org/t/p/w342/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
@@ -1542,22 +1482,34 @@
    ]
   },
   {
+   "id": "los-ojos-sin-rostro",
+   "titulo": "Los ojos sin rostro",
+   "poster": "https://image.tmdb.org/t/p/w342/uV1rTX8m0tzbiO4WtcEJnwf02Oc.jpg",
+   "duracion": 90,
+   "generos": [
+    "Drama",
+    "Terror",
+    "Suspense"
+   ]
+  },
+  {
+   "id": "love-actually",
+   "titulo": "Love Actually",
+   "poster": "https://image.tmdb.org/t/p/w342/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
+   "duracion": 128,
+   "generos": [
+    "Comedia",
+    "Romance",
+    "Drama"
+   ]
+  },
+  {
    "id": "madoka-magica",
    "titulo": "Madoka Magica",
    "poster": "https://image.tmdb.org/t/p/w342/r3WUbqbWwnkuHn8gcIfXwGuzVNf.jpg",
    "duracion": 120,
    "generos": [
     "Música"
-   ]
-  },
-  {
-   "id": "mala-junta",
-   "titulo": "Mala junta",
-   "poster": "https://image.tmdb.org/t/p/w342/jvqR71EvySFXJ3gcZakJEjLz3wv.jpg",
-   "duracion": 96,
-   "generos": [
-    "Comedia",
-    "Drama"
    ]
   },
   {
@@ -1624,6 +1576,17 @@
    ]
   },
   {
+   "id": "mulholland-drive",
+   "titulo": "Mulholland Drive",
+   "poster": "https://image.tmdb.org/t/p/w342/kLpwkbimTwTbsYixCO3eAdNCQJ8.jpg",
+   "duracion": 147,
+   "generos": [
+    "Suspense",
+    "Drama",
+    "Misterio"
+   ]
+  },
+  {
    "id": "mysterious-skin",
    "titulo": "Mysterious skin",
    "poster": "https://image.tmdb.org/t/p/w342/55S6U4F9nZWoYxsUMu59uWSV4Q.jpg",
@@ -1637,15 +1600,6 @@
    "titulo": "Naquerar",
    "poster": "https://image.tmdb.org/t/p/w342/fCr4wSJKrsPJcyucydxzTKe2bkI.jpg",
    "duracion": 78,
-   "generos": [
-    "Documental"
-   ]
-  },
-  {
-   "id": "naza",
-   "titulo": "Naza",
-   "poster": "https://image.tmdb.org/t/p/w342/urM4MnCGIsCxowqDnwExSUtVKAg.jpg",
-   "duracion": 77,
    "generos": [
     "Documental"
    ]
@@ -1715,16 +1669,6 @@
    "duracion": 85
   },
   {
-   "id": "para-vivir-el-implacable-tiempo-de-pablo-milanes",
-   "titulo": "Para vivir: El implacable tiempo de Pablo Milanés",
-   "poster": "https://image.tmdb.org/t/p/w342/wSWIirnIEMIWCIWdnFZqTdZI3ex.jpg",
-   "duracion": 106,
-   "generos": [
-    "Documental",
-    "Música"
-   ]
-  },
-  {
    "id": "pelisky",
    "titulo": "Pelísky",
    "poster": "https://image.tmdb.org/t/p/w342/pcmeM8epUgYWlxSxkzQEzp7PJ4N.jpg",
@@ -1735,6 +1679,11 @@
    ]
   },
   {
+   "id": "pinito-del-oro-a-ras-de-cielo",
+   "titulo": "Pinito del Oro. A ras de cielo",
+   "duracion": 60
+  },
+  {
    "id": "polar-express",
    "titulo": "Polar express",
    "poster": "https://image.tmdb.org/t/p/w342/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
@@ -1743,16 +1692,6 @@
     "Aventura",
     "Animación",
     "Familia"
-   ]
-  },
-  {
-   "id": "por-que-no-escribo-nada",
-   "titulo": "Por qué no escribo nada",
-   "poster": "https://image.tmdb.org/t/p/w342/vuY2A58jHTA0VMU2y5rYr6Vttp3.jpg",
-   "duracion": 103,
-   "generos": [
-    "Documental",
-    "Historia"
    ]
   },
   {
@@ -1774,7 +1713,8 @@
   {
    "id": "primavera-2026",
    "titulo": "Primavera (2026)",
-   "poster": "https://www.condeduquemorasol.com/obj/LCinesD_dat/eventos/JPg001nc.jpg"
+   "poster": "https://www.condeduquemorasol.com/obj/LCinesD_dat/eventos/JPg001nc.jpg",
+   "duracion": 111
   },
   {
    "id": "ramayana-el-nacimiento-de-una-leyenda",
@@ -1939,6 +1879,12 @@
    "duracion": 75
   },
   {
+   "id": "sesion-de-cortometrajes-el-dia-mas-corto-ed-c-2026",
+   "titulo": "Sesión de cortometrajes: El día más corto [ed+c 2026]",
+   "poster": "https://media.pillalas.com/imagenes/8ca087e4dd9c30b7131c78f903b1e4eb46dab2abc5012505c5b88d18.jpg",
+   "duracion": 86
+  },
+  {
    "id": "sostener-el-ruido-estrategias-para-el-apoyo-y-la-difusion-del-arte-sonoro-y-las-musicas-experimentales-en-espana",
    "titulo": "Sostener el ruido. Estrategias para el apoyo y la difusión del arte sonoro y las músicas experimentales en España"
   },
@@ -1968,15 +1914,6 @@
    "id": "spider-man-brand-new-day-re",
    "titulo": "Spider-Man: Brand New Day (re)",
    "poster": "https://film-cdn.moviexchange.com/api/cdn/release/ffb7c620-9f8b-48a5-b9c2-c483150d1351/media/Poster?width=400"
-  },
-  {
-   "id": "still-game",
-   "titulo": "Still Game",
-   "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/cine-1920x600-2026-12-03T161730.868.jpg",
-   "duracion": 77,
-   "generos": [
-    "Comedia"
-   ]
   },
   {
    "id": "sucedera-esta-noche",
@@ -2077,25 +2014,6 @@
    ]
   },
   {
-   "id": "todo-el-mundo-quiere-a-bill-evans",
-   "titulo": "Todo el mundo quiere a Bill Evans",
-   "poster": "https://image.tmdb.org/t/p/w342/lJppmgJTTr91Dnm1QmD1NF9lYHo.jpg",
-   "duracion": 102,
-   "generos": [
-    "Drama",
-    "Música"
-   ]
-  },
-  {
-   "id": "todos-somos-gaza",
-   "titulo": "Todos somos gaza",
-   "poster": "https://image.tmdb.org/t/p/w342/qVd2RjrpLLwTju9zjDxmsB5WZgV.jpg",
-   "duracion": 106,
-   "generos": [
-    "Documental"
-   ]
-  },
-  {
    "id": "trazando-el-camino",
    "titulo": "Trazando el camino",
    "duracion": 80
@@ -2130,6 +2048,12 @@
    "generos": [
     "Drama"
    ]
+  },
+  {
+   "id": "vengadores-doomsday-infinity-vision",
+   "titulo": "Vengadores: Doomsday (Infinity Visión)",
+   "poster": "https://www.mk2palaciodehielo.es/data/fotos/17-dic-doom.jpg",
+   "duracion": 165
   },
   {
    "id": "vikingos-turcos-tarkan-vs-the-vikings-1971",
@@ -2240,8 +2164,12 @@
    "verificado": "2026-12-07"
   },
   "Conde Duque": {
-   "ok": true,
-   "faltan": [],
+   "ok": false,
+   "faltan": [
+    5.9,
+    7.9,
+    10.8
+   ],
    "verificado": "2026-12-07"
   },
   "Embajadores": {
