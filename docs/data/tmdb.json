@@ -4469,5 +4469,39 @@
 },
 "que-es-el-cine-3-capitulos": {
 "no": "2026-12-12"
+},
+"amy-la-chica-de-tras-del-nombre": {
+"no": "2026-12-12"
+},
+"divinas-palabras": {
+"id": 160478,
+"titulo": "Divinas palabras",
+"original": "Divinas palabras",
+"sinopsis": "La acción de este descarnado retrato de la naturaleza humana, basado en la obra de Valle-Inclán, transcurre en la Galicia de principios del siglo XX. Para huir de la pobreza, la esposa de un sacristán de aldea utiliza a un niño hidrocéfalo como atracción de feria. Eso la llevará a enfrentarse a su cuñada, que tiene el mismo propósito, y a meterse de lleno en un mundo en que residen las más bajas pasiones.",
+"generos": [
+"Drama"
+],
+"director": [
+"José Luis García Sánchez"
+],
+"reparto": [
+"Ana Belén",
+"Imanol Arias",
+"Francisco Rabal",
+"Esperanza Roy",
+"Aurora Bautista",
+"Juan Echanove"
+],
+"estreno": "1987-09-15",
+"duracion": 107,
+"poster": "https://image.tmdb.org/t/p/w342/3KkymkaXsFx3IRO5Gc972r3ke4u.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/iiyI5czLmfDMBhUXGrWfBrDLlRA.jpg",
+"url": "https://www.themoviedb.org/movie/160478"
+},
+"the-holiday-vacaciones-20-aniversario": {
+"no": "2026-12-12"
+},
+"vengadores-doomsday-infinity-vision-debatazo": {
+"no": "2026-12-12"
 }
 }
