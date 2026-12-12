@@ -1579,7 +1579,7 @@
 "url": "https://www.themoviedb.org/movie/303005"
 },
 "hadoota": {
-"no": "2026-12-09"
+"no": "2026-12-12"
 },
 "iron-boy": {
 "no": "2026-12-11"
@@ -1972,19 +1972,19 @@
 "url": "https://www.themoviedb.org/movie/1657477"
 },
 "clasicos-al-detalle-el-apartamento": {
-"no": "2026-12-09"
+"no": "2026-12-12"
 },
 "contemporaneos-cuerpos-instintos-y-otros-monstruos": {
-"no": "2026-12-09"
+"no": "2026-12-12"
 },
 "cuando-el-guion-impulsa-la-tecnologia-seminario-impartido-por-priit-y-olga-parn": {
-"no": "2026-12-09"
+"no": "2026-12-12"
 },
 "el-personaje-animado-taller-dirigido-a-adultos": {
-"no": "2026-12-09"
+"no": "2026-12-12"
 },
 "el-personaje-animado-taller-para-familias": {
-"no": "2026-12-09"
+"no": "2026-12-12"
 },
 "la-herencia-de-flora": {
 "id": 1230641,
@@ -2037,7 +2037,7 @@
 "url": "https://www.themoviedb.org/movie/1446898"
 },
 "nuevas-miradas-de-cine-asiatico-edjop": {
-"no": "2026-12-09"
+"no": "2026-12-12"
 },
 "o-filho-da-puta": {
 "id": 1263313,
@@ -2067,7 +2067,7 @@
 "url": "https://www.themoviedb.org/movie/1263313"
 },
 "panorama-de-animacion-espanola-animario-26": {
-"no": "2026-12-09"
+"no": "2026-12-12"
 },
 "raiz": {
 "id": 1670138,
@@ -2089,10 +2089,10 @@
 "url": "https://www.themoviedb.org/movie/1670138"
 },
 "screening-lav-37-jardin-para-el-devenir": {
-"no": "2026-12-09"
+"no": "2026-12-12"
 },
 "sesion-2-animario-26": {
-"no": "2026-12-09"
+"no": "2026-12-12"
 },
 "quien-engano-a-roger-rabbit": {
 "id": 856,
@@ -2124,7 +2124,7 @@
 "url": "https://www.themoviedb.org/movie/856"
 },
 "ulo-pikkov-objetos-contra-el-olvido": {
-"no": "2026-12-09"
+"no": "2026-12-12"
 },
 "angelina-o-el-honor-de-un-brigadier": {
 "id": 476702,
@@ -2404,7 +2404,7 @@
 "url": "https://www.themoviedb.org/movie/391"
 },
 "primavera-2026": {
-"no": "2026-12-09"
+"no": "2026-12-12"
 },
 "ray-gunn": {
 "id": 940009,
@@ -3589,7 +3589,7 @@
 "url": "https://www.themoviedb.org/movie/1581"
 },
 "directores-en-el-zoco-juanjo-castro-presenta-29-o-dana": {
-"no": "2026-12-09"
+"no": "2026-12-12"
 },
 "dune-parte-tres": {
 "id": 1170608,
@@ -3667,7 +3667,7 @@
 "url": "https://www.themoviedb.org/movie/320037"
 },
 "relatos-de-los-relatos-historias-y-genealogias-de-las-musicas-experimentales-y-el-arte-sonoro-en-espana": {
-"no": "2026-12-09"
+"no": "2026-12-12"
 },
 "sucedera-esta-noche": {
 "id": 1499546,
@@ -3725,13 +3725,13 @@
 "url": "https://www.themoviedb.org/movie/1585"
 },
 "cortometrajes-disonancia-espejismos": {
-"no": "2026-12-09"
+"no": "2026-12-12"
 },
 "samson-et-dalila-saint-saens-grabado-met-26-27": {
-"no": "2026-12-09"
+"no": "2026-12-12"
 },
 "the-holiday-cinema-crochet": {
-"no": "2026-12-09"
+"no": "2026-12-12"
 },
 "andrea-chenier-festival-bregenz": {
 "id": 1050847,
@@ -3807,7 +3807,7 @@
 "url": "https://www.themoviedb.org/movie/11104"
 },
 "cine-para-perdedores-club-kid": {
-"no": "2026-12-09"
+"no": "2026-12-12"
 },
 "directores-en-el-zoco-david-varela-y-lola-martinez-rojo-presentan-el-milagro": {
 "no": "2026-12-09"
@@ -3865,7 +3865,7 @@
 "url": "https://www.themoviedb.org/movie/217497"
 },
 "la-odisea-reestreno": {
-"no": "2026-12-09"
+"no": "2026-12-12"
 },
 "mysterious-skin": {
 "id": 11171,
@@ -3894,7 +3894,7 @@
 "url": "https://www.themoviedb.org/movie/11171"
 },
 "the-holiday-vacaciones-reestreno": {
-"no": "2026-12-09"
+"no": "2026-12-12"
 },
 "ashima-ashima": {
 "no": "2026-12-10"
@@ -4393,5 +4393,81 @@
 "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
 "fondo": "https://image.tmdb.org/t/p/w780/vEfc6KRianTgAw66NXxNtHX0zap.jpg",
 "url": "https://www.themoviedb.org/movie/1003596"
+},
+"aurora-de-esperanza": {
+"id": 243928,
+"titulo": "Aurora de esperanza",
+"original": "Aurora de esperanza",
+"sinopsis": "Al regreso de vacaciones con su familia, un obrero se queda en paro. Tras una denodada búsqueda de trabajo, Juan se siente decepcionado y cobra cierta inquietud social. Su mujer, Marta, se ve obligada a tomar un trabajo humillante para poder dar de comer a sus hijos. Juan reacciona enviando a su esposa y pequeños al pueblo, mientras él vagabundea por la ciudad. Indignado por el conformismo de la gente, monta un mitín, a la vez que organiza una Marcha de Hambre entre los parados. Cuando se dirige con sus compañeros a protestar ante las autoridades, y precisamente cuando pasa por el pueblo donde está su familia, estalla la revolución. Juan toma las armas junto a los demás y marchan todos al frente, con la esperanza de que amanezca una aurora mejor.",
+"generos": [
+"Drama"
+],
+"director": [
+"Antonio Sau Olite"
+],
+"reparto": [
+"Félix de Pomés",
+"Enriqueta Soler",
+"Román González 'Chispita'",
+"Ana María Campoy",
+"Pilar Torres",
+"José Sanchíz"
+],
+"estreno": "1937-08-30",
+"duracion": 90,
+"poster": "https://image.tmdb.org/t/p/w342/7GhQkCrkiFSr7GsAO0wyoYnjQvJ.jpg",
+"url": "https://www.themoviedb.org/movie/243928"
+},
+"cine-clasico-ma-eugenia-guzman-y-javier-lopez-otaola-presentan-esplendor-en-la-hierba": {
+"no": "2026-12-12"
+},
+"mas-que-una-casa": {
+"id": 1326868,
+"titulo": "Más que una casa",
+"original": "Más que una casa",
+"sinopsis": "En medio de la nada, enormes urbanizaciones de vivienda social se alzan como archipiélagos donde los sueños chocan contra la realidad. Estos espacios, marcados por la incertidumbre, laten con una vida inesperada. Retrato de una generación de trabajadores y su capacidad para convertir entornos opresivos en un lugar al que llamar hogar.",
+"director": [
+"Amaia Aldamiz-Echevarria"
+],
+"estreno": "2026-03-10",
+"url": "https://www.themoviedb.org/movie/1326868"
+},
+"pegasus-feichi-rensheng": {
+"no": "2026-12-12"
+},
+"un-botin-de-500-000-dolares": {
+"id": 8348,
+"titulo": "Un botín de 500.000 dólares",
+"original": "Thunderbolt and Lightfoot",
+"sinopsis": "Thunderboolt y Lighfoot se alían para llevar a cabo un atraco, a pesar de que el primero se encuentra ya retirado. Su objetivo, el Banco de Montana, pondrá a prueba a la pareja.",
+"generos": [
+"Comedia",
+"Crimen",
+"Acción",
+"Drama"
+],
+"director": [
+"Michael Cimino"
+],
+"reparto": [
+"Clint Eastwood",
+"Jeff Bridges",
+"George Kennedy",
+"Geoffrey Lewis",
+"Catherine Bach",
+"Gary Busey"
+],
+"estreno": "1974-05-23",
+"duracion": 120,
+"nota": 6.8,
+"poster": "https://image.tmdb.org/t/p/w342/zQ1AyWo5ifJTNup6w1QDOqZRWot.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/pTfUxe3IpPQdSk44ZZY8uP1Ih7g.jpg",
+"url": "https://www.themoviedb.org/movie/8348"
+},
+"vuela-con-ellas": {
+"no": "2026-12-12"
+},
+"que-es-el-cine-3-capitulos": {
+"no": "2026-12-12"
 }
 }

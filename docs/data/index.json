@@ -1,83 +1,86 @@
 {
- "generado": "2026-12-11T21:53",
+ "generado": "2026-12-12T03:58",
  "dias": [
-  "2026-12-11",
   "2026-12-12",
   "2026-12-13",
   "2026-12-14",
   "2026-12-15",
   "2026-12-16",
-  "2026-12-17"
+  "2026-12-17",
+  "2026-12-18"
  ],
  "estado": {
-  "Zoco": {
-   "ok": false,
-   "sesiones": 0,
-   "error": "0 sesiones",
-   "segundos": 0.5,
-   "reutilizadas": 77
-  },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 16,
-   "segundos": 1.6
+   "segundos": 1.7
   },
-  "Golem": {
+  "Zoco": {
    "ok": true,
-   "sesiones": 119,
-   "segundos": 3.1
+   "sesiones": 72,
+   "segundos": 2.0
   },
   "Callao": {
    "ok": true,
-   "sesiones": 20,
-   "segundos": 3.4
+   "sesiones": 22,
+   "segundos": 2.9
+  },
+  "Cineteca": {
+   "ok": true,
+   "sesiones": 31,
+   "segundos": 3.2
   },
   "MK2": {
    "ok": true,
-   "sesiones": 239,
-   "segundos": 3.9
+   "sesiones": 343,
+   "segundos": 4.2
   },
   "Renoir": {
    "ok": true,
-   "sesiones": 492,
-   "segundos": 4.0
+   "sesiones": 416,
+   "segundos": 4.2
+  },
+  "Golem": {
+   "ok": true,
+   "sesiones": 102,
+   "segundos": 4.6
   },
   "Círculo de Bellas Artes": {
    "ok": true,
-   "sesiones": 19,
-   "segundos": 4.9
+   "sesiones": 17,
+   "segundos": 7.8
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 19,
-   "segundos": 10.8
+   "segundos": 10.7
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 73,
-   "segundos": 13.3
+   "segundos": 13.5
   },
   "Embajadores": {
    "ok": true,
-   "sesiones": 138,
-   "segundos": 25.6
-  },
-  "Cineteca": {
-   "ok": false,
-   "sesiones": 0,
-   "error": "0 sesiones",
-   "segundos": 99.1,
-   "reutilizadas": 28
+   "sesiones": 119,
+   "segundos": 35.6
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 812,
-   "segundos": 181.0
+   "sesiones": 705,
+   "segundos": 166.6
   },
   "Capitol": {
    "ok": true,
-   "sesiones": 22,
-   "segundos": 183.9
+   "sesiones": 21,
+   "segundos": 183.8
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 155,
+   "segundos": 1.6,
+   "no_ejecutada": true,
+   "reutilizadas": 140
   },
   "Berlanga": {
    "ok": true,
@@ -91,21 +94,14 @@
    "sesiones": 2231,
    "segundos": 101.4,
    "no_ejecutada": true,
-   "reutilizadas": 2019
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 155,
-   "segundos": 1.6,
-   "no_ejecutada": true,
-   "reutilizadas": 145
+   "reutilizadas": 1943
   },
   "Cinesa": {
    "ok": true,
    "sesiones": 3458,
    "segundos": 69.8,
    "no_ejecutada": true,
-   "reutilizadas": 3149
+   "reutilizadas": 3068
   }
  },
  "cines": [
@@ -148,6 +144,16 @@
    "web": "https://www.mk2palaciodehielo.es/es/cartelera",
    "zona": "este",
    "localidad": "Madrid (Hortaleza)"
+  },
+  {
+   "id": "mk2-cine-paz",
+   "nombre": "MK2 Cine Paz",
+   "cadena": "MK2",
+   "lat": 40.430995,
+   "lon": -3.702535,
+   "web": "https://www.cinepazmadrid.es/es/cartelera",
+   "zona": "centro",
+   "localidad": "Madrid (Chamberí)"
   },
   {
    "id": "verdi-madrid",
@@ -688,16 +694,6 @@
    "duracion": 130
   },
   {
-   "id": "angelina-o-el-honor-de-un-brigadier",
-   "titulo": "Angelina o el honor de un brigadier",
-   "poster": "https://image.tmdb.org/t/p/w342/i1qO7vxDpsrcKIrGdJz15dRE5Ol.jpg",
-   "duracion": 74,
-   "generos": [
-    "Comedia",
-    "Romance"
-   ]
-  },
-  {
    "id": "animacion-de-estonia-clasicos-deliciosos-para-peques",
    "titulo": "Animación de Estonia: Clásicos deliciosos para peques",
    "duracion": 58
@@ -708,9 +704,13 @@
    "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/11/cine-1920x600-2026-11-26T114845.235.jpg"
   },
   {
-   "id": "aspettando-mr-hyde",
-   "titulo": "Aspettando Mr. Hyde",
-   "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/cine-1920x600-20.png"
+   "id": "aurora-de-esperanza",
+   "titulo": "Aurora de esperanza",
+   "poster": "https://image.tmdb.org/t/p/w342/7GhQkCrkiFSr7GsAO0wyoYnjQvJ.jpg",
+   "duracion": 90,
+   "generos": [
+    "Drama"
+   ]
   },
   {
    "id": "bajo-sospecha-zokunentu",
@@ -791,6 +791,11 @@
    "titulo": "CIMA Conversa: Fuera de campo, Edadismo y género en el audiovisual"
   },
   {
+   "id": "cine-clasico-ma-eugenia-guzman-y-javier-lopez-otaola-presentan-esplendor-en-la-hierba",
+   "titulo": "CINE CLÁSICO. Mª EUGENIA GUZMÁN Y JAVIER LÓPEZ OTAOLA presentan: «Esplendor en la hierba»",
+   "poster": "https://cineszocomajadahonda.org/wp-content/uploads/splendor_in_the_grass-565460530-large.jpg"
+  },
+  {
    "id": "cine-para-perdedores-club-kid",
    "titulo": "Cine para perdedores: Club Kid",
    "poster": "https://cinesembajadores.es/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-09-a-las-13.12.07-280x400.png",
@@ -808,15 +813,6 @@
    "duracion": 95,
    "generos": [
     "Comedia"
-   ]
-  },
-  {
-   "id": "ciudad-sin-sueno",
-   "titulo": "Ciudad sin sueño",
-   "poster": "https://image.tmdb.org/t/p/w342/l2JNUcLimAYEhbHKLuRQ44LJJO1.jpg",
-   "duracion": 97,
-   "generos": [
-    "Drama"
    ]
   },
   {
@@ -1174,17 +1170,6 @@
    ]
   },
   {
-   "id": "ghost-in-the-shell-2-innocence",
-   "titulo": "Ghost in the Shell 2: Innocence",
-   "poster": "https://image.tmdb.org/t/p/w342/ltaWpzIbNWUnGlPLLre4tDi0PU8.jpg",
-   "duracion": 100,
-   "generos": [
-    "Animación",
-    "Drama",
-    "Ciencia ficción"
-   ]
-  },
-  {
    "id": "gipsy-queen",
    "titulo": "Gipsy Queen",
    "poster": "https://image.tmdb.org/t/p/w342/42sMDFQxsHra3OZT55J78jjOWuw.jpg",
@@ -1241,6 +1226,12 @@
    ]
   },
   {
+   "id": "haz-que-pare-navidad-cinefila",
+   "titulo": "HAZ QUE PARE Navidad cinefila",
+   "poster": "https://www.cinepazmadrid.es/data/fotos/carte-haz-que-pare--navidad-cin63.png",
+   "duracion": 120
+  },
+  {
    "id": "hechizo-bienvenidos-a-hexe",
    "titulo": "Hechizo: Bienvenidos a Hexe",
    "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
@@ -1272,9 +1263,14 @@
    ]
   },
   {
-   "id": "il-mut-il-cuet-e-il-vuarp",
-   "titulo": "Il mut, il çuet e il vuarp",
-   "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/cine-1920x600-2026-12-03T162944.420-1.jpg"
+   "id": "ink-el-escandalo-es-noticia",
+   "titulo": "Ink. El escándalo es noticia",
+   "poster": "https://image.tmdb.org/t/p/w342/szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
+   "duracion": 116,
+   "generos": [
+    "Drama",
+    "Historia"
+   ]
   },
   {
    "id": "iron-boy",
@@ -1333,6 +1329,17 @@
    "duracion": 117,
    "generos": [
     "Drama"
+   ]
+  },
+  {
+   "id": "la-invasion-de-los-barbaros",
+   "titulo": "La invasión de los bárbaros",
+   "poster": "https://image.tmdb.org/t/p/w342/5AukJWy9GMeFUOS0L6ls3bYJlJk.jpg",
+   "duracion": 117,
+   "generos": [
+    "Aventura",
+    "Drama",
+    "Historia"
    ]
   },
   {
@@ -1438,15 +1445,6 @@
    "generos": [
     "Aventura",
     "Drama"
-   ]
-  },
-  {
-   "id": "los-cangrejos",
-   "titulo": "Los Cangrejos",
-   "poster": "https://image.tmdb.org/t/p/w342/7K0MnVbSp4MWppbDfY37n4oNvyx.jpg",
-   "duracion": 64,
-   "generos": [
-    "Documental"
    ]
   },
   {
@@ -1575,6 +1573,11 @@
    ]
   },
   {
+   "id": "mas-que-una-casa",
+   "titulo": "Más que una casa",
+   "duracion": 80
+  },
+  {
    "id": "naquerar",
    "titulo": "Naquerar",
    "poster": "https://image.tmdb.org/t/p/w342/fCr4wSJKrsPJcyucydxzTKe2bkI.jpg",
@@ -1594,6 +1597,12 @@
    ]
   },
   {
+   "id": "nuevas-miradas-de-cine-asiatico-edjop",
+   "titulo": "Nuevas miradas de cine asiático: Edjop",
+   "poster": "https://www.cinepazmadrid.es/data/fotos/afiches-casaasia-edjop.png",
+   "duracion": 122
+  },
+  {
    "id": "o-filho-da-puta",
    "titulo": "O Filho da Puta",
    "duracion": 73,
@@ -1602,16 +1611,6 @@
     "Animación",
     "Comedia",
     "Drama"
-   ]
-  },
-  {
-   "id": "occidente-y-sabotaje",
-   "titulo": "Occidente y sabotaje",
-   "poster": "https://image.tmdb.org/t/p/w342/uqAFFQZaqOl8D1B4iSx0de49yyJ.jpg",
-   "duracion": 110,
-   "generos": [
-    "Drama",
-    "Suspense"
    ]
   },
   {
@@ -1640,6 +1639,11 @@
    "id": "panorama-de-animacion-espanola-animario-26",
    "titulo": "Panorama de animación española / ANIMARIO 26",
    "duracion": 85
+  },
+  {
+   "id": "pegasus-feichi-rensheng",
+   "titulo": "Pegasus (飞驰人生, Fēichí Rénshēng)",
+   "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/11/cine-1920x600-2026-11-26T122853.491.jpg"
   },
   {
    "id": "pelisky",
@@ -1886,7 +1890,7 @@
    "id": "sucedera-esta-noche",
    "titulo": "Sucederá esta noche",
    "poster": "https://image.tmdb.org/t/p/w342/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
-   "duracion": 90,
+   "duracion": 103,
    "generos": [
     "Drama",
     "Romance",
@@ -1912,6 +1916,12 @@
    "generos": [
     "Documental"
    ]
+  },
+  {
+   "id": "taranta",
+   "titulo": "Taranta",
+   "poster": "https://image.tmdb.org/t/p/w342/9oHDLGUSM3oCncBvNGrxn5Pe4Pb.jpg",
+   "duracion": 74
   },
   {
    "id": "teatro-infantil-la-principita",
@@ -1986,6 +1996,17 @@
    ]
   },
   {
+   "id": "un-botin-de-500-000-dolares",
+   "titulo": "Un botín de 500.000 dólares",
+   "poster": "https://image.tmdb.org/t/p/w342/zQ1AyWo5ifJTNup6w1QDOqZRWot.jpg",
+   "duracion": 120,
+   "generos": [
+    "Comedia",
+    "Crimen",
+    "Acción"
+   ]
+  },
+  {
    "id": "un-mundo-para-julius",
    "titulo": "Un mundo para Julius",
    "poster": "https://image.tmdb.org/t/p/w342/tcXyHceQxSvViCKgI8XvGV8rDqp.jpg",
@@ -2010,6 +2031,11 @@
    "titulo": "Vengadores: Doomsday (Infinity Visión)",
    "poster": "https://www.mk2palaciodehielo.es/data/fotos/17-dic-doom.jpg",
    "duracion": 165
+  },
+  {
+   "id": "vuela-con-ellas",
+   "titulo": "Vuela con ellas",
+   "poster": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNDgwIiBoZWlnaHQ9IjM1MDgiIHZpZXdCb3g9IjAgMCAyNDgwIDM1MDgiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+"
   },
   {
    "id": "we-are-aliens",
@@ -2071,6 +2097,22 @@
    ]
   },
   {
+   "id": "quien-engano-a-roger-rabbit",
+   "titulo": "¿Quién engañó a Roger Rabbit?",
+   "poster": "https://image.tmdb.org/t/p/w342/nXqhkF0tJ1K2fglVMgimVZd5kMH.jpg",
+   "duracion": 219,
+   "generos": [
+    "Fantasía",
+    "Animación",
+    "Comedia"
+   ]
+  },
+  {
+   "id": "que-es-el-cine-3-capitulos",
+   "titulo": "¿Qué es el cine? (3 capítulos)",
+   "poster": "https://cdn.tenemosplan.com/tiendas/0_1795716268.4637_12fcb5d776c10474884c3ff97ebd11a2"
+  },
+  {
    "id": "ulo-pikkov-objetos-contra-el-olvido",
    "titulo": "Ülo Pikkov: Objetos contra el olvido",
    "duracion": 45
@@ -2088,11 +2130,8 @@
    "verificado": "2026-12-07"
   },
   "MK2": {
-   "ok": false,
-   "faltan": [
-    8.0,
-    10.9
-   ],
+   "ok": true,
+   "faltan": [],
    "verificado": "2026-12-07"
   },
   "Callao": {
@@ -2101,12 +2140,8 @@
    "verificado": "2026-12-07"
   },
   "Zoco": {
-   "ok": false,
-   "faltan": [
-    5.5,
-    8.0,
-    9.0
-   ],
+   "ok": true,
+   "faltan": [],
    "verificado": "2026-12-07"
   },
   "Conde Duque": {

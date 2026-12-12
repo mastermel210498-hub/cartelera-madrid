@@ -278,7 +278,7 @@
 "club-kid": {
 "primera": "2026-11-18",
 "titulo": "Club kid",
-"ultima": "2026-12-17",
+"ultima": "2026-12-18",
 "poster": "https://image.tmdb.org/t/p/w342/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg"
 },
 "el-extranjero": {
@@ -916,7 +916,7 @@
 "lejos-de-los-arboles": {
 "primera": "2026-12-09",
 "titulo": "Lejos de los árboles",
-"ultima": "2026-12-16",
+"ultima": "2026-12-18",
 "poster": "https://image.tmdb.org/t/p/w342/4iWLfuS9TWyl0KPJtfBnrs95Iq7.jpg"
 },
 "la-tumba-de-las-luciernagas": {
@@ -1528,7 +1528,7 @@
 "dune-parte-tres": {
 "primera": "2026-12-15",
 "titulo": "Dune Parte Tres",
-"ultima": "2026-12-15",
+"ultima": "2026-12-18",
 "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg"
 },
 "sucedera-esta-noche": {
@@ -1669,7 +1669,7 @@
 "el-milagro": {
 "primera": "2026-12-16",
 "titulo": "El milagro",
-"ultima": "2026-12-17",
+"ultima": "2026-12-18",
 "poster": "https://image.tmdb.org/t/p/w342/vyj3z50rdOnjhILJSJh84kS3RqL.jpg"
 },
 "ink-el-escandalo-es-noticia": {
@@ -1705,7 +1705,7 @@
 "vengadores-doomsday-infinity-vision": {
 "primera": "2026-12-17",
 "titulo": "Vengadores: Doomsday (Infinity Visión)",
-"ultima": "2026-12-17",
+"ultima": "2026-12-18",
 "poster": "https://www.mk2palaciodehielo.es/data/fotos/17-dic-doom.jpg"
 },
 "a-long-shot-lao-qiang": {
@@ -1775,7 +1775,7 @@
 "cometiendo-aciertos": {
 "primera": "2026-12-17",
 "titulo": "Cometiendo aciertos",
-"ultima": "2026-12-17",
+"ultima": "2026-12-18",
 "poster": "https://cinesembajadores.es/wp-content/uploads/2026/12/cartel-oficial-COMETIENDO-ACIERTOS-280x400.png"
 },
 "en-la-trastienda-de-la-musica-jeff-buckley-live-in-chicago": {
@@ -1823,7 +1823,7 @@
 "vengadores-doomsday": {
 "primera": "2026-12-17",
 "titulo": "Vengadores: Doomsday",
-"ultima": "2026-12-17",
+"ultima": "2026-12-18",
 "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg"
 },
 "la-noche-mas-larga": {
@@ -1837,5 +1837,46 @@
 "titulo": "Las truchas",
 "ultima": "2026-12-17",
 "poster": "https://image.tmdb.org/t/p/w342/7hzEG7NJnKYAurCl9jQMZEpIXiO.jpg"
+},
+"vuela-con-ellas": {
+"primera": "2026-12-12",
+"titulo": "Vuela con ellas",
+"ultima": "2026-12-14",
+"poster": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNDgwIiBoZWlnaHQ9IjM1MDgiIHZpZXdCb3g9IjAgMCAyNDgwIDM1MDgiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+"
+},
+"pegasus-feichi-rensheng": {
+"primera": "2026-12-18",
+"titulo": "Pegasus (飞驰人生, Fēichí Rénshēng)",
+"ultima": "2026-12-18",
+"poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/11/cine-1920x600-2026-11-26T122853.491.jpg"
+},
+"un-botin-de-500-000-dolares": {
+"primera": "2026-12-18",
+"titulo": "Un botín de 500.000 dólares",
+"ultima": "2026-12-18",
+"poster": "https://image.tmdb.org/t/p/w342/zQ1AyWo5ifJTNup6w1QDOqZRWot.jpg"
+},
+"aurora-de-esperanza": {
+"primera": "2026-12-18",
+"titulo": "Aurora de esperanza",
+"ultima": "2026-12-18",
+"poster": "https://image.tmdb.org/t/p/w342/7GhQkCrkiFSr7GsAO0wyoYnjQvJ.jpg"
+},
+"mas-que-una-casa": {
+"primera": "2026-12-18",
+"titulo": "Más que una casa",
+"ultima": "2026-12-18"
+},
+"cine-clasico-ma-eugenia-guzman-y-javier-lopez-otaola-presentan-esplendor-en-la-hierba": {
+"primera": "2026-12-18",
+"titulo": "CINE CLÁSICO. Mª EUGENIA GUZMÁN Y JAVIER LÓPEZ OTAOLA presentan: «Esplendor en la hierba»",
+"ultima": "2026-12-18",
+"poster": "https://cineszocomajadahonda.org/wp-content/uploads/splendor_in_the_grass-565460530-large.jpg"
+},
+"que-es-el-cine-3-capitulos": {
+"primera": "2026-12-18",
+"titulo": "¿Qué es el cine? (3 capítulos)",
+"ultima": "2026-12-18",
+"poster": "https://cdn.tenemosplan.com/tiendas/0_1795716268.4637_12fcb5d776c10474884c3ff97ebd11a2"
 }
 }
