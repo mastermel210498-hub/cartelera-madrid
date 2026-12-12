@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T09:08",
+ "generado": "2026-12-12T17:08",
  "dias": [
   "2026-12-12",
   "2026-12-13",
@@ -13,71 +13,64 @@
   "Berlanga": {
    "ok": true,
    "sesiones": 5,
-   "segundos": 0.7
+   "segundos": 0.6
   },
   "Verdi": {
    "ok": true,
-   "sesiones": 140,
-   "segundos": 1.4
+   "sesiones": 135,
+   "segundos": 1.6
   },
   "Cinesa": {
    "ok": true,
-   "sesiones": 3467,
-   "segundos": 67.9
+   "sesiones": 3252,
+   "segundos": 65.8
   },
   "Yelmo": {
    "ok": true,
-   "sesiones": 2215,
-   "segundos": 104.5
-  },
-  "Conde Duque": {
-   "ok": true,
-   "sesiones": 73,
-   "segundos": 10.7,
-   "no_ejecutada": true,
-   "reutilizadas": 73
-  },
-  "Renoir": {
-   "ok": true,
-   "sesiones": 416,
-   "segundos": 4.7,
-   "no_ejecutada": true,
-   "reutilizadas": 416
+   "sesiones": 2099,
+   "segundos": 87.3
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 17,
    "segundos": 5.5,
    "no_ejecutada": true,
-   "reutilizadas": 17
+   "reutilizadas": 16
   },
-  "Ocine": {
+  "Callao": {
    "ok": true,
-   "sesiones": 705,
-   "segundos": 166.6,
+   "sesiones": 22,
+   "segundos": 3.4,
    "no_ejecutada": true,
-   "reutilizadas": 705
+   "reutilizadas": 21
   },
   "Zoco": {
    "ok": true,
    "sesiones": 72,
    "segundos": 0.6,
    "no_ejecutada": true,
-   "reutilizadas": 72
+   "reutilizadas": 68
   },
-  "Capitol": {
+  "Ocine": {
    "ok": true,
-   "sesiones": 21,
-   "segundos": 184.6,
+   "sesiones": 705,
+   "segundos": 166.6,
    "no_ejecutada": true,
-   "reutilizadas": 21
+   "reutilizadas": 649
   },
-  "Golem": {
+  "Renoir": {
    "ok": true,
-   "sesiones": 102,
-   "segundos": 2.9,
+   "sesiones": 416,
+   "segundos": 4.7,
    "no_ejecutada": true,
-   "reutilizadas": 102
+   "reutilizadas": 396
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 343,
+   "segundos": 6.1,
+   "no_ejecutada": true,
+   "reutilizadas": 314
   },
   "Palacio de la Prensa": {
    "ok": true,
@@ -86,19 +79,19 @@
    "no_ejecutada": true,
    "reutilizadas": 19
   },
-  "Callao": {
+  "Cineteca": {
    "ok": true,
-   "sesiones": 22,
-   "segundos": 3.4,
+   "sesiones": 31,
+   "segundos": 2.6,
    "no_ejecutada": true,
-   "reutilizadas": 22
+   "reutilizadas": 26
   },
-  "MK2": {
+  "Conde Duque": {
    "ok": true,
-   "sesiones": 343,
-   "segundos": 6.1,
+   "sesiones": 73,
+   "segundos": 10.7,
    "no_ejecutada": true,
-   "reutilizadas": 343
+   "reutilizadas": 67
   },
   "Filmoteca Española": {
    "ok": true,
@@ -107,19 +100,26 @@
    "no_ejecutada": true,
    "reutilizadas": 16
   },
-  "Cineteca": {
+  "Capitol": {
    "ok": true,
-   "sesiones": 31,
-   "segundos": 2.6,
+   "sesiones": 21,
+   "segundos": 184.6,
    "no_ejecutada": true,
-   "reutilizadas": 31
+   "reutilizadas": 20
+  },
+  "Golem": {
+   "ok": true,
+   "sesiones": 102,
+   "segundos": 2.9,
+   "no_ejecutada": true,
+   "reutilizadas": 97
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 119,
    "segundos": 32.6,
    "no_ejecutada": true,
-   "reutilizadas": 119
+   "reutilizadas": 108
   }
  },
  "cines": [
@@ -675,8 +675,7 @@
  "peliculas": [
   {
    "id": "2-2",
-   "titulo": "2+2",
-   "poster": "https://vwc.cinesa.es/CDN/media/entity/get/AttributeIconGraphic/0000000122?height=40"
+   "titulo": "2+2"
   },
   {
    "id": "a-long-shot-lao-qiang",
@@ -1035,14 +1034,6 @@
    ]
   },
   {
-   "id": "el-personaje-animado-taller-dirigido-a-adultos",
-   "titulo": "El personaje animado: Taller dirigido a adultos"
-  },
-  {
-   "id": "el-personaje-animado-taller-para-familias",
-   "titulo": "El personaje animado: Taller para familias"
-  },
-  {
    "id": "el-personaje-animado-taller-para-jovenes",
    "titulo": "El personaje animado: Taller para jóvenes"
   },
@@ -1224,28 +1215,8 @@
    "duracion": 159
   },
   {
-   "id": "la-herencia-de-flora",
-   "titulo": "La herencia de Flora",
-   "poster": "https://image.tmdb.org/t/p/w342/qgx3utvNIDJdfl6lhBIPANu9gl.jpg",
-   "duracion": 133,
-   "generos": [
-    "Drama",
-    "Historia",
-    "Romance"
-   ]
-  },
-  {
    "id": "la-historia-por-venir-la-escucha-del-archivo-en-la-creacion-y-la-investigacion-artistica",
    "titulo": "La historia por venir. La escucha del archivo en la creación y la investigación artística"
-  },
-  {
-   "id": "la-invasio-dels-barbars",
-   "titulo": "La invasió dels bàrbars",
-   "poster": "https://image.tmdb.org/t/p/w342/a3mzC5xB7ipXx3jEgrGPFHs3Ynv.jpg",
-   "duracion": 117,
-   "generos": [
-    "Drama"
-   ]
   },
   {
    "id": "la-invasion-de-los-barbaros",
@@ -1415,17 +1386,6 @@
    "poster": "https://film-cdn.moviexchange.com/api/cdn/release/f9d18044-700e-4e36-8390-5b7b61efb661/media/Poster?width=400"
   },
   {
-   "id": "mu-ki-ra",
-   "titulo": "Mu-Ki-Ra",
-   "duracion": 81,
-   "poster": "https://image.tmdb.org/t/p/w342/arJSTCDZ1Q34c6aXZxZJF9XuhhQ.jpg",
-   "generos": [
-    "Animación",
-    "Aventura",
-    "Música"
-   ]
-  },
-  {
    "id": "mulholland-drive",
    "titulo": "Mulholland Drive",
    "poster": "https://image.tmdb.org/t/p/w342/kLpwkbimTwTbsYixCO3eAdNCQJ8.jpg",
@@ -1464,12 +1424,6 @@
    "titulo": "Noche de paz 2",
    "poster": "https://film-cdn.moviexchange.com/api/cdn/release/554f82d7-c76c-4c84-a7ec-143f8fd4f546/media/Poster?width=400",
    "duracion": 110
-  },
-  {
-   "id": "nuevas-miradas-de-cine-asiatico-edjop",
-   "titulo": "Nuevas miradas de cine asiático: Edjop",
-   "poster": "https://www.cinepazmadrid.es/data/fotos/afiches-casaasia-edjop.png",
-   "duracion": 122
   },
   {
    "id": "o-filho-da-puta",
@@ -1657,11 +1611,6 @@
    "poster": "https://film-cdn.moviexchange.com/api/cdn/release/8e4ca462-2cae-42e0-9443-c4d01fa18ba0/media/Poster?width=400"
   },
   {
-   "id": "sesion-1-animario-26",
-   "titulo": "Sesión 1 / ANIMARIO 26",
-   "duracion": 75
-  },
-  {
    "id": "sesion-2-animario-26",
    "titulo": "Sesión 2 / ANIMARIO 26",
    "duracion": 69
@@ -1717,7 +1666,7 @@
   {
    "id": "superthings-la-pelicula",
    "titulo": "Superthings: La película",
-   "poster": "https://film-cdn.moviexchange.com/api/cdn/release/73dddd52-e5e3-464c-9606-a7ceab2b9acd/media/Poster?width=400",
+   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/SuperthingsLaPelicula/Es/720x1022_copia_7.jpg",
    "duracion": 93
   },
   {
@@ -1833,7 +1782,8 @@
   },
   {
    "id": "vengadores-doomsday-infinity-vision-debatazo",
-   "titulo": "Vengadores: Doomsday (Infinity Vision)+Debatazo"
+   "titulo": "Vengadores: Doomsday (Infinity Vision)+Debatazo",
+   "poster": "https://c.webtrends-optimize.com/acs/accounts/8194c1f1-d018-40c9-9d0e-9cfd5c346858/manager/infinityvisionlogo_brandonly_1.png"
   },
   {
    "id": "vuela-con-ellas",
@@ -1877,17 +1827,6 @@
     "Drama",
     "Familia",
     "Fantasía"
-   ]
-  },
-  {
-   "id": "quien-engano-a-roger-rabbit",
-   "titulo": "¿Quién engañó a Roger Rabbit?",
-   "poster": "https://image.tmdb.org/t/p/w342/nXqhkF0tJ1K2fglVMgimVZd5kMH.jpg",
-   "duracion": 219,
-   "generos": [
-    "Fantasía",
-    "Animación",
-    "Comedia"
    ]
   },
   {
