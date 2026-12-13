@@ -1,79 +1,79 @@
 {
- "generado": "2026-12-12T19:17",
+ "generado": "2026-12-13T02:55",
  "dias": [
-  "2026-12-12",
   "2026-12-13",
   "2026-12-14",
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ],
  "estado": {
   "Zoco": {
    "ok": true,
-   "sesiones": 72,
-   "segundos": 0.7
+   "sesiones": 57,
+   "segundos": 0.5
   },
   "Filmoteca Española": {
    "ok": true,
-   "sesiones": 16,
-   "segundos": 1.7
+   "sesiones": 15,
+   "segundos": 1.9
   },
   "Golem": {
    "ok": true,
-   "sesiones": 102,
+   "sesiones": 85,
    "segundos": 2.6
-  },
-  "Callao": {
-   "ok": true,
-   "sesiones": 21,
-   "segundos": 3.1
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 303,
-   "segundos": 4.5
-  },
-  "Renoir": {
-   "ok": true,
-   "sesiones": 416,
-   "segundos": 4.5
   },
   "Cineteca": {
    "ok": true,
-   "sesiones": 31,
-   "segundos": 4.5
+   "sesiones": 24,
+   "segundos": 2.9
+  },
+  "Callao": {
+   "ok": true,
+   "sesiones": 22,
+   "segundos": 3.4
+  },
+  "Renoir": {
+   "ok": true,
+   "sesiones": 340,
+   "segundos": 3.9
   },
   "Círculo de Bellas Artes": {
    "ok": true,
-   "sesiones": 17,
-   "segundos": 7.1
+   "sesiones": 18,
+   "segundos": 5.4
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 295,
+   "segundos": 7.2
   },
   "Conde Duque": {
    "ok": true,
-   "sesiones": 62,
-   "segundos": 10.7
+   "sesiones": 49,
+   "segundos": 9.9
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 19,
-   "segundos": 10.8
+   "segundos": 11.5
   },
   "Embajadores": {
    "ok": true,
-   "sesiones": 119,
-   "segundos": 33.5
-  },
-  "Ocine": {
-   "ok": true,
-   "sesiones": 705,
-   "segundos": 165.4
+   "sesiones": 92,
+   "segundos": 24.1
   },
   "Capitol": {
    "ok": true,
    "sesiones": 20,
-   "segundos": 184.4
+   "segundos": 184.0
+  },
+  "Ocine": {
+   "ok": true,
+   "sesiones": 393,
+   "segundos": 1040.0
   },
   "Berlanga": {
    "ok": true,
@@ -82,26 +82,26 @@
    "no_ejecutada": true,
    "reutilizadas": 5
   },
-  "Cinesa": {
+  "Yelmo": {
    "ok": true,
-   "sesiones": 3252,
-   "segundos": 65.8,
+   "sesiones": 2099,
+   "segundos": 87.3,
    "no_ejecutada": true,
-   "reutilizadas": 3122
+   "reutilizadas": 1809
   },
   "Verdi": {
    "ok": true,
    "sesiones": 135,
    "segundos": 1.6,
    "no_ejecutada": true,
-   "reutilizadas": 125
+   "reutilizadas": 115
   },
-  "Yelmo": {
+  "Cinesa": {
    "ok": true,
-   "sesiones": 2099,
-   "segundos": 87.3,
+   "sesiones": 3252,
+   "segundos": 65.8,
    "no_ejecutada": true,
-   "reutilizadas": 1995
+   "reutilizadas": 2861
   }
  },
  "cines": [
@@ -304,16 +304,6 @@
    "web": "https://www.cinesa.es/cines/principe-pio/",
    "zona": "centro",
    "localidad": "Madrid (Moncloa-Aravaca)"
-  },
-  {
-   "id": "ocine-urban-xmadrid",
-   "nombre": "Ocine Urban X-Madrid (Alcorcón)",
-   "cadena": "Ocine",
-   "lat": 40.340216,
-   "lon": -3.846967,
-   "web": "https://www.ocineurbanxmadrid.es/",
-   "zona": "sur",
-   "localidad": "Alcorcón"
   },
   {
    "id": "ocine-urban-caleido",
@@ -667,6 +657,11 @@
    "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/11/cine-1920x600-2026-11-26T121644.949.jpg"
   },
   {
+   "id": "a-story-about-fire-ran-bi-wa",
+   "titulo": "A Story About Fire (燃比娃, Rán Bǐ Wá)",
+   "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/11/cine-1920x600-2026-11-26T123429.446.jpg"
+  },
+  {
    "id": "adolescencia-sexo-y-muerte-en-campamento-miasma",
    "titulo": "Adolescencia sexo y muerte en campamento miasma",
    "poster": "https://image.tmdb.org/t/p/w342/8UTCpwvHxWPllCJ7YnaCbffmYyD.jpg",
@@ -676,6 +671,12 @@
     "Terror",
     "Romance"
    ]
+  },
+  {
+   "id": "aeterna-horizonte-final",
+   "titulo": "Aeterna: Horizonte final",
+   "poster": "https://www.cinepazmadrid.es/data/fotos/horizonte-final--diciembre.jpg",
+   "duracion": 96
   },
   {
    "id": "ahora-los-suegros-son-ellos",
@@ -761,6 +762,11 @@
    ]
   },
   {
+   "id": "cartografias-de-lo-invisible-musica-de-angelica-castello",
+   "titulo": "Cartografías de lo invisible: Música de Angélica Castelló",
+   "duracion": 60
+  },
+  {
    "id": "charlie-el-superperro",
    "titulo": "Charlie el superperro",
    "poster": "https://image.tmdb.org/t/p/w342/4EQZV1gne05R8UT217BBu59WeJr.jpg",
@@ -810,7 +816,7 @@
   {
    "id": "cineforum-portico-de-la-cultura-emilio-peral-vega-presenta-la-bola-negra",
    "titulo": "CINEFÓRUM PÓRTICO DE LA CULTURA. EMILIO PERAL VEGA presenta: «La bola negra»",
-   "poster": "https://cineszocomajadahonda.org/wp-content/uploads/la_bola_negra-140630574-large.jpg"
+   "poster": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4NDAiIGhlaWdodD0iMTIwMCIgdmlld0JveD0iMCAwIDg0MCAxMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg=="
   },
   {
    "id": "citas",
@@ -825,17 +831,6 @@
    "id": "clausura-blaise-cuatro-perros",
    "titulo": "Clausura: Blaise + Cuatro perros",
    "duracion": 120
-  },
-  {
-   "id": "clayface",
-   "titulo": "Clayface",
-   "poster": "https://image.tmdb.org/t/p/w342/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
-   "duracion": 108,
-   "generos": [
-    "Terror",
-    "Suspense",
-    "Ciencia ficción"
-   ]
   },
   {
    "id": "club-kid",
@@ -868,11 +863,6 @@
    "titulo": "Concierto Christmas In Versailles – Sonya Yoncheva",
    "poster": "https://www.mk2palaciodehielo.es/data/fotos/captura-de-pantalla-2026-08-31-a-la.png",
    "duracion": 65
-  },
-  {
-   "id": "contemporaneos-cuerpos-instintos-y-otros-monstruos",
-   "titulo": "Contemporáneos: Cuerpos, instintos y otros monstruos",
-   "duracion": 73
   },
   {
    "id": "cortometrajes-disonancia-espejismos",
@@ -1072,6 +1062,16 @@
    ]
   },
   {
+   "id": "el-libro-de-imagenes",
+   "titulo": "El libro de imágenes",
+   "poster": "https://image.tmdb.org/t/p/w342/bg550nt1GLGsE7S8Qw1o3EnIPN5.jpg",
+   "duracion": 88,
+   "generos": [
+    "Documental",
+    "Drama"
+   ]
+  },
+  {
    "id": "el-mal-padre",
    "titulo": "El mal padre",
    "poster": "https://image.tmdb.org/t/p/w342/6mkvrIjJ7913uXrUuTpaER7cijQ.jpg",
@@ -1098,14 +1098,6 @@
    "generos": [
     "Drama"
    ]
-  },
-  {
-   "id": "el-personaje-animado-taller-dirigido-a-adultos",
-   "titulo": "El personaje animado: Taller dirigido a adultos"
-  },
-  {
-   "id": "el-personaje-animado-taller-para-familias",
-   "titulo": "El personaje animado: Taller para familias"
   },
   {
    "id": "el-personaje-animado-taller-para-jovenes",
@@ -1146,6 +1138,16 @@
    ]
   },
   {
+   "id": "escalofrio-en-la-noche",
+   "titulo": "Escalofrío en la noche",
+   "poster": "https://image.tmdb.org/t/p/w342/vvQoEJtBNc6JgE0CEL0MxmHbHsB.jpg",
+   "duracion": 102,
+   "generos": [
+    "Drama",
+    "Suspense"
+   ]
+  },
+  {
    "id": "excalibur",
    "titulo": "Excalibur",
    "poster": "https://image.tmdb.org/t/p/w342/oPAC1Bso6KsViv8YhzJ60pl9y04.jpg",
@@ -1166,6 +1168,15 @@
    ]
   },
   {
+   "id": "forque-el-oficio-de-hacer-cine",
+   "titulo": "Forqué. El oficio de hacer cine",
+   "poster": "https://image.tmdb.org/t/p/w342/xaJ67tGcPNzjrHugxWc11cqz7Rf.jpg",
+   "duracion": 102,
+   "generos": [
+    "Documental"
+   ]
+  },
+  {
    "id": "fuga",
    "titulo": "Fuga",
    "poster": "https://image.tmdb.org/t/p/w342/niqdMprsDT7O7P1m2zDiYvVI0AX.jpg",
@@ -1180,15 +1191,6 @@
    "titulo": "Función de noche",
    "poster": "https://image.tmdb.org/t/p/w342/1P5TfVURGXWJqN1O1BEIM75bFNN.jpg",
    "duracion": 90,
-   "generos": [
-    "Drama"
-   ]
-  },
-  {
-   "id": "gipsy-queen",
-   "titulo": "Gipsy Queen",
-   "poster": "https://image.tmdb.org/t/p/w342/42sMDFQxsHra3OZT55J78jjOWuw.jpg",
-   "duracion": 117,
    "generos": [
     "Drama"
    ]
@@ -1290,8 +1292,7 @@
   {
    "id": "iron-boy",
    "titulo": "Iron Boy",
-   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/11/le_corset-464938699-large-280x400.jpg",
-   "duracion": 90
+   "duracion": 89
   },
   {
    "id": "islandia",
@@ -1323,28 +1324,8 @@
    ]
   },
   {
-   "id": "la-herencia-de-flora",
-   "titulo": "La herencia de Flora",
-   "poster": "https://image.tmdb.org/t/p/w342/qgx3utvNIDJdfl6lhBIPANu9gl.jpg",
-   "duracion": 133,
-   "generos": [
-    "Drama",
-    "Historia",
-    "Romance"
-   ]
-  },
-  {
    "id": "la-historia-por-venir-la-escucha-del-archivo-en-la-creacion-y-la-investigacion-artistica",
    "titulo": "La historia por venir. La escucha del archivo en la creación y la investigación artística"
-  },
-  {
-   "id": "la-invasio-dels-barbars",
-   "titulo": "La invasió dels bàrbars",
-   "poster": "https://image.tmdb.org/t/p/w342/a3mzC5xB7ipXx3jEgrGPFHs3Ynv.jpg",
-   "duracion": 117,
-   "generos": [
-    "Drama"
-   ]
   },
   {
    "id": "la-invasion-de-los-barbaros",
@@ -1466,7 +1447,7 @@
    "id": "los-juegos-del-hambre-amanecer-en-la-cosecha",
    "titulo": "Los juegos del hambre: Amanecer en la cosecha",
    "poster": "https://image.tmdb.org/t/p/w342/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
-   "duracion": 150,
+   "duracion": 157,
    "generos": [
     "Ciencia ficción",
     "Acción",
@@ -1523,17 +1504,6 @@
    ]
   },
   {
-   "id": "mientras-dure-la-guerra",
-   "titulo": "Mientras dure la guerra",
-   "poster": "https://image.tmdb.org/t/p/w342/AojRnYAdJEScffAOlFpOHs5iy0i.jpg",
-   "duracion": 108,
-   "generos": [
-    "Drama",
-    "Historia",
-    "Bélica"
-   ]
-  },
-  {
    "id": "mirando-al-futuro",
    "titulo": "Mirando al futuro",
    "duracion": 76
@@ -1554,17 +1524,6 @@
    "duracion": 70,
    "generos": [
     "Animación"
-   ]
-  },
-  {
-   "id": "mu-ki-ra",
-   "titulo": "Mu-Ki-Ra",
-   "duracion": 81,
-   "poster": "https://image.tmdb.org/t/p/w342/arJSTCDZ1Q34c6aXZxZJF9XuhhQ.jpg",
-   "generos": [
-    "Animación",
-    "Aventura",
-    "Música"
    ]
   },
   {
@@ -1612,17 +1571,6 @@
    ]
   },
   {
-   "id": "o-filho-da-puta",
-   "titulo": "O Filho da Puta",
-   "duracion": 73,
-   "poster": "https://image.tmdb.org/t/p/w342/uHC5TChRqMcJyCz7D3rorImQsZS.jpg",
-   "generos": [
-    "Animación",
-    "Comedia",
-    "Drama"
-   ]
-  },
-  {
    "id": "oro-sin-ley",
    "titulo": "Oro sin ley",
    "poster": "https://image.tmdb.org/t/p/w342/hTT42eBEiYcpgRormrS8re82Nt9.jpg",
@@ -1645,24 +1593,9 @@
    "duracion": 106
   },
   {
-   "id": "panorama-de-animacion-espanola-animario-26",
-   "titulo": "Panorama de animación española / ANIMARIO 26",
-   "duracion": 85
-  },
-  {
    "id": "pegasus-feichi-rensheng",
    "titulo": "Pegasus (飞驰人生, Fēichí Rénshēng)",
    "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/11/cine-1920x600-2026-11-26T122853.491.jpg"
-  },
-  {
-   "id": "pelisky",
-   "titulo": "Pelísky",
-   "poster": "https://image.tmdb.org/t/p/w342/pcmeM8epUgYWlxSxkzQEzp7PJ4N.jpg",
-   "duracion": 121,
-   "generos": [
-    "Comedia",
-    "Drama"
-   ]
   },
   {
    "id": "pinito-del-oro-a-ras-de-cielo",
@@ -1684,6 +1617,11 @@
    "id": "positivo-25-con-coloquio-cine-y-derechos-humanos-2026",
    "titulo": "Positivo +25 con Coloquio – Cine y Derechos Humanos 2026",
    "poster": "https://salaberlanga.com/wp-content/uploads/2026/11/CINE-Y-DERECHOS-HUMANOS-2026-DISPLAY-300x169.png"
+  },
+  {
+   "id": "presentacion-de-from-where-do-you-start-when-drawing-a-flower",
+   "titulo": "Presentación de From Where Do You Start When Drawing a Flower?",
+   "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/cine-1920x600-2026-12-09T181910.562.jpg"
   },
   {
    "id": "primavera",
@@ -1736,37 +1674,8 @@
    ]
   },
   {
-   "id": "raiz",
-   "titulo": "Raíz",
-   "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/raiz-2_vanguardia-2-1024x429.jpg",
-   "duracion": 80,
-   "generos": [
-    "Suspense"
-   ]
-  },
-  {
    "id": "relatos-de-los-relatos-historias-y-genealogias-de-las-musicas-experimentales-y-el-arte-sonoro-en-espana",
    "titulo": "Relatos de los relatos. Historias y genealogías de las músicas experimentales y el arte sonoro en España"
-  },
-  {
-   "id": "resident-evil",
-   "titulo": "Resident Evil",
-   "poster": "https://image.tmdb.org/t/p/w342/4HI2hDsr0wFCvdl4ujh9Iyp53Mj.jpg",
-   "duracion": 94,
-   "generos": [
-    "Terror",
-    "Ciencia ficción",
-    "Aventura"
-   ]
-  },
-  {
-   "id": "romancero-marroqui",
-   "titulo": "Romancero marroquí",
-   "poster": "https://image.tmdb.org/t/p/w342/lehQ5VTmBRiROaQa6x0KTfZph5S.jpg",
-   "duracion": 103,
-   "generos": [
-    "Documental"
-   ]
   },
   {
    "id": "rose",
@@ -1814,9 +1723,15 @@
    ]
   },
   {
-   "id": "screening-lav-37-jardin-para-el-devenir",
-   "titulo": "Screening LAV #37. Jardín para el devenir",
-   "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/cine-1920x600-2026-12-02T152738.168.jpg"
+   "id": "santa-claus-conquista-a-los-marcianos",
+   "titulo": "Santa Claus conquista a los marcianos",
+   "poster": "https://image.tmdb.org/t/p/w342/5duJbXoGzGkYJ3cAQ58VGHygNCP.jpg",
+   "duracion": 81,
+   "generos": [
+    "Comedia",
+    "Fantasía",
+    "Ciencia ficción"
+   ]
   },
   {
    "id": "scrooge-y-los-fantasmas-de-la-navidad",
@@ -1844,11 +1759,6 @@
    ]
   },
   {
-   "id": "sesion-1-animario-26",
-   "titulo": "Sesión 1 / ANIMARIO 26",
-   "duracion": 75
-  },
-  {
    "id": "sesion-2-animario-26",
    "titulo": "Sesión 2 / ANIMARIO 26",
    "duracion": 69
@@ -1863,6 +1773,11 @@
    "titulo": "Sesión de cortometrajes: El día más corto [ed+c 2026]",
    "poster": "https://media.pillalas.com/imagenes/8ca087e4dd9c30b7131c78f903b1e4eb46dab2abc5012505c5b88d18.jpg",
    "duracion": 86
+  },
+  {
+   "id": "silvia-criatura",
+   "titulo": "Silvia + Criatura",
+   "duracion": 119
   },
   {
    "id": "sostener-el-ruido-estrategias-para-el-apoyo-y-la-difusion-del-arte-sonoro-y-las-musicas-experimentales-en-espana",
@@ -1949,16 +1864,6 @@
    ]
   },
   {
-   "id": "the-holiday-vacaciones",
-   "titulo": "The Holiday (Vacaciones)",
-   "poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
-   "duracion": 138,
-   "generos": [
-    "Comedia",
-    "Romance"
-   ]
-  },
-  {
    "id": "the-holiday-vacaciones-20-aniversario",
    "titulo": "The Holiday (Vacaciones) (20 Aniversario)",
    "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/TheHoliday20Aniversario/Es/720x1022_28.jpg",
@@ -1976,16 +1881,21 @@
    "poster": "https://film-cdn.moviexchange.com/api/cdn/release/10a49b34-fbfb-4532-8bf0-f7b6fef332c3/media/Poster?width=400"
   },
   {
-   "id": "the-holiday-cinema-crochet",
-   "titulo": "The Holiday - Cinema & Crochet"
-  },
-  {
    "id": "the-rocky-horror-picture-show",
    "titulo": "The Rocky Horror Picture Show",
    "poster": "https://image.tmdb.org/t/p/w342/dsmzcTYLKrHLeZZZXiLPN0uUuYH.jpg",
    "duracion": 100,
    "generos": [
     "Documental"
+   ]
+  },
+  {
+   "id": "todos-mienten",
+   "titulo": "Todos mienten",
+   "poster": "https://image.tmdb.org/t/p/w342/bSfGy3n60tUo3Nw1C22h1o48XK6.jpg",
+   "duracion": 75,
+   "generos": [
+    "Drama"
    ]
   },
   {
@@ -2053,13 +1963,19 @@
    "duracion": 165
   },
   {
+   "id": "volver-a-sonar-flow-un-mundo-que-salvar",
+   "titulo": "Volver a soñar: Flow, un mundo que salvar",
+   "poster": "https://cinesembajadores.es/wp-content/uploads/2025/01/flow-280x400.jpg",
+   "duracion": 83
+  },
+  {
    "id": "vuela-con-ellas",
    "titulo": "Vuela con ellas",
    "poster": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNDgwIiBoZWlnaHQ9IjM1MDgiIHZpZXdCb3g9IjAgMCAyNDgwIDM1MDgiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+"
   },
   {
    "id": "we-are-aliens",
-   "titulo": "We are aliens",
+   "titulo": "We Are Aliens",
    "poster": "https://image.tmdb.org/t/p/w342/kAdUvzdNEgacFJ8O35uA64wl2Q1.jpg",
    "duracion": 116,
    "generos": [
@@ -2103,7 +2019,7 @@
   {
    "id": "xiii-aniversario-czm-exclusivo-para-socios-concierto-con-el-trio-7thjazz-coctel-navideno",
    "titulo": "XIII ANIVERSARIO CZM (exclusivo para socios). CONCIERTO con el Trío 7thJAZZ + CÓCTEL NAVIDEÑO",
-   "poster": "https://cineszocomajadahonda.org/wp-content/uploads/CARTEL-CANC-OSCAR-CINES-ZOCO-131226.jpg"
+   "poster": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4OTYiIGhlaWdodD0iMTIwMCIgdmlld0JveD0iMCAwIDg5NiAxMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg=="
   },
   {
    "id": "que-bello-es-vivir",
@@ -2120,11 +2036,6 @@
    "id": "que-es-el-cine-3-capitulos",
    "titulo": "¿Qué es el cine? (3 capítulos)",
    "poster": "https://cdn.tenemosplan.com/tiendas/0_1795716268.4637_12fcb5d776c10474884c3ff97ebd11a2"
-  },
-  {
-   "id": "ulo-pikkov-objetos-contra-el-olvido",
-   "titulo": "Ülo Pikkov: Objetos contra el olvido",
-   "duracion": 45
   }
  ],
  "tarifas": {

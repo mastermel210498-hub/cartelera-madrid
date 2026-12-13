@@ -761,7 +761,7 @@
 "forque-el-oficio-de-hacer-cine": {
 "primera": "2026-12-05",
 "titulo": "Forqué. El oficio de hacer cine",
-"ultima": "2026-12-10",
+"ultima": "2026-12-19",
 "poster": "https://image.tmdb.org/t/p/w342/xaJ67tGcPNzjrHugxWc11cqz7Rf.jpg"
 },
 "pasos-perdidos": {
@@ -916,7 +916,7 @@
 "lejos-de-los-arboles": {
 "primera": "2026-12-09",
 "titulo": "Lejos de los árboles",
-"ultima": "2026-12-18",
+"ultima": "2026-12-19",
 "poster": "https://image.tmdb.org/t/p/w342/4iWLfuS9TWyl0KPJtfBnrs95Iq7.jpg"
 },
 "la-tumba-de-las-luciernagas": {
@@ -939,8 +939,8 @@
 },
 "we-are-aliens": {
 "primera": "2026-12-11",
-"titulo": "We are aliens",
-"ultima": "2026-12-17",
+"titulo": "We Are Aliens",
+"ultima": "2026-12-16",
 "poster": "https://image.tmdb.org/t/p/w342/kAdUvzdNEgacFJ8O35uA64wl2Q1.jpg"
 },
 "los-cangrejos": {
@@ -1506,7 +1506,7 @@
 "primera": "2026-12-13",
 "titulo": "CINEFÓRUM PÓRTICO DE LA CULTURA. EMILIO PERAL VEGA presenta: «La bola negra»",
 "ultima": "2026-12-13",
-"poster": "https://cineszocomajadahonda.org/wp-content/uploads/la_bola_negra-140630574-large.jpg"
+"poster": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4NDAiIGhlaWdodD0iMTIwMCIgdmlld0JveD0iMCAwIDg0MCAxMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg=="
 },
 "funcion-de-noche": {
 "primera": "2026-12-15",
@@ -1528,7 +1528,7 @@
 "dune-parte-tres": {
 "primera": "2026-12-15",
 "titulo": "Dune Parte Tres",
-"ultima": "2026-12-18",
+"ultima": "2026-12-19",
 "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg"
 },
 "sucedera-esta-noche": {
@@ -1630,7 +1630,7 @@
 "primera": "2026-12-13",
 "titulo": "XIII ANIVERSARIO CZM (exclusivo para socios). CONCIERTO con el Trío 7thJAZZ + CÓCTEL NAVIDEÑO",
 "ultima": "2026-12-13",
-"poster": "https://cineszocomajadahonda.org/wp-content/uploads/CARTEL-CANC-OSCAR-CINES-ZOCO-131226.jpg"
+"poster": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4OTYiIGhlaWdodD0iMTIwMCIgdmlld0JveD0iMCAwIDg5NiAxMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg=="
 },
 "clasicos-al-detalle-taller-de-analisis-filmico-y-metacine-sobre-amor-en-el-trabajo": {
 "primera": "2026-12-16",
@@ -1705,7 +1705,7 @@
 "vengadores-doomsday-infinity-vision": {
 "primera": "2026-12-17",
 "titulo": "Vengadores: Doomsday (Infinity Visión)",
-"ultima": "2026-12-18",
+"ultima": "2026-12-19",
 "poster": "https://www.mk2palaciodehielo.es/data/fotos/17-dic-doom.jpg"
 },
 "a-long-shot-lao-qiang": {
@@ -1775,7 +1775,7 @@
 "cometiendo-aciertos": {
 "primera": "2026-12-17",
 "titulo": "Cometiendo aciertos",
-"ultima": "2026-12-18",
+"ultima": "2026-12-19",
 "poster": "https://cinesembajadores.es/wp-content/uploads/2026/12/cartel-oficial-COMETIENDO-ACIERTOS-280x400.png"
 },
 "en-la-trastienda-de-la-musica-jeff-buckley-live-in-chicago": {
@@ -1823,7 +1823,7 @@
 "vengadores-doomsday": {
 "primera": "2026-12-17",
 "titulo": "Vengadores: Doomsday",
-"ultima": "2026-12-18",
+"ultima": "2026-12-19",
 "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg"
 },
 "la-noche-mas-larga": {
@@ -1902,5 +1902,63 @@
 "titulo": "Amy (La chica de trás del nombre)",
 "ultima": "2026-12-18",
 "poster": "https://www.bizcochito.es/img/tt2870648-es-pos.webp"
+},
+"volver-a-sonar-flow-un-mundo-que-salvar": {
+"primera": "2026-12-19",
+"titulo": "Volver a soñar: Flow, un mundo que salvar",
+"ultima": "2026-12-19",
+"poster": "https://cinesembajadores.es/wp-content/uploads/2025/01/flow-280x400.jpg"
+},
+"a-story-about-fire-ran-bi-wa": {
+"primera": "2026-12-19",
+"titulo": "A Story About Fire (燃比娃, Rán Bǐ Wá)",
+"ultima": "2026-12-19",
+"poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/11/cine-1920x600-2026-11-26T123429.446.jpg"
+},
+"santa-claus-conquista-a-los-marcianos": {
+"primera": "2026-12-19",
+"titulo": "Santa Claus conquista a los marcianos",
+"ultima": "2026-12-19",
+"poster": "https://image.tmdb.org/t/p/w342/5duJbXoGzGkYJ3cAQ58VGHygNCP.jpg"
+},
+"cartografias-de-lo-invisible-musica-de-angelica-castello": {
+"primera": "2026-12-19",
+"titulo": "Cartografías de lo invisible: Música de Angélica Castelló",
+"ultima": "2026-12-19"
+},
+"el-libro-de-imagenes": {
+"primera": "2026-12-19",
+"titulo": "El libro de imágenes",
+"ultima": "2026-12-19",
+"poster": "https://image.tmdb.org/t/p/w342/bg550nt1GLGsE7S8Qw1o3EnIPN5.jpg"
+},
+"presentacion-de-from-where-do-you-start-when-drawing-a-flower": {
+"primera": "2026-12-19",
+"titulo": "Presentación de From Where Do You Start When Drawing a Flower?",
+"ultima": "2026-12-19",
+"poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/12/cine-1920x600-2026-12-09T181910.562.jpg"
+},
+"silvia-criatura": {
+"primera": "2026-12-19",
+"titulo": "Silvia + Criatura",
+"ultima": "2026-12-19"
+},
+"todos-mienten": {
+"primera": "2026-12-19",
+"titulo": "Todos mienten",
+"ultima": "2026-12-19",
+"poster": "https://image.tmdb.org/t/p/w342/bSfGy3n60tUo3Nw1C22h1o48XK6.jpg"
+},
+"escalofrio-en-la-noche": {
+"primera": "2026-12-19",
+"titulo": "Escalofrío en la noche",
+"ultima": "2026-12-19",
+"poster": "https://image.tmdb.org/t/p/w342/vvQoEJtBNc6JgE0CEL0MxmHbHsB.jpg"
+},
+"aeterna-horizonte-final": {
+"primera": "2026-12-19",
+"titulo": "Aeterna: Horizonte final",
+"ultima": "2026-12-19",
+"poster": "https://www.cinepazmadrid.es/data/fotos/horizonte-final--diciembre.jpg"
 }
 }

@@ -2477,13 +2477,13 @@
 "url": "https://www.themoviedb.org/movie/1378791"
 },
 "animacion-de-estonia-clasicos-deliciosos-para-peques": {
-"no": "2026-12-10"
+"no": "2026-12-13"
 },
 "clausura-blaise-cuatro-perros": {
-"no": "2026-12-10"
+"no": "2026-12-13"
 },
 "domingo-de-clasicos-salvar-al-soldado-ryan": {
-"no": "2026-12-10"
+"no": "2026-12-13"
 },
 "el-corazon-del-lobo": {
 "id": 1517690,
@@ -2510,7 +2510,7 @@
 "url": "https://www.themoviedb.org/movie/1517690"
 },
 "el-personaje-animado-taller-para-jovenes": {
-"no": "2026-12-10"
+"no": "2026-12-13"
 },
 "excalibur": {
 "id": 11527,
@@ -2567,7 +2567,7 @@
 "url": "https://www.themoviedb.org/movie/493775"
 },
 "haz-que-pare-navidad-cinefila": {
-"no": "2026-12-10"
+"no": "2026-12-13"
 },
 "islandia": {
 "id": 1462708,
@@ -2624,7 +2624,7 @@
 "url": "https://www.themoviedb.org/movie/542921"
 },
 "mirando-al-futuro": {
-"no": "2026-12-10"
+"no": "2026-12-13"
 },
 "naquerar": {
 "id": 1623163,
@@ -2656,7 +2656,7 @@
 "url": "https://www.themoviedb.org/movie/1788686"
 },
 "teatro-infantil-la-principita": {
-"no": "2026-12-10"
+"no": "2026-12-13"
 },
 "the-rocky-horror-picture-show": {
 "id": 1422600,
@@ -2830,7 +2830,7 @@
 "url": "https://www.themoviedb.org/movie/1744346"
 },
 "2-2": {
-"no": "2026-12-10"
+"no": "2026-12-13"
 },
 "cartas-de-estado-yellow-letters": {
 "id": 1315657,
@@ -2908,7 +2908,7 @@
 "url": "https://www.themoviedb.org/movie/1778515"
 },
 "dune-parte-1": {
-"no": "2026-12-10"
+"no": "2026-12-13"
 },
 "dune-parte-2": {
 "id": 693134,
@@ -3326,10 +3326,10 @@
 "url": "https://www.themoviedb.org/movie/1430010"
 },
 "spider-man-brand-new-day-re": {
-"no": "2026-12-10"
+"no": "2026-12-13"
 },
 "the-holiday-vacaciones-re": {
-"no": "2026-12-10"
+"no": "2026-12-13"
 },
 "umamusume-pretty-derby-beginning-of-a-new-er": {
 "id": 1223178,
@@ -3897,16 +3897,16 @@
 "no": "2026-12-12"
 },
 "ashima-ashima": {
-"no": "2026-12-10"
+"no": "2026-12-13"
 },
 "chinatown-cha-cha-nuren-shijie": {
-"no": "2026-12-10"
+"no": "2026-12-13"
 },
 "cima-conversa-fuera-de-campo-edadismo-y-genero-en-el-audiovisual": {
-"no": "2026-12-10"
+"no": "2026-12-13"
 },
 "clasicos-al-detalle-taller-de-analisis-filmico-y-metacine-sobre-amor-en-el-trabajo": {
-"no": "2026-12-10"
+"no": "2026-12-13"
 },
 "el-milagro": {
 "id": 1709557,
@@ -4006,10 +4006,10 @@
 "url": "https://www.themoviedb.org/movie/47576"
 },
 "sostener-el-ruido-estrategias-para-el-apoyo-y-la-difusion-del-arte-sonoro-y-las-musicas-experimentales-en-espana": {
-"no": "2026-12-10"
+"no": "2026-12-13"
 },
 "xiii-aniversario-czm-exclusivo-para-socios-concierto-con-el-trio-7thjazz-coctel-navideno": {
-"no": "2026-12-10"
+"no": "2026-12-13"
 },
 "ensayos-para-una-revolucion": {
 "id": 1666864,
@@ -4033,7 +4033,7 @@
 "url": "https://www.themoviedb.org/movie/1666864"
 },
 "positivo-25-con-coloquio-cine-y-derechos-humanos-2026": {
-"no": "2026-12-10"
+"no": "2026-12-13"
 },
 "tabu-egon-schiele": {
 "id": 1657234,
@@ -4503,5 +4503,129 @@
 },
 "vengadores-doomsday-infinity-vision-debatazo": {
 "no": "2026-12-12"
+},
+"a-story-about-fire-ran-bi-wa": {
+"no": "2026-12-13"
+},
+"aeterna-horizonte-final": {
+"no": "2026-12-13"
+},
+"cartografias-de-lo-invisible-musica-de-angelica-castello": {
+"no": "2026-12-13"
+},
+"el-libro-de-imagenes": {
+"id": 414030,
+"titulo": "El libro de imágenes",
+"original": "Le Livre d'image",
+"sinopsis": "Nada excepto silencio. Nada excepto una canción revolucionaria. Una historia en cinco capítulos, como los cinco dedos de una mano.",
+"generos": [
+"Documental",
+"Drama"
+],
+"director": [
+"Jean-Luc Godard"
+],
+"reparto": [
+"Jean-Luc Godard",
+"Anne-Marie Miéville",
+"Jean-Pierre Gos",
+"Buster Keaton",
+"Jean Gabin",
+"Douglas Fairbanks"
+],
+"estreno": "2018-10-11",
+"duracion": 88,
+"nota": 6.3,
+"poster": "https://image.tmdb.org/t/p/w342/bg550nt1GLGsE7S8Qw1o3EnIPN5.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/q6GsGCc0Ncymil1WiTrhsScRKdG.jpg",
+"url": "https://www.themoviedb.org/movie/414030"
+},
+"escalofrio-en-la-noche": {
+"id": 15393,
+"titulo": "Escalofrío en la noche",
+"original": "Play Misty for Me",
+"sinopsis": "Dave Garland, locutor de radio en California, recibe frecuentes llamadas de una mujer llamada Evelyn. Tras una de estas llamadas, decide quedar con ella, pero descubrirá que Evelyn no es la chica dulce que ella cree, sino una fan obsesionada con él.",
+"generos": [
+"Drama",
+"Suspense"
+],
+"director": [
+"Clint Eastwood"
+],
+"reparto": [
+"Clint Eastwood",
+"Jessica Walter",
+"Donna Mills",
+"John Larch",
+"Jack Ging",
+"Irene Hervey"
+],
+"estreno": "1971-10-01",
+"duracion": 102,
+"nota": 6.6,
+"poster": "https://image.tmdb.org/t/p/w342/vvQoEJtBNc6JgE0CEL0MxmHbHsB.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/1hVYX8rmxkMpifYsTERkUyrz3ay.jpg",
+"url": "https://www.themoviedb.org/movie/15393"
+},
+"presentacion-de-from-where-do-you-start-when-drawing-a-flower": {
+"no": "2026-12-13"
+},
+"santa-claus-conquista-a-los-marcianos": {
+"id": 32307,
+"titulo": "Santa Claus conquista a los marcianos",
+"original": "Santa Claus Conquers the Martians",
+"sinopsis": "Los marcianos, preocupados porque sus hijos están obsesionados con los programas de televisión de la Tierra que ensalzan a Santa Claus, deciden venir a la Tierra para secuestrarle.",
+"generos": [
+"Comedia",
+"Fantasía",
+"Ciencia ficción"
+],
+"director": [
+"Nicholas Webster"
+],
+"reparto": [
+"John Call",
+"Leonard Hicks",
+"Vincent Beck",
+"Bill McCutcheon",
+"Victor Stiles",
+"Donna Conforti"
+],
+"estreno": "1964-11-14",
+"duracion": 81,
+"nota": 3.2,
+"poster": "https://image.tmdb.org/t/p/w342/5duJbXoGzGkYJ3cAQ58VGHygNCP.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/5f1Li4gdAa16VEwTePZIQ29kPrg.jpg",
+"url": "https://www.themoviedb.org/movie/32307"
+},
+"silvia-criatura": {
+"no": "2026-12-13"
+},
+"todos-mienten": {
+"id": 128062,
+"titulo": "Todos mienten",
+"original": "Todos mienten",
+"sinopsis": "Un grupo de chicos y chicas de veintipico se instala en una casaquinta que parece completamente aislada de la civilización. Una de ellas escribe una novela mientras los otros intentan convertirse en una banda que prepara un robo; algunos se enamoran, o parecen, o creen, o dicen enamorarse. Pero esas dos, tres, diez líneas narrativas se desdoblan a partir de lo que los personajes esconden o simplemente desconocen, y es así que la escritura de la novela y la formación de la banda se conectan, y que el pasado de dos de ellos los une al de la casa y al de quienes quizás sean los dos enemigos acérrimos de la historia argentina del siglo XIX…",
+"generos": [
+"Drama"
+],
+"director": [
+"Matías Piñeiro"
+],
+"reparto": [
+"Romina Paula",
+"María Villar",
+"Julia Martínez Rubio",
+"Pilar Gamboa",
+"Julián Tello",
+"Julián Larquier Tellarini"
+],
+"estreno": "2009-03-28",
+"duracion": 75,
+"poster": "https://image.tmdb.org/t/p/w342/bSfGy3n60tUo3Nw1C22h1o48XK6.jpg",
+"url": "https://www.themoviedb.org/movie/128062"
+},
+"volver-a-sonar-flow-un-mundo-que-salvar": {
+"no": "2026-12-13"
 }
 }
