@@ -4627,5 +4627,55 @@
 },
 "volver-a-sonar-flow-un-mundo-que-salvar": {
 "no": "2026-12-13"
+},
+"el-vuelo-de-la-paloma": {
+"id": 189329,
+"titulo": "El vuelo de la paloma",
+"original": "El vuelo de la paloma",
+"sinopsis": "Paloma, una hermosa mujer que malvive con su marido, conoce a un actor al que admira. A partir de ese momento, los limitados horizontes de su vida empiezan a ensancharse.",
+"generos": [
+"Comedia"
+],
+"director": [
+"José Luis García Sánchez"
+],
+"reparto": [
+"Ana Belén",
+"José Sacristán",
+"Juan Luis Galiardo",
+"Juan Echanove",
+"Miguel Rellán",
+"Antonio Resines"
+],
+"estreno": "1989-02-14",
+"duracion": 90,
+"poster": "https://image.tmdb.org/t/p/w342/vmCoUhUe5BDG3tfjkEVzeUdxC6M.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/6witDRtnfPuN2DCdBY3FaQ5j58i.jpg",
+"url": "https://www.themoviedb.org/movie/189329"
+},
+"tirano-banderas": {
+"id": 189291,
+"titulo": "Tirano Banderas",
+"original": "Tirano Banderas",
+"sinopsis": "El dictador sudamericano Santos Banderas es un hombre solitario y amargado, que vive rodeado de intrigantes y aduladores. Las fuerzas rebeldes están cada vez mejor organizadas, y el hecho de que Santos haya tomado represalias contra el hijo de un pobre indígena hace estallar las iras del pueblo, que convierte en un símbolo los restos del chico.",
+"generos": [
+"Drama"
+],
+"director": [
+"José Luis García Sánchez"
+],
+"reparto": [
+"Gian Maria Volonté",
+"Ana Belén",
+"Juan Diego",
+"Fernando Guillén",
+"Javier Gurruchaga",
+"Manuel Bandera"
+],
+"estreno": "1993-11-19",
+"duracion": 91,
+"poster": "https://image.tmdb.org/t/p/w342/aqkbZqmW7Vwkp9OnidyM1u3CKsF.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/sqcYhtIl7TZUnbfMDrA8hezhm3b.jpg",
+"url": "https://www.themoviedb.org/movie/189291"
 }
 }
