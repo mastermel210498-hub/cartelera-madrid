@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T02:55",
+ "generado": "2026-12-13T07:03",
  "dias": [
   "2026-12-13",
   "2026-12-14",
@@ -11,69 +11,71 @@
  ],
  "estado": {
   "Zoco": {
-   "ok": true,
-   "sesiones": 57,
-   "segundos": 0.5
+   "ok": false,
+   "sesiones": 0,
+   "error": "0 sesiones",
+   "segundos": 0.6,
+   "reutilizadas": 57
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 15,
-   "segundos": 1.9
-  },
-  "Golem": {
-   "ok": true,
-   "sesiones": 85,
-   "segundos": 2.6
+   "segundos": 1.6
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 24,
-   "segundos": 2.9
+   "segundos": 2.1
   },
   "Callao": {
    "ok": true,
    "sesiones": 22,
+   "segundos": 2.7
+  },
+  "Golem": {
+   "ok": true,
+   "sesiones": 85,
+   "segundos": 3.1
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 214,
    "segundos": 3.4
   },
   "Renoir": {
    "ok": true,
    "sesiones": 340,
-   "segundos": 3.9
+   "segundos": 3.5
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 5.4
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 295,
-   "segundos": 7.2
+   "segundos": 5.9
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 49,
-   "segundos": 9.9
-  },
-  "Palacio de la Prensa": {
-   "ok": true,
-   "sesiones": 19,
-   "segundos": 11.5
+   "segundos": 13.0
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 92,
-   "segundos": 24.1
+   "segundos": 38.0
+  },
+  "Palacio de la Prensa": {
+   "ok": true,
+   "sesiones": 15,
+   "segundos": 54.9
+  },
+  "Ocine": {
+   "ok": true,
+   "sesiones": 675,
+   "segundos": 163.4
   },
   "Capitol": {
    "ok": true,
    "sesiones": 20,
-   "segundos": 184.0
-  },
-  "Ocine": {
-   "ok": true,
-   "sesiones": 393,
-   "segundos": 1040.0
+   "segundos": 184.3
   },
   "Berlanga": {
    "ok": true,
@@ -89,19 +91,19 @@
    "no_ejecutada": true,
    "reutilizadas": 1809
   },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 135,
-   "segundos": 1.6,
-   "no_ejecutada": true,
-   "reutilizadas": 115
-  },
   "Cinesa": {
    "ok": true,
    "sesiones": 3252,
    "segundos": 65.8,
    "no_ejecutada": true,
    "reutilizadas": 2861
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 135,
+   "segundos": 1.6,
+   "no_ejecutada": true,
+   "reutilizadas": 115
   }
  },
  "cines": [
@@ -144,16 +146,6 @@
    "web": "https://www.mk2palaciodehielo.es/es/cartelera",
    "zona": "este",
    "localidad": "Madrid (Hortaleza)"
-  },
-  {
-   "id": "mk2-cine-paz",
-   "nombre": "MK2 Cine Paz",
-   "cadena": "MK2",
-   "lat": 40.430995,
-   "lon": -3.702535,
-   "web": "https://www.cinepazmadrid.es/es/cartelera",
-   "zona": "centro",
-   "localidad": "Madrid (Chamberí)"
   },
   {
    "id": "verdi-madrid",
@@ -304,6 +296,16 @@
    "web": "https://www.cinesa.es/cines/principe-pio/",
    "zona": "centro",
    "localidad": "Madrid (Moncloa-Aravaca)"
+  },
+  {
+   "id": "ocine-urban-xmadrid",
+   "nombre": "Ocine Urban X-Madrid (Alcorcón)",
+   "cadena": "Ocine",
+   "lat": 40.340216,
+   "lon": -3.846967,
+   "web": "https://www.ocineurbanxmadrid.es/",
+   "zona": "sur",
+   "localidad": "Alcorcón"
   },
   {
    "id": "ocine-urban-caleido",
@@ -671,12 +673,6 @@
     "Terror",
     "Romance"
    ]
-  },
-  {
-   "id": "aeterna-horizonte-final",
-   "titulo": "Aeterna: Horizonte final",
-   "poster": "https://www.cinepazmadrid.es/data/fotos/horizonte-final--diciembre.jpg",
-   "duracion": 96
   },
   {
    "id": "ahora-los-suegros-son-ellos",
@@ -1168,15 +1164,6 @@
    ]
   },
   {
-   "id": "forque-el-oficio-de-hacer-cine",
-   "titulo": "Forqué. El oficio de hacer cine",
-   "poster": "https://image.tmdb.org/t/p/w342/xaJ67tGcPNzjrHugxWc11cqz7Rf.jpg",
-   "duracion": 102,
-   "generos": [
-    "Documental"
-   ]
-  },
-  {
    "id": "fuga",
    "titulo": "Fuga",
    "poster": "https://image.tmdb.org/t/p/w342/niqdMprsDT7O7P1m2zDiYvVI0AX.jpg",
@@ -1243,12 +1230,6 @@
    ]
   },
   {
-   "id": "haz-que-pare-navidad-cinefila",
-   "titulo": "HAZ QUE PARE Navidad cinefila",
-   "poster": "https://www.cinepazmadrid.es/data/fotos/carte-haz-que-pare--navidad-cin63.png",
-   "duracion": 120
-  },
-  {
    "id": "hechizo-bienvenidos-a-hexe",
    "titulo": "Hechizo: Bienvenidos a Hexe",
    "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
@@ -1277,16 +1258,6 @@
     "Comedia",
     "Suspense",
     "Misterio"
-   ]
-  },
-  {
-   "id": "ink-el-escandalo-es-noticia",
-   "titulo": "Ink. El escándalo es noticia",
-   "poster": "https://image.tmdb.org/t/p/w342/szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
-   "duracion": 116,
-   "generos": [
-    "Drama",
-    "Historia"
    ]
   },
   {
@@ -1326,17 +1297,6 @@
   {
    "id": "la-historia-por-venir-la-escucha-del-archivo-en-la-creacion-y-la-investigacion-artistica",
    "titulo": "La historia por venir. La escucha del archivo en la creación y la investigación artística"
-  },
-  {
-   "id": "la-invasion-de-los-barbaros",
-   "titulo": "La invasión de los bárbaros",
-   "poster": "https://image.tmdb.org/t/p/w342/5AukJWy9GMeFUOS0L6ls3bYJlJk.jpg",
-   "duracion": 117,
-   "generos": [
-    "Aventura",
-    "Drama",
-    "Historia"
-   ]
   },
   {
    "id": "la-invitacion",
@@ -1678,6 +1638,17 @@
    "titulo": "Relatos de los relatos. Historias y genealogías de las músicas experimentales y el arte sonoro en España"
   },
   {
+   "id": "resident-evil",
+   "titulo": "Resident Evil",
+   "poster": "https://image.tmdb.org/t/p/w342/4HI2hDsr0wFCvdl4ujh9Iyp53Mj.jpg",
+   "duracion": 94,
+   "generos": [
+    "Terror",
+    "Ciencia ficción",
+    "Aventura"
+   ]
+  },
+  {
    "id": "rose",
    "titulo": "Rose",
    "poster": "https://image.tmdb.org/t/p/w342/3myAuZIQdQNrAXpQKA4zk5Z163s.jpg",
@@ -1814,7 +1785,7 @@
    "id": "sucedera-esta-noche",
    "titulo": "Sucederá esta noche",
    "poster": "https://image.tmdb.org/t/p/w342/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
-   "duracion": 103,
+   "duracion": 90,
    "generos": [
     "Drama",
     "Romance",
@@ -1840,12 +1811,6 @@
    "generos": [
     "Documental"
    ]
-  },
-  {
-   "id": "taranta",
-   "titulo": "Taranta",
-   "poster": "https://image.tmdb.org/t/p/w342/9oHDLGUSM3oCncBvNGrxn5Pe4Pb.jpg",
-   "duracion": 74
   },
   {
    "id": "teatro-infantil-la-principita",
@@ -1879,6 +1844,10 @@
    "id": "the-holiday-vacaciones-re",
    "titulo": "The Holiday (Vacaciones)(re)",
    "poster": "https://film-cdn.moviexchange.com/api/cdn/release/10a49b34-fbfb-4532-8bf0-f7b6fef332c3/media/Poster?width=400"
+  },
+  {
+   "id": "the-holiday-cinema-crochet",
+   "titulo": "The Holiday - Cinema & Crochet"
   },
   {
    "id": "the-rocky-horror-picture-show",
@@ -1975,7 +1944,7 @@
   },
   {
    "id": "we-are-aliens",
-   "titulo": "We Are Aliens",
+   "titulo": "We are aliens",
    "poster": "https://image.tmdb.org/t/p/w342/kAdUvzdNEgacFJ8O35uA64wl2Q1.jpg",
    "duracion": 116,
    "generos": [
@@ -2050,8 +2019,11 @@
    "verificado": "2026-12-07"
   },
   "MK2": {
-   "ok": true,
-   "faltan": [],
+   "ok": false,
+   "faltan": [
+    8.0,
+    10.9
+   ],
    "verificado": "2026-12-07"
   },
   "Callao": {
@@ -2060,8 +2032,12 @@
    "verificado": "2026-12-07"
   },
   "Zoco": {
-   "ok": true,
-   "faltan": [],
+   "ok": false,
+   "faltan": [
+    5.5,
+    8.0,
+    9.0
+   ],
    "verificado": "2026-12-07"
   },
   "Conde Duque": {
