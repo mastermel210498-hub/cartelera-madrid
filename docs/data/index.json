@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T09:09",
+ "generado": "2026-12-13T17:08",
  "dias": [
   "2026-12-13",
   "2026-12-14",
@@ -17,67 +17,18 @@
   },
   "Verdi": {
    "ok": true,
-   "sesiones": 115,
-   "segundos": 1.3
+   "sesiones": 110,
+   "segundos": 2.3
   },
   "Cinesa": {
    "ok": true,
-   "sesiones": 3040,
-   "segundos": 62.9
+   "sesiones": 2943,
+   "segundos": 66.7
   },
   "Yelmo": {
    "ok": true,
-   "sesiones": 2000,
-   "segundos": 115.1
-  },
-  "Círculo de Bellas Artes": {
-   "ok": true,
-   "sesiones": 18,
-   "segundos": 5.9,
-   "no_ejecutada": true,
-   "reutilizadas": 18
-  },
-  "Palacio de la Prensa": {
-   "ok": true,
-   "sesiones": 15,
-   "segundos": 54.9,
-   "no_ejecutada": true,
-   "reutilizadas": 15
-  },
-  "Ocine": {
-   "ok": true,
-   "sesiones": 675,
-   "segundos": 163.4,
-   "no_ejecutada": true,
-   "reutilizadas": 675
-  },
-  "Golem": {
-   "ok": true,
-   "sesiones": 85,
-   "segundos": 3.1,
-   "no_ejecutada": true,
-   "reutilizadas": 85
-  },
-  "Callao": {
-   "ok": true,
-   "sesiones": 22,
-   "segundos": 2.7,
-   "no_ejecutada": true,
-   "reutilizadas": 22
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 214,
-   "segundos": 3.4,
-   "no_ejecutada": true,
-   "reutilizadas": 214
-  },
-  "Embajadores": {
-   "ok": true,
-   "sesiones": 92,
-   "segundos": 38.0,
-   "no_ejecutada": true,
-   "reutilizadas": 92
+   "sesiones": 1839,
+   "segundos": 110.1
   },
   "Filmoteca Española": {
    "ok": true,
@@ -86,41 +37,90 @@
    "no_ejecutada": true,
    "reutilizadas": 15
   },
-  "Capitol": {
+  "Palacio de la Prensa": {
    "ok": true,
-   "sesiones": 20,
-   "segundos": 184.3,
+   "sesiones": 15,
+   "segundos": 54.9,
    "no_ejecutada": true,
-   "reutilizadas": 20
-  },
-  "Zoco": {
-   "ok": false,
-   "sesiones": 0,
-   "error": "0 sesiones",
-   "segundos": 0.6,
-   "reutilizadas": 57,
-   "no_ejecutada": true
-  },
-  "Renoir": {
-   "ok": true,
-   "sesiones": 340,
-   "segundos": 3.5,
-   "no_ejecutada": true,
-   "reutilizadas": 340
-  },
-  "Cineteca": {
-   "ok": true,
-   "sesiones": 24,
-   "segundos": 2.1,
-   "no_ejecutada": true,
-   "reutilizadas": 24
+   "reutilizadas": 14
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 49,
    "segundos": 13.0,
    "no_ejecutada": true,
-   "reutilizadas": 49
+   "reutilizadas": 43
+  },
+  "Cineteca": {
+   "ok": true,
+   "sesiones": 24,
+   "segundos": 2.1,
+   "no_ejecutada": true,
+   "reutilizadas": 19
+  },
+  "Ocine": {
+   "ok": true,
+   "sesiones": 675,
+   "segundos": 163.4,
+   "no_ejecutada": true,
+   "reutilizadas": 619
+  },
+  "Círculo de Bellas Artes": {
+   "ok": true,
+   "sesiones": 18,
+   "segundos": 5.9,
+   "no_ejecutada": true,
+   "reutilizadas": 17
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 214,
+   "segundos": 3.4,
+   "no_ejecutada": true,
+   "reutilizadas": 192
+  },
+  "Renoir": {
+   "ok": true,
+   "sesiones": 340,
+   "segundos": 3.5,
+   "no_ejecutada": true,
+   "reutilizadas": 320
+  },
+  "Zoco": {
+   "ok": false,
+   "sesiones": 0,
+   "error": "0 sesiones",
+   "segundos": 0.6,
+   "reutilizadas": 51,
+   "no_ejecutada": true
+  },
+  "Callao": {
+   "ok": true,
+   "sesiones": 22,
+   "segundos": 2.7,
+   "no_ejecutada": true,
+   "reutilizadas": 21
+  },
+  "Golem": {
+   "ok": true,
+   "sesiones": 85,
+   "segundos": 3.1,
+   "no_ejecutada": true,
+   "reutilizadas": 80
+  },
+  "Embajadores": {
+   "ok": true,
+   "sesiones": 92,
+   "segundos": 38.0,
+   "no_ejecutada": true,
+   "reutilizadas": 80
+  },
+  "Capitol": {
+   "ok": true,
+   "sesiones": 20,
+   "segundos": 184.3,
+   "no_ejecutada": true,
+   "reutilizadas": 19
   }
  },
  "cines": [
@@ -698,17 +698,6 @@
    "duracion": 128
   },
   {
-   "id": "andrea-chenier-festival-bregenz",
-   "titulo": "Andrea Chénier (Festival Bregenz)",
-   "poster": "https://www.bizcochito.es/img/tt111198-es-pos.webp",
-   "duracion": 130
-  },
-  {
-   "id": "animacion-de-estonia-clasicos-deliciosos-para-peques",
-   "titulo": "Animación de Estonia: Clásicos deliciosos para peques",
-   "duracion": 58
-  },
-  {
    "id": "ashima-ashima",
    "titulo": "Ashima (阿诗玛, Āshīmǎ)",
    "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/11/cine-1920x600-2026-11-26T114845.235.jpg"
@@ -801,11 +790,6 @@
    "duracion": 126
   },
   {
-   "id": "cineforum-portico-de-la-cultura-emilio-peral-vega-presenta-la-bola-negra",
-   "titulo": "CINEFÓRUM PÓRTICO DE LA CULTURA. EMILIO PERAL VEGA presenta: «La bola negra»",
-   "poster": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4NDAiIGhlaWdodD0iMTIwMCIgdmlld0JveD0iMCAwIDg0MCAxMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg=="
-  },
-  {
    "id": "citas",
    "titulo": "Citas",
    "poster": "https://film-cdn.moviexchange.com/api/cdn/release/34b3a469-e7bb-42da-bef0-6f0a4ff7d72a/media/Poster?width=400"
@@ -856,10 +840,6 @@
    "duracion": 125
   },
   {
-   "id": "cuando-el-guion-impulsa-la-tecnologia-seminario-impartido-por-priit-y-olga-parn",
-   "titulo": "Cuando el guion impulsa la tecnología: Seminario impartido por Priit y Olga Pärn"
-  },
-  {
    "id": "cuentos-inmorales",
    "titulo": "Cuentos inmorales",
    "poster": "https://image.tmdb.org/t/p/w342/7avkPYSXPhl2G0FH4lLQozWo1Pl.jpg",
@@ -889,12 +869,6 @@
    "id": "divinas-palabras",
    "titulo": "Divinas palabras",
    "poster": "https://salaberlanga.com/wp-content/uploads/2026/12/divinas_palabras-137699564-large-209x300.jpg"
-  },
-  {
-   "id": "domingo-de-clasicos-salvar-al-soldado-ryan",
-   "titulo": "Domingo de clásicos: Salvar al soldado Ryan",
-   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/10/unnamed-1-280x400.jpg",
-   "duracion": 170
   },
   {
    "id": "dos-dos",
@@ -1035,10 +1009,6 @@
    ]
   },
   {
-   "id": "el-personaje-animado-taller-para-jovenes",
-   "titulo": "El personaje animado: Taller para jóvenes"
-  },
-  {
    "id": "el-ser-querido",
    "titulo": "El ser querido",
    "poster": "https://image.tmdb.org/t/p/w342/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
@@ -1084,30 +1054,10 @@
    ]
   },
   {
-   "id": "excalibur",
-   "titulo": "Excalibur",
-   "poster": "https://image.tmdb.org/t/p/w342/oPAC1Bso6KsViv8YhzJ60pl9y04.jpg",
-   "duracion": 140,
-   "generos": [
-    "Aventura",
-    "Fantasía"
-   ]
-  },
-  {
    "id": "fatherland",
    "titulo": "Fatherland",
    "poster": "https://film-cdn.moviexchange.com/api/cdn/release/bb373889-aeb8-4c3c-b472-0414214dd49b/media/Poster?width=400",
    "duracion": 82
-  },
-  {
-   "id": "fuga",
-   "titulo": "Fuga",
-   "poster": "https://image.tmdb.org/t/p/w342/niqdMprsDT7O7P1m2zDiYvVI0AX.jpg",
-   "duracion": 103,
-   "generos": [
-    "Suspense",
-    "Drama"
-   ]
   },
   {
    "id": "funcion-de-noche",
@@ -1140,21 +1090,6 @@
    "poster": "https://film-cdn.moviexchange.com/api/cdn/release/7ba72365-3366-4862-8b5b-190bf176924b/media/Poster?width=400"
   },
   {
-   "id": "hadoota",
-   "titulo": "Hadoota",
-   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/11/Captura-de-pantalla-2026-11-06-121644-280x400.png",
-   "duracion": 120
-  },
-  {
-   "id": "hansel-y-gretel-mision-bella-durmiente",
-   "titulo": "Hansel y Gretel: Misión Bella Durmiente",
-   "poster": "https://image.tmdb.org/t/p/w342/zkxuUmyKYirrtzhasEHYCRIEDOv.jpg",
-   "duracion": 95,
-   "generos": [
-    "Animación"
-   ]
-  },
-  {
    "id": "hechizo-bienvenidos-a-hexe",
    "titulo": "Hechizo: Bienvenidos a Hexe",
    "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/HechizoBienvenidosAHexe/Es/720x1022_27.jpg",
@@ -1173,11 +1108,6 @@
    "id": "i-want-your-sex",
    "titulo": "I Want Your Sex",
    "poster": "https://film-cdn.moviexchange.com/api/cdn/release/bd9737f7-d890-46b6-b669-018b8a88e71e/media/Poster?width=400"
-  },
-  {
-   "id": "iron-boy",
-   "titulo": "Iron Boy",
-   "duracion": 89
   },
   {
    "id": "islandia",
@@ -1317,12 +1247,6 @@
    ]
   },
   {
-   "id": "madoka-magica",
-   "titulo": "Madoka Magica",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/MadokaMagica/Es/720X1022_madoka_masquecine_2.jpg",
-   "duracion": 120
-  },
-  {
    "id": "meditar",
    "titulo": "Meditar",
    "poster": "https://www.bizcochito.es/img/tt43698488-es-pos.webp",
@@ -1448,11 +1372,6 @@
    "duracion": 111
   },
   {
-   "id": "ramayana-el-nacimiento-de-una-leyenda",
-   "titulo": "Ramayana: El nacimiento de una leyenda",
-   "poster": "https://film-cdn.moviexchange.com/api/cdn/release/a3794e7a-5475-4699-8aad-5e7dda047ab8/media/Poster?width=400"
-  },
-  {
    "id": "ratones-al-ataque-operacion-navidad",
    "titulo": "Ratones al ataque Operación navidad",
    "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/RatonesAlAtaque/Es/720x1022_2__2.jpg",
@@ -1546,11 +1465,6 @@
    "poster": "https://film-cdn.moviexchange.com/api/cdn/release/8e4ca462-2cae-42e0-9443-c4d01fa18ba0/media/Poster?width=400"
   },
   {
-   "id": "sesion-2-animario-26",
-   "titulo": "Sesión 2 / ANIMARIO 26",
-   "duracion": 69
-  },
-  {
    "id": "sesion-3-animario-26",
    "titulo": "Sesión 3 / ANIMARIO 26",
    "duracion": 75
@@ -1604,22 +1518,10 @@
    ]
   },
   {
-   "id": "superthings-la-pelicula",
-   "titulo": "Superthings: La película",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/SuperthingsLaPelicula/Es/720x1022_copia_7.jpg",
-   "duracion": 93
-  },
-  {
    "id": "tabu-egon-schiele",
    "titulo": "Tabù - Egon Schiele",
    "poster": "https://www.bizcochito.es/img/tt41151404-es-pos.webp",
    "duracion": 70
-  },
-  {
-   "id": "teatro-infantil-la-principita",
-   "titulo": "Teatro infantil: La principita",
-   "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004g1.jpg",
-   "duracion": 60
   },
   {
    "id": "the-holiday",
@@ -1647,10 +1549,6 @@
    "id": "the-holiday-vacaciones-re",
    "titulo": "The Holiday (Vacaciones)(re)",
    "poster": "https://film-cdn.moviexchange.com/api/cdn/release/10a49b34-fbfb-4532-8bf0-f7b6fef332c3/media/Poster?width=400"
-  },
-  {
-   "id": "the-holiday-cinema-crochet",
-   "titulo": "The Holiday - Cinema & Crochet"
   },
   {
    "id": "the-rocky-horror-picture-show",
