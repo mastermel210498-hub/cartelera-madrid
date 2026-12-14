@@ -31,7 +31,7 @@ def test_alias_mismo_tmdb_fusiona_y_conserva_la_url_mas_antigua():
            {"p": "wildwood-el-bosque-salvaje", "c": "a", "t": "2026-12-14T18:00"},  # mismo pase: fuera
            {"p": "wildwood-el-bosque-salvaje", "c": "b", "t": "2026-12-14T20:00"}]
     p2, s2 = aplicar(pel, ses, alias)
-    assert p2 == [{"id": "wildwood", "titulo": "Wildwood", "poster": "x"}]
+    assert p2 == [{"id": "wildwood", "titulo": "Wildwood (El bosque salvaje)", "poster": "x"}]
     assert [(s["p"], s["c"]) for s in s2] == [("wildwood", "a"), ("wildwood", "b")]
 
 
@@ -62,3 +62,23 @@ def test_resumen_peli_vose_precio_y_parecidas():
     h = resumen_peli("x", por_peli["x"], cines, pelis, tmdb, por_peli)
     assert "3 sesiones" in h and "2 cines" in h and "VOSE/VO) la puedes ver en Cine A" in h
     assert "5,50 € en Cine A (Matinal)" in h and "2 zonas" in h and 'pelicula/y/' in h
+
+
+def test_alias_prefiere_slug_sin_cola_y_corrige_eleccion_vieja():
+    tmdb = {k: {"id": 1581} for k in ("the-holiday", "the-holiday-vacaciones", "the-holiday-vacaciones-re",
+                                      "the-holiday-vacaciones-reestreno", "the-holiday-vacaciones-20-aniversario")}
+    hist = {k: {"primera": "2026-12-11"} for k in tmdb}
+    malo = {"the-holiday": {"a": "the-holiday-vacaciones-re", "visto": "2026-12-14"},
+            "vieja": {"a": "otra", "visto": "2026-12-01"}}
+    ses = Counter({"the-holiday-vacaciones-re": 50, "the-holiday": 20, "the-holiday-vacaciones": 30})
+    a = detectar(tmdb, ses, hist, malo, date(2026, 12, 14))
+    assert {resolver(k, a) for k in tmdb} == {"the-holiday-vacaciones"}
+    assert "the-holiday-vacaciones" not in a and a["vieja"]["a"] == "otra"
+
+
+def test_mejor_titulo_de_las_variantes():
+    from cartelera.alias import mejor_titulo
+    assert mejor_titulo(["The holiday", "The Holiday (Vacaciones)(re)", "The Holiday (Vacaciones)",
+                         "The Holiday (Vacaciones) (20 Aniversario)"]) == "The Holiday (Vacaciones)"
+    assert mejor_titulo(["Primavera", "Primavera (2026)"]) == "Primavera"
+    assert mejor_titulo(["The Holiday (Vacaciones)(re)"]) == "The Holiday (Vacaciones)"
