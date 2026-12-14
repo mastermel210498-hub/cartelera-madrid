@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T06:48",
+ "generado": "2026-12-14T08:35",
  "dias": [
   "2026-12-14",
   "2026-12-15",
@@ -13,76 +13,69 @@
   "Zoco": {
    "ok": false,
    "sesiones": 0,
-   "error": "0 sesiones",
-   "segundos": 0.5,
+   "error": "RuntimeError(\"/cartelera/ sin tabla de sesiones (12114 B, title='Un momento…'): ¿bloqueo por IP?\")",
+   "segundos": 0.4,
    "reutilizadas": 43
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 16,
-   "segundos": 1.8
+   "segundos": 1.5
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 1.8
+   "segundos": 1.7
   },
   "Callao": {
    "ok": true,
    "sesiones": 22,
-   "segundos": 2.8
-  },
-  "Renoir": {
-   "ok": true,
-   "sesiones": 265,
-   "segundos": 3.8
+   "segundos": 2.4
   },
   "MK2": {
    "ok": true,
    "sesiones": 178,
-   "segundos": 4.0
-  },
-  "Círculo de Bellas Artes": {
-   "ok": true,
-   "sesiones": 18,
-   "segundos": 4.9
+   "segundos": 2.8
   },
   "Golem": {
    "ok": true,
    "sesiones": 68,
-   "segundos": 5.3
+   "segundos": 3.1
+  },
+  "Renoir": {
+   "ok": true,
+   "sesiones": 265,
+   "segundos": 3.6
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 14,
-   "segundos": 10.3
+   "segundos": 10.6
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 25,
-   "segundos": 12.6
+   "segundos": 12.3
+  },
+  "Círculo de Bellas Artes": {
+   "ok": true,
+   "sesiones": 18,
+   "segundos": 16.1
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 70,
-   "segundos": 26.2
+   "segundos": 35.9
   },
   "Ocine": {
    "ok": true,
    "sesiones": 582,
-   "segundos": 146.3
+   "segundos": 145.3
   },
   "Capitol": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 184.2
-  },
-  "Cinesa": {
-   "ok": true,
-   "sesiones": 2943,
-   "segundos": 66.7,
-   "no_ejecutada": true,
-   "reutilizadas": 2555
+   "segundos": 184.3
   },
   "Yelmo": {
    "ok": true,
@@ -90,6 +83,13 @@
    "segundos": 110.1,
    "no_ejecutada": true,
    "reutilizadas": 1564
+  },
+  "Cinesa": {
+   "ok": true,
+   "sesiones": 2943,
+   "segundos": 66.7,
+   "no_ejecutada": true,
+   "reutilizadas": 2555
   },
   "Verdi": {
    "ok": true,
