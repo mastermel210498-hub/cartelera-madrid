@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T10:20",
+ "generado": "2026-12-14T10:45",
  "dias": [
   "2026-12-14",
   "2026-12-15",
@@ -10,65 +10,72 @@
   "2026-12-20"
  ],
  "estado": {
-  "Cineteca": {
-   "ok": true,
-   "sesiones": 18,
-   "segundos": 1.5
-  },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 16,
-   "segundos": 1.7
+   "segundos": 1.3
   },
-  "Callao": {
+  "Cineteca": {
    "ok": true,
-   "sesiones": 22,
-   "segundos": 2.7
+   "sesiones": 18,
+   "segundos": 2.1
   },
   "Golem": {
    "ok": true,
    "sesiones": 68,
-   "segundos": 3.0
+   "segundos": 2.3
+  },
+  "Callao": {
+   "ok": true,
+   "sesiones": 22,
+   "segundos": 2.4
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 179,
+   "segundos": 2.6
   },
   "Renoir": {
    "ok": true,
    "sesiones": 265,
-   "segundos": 3.1
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 245,
-   "segundos": 4.1
+   "segundos": 2.8
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 5.1
-  },
-  "Palacio de la Prensa": {
-   "ok": true,
-   "sesiones": 14,
-   "segundos": 11.1
+   "segundos": 3.7
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 25,
-   "segundos": 12.5
+   "segundos": 8.1
+  },
+  "Palacio de la Prensa": {
+   "ok": true,
+   "sesiones": 14,
+   "segundos": 8.4
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 70,
-   "segundos": 26.5
+   "segundos": 32.0
   },
   "Ocine": {
    "ok": true,
    "sesiones": 580,
-   "segundos": 145.2
+   "segundos": 142.8
   },
   "Capitol": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 182.7
+   "segundos": 181.8
+  },
+  "Berlanga": {
+   "ok": true,
+   "sesiones": 7,
+   "segundos": 0.6,
+   "no_ejecutada": true,
+   "reutilizadas": 7
   },
   "Yelmo": {
    "ok": true,
@@ -84,26 +91,19 @@
    "no_ejecutada": true,
    "reutilizadas": 90
   },
+  "Cinesa": {
+   "ok": true,
+   "sesiones": 2861,
+   "segundos": 66.7,
+   "no_ejecutada": true,
+   "reutilizadas": 2859
+  },
   "Zoco": {
    "ok": true,
    "sesiones": 39,
    "segundos": 0.9,
    "no_ejecutada": true,
    "reutilizadas": 39
-  },
-  "Berlanga": {
-   "ok": true,
-   "sesiones": 7,
-   "segundos": 0.6,
-   "no_ejecutada": true,
-   "reutilizadas": 7
-  },
-  "Cinesa": {
-   "ok": true,
-   "sesiones": 2861,
-   "segundos": 66.7,
-   "no_ejecutada": true,
-   "reutilizadas": 2861
   }
  },
  "cines": [
@@ -146,16 +146,6 @@
    "web": "https://www.mk2palaciodehielo.es/es/cartelera",
    "zona": "este",
    "localidad": "Madrid (Hortaleza)"
-  },
-  {
-   "id": "mk2-cine-paz",
-   "nombre": "MK2 Cine Paz",
-   "cadena": "MK2",
-   "lat": 40.430995,
-   "lon": -3.702535,
-   "web": "https://www.cinepazmadrid.es/es/cartelera",
-   "zona": "centro",
-   "localidad": "Madrid (Chamberí)"
   },
   {
    "id": "verdi-madrid",
@@ -685,12 +675,6 @@
    ]
   },
   {
-   "id": "aeterna-horizonte-final",
-   "titulo": "Aeterna: Horizonte final",
-   "poster": "https://www.cinepazmadrid.es/data/fotos/horizonte-final--diciembre.jpg",
-   "duracion": 96
-  },
-  {
    "id": "ahora-los-suegros-son-ellos",
    "titulo": "Ahora los suegros son ellos",
    "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
@@ -1157,15 +1141,6 @@
    ]
   },
   {
-   "id": "forque-el-oficio-de-hacer-cine",
-   "titulo": "Forqué. El oficio de hacer cine",
-   "poster": "https://image.tmdb.org/t/p/w342/xaJ67tGcPNzjrHugxWc11cqz7Rf.jpg",
-   "duracion": 102,
-   "generos": [
-    "Documental"
-   ]
-  },
-  {
    "id": "funcion-de-noche",
    "titulo": "Función de noche",
    "poster": "https://image.tmdb.org/t/p/w342/1P5TfVURGXWJqN1O1BEIM75bFNN.jpg",
@@ -1238,16 +1213,6 @@
    ]
   },
   {
-   "id": "ink-el-escandalo-es-noticia",
-   "titulo": "Ink. El escándalo es noticia",
-   "poster": "https://image.tmdb.org/t/p/w342/szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
-   "duracion": 116,
-   "generos": [
-    "Drama",
-    "Historia"
-   ]
-  },
-  {
    "id": "kinra",
    "titulo": "Kinra",
    "poster": "https://image.tmdb.org/t/p/w342/vsoKrN6TCfvjQQjuVBAEpzvKI9J.jpg",
@@ -1269,17 +1234,6 @@
   {
    "id": "la-historia-por-venir-la-escucha-del-archivo-en-la-creacion-y-la-investigacion-artistica",
    "titulo": "La historia por venir. La escucha del archivo en la creación y la investigación artística"
-  },
-  {
-   "id": "la-invasion-de-los-barbaros",
-   "titulo": "La invasión de los bárbaros",
-   "poster": "https://image.tmdb.org/t/p/w342/5AukJWy9GMeFUOS0L6ls3bYJlJk.jpg",
-   "duracion": 117,
-   "generos": [
-    "Aventura",
-    "Drama",
-    "Historia"
-   ]
   },
   {
    "id": "la-invitacion",
@@ -1524,16 +1478,6 @@
    ]
   },
   {
-   "id": "por-que-no-escribo-nada",
-   "titulo": "Por qué no escribo nada",
-   "poster": "https://image.tmdb.org/t/p/w342/vuY2A58jHTA0VMU2y5rYr6Vttp3.jpg",
-   "duracion": 103,
-   "generos": [
-    "Documental",
-    "Historia"
-   ]
-  },
-  {
    "id": "positivo-25-con-coloquio-cine-y-derechos-humanos-2026",
    "titulo": "Positivo +25 con Coloquio – Cine y Derechos Humanos 2026",
    "poster": "https://salaberlanga.com/wp-content/uploads/2026/11/CINE-Y-DERECHOS-HUMANOS-2026-DISPLAY-300x169.png"
@@ -1701,7 +1645,7 @@
    "id": "spider-man-brand-new-day",
    "titulo": "Spider-man: Brand New Day",
    "poster": "https://image.tmdb.org/t/p/w342/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
-   "duracion": 153,
+   "duracion": 145,
    "generos": [
     "Ciencia ficción",
     "Acción",
@@ -1712,7 +1656,7 @@
    "id": "sucedera-esta-noche",
    "titulo": "Sucederá esta noche",
    "poster": "https://image.tmdb.org/t/p/w342/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
-   "duracion": 103,
+   "duracion": 90,
    "generos": [
     "Drama",
     "Romance",
@@ -1734,10 +1678,10 @@
    "poster": "https://cineszocomajadahonda.org/wp-content/uploads/clasicos-al-detalle-el-apartamento.png"
   },
   {
-   "id": "the-holiday-vacaciones-re",
-   "titulo": "The Holiday (Vacaciones)(re)",
+   "id": "the-holiday",
+   "titulo": "The holiday",
    "poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
-   "duracion": 138,
+   "duracion": 139,
    "generos": [
     "Comedia",
     "Romance"
@@ -1856,7 +1800,7 @@
   },
   {
    "id": "wildwood",
-   "titulo": "Wildwood",
+   "titulo": "Wildwood (El bosque salvaje)",
    "poster": "https://image.tmdb.org/t/p/w342/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg",
    "duracion": 132,
    "generos": [
@@ -1894,8 +1838,11 @@
    "verificado": "2026-12-07"
   },
   "MK2": {
-   "ok": true,
-   "faltan": [],
+   "ok": false,
+   "faltan": [
+    8.0,
+    10.9
+   ],
    "verificado": "2026-12-07"
   },
   "Callao": {
@@ -1904,8 +1851,12 @@
    "verificado": "2026-12-07"
   },
   "Zoco": {
-   "ok": true,
-   "faltan": [],
+   "ok": false,
+   "faltan": [
+    5.5,
+    8.0,
+    9.0
+   ],
    "verificado": "2026-12-07"
   },
   "Conde Duque": {
