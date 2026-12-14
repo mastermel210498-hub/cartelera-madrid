@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T17:46",
+ "generado": "2026-12-14T17:59",
  "dias": [
   "2026-12-14",
   "2026-12-15",
@@ -13,62 +13,69 @@
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 16,
-   "segundos": 2.0
+   "segundos": 1.9
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 2.4
+   "segundos": 2.7
   },
   "Golem": {
    "ok": true,
    "sesiones": 66,
-   "segundos": 3.0
+   "segundos": 3.2
   },
   "Callao": {
    "ok": true,
    "sesiones": 22,
-   "segundos": 3.5
+   "segundos": 3.4
   },
   "Renoir": {
    "ok": true,
    "sesiones": 266,
-   "segundos": 4.1
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 238,
-   "segundos": 6.0
+   "segundos": 3.9
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 6.3
+   "segundos": 5.3
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 236,
+   "segundos": 5.9
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 40,
-   "segundos": 11.9
+   "segundos": 12.4
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 14,
-   "segundos": 13.6
+   "segundos": 13.2
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 70,
-   "segundos": 29.4
+   "segundos": 23.2
   },
   "Ocine": {
    "ok": true,
    "sesiones": 617,
-   "segundos": 144.0
+   "segundos": 144.9
   },
   "Capitol": {
    "ok": true,
    "sesiones": 27,
-   "segundos": 184.6
+   "segundos": 183.4
+  },
+  "Yelmo": {
+   "ok": true,
+   "sesiones": 1725,
+   "segundos": 138.4,
+   "no_ejecutada": true,
+   "reutilizadas": 1657
   },
   "Berlanga": {
    "ok": true,
@@ -76,6 +83,13 @@
    "segundos": 0.7,
    "no_ejecutada": true,
    "reutilizadas": 7
+  },
+  "Cinesa": {
+   "ok": true,
+   "sesiones": 2570,
+   "segundos": 123.6,
+   "no_ejecutada": true,
+   "reutilizadas": 2536
   },
   "Verdi": {
    "ok": true,
@@ -90,20 +104,6 @@
    "segundos": 1.9,
    "no_ejecutada": true,
    "reutilizadas": 37
-  },
-  "Yelmo": {
-   "ok": true,
-   "sesiones": 1725,
-   "segundos": 138.4,
-   "no_ejecutada": true,
-   "reutilizadas": 1664
-  },
-  "Cinesa": {
-   "ok": true,
-   "sesiones": 2570,
-   "segundos": 123.6,
-   "no_ejecutada": true,
-   "reutilizadas": 2539
   }
  },
  "cines": [
@@ -933,20 +933,20 @@
    ]
   },
   {
-   "id": "dune-parte-dos",
-   "titulo": "Dune: Parte dos",
-   "poster": "https://image.tmdb.org/t/p/w342/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
-   "duracion": 167,
+   "id": "dune-parte-tres",
+   "titulo": "Dune Parte Tres",
+   "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+   "duracion": 150,
    "generos": [
     "Ciencia ficción",
     "Aventura"
    ]
   },
   {
-   "id": "dune-parte-tres",
-   "titulo": "Dune Parte Tres",
-   "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
-   "duracion": 150,
+   "id": "dune-parte-dos",
+   "titulo": "Dune: Parte dos",
+   "poster": "https://image.tmdb.org/t/p/w342/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
+   "duracion": 167,
    "generos": [
     "Ciencia ficción",
     "Aventura"
