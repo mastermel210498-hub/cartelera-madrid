@@ -82,3 +82,19 @@ def test_mejor_titulo_de_las_variantes():
                          "The Holiday (Vacaciones) (20 Aniversario)"]) == "The Holiday (Vacaciones)"
     assert mejor_titulo(["Primavera", "Primavera (2026)"]) == "Primavera"
     assert mejor_titulo(["The Holiday (Vacaciones)(re)"]) == "The Holiday (Vacaciones)"
+
+
+def test_markdown_de_guias():
+    from cartelera.guias import markdown
+    h = markdown("<!-- nota -->\n## Título\n\nUn **párrafo** con [enlace](/vose/) y [fuera](https://x.es).\n\n"
+                 "- uno\n- dos\n\n{{tabla}}\n\n{{no_existe}}\n", {"tabla": "<table></table>"}, "../")
+    assert "nota" not in h and "<h3>Título</h3>" in h and "<strong>párrafo</strong>" in h
+    assert 'href="../vose/"' in h and 'href="https://x.es" rel="noopener"' in h
+    assert "<ul><li>uno</li><li>dos</li></ul>" in h and "<table></table>" in h and "{{" not in h
+
+
+def test_guias_del_repo_usan_bloques_que_existen():
+    import re
+    from pathlib import Path
+    usados = {m for f in Path("contenido").glob("*.md") for m in re.findall(r"\{\{\s*([\w-]+)\s*\}\}", re.sub(r"<!--.*?-->", "", f.read_text("utf-8"), flags=re.S))}
+    assert usados <= {"tabla_cines_vose", "tabla_rebajas", "estrenos_destacados", "cines_por_zona"}
