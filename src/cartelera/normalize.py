@@ -28,6 +28,7 @@ _TOKENS: list[tuple[str, str, str]] = [
     (r"v\.o\.?", "version", "VO"),
     (r"vo", "version", "VO"),
     (r"castellano|espa[nñ]ol|doblada", "version", "Castellano"),
+    (r"infinity\s+visi[oó]n", "formato", "Infinity Visión"),
     (r"dolby\s+atmos|atmos", "formato", "ATMOS"),
     (r"imax", "formato", "IMAX"),
     (r"4\s?dx", "formato", "4DX"),
