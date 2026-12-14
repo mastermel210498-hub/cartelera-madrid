@@ -139,7 +139,15 @@ class Zoco(Scraper):
 
     async def scrape(self, ctx: Ctx) -> list[Sesion]:
         (cine,) = self.cines
-        cartelera = parse_cartelera(await ctx.fetch.get_text(CARTELERA), cine, ctx.hoy)
+        html = await ctx.fetch.get_text(CARTELERA)
+        cartelera = parse_cartelera(html, cine, ctx.hoy)
+        if not cartelera and "tabla-sesiones\"" not in html:
+            # Desde el 13-dic el runner de GitHub recibe un 200 sin cartelera (filtro del hosting a
+            # IPs de datacenter). Decirlo claro en el estado en vez de un "0 sesiones" mudo.
+            m = re.search(r"<title>(.*?)</title>", html, re.S | re.I)
+            raise RuntimeError(
+                f"/cartelera/ sin tabla de sesiones ({len(html)} B, "
+                f"title={(m.group(1).strip()[:80] if m else '?')!r}): ¿bloqueo por IP?")
         try:
             eventos = parse_eventos(await ctx.fetch.get_text(BASE + "/"), cine)
         except Exception as e:
