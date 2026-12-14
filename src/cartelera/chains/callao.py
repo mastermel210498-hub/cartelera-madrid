@@ -143,9 +143,14 @@ class Callao(Scraper):
     async def scrape(self, ctx: Ctx) -> list[Sesion]:
         (cine,) = self.cines
         lista = await ctx.fetch.get_text(RE_CINE)
+        fichas = fichas_re(lista)
+        if not fichas:
+            # Página de mantenimiento (/fault/downtime) o respuesta rara: mejor error, así el pipeline
+            # reutiliza los datos del run anterior en vez de dejar Callao vacío como "aviso".
+            raise RuntimeError(f"ReservaEntradas sin películas para Callao ({len(lista)} bytes, ¿caída?)")
         res: list[Sesion] = []
         vistos: set[tuple] = set()
-        for url, slug in fichas_re(lista):
+        for url, slug in fichas:
             try:
                 html = await ctx.fetch.get_text(url)
             except Exception as e:  # una ficha caída no tumba la cadena
@@ -157,5 +162,5 @@ class Callao(Scraper):
                     continue
                 vistos.add(k)
                 res.append(s)
-        self.log.info("%s: %d sesiones", cine.nombre, len(res))
+        self.log.info("%s: %d sesiones (%d fichas)", cine.nombre, len(res), len(fichas))
         return res
