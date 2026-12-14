@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T10:45",
+ "generado": "2026-12-14T11:00",
  "dias": [
   "2026-12-14",
   "2026-12-15",
@@ -15,60 +15,74 @@
    "sesiones": 16,
    "segundos": 1.3
   },
-  "Cineteca": {
-   "ok": true,
-   "sesiones": 18,
-   "segundos": 2.1
-  },
   "Golem": {
    "ok": true,
    "sesiones": 68,
-   "segundos": 2.3
+   "segundos": 2.2
   },
   "Callao": {
    "ok": true,
    "sesiones": 22,
-   "segundos": 2.4
+   "segundos": 2.3
   },
-  "MK2": {
+  "Cineteca": {
    "ok": true,
-   "sesiones": 179,
-   "segundos": 2.6
+   "sesiones": 18,
+   "segundos": 2.5
   },
   "Renoir": {
    "ok": true,
    "sesiones": 265,
    "segundos": 2.8
   },
+  "MK2": {
+   "ok": true,
+   "sesiones": 179,
+   "segundos": 3.2
+  },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 3.7
+   "segundos": 3.5
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 25,
-   "segundos": 8.1
+   "segundos": 8.2
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 14,
-   "segundos": 8.4
+   "segundos": 8.2
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 70,
-   "segundos": 32.0
+   "segundos": 22.1
   },
   "Ocine": {
    "ok": true,
    "sesiones": 580,
-   "segundos": 142.8
+   "segundos": 143.6
   },
   "Capitol": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 181.8
+   "segundos": 182.0
+  },
+  "Zoco": {
+   "ok": true,
+   "sesiones": 39,
+   "segundos": 0.9,
+   "no_ejecutada": true,
+   "reutilizadas": 39
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 90,
+   "segundos": 1.3,
+   "no_ejecutada": true,
+   "reutilizadas": 90
   },
   "Berlanga": {
    "ok": true,
@@ -84,26 +98,12 @@
    "no_ejecutada": true,
    "reutilizadas": 1754
   },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 90,
-   "segundos": 1.3,
-   "no_ejecutada": true,
-   "reutilizadas": 90
-  },
   "Cinesa": {
    "ok": true,
    "sesiones": 2861,
    "segundos": 66.7,
    "no_ejecutada": true,
    "reutilizadas": 2859
-  },
-  "Zoco": {
-   "ok": true,
-   "sesiones": 39,
-   "segundos": 0.9,
-   "no_ejecutada": true,
-   "reutilizadas": 39
   }
  },
  "cines": [
@@ -740,7 +740,7 @@
   },
   {
    "id": "cartas-de-estado",
-   "titulo": "Cartas de Estado",
+   "titulo": "Cartas de estado",
    "poster": "https://image.tmdb.org/t/p/w342/r7bPLdUvv1q8NPz4Ddl6gINi0wk.jpg",
    "duracion": 128,
    "generos": [
@@ -908,7 +908,7 @@
   },
   {
    "id": "dune",
-   "titulo": "Dune Parte 1",
+   "titulo": "Dune",
    "poster": "https://image.tmdb.org/t/p/w342/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
    "duracion": 155,
    "generos": [
@@ -918,7 +918,7 @@
   },
   {
    "id": "dune-parte-dos",
-   "titulo": "Dune Parte 2",
+   "titulo": "Dune: Parte dos",
    "poster": "https://image.tmdb.org/t/p/w342/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
    "duracion": 167,
    "generos": [
@@ -1277,7 +1277,7 @@
   },
   {
    "id": "la-odisea",
-   "titulo": "La odisea",
+   "titulo": "La Odisea",
    "poster": "https://image.tmdb.org/t/p/w342/wLSZhzbKI2lwYkS1uRjHyfi8CPQ.jpg",
    "duracion": 173,
    "generos": [
@@ -1392,7 +1392,7 @@
   },
   {
    "id": "momonsters-la-pelicula-de-navidad",
-   "titulo": "Momonsters. La película de navidad",
+   "titulo": "Momonsters. La película de Navidad",
    "poster": "https://image.tmdb.org/t/p/w342/dDKCYmcYHnFKP4deVlW1eI1gzHe.jpg",
    "duracion": 70,
    "generos": [
@@ -1643,7 +1643,7 @@
   },
   {
    "id": "spider-man-brand-new-day",
-   "titulo": "Spider-man: Brand New Day",
+   "titulo": "Spider-Man: Brand New Day",
    "poster": "https://image.tmdb.org/t/p/w342/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
    "duracion": 145,
    "generos": [
@@ -1679,7 +1679,7 @@
   },
   {
    "id": "the-holiday",
-   "titulo": "The holiday",
+   "titulo": "The Holiday (Vacaciones)",
    "poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
    "duracion": 139,
    "generos": [
@@ -1800,7 +1800,7 @@
   },
   {
    "id": "wildwood",
-   "titulo": "Wildwood (El bosque salvaje)",
+   "titulo": "Wildwood: El Bosque Salvaje",
    "poster": "https://image.tmdb.org/t/p/w342/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg",
    "duracion": 132,
    "generos": [
