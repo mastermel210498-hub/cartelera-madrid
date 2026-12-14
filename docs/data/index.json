@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T11:00",
+ "generado": "2026-12-14T11:11",
  "dias": [
   "2026-12-14",
   "2026-12-15",
@@ -13,69 +13,62 @@
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 16,
-   "segundos": 1.3
-  },
-  "Golem": {
-   "ok": true,
-   "sesiones": 68,
-   "segundos": 2.2
-  },
-  "Callao": {
-   "ok": true,
-   "sesiones": 22,
-   "segundos": 2.3
+   "segundos": 1.5
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 2.5
+   "segundos": 2.8
+  },
+  "Callao": {
+   "ok": true,
+   "sesiones": 22,
+   "segundos": 3.0
+  },
+  "Golem": {
+   "ok": true,
+   "sesiones": 68,
+   "segundos": 3.2
   },
   "Renoir": {
    "ok": true,
-   "sesiones": 265,
-   "segundos": 2.8
+   "sesiones": 266,
+   "segundos": 3.4
   },
   "MK2": {
    "ok": true,
    "sesiones": 179,
-   "segundos": 3.2
+   "segundos": 3.6
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 3.5
-  },
-  "Conde Duque": {
-   "ok": true,
-   "sesiones": 25,
-   "segundos": 8.2
+   "segundos": 5.3
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 14,
-   "segundos": 8.2
+   "segundos": 10.8
+  },
+  "Conde Duque": {
+   "ok": true,
+   "sesiones": 25,
+   "segundos": 12.7
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 70,
-   "segundos": 22.1
+   "segundos": 25.9
   },
   "Ocine": {
    "ok": true,
    "sesiones": 580,
-   "segundos": 143.6
+   "segundos": 145.4
   },
   "Capitol": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 182.0
-  },
-  "Zoco": {
-   "ok": true,
-   "sesiones": 39,
-   "segundos": 0.9,
-   "no_ejecutada": true,
-   "reutilizadas": 39
+   "segundos": 184.1
   },
   "Verdi": {
    "ok": true,
@@ -83,6 +76,20 @@
    "segundos": 1.3,
    "no_ejecutada": true,
    "reutilizadas": 90
+  },
+  "Cinesa": {
+   "ok": true,
+   "sesiones": 2861,
+   "segundos": 66.7,
+   "no_ejecutada": true,
+   "reutilizadas": 2859
+  },
+  "Zoco": {
+   "ok": true,
+   "sesiones": 39,
+   "segundos": 0.9,
+   "no_ejecutada": true,
+   "reutilizadas": 39
   },
   "Berlanga": {
    "ok": true,
@@ -97,13 +104,6 @@
    "segundos": 142.3,
    "no_ejecutada": true,
    "reutilizadas": 1754
-  },
-  "Cinesa": {
-   "ok": true,
-   "sesiones": 2861,
-   "segundos": 66.7,
-   "no_ejecutada": true,
-   "reutilizadas": 2859
   }
  },
  "cines": [
@@ -917,20 +917,20 @@
    ]
   },
   {
-   "id": "dune-parte-dos",
-   "titulo": "Dune: Parte dos",
-   "poster": "https://image.tmdb.org/t/p/w342/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
-   "duracion": 167,
+   "id": "dune-parte-tres",
+   "titulo": "Dune Parte Tres",
+   "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+   "duracion": 150,
    "generos": [
     "Ciencia ficción",
     "Aventura"
    ]
   },
   {
-   "id": "dune-parte-tres",
-   "titulo": "Dune Parte Tres",
-   "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
-   "duracion": 150,
+   "id": "dune-parte-dos",
+   "titulo": "Dune: Parte dos",
+   "poster": "https://image.tmdb.org/t/p/w342/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
+   "duracion": 167,
    "generos": [
     "Ciencia ficción",
     "Aventura"
@@ -1210,6 +1210,16 @@
     "Comedia",
     "Suspense",
     "Misterio"
+   ]
+  },
+  {
+   "id": "ink-el-escandalo-es-noticia",
+   "titulo": "Ink el escándalo es noticia",
+   "poster": "https://image.tmdb.org/t/p/w342/szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
+   "duracion": 116,
+   "generos": [
+    "Drama",
+    "Historia"
    ]
   },
   {
