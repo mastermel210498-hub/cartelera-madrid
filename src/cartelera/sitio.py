@@ -104,9 +104,11 @@ def pagina(c: dict, titulo: str, descripcion: str, cuerpo: str, ruta: str,
     lds = jsonld if isinstance(jsonld, list) else ([jsonld] if jsonld else [])
     ld = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>'
                  for x in lds)
-    og_img = (f'<meta property="og:image" content="{e(imagen)}">\n<meta name="twitter:card" '
-              f'content="summary_large_image">' if imagen and imagen.startswith("http")
-              else '<meta name="twitter:card" content="summary">')
+    # sin cartel propio → imagen genérica del sitio (docs/og.png, 1200×630)
+    if not (imagen and imagen.startswith("http")):
+        imagen = f"https://{c['dominio']}/og.png"
+    og_img = (f'<meta property="og:image" content="{e(imagen)}">\n'
+              f'<meta name="twitter:card" content="summary_large_image">')
     return f"""<!DOCTYPE html>
 <html lang="es">
 <head>
@@ -123,7 +125,7 @@ def pagina(c: dict, titulo: str, descripcion: str, cuerpo: str, ruta: str,
 <meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="Cartelera Madrid">
 {og_img}
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>">
+{iconos(raiz)}
 <link rel="stylesheet" href="{raiz}styles.css">
 <link rel="stylesheet" href="{raiz}sitio.css">
 {ads}
@@ -139,6 +141,32 @@ def pagina(c: dict, titulo: str, descripcion: str, cuerpo: str, ruta: str,
 </body>
 </html>
 """
+
+
+def iconos(raiz: str) -> str:
+    """Favicon como archivos reales: Google no usa favicons en data: URI."""
+    return (f'<link rel="icon" href="{raiz}favicon.ico" sizes="48x48">\n'
+            f'<link rel="icon" href="{raiz}favicon.svg" type="image/svg+xml">\n'
+            f'<link rel="apple-touch-icon" href="{raiz}apple-touch-icon.png">')
+
+
+def pagina_404(c: dict) -> str:
+    """docs/404.html: GitHub Pages la sirve para cualquier ruta inexistente (raíz absoluta "/")."""
+    cuerpo = r"""<article class="card ficha"><div>
+<h2>Esta página no existe (o ya no está en cartelera)</h2>
+<p id="motivo">Puede que la película haya dejado de proyectarse o que el enlace esté mal escrito.</p>
+<ul>
+<li><a href="/">Ver la cartelera de hoy</a></li>
+<li><a href="/estrenos/">Estrenos</a> · <a href="/vose/">Cine en VOSE</a> · <a href="/especiales/">Sesiones especiales</a> · <a href="/cine-barato/">Cine barato</a></li>
+</ul>
+<script>
+(function(){var m=location.pathname.match(/^\/pelicula\/([^\/]+)/);if(!m)return;
+var q=decodeURIComponent(m[1]).replace(/-/g," ");
+document.getElementById("motivo").innerHTML='Esa película ya no está en cartelera en Madrid. <a href="/#q='+encodeURIComponent(q)+'">Buscar «'+q.replace(/[<>&"]/g,"")+'» en la cartelera</a>.';})();
+</script>
+</div></article>"""
+    return pagina(c, "Página no encontrada · Cartelera Madrid", "Página no encontrada", cuerpo,
+                  "404.html", raiz="/", anuncios=False, indexar=False)
 
 
 def pie(raiz: str) -> str:
@@ -694,6 +722,9 @@ para colectivos. Revisados a mano; confirma las condiciones en cada enlace.</p>{
                    indexar=(ruta == "sobre")), "utf-8")
         if ruta == "sobre":
             urls.append(f"{ruta}/")
+
+    # ---- 404 propia (GitHub Pages usa docs/404.html); fuera del sitemap y sin anuncios
+    (docs / "404.html").write_text(pagina_404(c), "utf-8")
 
     # ---- sitemap, robots, ads.txt
     lastmod = idx.get("generado", datetime.now().isoformat())[:10]
