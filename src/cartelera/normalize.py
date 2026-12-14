@@ -88,7 +88,7 @@ _ETIQUETAS: list[tuple[re.Pattern, str]] = [
 _ESPECIALES: list[tuple[re.Pattern, str]] = [
     (re.compile(r"\bsesi[oó]n\s+teta\b", re.I), "Sesión TETA (con bebés)"),
     (re.compile(r"\bcon\s+beb[eé]s\b|\bsesi[oó]n\s+(?:para\s+)?beb[eé]s\b", re.I), "Con bebés"),
-    (re.compile(r"\bcoloquio\b|\bcinef[oó]rum\b|\bq\s?&\s?a\b|\bmesa\s+redonda\b|\bdebate\b", re.I), "Coloquio"),
+    (re.compile(r"\bcoloquio\b|\bcinef[oó]rum\b|\bq\s?&\s?a\b|\bmesa\s+redonda\b|\bdebat(?:e|azo)\b", re.I), "Coloquio"),
     (re.compile(r"\bcharla\b|\bconferencia\b|\bmaster\s?class\b|\bclase\s+magistral\b", re.I), "Charla"),
     (re.compile(r"\bpresentaci[oó]n\b|\bpresentad[ao]\s+por\b|\bpresenta(?:n)?\s*[:«\"]|\bcon\s+la\s+presencia\s+de\b",
                 re.I), "Presentación"),
