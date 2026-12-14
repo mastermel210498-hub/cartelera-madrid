@@ -149,6 +149,12 @@ footer { padding: 1.5rem 1.25rem 2rem; font-size: .8rem; text-align: center; }
 .mas-cines[open] > summary::before { content: "▾ "; }
 .mas-cines[open] > summary { padding-bottom: .3rem; }
 .mas-cines .grupo:first-of-type { border-top: 1px dashed var(--line); }
+.mas-pases {
+  display: inline-flex; align-items: center; padding: .12rem .55rem; border-radius: 7px;
+  border: 1px solid var(--line); background: none; color: var(--accent-2); font-size: .86rem; font-weight: 600;
+}
+.mas-pases:hover { border-color: var(--accent-2); }
+.pase[hidden] { display: none; }
 .mas { display: contents; }
 .mas > summary {
   cursor: pointer; color: var(--accent-2); list-style: none; display: inline-flex; align-items: center;

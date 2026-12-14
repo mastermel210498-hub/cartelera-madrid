@@ -9,8 +9,7 @@ const $ = (s, el = document) => el.querySelector(s);
 const DIAS_SEM = ["dom", "lun", "mar", "mié", "jue", "vie", "sáb"];
 const MAX_PASES_COLAPSADO = 12;
 const CINES_VISIBLES = 3;   // cines por película antes del desplegable
-// pases visibles por cine en la vista de películas (una línea en escritorio, dos en móvil)
-const pasesPorFila = () => (matchMedia("(max-width: 900px)").matches ? 4 : 5);
+const FILAS_PASES = 2;      // filas de horas por cine en la vista de películas; el resto tras «+N»
 const BARATO = 6; // € (igual que precios.BARATO)
 
 const st = {
@@ -196,7 +195,7 @@ function pintarPorPelicula(lista) {
   const fila = (cid, porCine) => {
     const c = CINES.get(cid);
     return `<div class="grupo"><div class="quien">${esc(c.nombre)}<small>${esc(c.cadena)}${distTxt(c)}</small></div>
-      <div class="pases">${htmlPases(porCine.get(cid), pasesPorFila(), true)}</div></div>`;
+      <div class="pases">${htmlPases(porCine.get(cid), Infinity, true)}</div></div>`;
   };
   return ids.map((pid) => {
     const p = PELIS.get(pid), ses = porPeli.get(pid);
@@ -386,8 +385,48 @@ async function render() {
     : `<p class="vacio">Nada con estos filtros. Prueba a quitar alguno.</p>`;
   else cont.innerHTML = (st.vista === "cines" ? pintarPorCine(lista) : htmlTambien() + pintarPorPelicula(lista))
     + (st.vista === "cines" ? htmlCinesEnlace() : "");
+  limitarFilas(cont);
   pintarMapa(lista);
 }
+
+// Vista de películas: como mucho FILAS_PASES filas de horas por cine; lo que no cabe, tras un «+N».
+// Se mide en pantalla (las etiquetas VOSE, rebaja, precio… cambian el ancho de cada pase).
+function limitarFilas(raiz) {
+  raiz.querySelectorAll(".card.peli .pases:not([data-todo])").forEach((caja) => {
+    if (!caja.offsetParent) return; // dentro de un desplegable cerrado: se hace al abrirlo
+    caja.querySelector(":scope > .mas-pases")?.remove();
+    const pases = [...caja.children];
+    pases.forEach((el) => { el.hidden = false; });
+    const filas = [...new Set(pases.map((el) => el.offsetTop))];
+    if (filas.length <= FILAS_PASES) return;
+    const ultima = filas[FILAS_PASES - 1];
+    const btn = document.createElement("button");
+    btn.type = "button"; btn.className = "mas-pases";
+    btn.title = "Ver todas las horas de este cine";
+    btn.addEventListener("click", () => {
+      caja.dataset.todo = "1"; btn.remove();
+      pases.forEach((el) => { el.hidden = false; });
+    });
+    caja.appendChild(btn);
+    let visibles = pases.filter((el) => el.offsetTop <= ultima).length;
+    pases.slice(visibles).forEach((el) => { el.hidden = true; });
+    // hueco para el «+N» al final de la última fila
+    for (;;) {
+      btn.textContent = `+${pases.length - visibles}`;
+      if (btn.offsetTop <= ultima || visibles === 1) break;
+      pases[--visibles].hidden = true;
+    }
+  });
+}
+let tRedim = null;
+addEventListener("resize", () => {
+  clearTimeout(tRedim);
+  tRedim = setTimeout(() => limitarFilas($("#resultados")), 150);
+});
+// Al abrir «Ver N cines más», recortar también esas filas
+document.addEventListener("toggle", (e) => {
+  if (e.target.matches?.(".mas-cines") && e.target.open) limitarFilas(e.target);
+}, true);
 
 // ------------------------------------------------------------------ UI
 function montarUI() {
