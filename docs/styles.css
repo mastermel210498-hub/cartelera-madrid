@@ -131,7 +131,42 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 footer { padding: 1.5rem 1.25rem 2rem; font-size: .8rem; text-align: center; }
 
+/* ---------- tarjeta de película compacta: cartel = alto de 3 cines ---------- */
+.card.peli { grid-template-columns: 112px minmax(0, 1fr); padding: .75rem; }
+.card.peli .poster { width: 112px; position: sticky; top: 4.5rem; }
+.card.peli.sin-poster { grid-template-columns: minmax(0, 1fr); }
+.card.peli .meta { margin-bottom: .3rem; }
+.card.peli .grupo { padding: .3rem 0; grid-template-columns: minmax(110px, 165px) minmax(0, 1fr); }
+.card.peli .pases { gap: .25rem; align-items: flex-start; }
+.card.peli .pase { padding: .12rem .45rem; font-size: .86rem; }
+.mas-cines { border-top: 1px dashed var(--line); }
+.mas-cines > summary {
+  cursor: pointer; padding: .4rem 0 .1rem; font-size: .82rem; color: var(--accent-2);
+  list-style: none; user-select: none;
+}
+.mas-cines > summary::-webkit-details-marker { display: none; }
+.mas-cines > summary::before { content: "▸ "; }
+.mas-cines[open] > summary::before { content: "▾ "; }
+.mas-cines[open] > summary { padding-bottom: .3rem; }
+.mas-cines .grupo:first-of-type { border-top: 1px dashed var(--line); }
+.mas { display: contents; }
+.mas > summary {
+  cursor: pointer; color: var(--accent-2); list-style: none; display: inline-flex; align-items: center;
+  padding: .12rem .5rem; border: 1px solid var(--line); border-radius: 7px; font-size: .82rem;
+}
+.mas > summary::-webkit-details-marker { display: none; }
+.mas[open] > summary { display: none; }
+.mas > .pases { display: contents; }
+.resultados > .tambien { margin: 0; }
+
 @media (max-width: 900px) {
+  .card.peli { display: block; }
+  .card.peli .poster { float: left; width: 58px; margin: 0 .7rem .4rem 0; position: static; }
+  .card.peli .meta { margin-bottom: .5rem; }
+  .card.peli .cuerpo::after { content: ""; display: block; clear: both; }
+  .card.peli .grupo, .card.peli .mas-cines { clear: both; }
+  .card.peli .quien small { display: inline; margin-left: .4rem; }
+  .card.peli .grupo { grid-template-columns: 1fr; gap: .15rem; }
   .layout { grid-template-columns: 1fr; }
   .lateral { position: static; }
   .mapa { height: 240px; }
