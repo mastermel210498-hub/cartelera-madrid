@@ -861,7 +861,9 @@ atenderá a la mayor brevedad.</p>"""),
 <p><strong>Responsable:</strong> {t} (<a href="mailto:{m}">{m}</a>).</p>
 <p><strong>Datos que tratamos:</strong> esta web no tiene registro de usuarios ni formularios. Si usas
 «cerca de mí» o «quedar a medio camino», tu ubicación se procesa sólo en tu navegador y no se envía a
-ningún servidor.</p>
+ningún servidor. Si usas «cerca de mí», tu navegador guarda tu ubicación aproximada (redondeada a
+~1 km) para ordenar los cines por cercanía en tu próxima visita; puedes borrarla en cualquier momento
+pulsando «olvidar ubicación».</p>
 <p><strong>Publicidad:</strong> esta web puede mostrar anuncios de Google AdSense. Google y sus socios
 pueden usar cookies e identificadores para mostrar anuncios, personalizados o no según tu consentimiento,
 y para medir su rendimiento. Más información en
@@ -874,7 +876,9 @@ limitación y portabilidad escribiendo a <a href="mailto:{m}">{m}</a>, y reclama
 de Protección de Datos (aepd.es).</p>"""),
         "cookies": ("Política de cookies", f"""
 <h2>Política de cookies</h2>
-<p>Esta web no usa cookies propias. Usa cookies de terceros sólo si das tu consentimiento:</p>
+<p>Esta web no usa cookies propias. Sólo si pulsas «cerca de mí», guarda en el almacenamiento local de tu
+navegador tu ubicación aproximada para recordarla en la próxima visita (no se envía a ningún servidor y
+se borra con «olvidar ubicación»). Usa cookies de terceros sólo si das tu consentimiento:</p>
 <ul><li><strong>Google AdSense</strong> (publicidad): para mostrar y medir anuncios, personalizados o no.</li>
 <li><strong>Mapa</strong> (OpenStreetMap/CARTO): carga teselas del mapa; no instala cookies de seguimiento.</li></ul>
 <p>Al entrar se muestra un aviso de consentimiento (CMP certificada por Google) donde puedes aceptar,
