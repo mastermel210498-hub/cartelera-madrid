@@ -205,3 +205,10 @@ footer { padding: 1.5rem 1.25rem 2rem; font-size: .8rem; text-align: center; }
   background: var(--accent); color: #1a1300; font: 600 11px/1 system-ui; padding: 4px 6px; border-radius: 6px;
   box-shadow: 0 1px 4px #0008;
 }
+
+/* vista de películas: precio en la cabecera del cine; en el pase solo las rebajas */
+.precio-cine { color: var(--text, #e5e7eb); font-weight: 600; }
+.precio-cine.aprox { font-style: italic; font-weight: 400; border-bottom: 1px dashed var(--line); }
+.pase.rebaja { border-color: color-mix(in srgb, #22c55e 60%, transparent); background: color-mix(in srgb, #22c55e 12%, transparent); }
+.pase .tag.pr.rebaja { color: #bbf7d0; border-color: color-mix(in srgb, #22c55e 50%, transparent); font-weight: 600; }
+.precio-cine.rebaja { color: #86efac; }

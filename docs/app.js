@@ -123,17 +123,28 @@ function filtrar(sesiones) {
 // ------------------------------------------------------------------ pintar
 const precioTxt = (x) => (x === 0 ? "Gratis" : `${x.toFixed(2).replace(".", ",").replace(",00", "")} €`);
 
+// compacto = {habitual: precio más repetido del cine}: el precio va en la cabecera del cine
+// y en el pase solo aparece si es más barato (rebaja), en verde.
 function htmlPase(s, compacto = false) {
   const tags = [];
+  const barato = compacto && s.pr != null && !s.pa && compacto.habitual != null && s.pr < compacto.habitual;
   if (s.v) tags.push(`<span class="tag v">${esc(s.v)}</span>`);
-  (s.e || []).forEach((e) => tags.push(`<span class="tag e">${esc(e)}</span>`));
+  if (compacto && (s.e || []).length) tags.push(`<span class="tag e">★</span>`);
+  else (s.e || []).forEach((e) => tags.push(`<span class="tag e">${esc(e)}</span>`));
   (s.f || []).forEach((f) => tags.push(`<span class="tag">${esc(f)}</span>`));
-  if (s.r) tags.push(`<span class="tag r">${esc(s.r)}</span>`);
-  if (s.pr != null) tags.push(s.pa ? `<span class="tag pr aprox">≈ ${esc(precioTxt(s.pr))}${compacto ? "" : " aprox."}</span>`
-    : `<span class="tag pr">${esc(precioTxt(s.pr))}</span>`);
+  if (compacto) {
+    if (barato) tags.push(`<span class="tag pr rebaja">${esc(precioTxt(s.pr))}</span>`);
+  } else {
+    if (s.r) tags.push(`<span class="tag r">${esc(s.r)}</span>`);
+    if (s.pr != null) tags.push(s.pa ? `<span class="tag pr aprox">≈ ${esc(precioTxt(s.pr))} aprox.</span>`
+      : `<span class="tag pr">${esc(precioTxt(s.pr))}</span>`);
+  }
   const pasada = s.t < ahoraISO() ? " pasada" : "";
   const prev = s.prev ? " prev" : "";
   const title = [s.s ? `Sala ${s.s}` : "",
+    compacto && s.r ? s.r : "",
+    compacto && (s.e || []).length ? s.e.join(", ") : "",
+    compacto && s.pr != null ? (s.pa ? `≈ ${precioTxt(s.pr)}` : precioTxt(s.pr)) : "",
     s.pr != null ? (s.px ? "precio publicado por el cine" : s.pa ? "precio aproximado, NO oficial: confírmalo en la web del cine"
       : "precio según la tarifa que publica el cine (entrada general)") : "",
     s.prev ? "dato de la ejecución anterior" : ""]
@@ -141,7 +152,27 @@ function htmlPase(s, compacto = false) {
   const u = urlSegura(s.u);
   const tag = u ? "a" : "span";
   const href = u ? ` href="${esc(u)}" target="_blank" rel="noopener"` : "";
-  return `<${tag} class="pase${pasada}${prev}"${href} title="${esc(title)}">${hora(s.t)}${tags.join("")}</${tag}>`;
+  const reb = barato ? " rebaja" : "";
+  return `<${tag} class="pase${pasada}${prev}${reb}"${href} title="${esc(title)}">${hora(s.t)}${tags.join("")}</${tag}>`;
+}
+
+// Precio de un cine para su cabecera: el más repetido (habitual) y el rango oficial.
+function resumenPrecio(ses) {
+  const of = ses.filter((x) => x.pr != null && !x.pa).map((x) => x.pr);
+  const ap = ses.filter((x) => x.pr != null && x.pa).map((x) => x.pr);
+  if (!of.length) {
+    if (!ap.length) return { txt: "", habitual: null };
+    return { txt: ` · <span class="precio-cine aprox" title="precio aproximado, NO oficial: confírmalo en la web del cine">≈ ${esc(precioTxt(Math.min(...ap)))} aprox.</span>`, habitual: null };
+  }
+  const n = new Map();
+  of.forEach((x) => n.set(x, (n.get(x) || 0) + 1));
+  const habitual = [...n.entries()].sort((a, b) => b[1] - a[1] || b[0] - a[0])[0][0];
+  const mx = Math.max(...of);
+  const txt = habitual === mx ? precioTxt(habitual) : `${precioTxt(habitual).replace(" €", "")}–${precioTxt(mx)}`;
+  // Rebaja de todo el día (día del espectador…): el verde va en la cabecera, no en cada pase
+  const r = ses.find((x) => x.pr === habitual && x.r)?.r;
+  const tit = r ? `${r}: precio rebajado` : "precio de la entrada general según el cine; en verde, las horas más baratas";
+  return { txt: ` · <span class="precio-cine${r ? " rebaja" : ""}" title="${esc(tit)}">${esc(txt)}${r ? ` · ${esc(r)}` : ""}</span>`, habitual };
 }
 
 function htmlPases(lista, max = MAX_PASES_COLAPSADO, compacto = false) {
@@ -153,6 +184,7 @@ function htmlPases(lista, max = MAX_PASES_COLAPSADO, compacto = false) {
   return `${vis}<details class="mas"><summary>+${lista.length - max}</summary><div class="pases">${resto}</div></details>`;
 }
 
+const SOL = { lat: 40.4169, lon: -3.7035 }; // Puerta del Sol: orden por defecto sin ubicación
 const quedadaLista = () => st.quedada && st.quedada.paso === "listo";
 // Justo para los dos: lo que importa es lo que tiene que andar el que más lejos queda
 const puntuacion = (c) => Math.max(km(st.quedada.a, c), km(st.quedada.b, c));
@@ -193,16 +225,18 @@ function pintarPorPelicula(lista) {
   // Con una sola película (búsqueda), todo desplegado
   const abierto = ids.length === 1 ? " open" : "";
   const fila = (cid, porCine) => {
-    const c = CINES.get(cid);
-    return `<div class="grupo"><div class="quien">${esc(c.nombre)}<small>${esc(c.cadena)}${distTxt(c)}</small></div>
-      <div class="pases">${htmlPases(porCine.get(cid), Infinity, true)}</div></div>`;
+    const c = CINES.get(cid), ses = porCine.get(cid);
+    const pr = resumenPrecio(ses);
+    return `<div class="grupo"><div class="quien">${esc(c.nombre)}<small>${esc(c.cadena)}${distTxt(c)}${pr.txt}</small></div>
+      <div class="pases">${htmlPases(ses, Infinity, { habitual: pr.habitual })}</div></div>`;
   };
   return ids.map((pid) => {
     const p = PELIS.get(pid), ses = porPeli.get(pid);
     const porCine = agrupar(ses, "c");
-    // Con ubicación o quedada: los más cercanos. Si no: los que más pases tienen.
+    // Con ubicación o quedada: los más cercanos. Si no: los más céntricos (cercanía a Sol).
+    const dSol = (cid) => (CINES.get(cid).lat ? km(SOL, CINES.get(cid)) : 999);
     const orden = (st.pos || quedadaLista()) ? ordenCines([...porCine.keys()])
-      : [...porCine.keys()].sort((a, b) => porCine.get(b).length - porCine.get(a).length
+      : [...porCine.keys()].sort((a, b) => dSol(a) - dSol(b)
         || CINES.get(a).nombre.localeCompare(CINES.get(b).nombre, "es"));
     const vis = orden.slice(0, CINES_VISIBLES).map((cid) => fila(cid, porCine)).join("");
     const resto = orden.slice(CINES_VISIBLES);
@@ -504,11 +538,30 @@ function montarUI() {
     document.querySelectorAll(".chip").forEach((x) => x.setAttribute("aria-pressed", false));
     render();
   };
+  // La ubicación se guarda solo en este navegador, redondeada (~1 km), para ordenar por cercanía
+  // en la próxima visita. Se borra con «Olvidar ubicación».
+  const CLAVE_POS = "cm_pos";
+  const textoCerca = () => { $("#cerca").textContent = st.pos ? "📍 Por cercanía · olvidar ubicación" : "📍 Ordenar cines por cercanía"; };
+  try {
+    const g = JSON.parse(localStorage.getItem(CLAVE_POS) || "null");
+    if (g && typeof g.lat === "number" && typeof g.lon === "number") st.pos = { lat: g.lat, lon: g.lon };
+  } catch { /* sin almacenamiento: no pasa nada */ }
+  textoCerca();
   $("#cerca").onclick = () => {
+    if (st.pos) {
+      st.pos = null;
+      try { localStorage.removeItem(CLAVE_POS); } catch { /* */ }
+      textoCerca(); render(); return;
+    }
     if (!navigator.geolocation) return;
     $("#cerca").textContent = "Buscando tu ubicación…";
     navigator.geolocation.getCurrentPosition(
-      (p) => { st.pos = { lat: p.coords.latitude, lon: p.coords.longitude }; $("#cerca").textContent = "📍 Ordenado por cercanía"; render(); },
+      (p) => {
+        const r = (x) => Math.round(x * 100) / 100;
+        st.pos = { lat: r(p.coords.latitude), lon: r(p.coords.longitude) };
+        try { localStorage.setItem(CLAVE_POS, JSON.stringify(st.pos)); } catch { /* */ }
+        textoCerca(); render();
+      },
       () => { $("#cerca").textContent = "No pude obtener tu ubicación"; },
       { timeout: 10000 },
     );
