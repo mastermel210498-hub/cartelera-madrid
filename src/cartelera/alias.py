@@ -14,6 +14,7 @@ páginas casi iguales (contenido de poco valor). Aquí:
 from __future__ import annotations
 
 import json
+import re
 from collections import Counter, defaultdict
 from datetime import date, timedelta
 from pathlib import Path
@@ -40,30 +41,56 @@ def resolver(pid: str, alias: dict[str, dict]) -> str:
     return pid
 
 
+_COLA = re.compile(r"-(re|reestreno|re-estreno|reposicion|vose|vo|\d{1,2}-aniversario|(19|20)\d\d)$")
+
+
 def detectar(tmdb: dict, sesiones_por_peli: Counter, historico: dict, alias: dict[str, dict],
              hoy: date | None = None) -> dict[str, dict]:
-    """Añade a `alias` los slugs que comparten id de TMDB con otro. Canónico: el que ya estaba
-    publicado antes (primera vez en el histórico), luego el de más sesiones, luego el más corto."""
+    """Recalcula el mapa: los slugs que comparten id de TMDB apuntan a uno canónico.
+
+    Canónico, por orden: slug sin colas de cartelera ("-re", "-reestreno", "-20-aniversario",
+    "-2026"…), el publicado antes (primera vez en el histórico), el de más sesiones y el más corto.
+    Se recalcula entero en cada run (es determinista), así una mala elección se corrige sola;
+    los alias de películas que ya no salen se conservan para que su URL siga redirigiendo."""
     hoy_s = (hoy or date.today()).isoformat()
     grupos: dict[int, list[str]] = defaultdict(list)
     for pid, t in tmdb.items():
-        if t.get("id") and pid not in alias:
+        if t.get("id"):
             grupos[t["id"]].append(pid)
+    nuevo: dict[str, dict] = {}
     for pids in grupos.values():
         if len(pids) < 2:
             continue
 
         def clave(p: str):
-            return (historico.get(p, {}).get("primera", "9999"), -sesiones_por_peli.get(p, 0), len(p), p)
+            return (bool(_COLA.search(p)), historico.get(p, {}).get("primera", "9999"),
+                    -sesiones_por_peli.get(p, 0), len(p), p)
 
         canon = min(pids, key=clave)
         for p in pids:
             if p != canon:
-                alias[p] = {"a": canon, "visto": hoy_s}
-    for p, v in alias.items():  # refrescar los que siguen apareciendo
+                nuevo[p] = {"a": canon, "visto": alias.get(p, {}).get("visto", hoy_s)}
+    for p, v in alias.items():  # alias viejos sin ficha de TMDB ya: se quedan (redirección)
+        if p not in nuevo and not any(p in g for g in grupos.values() if len(g) > 1):
+            nuevo[p] = v
+    for p, v in nuevo.items():
         if sesiones_por_peli.get(p):
             v["visto"] = hoy_s
-    return alias
+    # sin bucles: ningún canónico puede ser alias de otro
+    return {p: v for p, v in nuevo.items() if resolver(p, nuevo) != p}
+
+
+_COLA_TIT = re.compile(r"\(\s*re\s*\)|re-?estreno|aniversario|\bvose\b|\((19|20)\d\d\)\s*$", re.I)
+
+
+def mejor_titulo(ts: list[str]) -> str:
+    """De las variantes de una película fusionada: sin colas de cartelera, con mayúsculas bien
+    puestas y, a igualdad, la más completa ("The Holiday (Vacaciones)" mejor que "The holiday")."""
+    limpias = [t for t in ts if not _COLA_TIT.search(t)]
+    if not limpias:  # todas con cola: se la quitamos
+        limpias = [re.sub(r"\s*[-–]?\s*\(?\s*(re|re-?estreno|\d{1,2}\s*aniversario|vose)\s*\)?\s*$", "", t,
+                          flags=re.I).strip() or t for t in ts]
+    return max(limpias, key=lambda t: (sum(w[:1].isupper() for w in t.split()), len(t), t))
 
 
 def aplicar(peliculas: list[dict], sesiones: list[dict], alias: dict[str, dict]) -> tuple[list[dict], list[dict]]:
@@ -72,6 +99,8 @@ def aplicar(peliculas: list[dict], sesiones: list[dict], alias: dict[str, dict])
     if not alias:
         return peliculas, sesiones
     por_id: dict[str, dict] = {}
+    titulos: dict[str, list[str]] = defaultdict(list)
+    fusionadas: set[str] = set()
     for p in peliculas:
         cid = resolver(p["id"], alias)
         if cid not in por_id:
@@ -81,8 +110,12 @@ def aplicar(peliculas: list[dict], sesiones: list[dict], alias: dict[str, dict])
             for k in ("poster", "duracion", "generos"):
                 if p.get(k) and not base.get(k):
                     base[k] = p[k]
-        if p["id"] == cid:  # el título de la ficha canónica manda
-            por_id[cid]["titulo"] = p["titulo"]
+        titulos[cid].append(p["titulo"])
+        if p["id"] != cid:
+            fusionadas.add(cid)
+    for cid, ts in titulos.items():
+        if cid in fusionadas or len(set(ts)) > 1:
+            por_id[cid]["titulo"] = mejor_titulo(ts)
     vistas, out = set(), []
     for s in sesiones:
         s = {**s, "p": resolver(s["p"], alias)}
