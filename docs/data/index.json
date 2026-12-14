@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T10:04",
+ "generado": "2026-12-14T10:20",
  "dias": [
   "2026-12-14",
   "2026-12-15",
@@ -10,20 +10,20 @@
   "2026-12-20"
  ],
  "estado": {
+  "Cineteca": {
+   "ok": true,
+   "sesiones": 18,
+   "segundos": 1.5
+  },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 16,
-   "segundos": 1.6
+   "segundos": 1.7
   },
   "Callao": {
    "ok": true,
    "sesiones": 22,
    "segundos": 2.7
-  },
-  "Cineteca": {
-   "ok": true,
-   "sesiones": 18,
-   "segundos": 2.9
   },
   "Golem": {
    "ok": true,
@@ -33,32 +33,32 @@
   "Renoir": {
    "ok": true,
    "sesiones": 265,
-   "segundos": 3.4
+   "segundos": 3.1
   },
   "MK2": {
    "ok": true,
    "sesiones": 245,
-   "segundos": 3.5
+   "segundos": 4.1
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 5.2
+   "segundos": 5.1
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 14,
-   "segundos": 10.8
+   "segundos": 11.1
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 25,
-   "segundos": 12.1
+   "segundos": 12.5
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 70,
-   "segundos": 35.4
+   "segundos": 26.5
   },
   "Ocine": {
    "ok": true,
@@ -68,21 +68,7 @@
   "Capitol": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 184.2
-  },
-  "Berlanga": {
-   "ok": true,
-   "sesiones": 7,
-   "segundos": 0.6,
-   "no_ejecutada": true,
-   "reutilizadas": 7
-  },
-  "Zoco": {
-   "ok": true,
-   "sesiones": 39,
-   "segundos": 0.9,
-   "no_ejecutada": true,
-   "reutilizadas": 39
+   "segundos": 182.7
   },
   "Yelmo": {
    "ok": true,
@@ -97,6 +83,20 @@
    "segundos": 1.3,
    "no_ejecutada": true,
    "reutilizadas": 90
+  },
+  "Zoco": {
+   "ok": true,
+   "sesiones": 39,
+   "segundos": 0.9,
+   "no_ejecutada": true,
+   "reutilizadas": 39
+  },
+  "Berlanga": {
+   "ok": true,
+   "sesiones": 7,
+   "segundos": 0.6,
+   "no_ejecutada": true,
+   "reutilizadas": 7
   },
   "Cinesa": {
    "ok": true,
@@ -764,15 +764,6 @@
    ]
   },
   {
-   "id": "cartas-de-estado-yellow-letters",
-   "titulo": "Cartas de estado (yellow letters)",
-   "poster": "https://image.tmdb.org/t/p/w342/r7bPLdUvv1q8NPz4Ddl6gINi0wk.jpg",
-   "duracion": 128,
-   "generos": [
-    "Drama"
-   ]
-  },
-  {
    "id": "cartografias-de-lo-invisible-musica-de-angelica-castello",
    "titulo": "Cartografías de lo invisible: Música de Angélica Castelló",
    "duracion": 60
@@ -932,12 +923,17 @@
    ]
   },
   {
-   "id": "dune-parte-1",
+   "id": "dune",
    "titulo": "Dune Parte 1",
-   "poster": "https://film-cdn.moviexchange.com/api/cdn/release/0519a39a-6f3e-4f3e-bc41-f588e9f75e69/media/Poster?width=400"
+   "poster": "https://image.tmdb.org/t/p/w342/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
+   "duracion": 155,
+   "generos": [
+    "Ciencia ficción",
+    "Aventura"
+   ]
   },
   {
-   "id": "dune-parte-2",
+   "id": "dune-parte-dos",
    "titulo": "Dune Parte 2",
    "poster": "https://image.tmdb.org/t/p/w342/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
    "duracion": 167,
@@ -1337,12 +1333,6 @@
    ]
   },
   {
-   "id": "la-odisea-reestreno",
-   "titulo": "La odisea (reestreno)",
-   "poster": "https://www.mk2palaciodehielo.es/data/fotos/la-odisea-10733849.jpg",
-   "duracion": 173
-  },
-  {
    "id": "la-otra-madre",
    "titulo": "La otra madre",
    "poster": "https://image.tmdb.org/t/p/w342/USCOKXrHBCeeK96qXmS0NyDHYL.jpg",
@@ -1449,15 +1439,6 @@
   {
    "id": "momonsters-la-pelicula-de-navidad",
    "titulo": "Momonsters. La película de navidad",
-   "poster": "https://image.tmdb.org/t/p/w342/dDKCYmcYHnFKP4deVlW1eI1gzHe.jpg",
-   "duracion": 70,
-   "generos": [
-    "Animación"
-   ]
-  },
-  {
-   "id": "momonsters-pelicula-de-navidad",
-   "titulo": "Momonsters. Película de Navidad",
    "poster": "https://image.tmdb.org/t/p/w342/dDKCYmcYHnFKP4deVlW1eI1gzHe.jpg",
    "duracion": 70,
    "generos": [
@@ -1572,12 +1553,6 @@
     "Drama",
     "Música"
    ]
-  },
-  {
-   "id": "primavera-2026",
-   "titulo": "Primavera (2026)",
-   "poster": "https://www.condeduquemorasol.com/obj/LCinesD_dat/eventos/JPg001nc.jpg",
-   "duracion": 111
   },
   {
    "id": "primavera-en-un-pueblo-pequeno-xiaocheng-zhi-chun",
@@ -1723,8 +1698,8 @@
    "titulo": "Sostener el ruido. Estrategias para el apoyo y la difusión del arte sonoro y las músicas experimentales en España"
   },
   {
-   "id": "spider-man-brand-new-brand-new-day",
-   "titulo": "Spider-Man Brand New Brand New Day",
+   "id": "spider-man-brand-new-day",
+   "titulo": "Spider-man: Brand New Day",
    "poster": "https://image.tmdb.org/t/p/w342/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
    "duracion": 153,
    "generos": [
@@ -1732,22 +1707,6 @@
     "Acción",
     "Aventura"
    ]
-  },
-  {
-   "id": "spider-man-brand-new-day",
-   "titulo": "Spider-man: Brand New Day",
-   "poster": "https://image.tmdb.org/t/p/w342/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
-   "duracion": 145,
-   "generos": [
-    "Ciencia ficción",
-    "Acción",
-    "Aventura"
-   ]
-  },
-  {
-   "id": "spider-man-brand-new-day-re",
-   "titulo": "Spider-Man: Brand New Day (re)",
-   "poster": "https://film-cdn.moviexchange.com/api/cdn/release/ffb7c620-9f8b-48a5-b9c2-c483150d1351/media/Poster?width=400"
   },
   {
    "id": "sucedera-esta-noche",
@@ -1775,31 +1734,14 @@
    "poster": "https://cineszocomajadahonda.org/wp-content/uploads/clasicos-al-detalle-el-apartamento.png"
   },
   {
-   "id": "the-holiday",
-   "titulo": "The holiday",
+   "id": "the-holiday-vacaciones-re",
+   "titulo": "The Holiday (Vacaciones)(re)",
    "poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
-   "duracion": 135,
+   "duracion": 138,
    "generos": [
     "Comedia",
     "Romance"
    ]
-  },
-  {
-   "id": "the-holiday-vacaciones-20-aniversario",
-   "titulo": "The Holiday (Vacaciones) (20 Aniversario)",
-   "poster": "https://pimcore-content.cinepolis.com/assets/España/Tickets/Movies/TheHoliday20Aniversario/Es/720x1022_28.jpg",
-   "duracion": 138
-  },
-  {
-   "id": "the-holiday-vacaciones-reestreno",
-   "titulo": "The Holiday (Vacaciones) (reestreno)",
-   "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004ue.jpg",
-   "duracion": 139
-  },
-  {
-   "id": "the-holiday-vacaciones-re",
-   "titulo": "The Holiday (Vacaciones)(re)",
-   "poster": "https://film-cdn.moviexchange.com/api/cdn/release/10a49b34-fbfb-4532-8bf0-f7b6fef332c3/media/Poster?width=400"
   },
   {
    "id": "the-rocky-horror-picture-show",
@@ -1917,17 +1859,6 @@
    "titulo": "Wildwood",
    "poster": "https://image.tmdb.org/t/p/w342/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg",
    "duracion": 132,
-   "generos": [
-    "Animación",
-    "Aventura",
-    "Fantasía"
-   ]
-  },
-  {
-   "id": "wildwood-el-bosque-salvaje",
-   "titulo": "Wildwood (El bosque salvaje)",
-   "poster": "https://image.tmdb.org/t/p/w342/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg",
-   "duracion": 130,
    "generos": [
     "Animación",
     "Aventura",

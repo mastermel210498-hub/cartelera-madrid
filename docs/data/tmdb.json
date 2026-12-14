@@ -2404,7 +2404,32 @@
 "url": "https://www.themoviedb.org/movie/391"
 },
 "primavera-2026": {
-"no": "2026-12-12"
+"id": 1365683,
+"titulo": "Primavera",
+"original": "Primavera",
+"sinopsis": "Venecia, siglo XVIII. Cecilia es una virtuosa del violín de 20 años que permanece confinada en el Hospicio de la Pietà. Su única escapatoria parece ser el matrimonio. Sin embargo, su vida cambia cuando Antonio Vivaldi, un compositor brillante y ambicioso, llega como nuevo profesor de violín. Bajo su tutela y a través de su música, Cecilia encuentra la fuerza para desafiar el destino que antes parecía inevitable.",
+"generos": [
+"Historia",
+"Drama",
+"Música"
+],
+"director": [
+"Damiano Michieletto"
+],
+"reparto": [
+"Tecla Insolia",
+"Michele Riondino",
+"Andrea Pennacchi",
+"Fabrizia Sacchi",
+"Hildegard De Stefano",
+"Cosima Centurioni"
+],
+"estreno": "2025-12-04",
+"duracion": 111,
+"nota": 7.0,
+"poster": "https://image.tmdb.org/t/p/w342/yjIJHYc3jkpP9lIJvRsxWxTbzlo.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/hVQbT0JTPSFvmmSE6vASWSOCTAY.jpg",
+"url": "https://www.themoviedb.org/movie/1365683"
 },
 "ray-gunn": {
 "id": 940009,
@@ -2908,7 +2933,31 @@
 "url": "https://www.themoviedb.org/movie/1778515"
 },
 "dune-parte-1": {
-"no": "2026-12-13"
+"id": 438631,
+"titulo": "Dune",
+"original": "Dune",
+"sinopsis": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
+"generos": [
+"Ciencia ficción",
+"Aventura"
+],
+"director": [
+"Denis Villeneuve"
+],
+"reparto": [
+"Timothée Chalamet",
+"Rebecca Ferguson",
+"Oscar Isaac",
+"Jason Momoa",
+"Stellan Skarsgård",
+"Stephen McKinley Henderson"
+],
+"estreno": "2021-09-15",
+"duracion": 155,
+"nota": 7.8,
+"poster": "https://image.tmdb.org/t/p/w342/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/zRKQW58MBEY078AxkHxEJzUskCl.jpg",
+"url": "https://www.themoviedb.org/movie/438631"
 },
 "dune-parte-2": {
 "id": 693134,
@@ -3326,10 +3375,59 @@
 "url": "https://www.themoviedb.org/movie/1430010"
 },
 "spider-man-brand-new-day-re": {
-"no": "2026-12-13"
+"id": 969681,
+"titulo": "Spider-Man: Brand New Day",
+"original": "Spider-Man: Brand New Day",
+"sinopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
+"generos": [
+"Ciencia ficción",
+"Acción",
+"Aventura"
+],
+"director": [
+"Destin Daniel Cretton"
+],
+"reparto": [
+"Tom Holland",
+"Sadie Sink",
+"Tramell Tillman",
+"Zendaya",
+"Jacob Batalon",
+"Jon Bernthal"
+],
+"estreno": "2026-07-29",
+"duracion": 145,
+"nota": 8.4,
+"poster": "https://image.tmdb.org/t/p/w342/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+"url": "https://www.themoviedb.org/movie/969681"
 },
 "the-holiday-vacaciones-re": {
-"no": "2026-12-13"
+"id": 1581,
+"titulo": "The Holiday (Vacaciones)",
+"original": "The Holiday",
+"sinopsis": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
+"generos": [
+"Comedia",
+"Romance"
+],
+"director": [
+"Nancy Meyers"
+],
+"reparto": [
+"Cameron Diaz",
+"Kate Winslet",
+"Jude Law",
+"Jack Black",
+"Eli Wallach",
+"Edward Burns"
+],
+"estreno": "2006-12-05",
+"duracion": 135,
+"nota": 7.1,
+"poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+"url": "https://www.themoviedb.org/movie/1581"
 },
 "umamusume-pretty-derby-beginning-of-a-new-er": {
 "id": 1223178,
@@ -3865,7 +3963,32 @@
 "url": "https://www.themoviedb.org/movie/217497"
 },
 "la-odisea-reestreno": {
-"no": "2026-12-12"
+"id": 1368337,
+"titulo": "La Odisea",
+"original": "The Odyssey",
+"sinopsis": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo a.k.a. Ulises, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.",
+"generos": [
+"Aventura",
+"Acción",
+"Fantasía"
+],
+"director": [
+"Christopher Nolan"
+],
+"reparto": [
+"Matt Damon",
+"Tom Holland",
+"Anne Hathaway",
+"Robert Pattinson",
+"Himesh Patel",
+"Charlize Theron"
+],
+"estreno": "2026-07-15",
+"duracion": 173,
+"nota": 8.0,
+"poster": "https://image.tmdb.org/t/p/w342/wLSZhzbKI2lwYkS1uRjHyfi8CPQ.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
+"url": "https://www.themoviedb.org/movie/1368337"
 },
 "mysterious-skin": {
 "id": 11171,
@@ -3894,7 +4017,31 @@
 "url": "https://www.themoviedb.org/movie/11171"
 },
 "the-holiday-vacaciones-reestreno": {
-"no": "2026-12-12"
+"id": 1581,
+"titulo": "The Holiday (Vacaciones)",
+"original": "The Holiday",
+"sinopsis": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
+"generos": [
+"Comedia",
+"Romance"
+],
+"director": [
+"Nancy Meyers"
+],
+"reparto": [
+"Cameron Diaz",
+"Kate Winslet",
+"Jude Law",
+"Jack Black",
+"Eli Wallach",
+"Edward Burns"
+],
+"estreno": "2006-12-05",
+"duracion": 135,
+"nota": 7.1,
+"poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+"url": "https://www.themoviedb.org/movie/1581"
 },
 "ashima-ashima": {
 "no": "2026-12-13"
@@ -4471,7 +4618,8 @@
 "no": "2026-12-12"
 },
 "amy-la-chica-de-tras-del-nombre": {
-"no": "2026-12-12"
+"no": "2026-12-14",
+"q": "Amy (La chica de trás del nomb"
 },
 "divinas-palabras": {
 "id": 160478,
@@ -4499,7 +4647,31 @@
 "url": "https://www.themoviedb.org/movie/160478"
 },
 "the-holiday-vacaciones-20-aniversario": {
-"no": "2026-12-12"
+"id": 1581,
+"titulo": "The Holiday (Vacaciones)",
+"original": "The Holiday",
+"sinopsis": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
+"generos": [
+"Comedia",
+"Romance"
+],
+"director": [
+"Nancy Meyers"
+],
+"reparto": [
+"Cameron Diaz",
+"Kate Winslet",
+"Jude Law",
+"Jack Black",
+"Eli Wallach",
+"Edward Burns"
+],
+"estreno": "2006-12-05",
+"duracion": 135,
+"nota": 7.1,
+"poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+"url": "https://www.themoviedb.org/movie/1581"
 },
 "vengadores-doomsday-infinity-vision-debatazo": {
 "no": "2026-12-12"

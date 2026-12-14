@@ -641,14 +641,14 @@
 },
 "dune": {
 "primera": "2026-12-04",
-"titulo": "Dune",
-"ultima": "2026-12-10",
+"titulo": "Dune Parte 1",
+"ultima": "2026-12-17",
 "poster": "https://image.tmdb.org/t/p/w342/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg"
 },
 "dune-parte-dos": {
 "primera": "2026-12-05",
-"titulo": "Dune: Parte Dos",
-"ultima": "2026-12-10",
+"titulo": "Dune Parte 2",
+"ultima": "2026-12-17",
 "poster": "https://image.tmdb.org/t/p/w342/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg"
 },
 "concierto-de-navidad-de-andre-rieu-2026-let-it-snow": {
@@ -1409,8 +1409,8 @@
 "the-holiday-vacaciones-re": {
 "primera": "2026-12-11",
 "titulo": "The Holiday (Vacaciones)(re)",
-"ultima": "2026-12-16",
-"poster": "https://film-cdn.moviexchange.com/api/cdn/release/10a49b34-fbfb-4532-8bf0-f7b6fef332c3/media/Poster?width=400"
+"ultima": "2026-12-17",
+"poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg"
 },
 "polar-express": {
 "primera": "2026-12-11",
