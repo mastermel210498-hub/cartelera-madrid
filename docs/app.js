@@ -8,6 +8,8 @@
 const $ = (s, el = document) => el.querySelector(s);
 const DIAS_SEM = ["dom", "lun", "mar", "mié", "jue", "vie", "sáb"];
 const MAX_PASES_COLAPSADO = 12;
+const CINES_VISIBLES = 3;   // cines por película antes del desplegable
+const FILAS_PASES = 2;      // filas de horas por cine en la vista de películas; el resto tras «+N»
 const BARATO = 6; // € (igual que precios.BARATO)
 
 const st = {
@@ -121,13 +123,13 @@ function filtrar(sesiones) {
 // ------------------------------------------------------------------ pintar
 const precioTxt = (x) => (x === 0 ? "Gratis" : `${x.toFixed(2).replace(".", ",").replace(",00", "")} €`);
 
-function htmlPase(s) {
+function htmlPase(s, compacto = false) {
   const tags = [];
   if (s.v) tags.push(`<span class="tag v">${esc(s.v)}</span>`);
   (s.e || []).forEach((e) => tags.push(`<span class="tag e">${esc(e)}</span>`));
   (s.f || []).forEach((f) => tags.push(`<span class="tag">${esc(f)}</span>`));
   if (s.r) tags.push(`<span class="tag r">${esc(s.r)}</span>`);
-  if (s.pr != null) tags.push(s.pa ? `<span class="tag pr aprox">≈ ${esc(precioTxt(s.pr))} aprox.</span>`
+  if (s.pr != null) tags.push(s.pa ? `<span class="tag pr aprox">≈ ${esc(precioTxt(s.pr))}${compacto ? "" : " aprox."}</span>`
     : `<span class="tag pr">${esc(precioTxt(s.pr))}</span>`);
   const pasada = s.t < ahoraISO() ? " pasada" : "";
   const prev = s.prev ? " prev" : "";
@@ -142,12 +144,13 @@ function htmlPase(s) {
   return `<${tag} class="pase${pasada}${prev}"${href} title="${esc(title)}">${hora(s.t)}${tags.join("")}</${tag}>`;
 }
 
-function htmlPases(lista) {
+function htmlPases(lista, max = MAX_PASES_COLAPSADO, compacto = false) {
   lista.sort((a, b) => a.t.localeCompare(b.t));
-  if (lista.length <= MAX_PASES_COLAPSADO) return lista.map(htmlPase).join("");
-  const vis = lista.slice(0, MAX_PASES_COLAPSADO).map(htmlPase).join("");
-  const resto = lista.slice(MAX_PASES_COLAPSADO).map(htmlPase).join("");
-  return `${vis}<details class="mas"><summary>+${lista.length - MAX_PASES_COLAPSADO} más</summary><div class="pases">${resto}</div></details>`;
+  const h = (s) => htmlPase(s, compacto);
+  if (lista.length <= max) return lista.map(h).join("");
+  const vis = lista.slice(0, max).map(h).join("");
+  const resto = lista.slice(max).map(h).join("");
+  return `${vis}<details class="mas"><summary>+${lista.length - max}</summary><div class="pases">${resto}</div></details>`;
 }
 
 const quedadaLista = () => st.quedada && st.quedada.paso === "listo";
@@ -187,22 +190,34 @@ function pintarPorPelicula(lista) {
     (quedadaLista() ? mejor(a) - mejor(b) : 0)
     || porPeli.get(b).length - porPeli.get(a).length
     || PELIS.get(a).titulo.localeCompare(PELIS.get(b).titulo, "es"));
+  // Con una sola película (búsqueda), todo desplegado
+  const abierto = ids.length === 1 ? " open" : "";
+  const fila = (cid, porCine) => {
+    const c = CINES.get(cid);
+    return `<div class="grupo"><div class="quien">${esc(c.nombre)}<small>${esc(c.cadena)}${distTxt(c)}</small></div>
+      <div class="pases">${htmlPases(porCine.get(cid), Infinity, true)}</div></div>`;
+  };
   return ids.map((pid) => {
     const p = PELIS.get(pid), ses = porPeli.get(pid);
     const porCine = agrupar(ses, "c");
-    const grupos = ordenCines([...porCine.keys()]).map((cid) => {
-      const c = CINES.get(cid);
-      return `<div class="grupo"><div class="quien">${esc(c.nombre)}<small>${esc(c.cadena)}${distTxt(c)}</small></div>
-        <div class="pases">${htmlPases(porCine.get(cid))}</div></div>`;
-    }).join("");
+    // Con ubicación o quedada: los más cercanos. Si no: los que más pases tienen.
+    const orden = (st.pos || quedadaLista()) ? ordenCines([...porCine.keys()])
+      : [...porCine.keys()].sort((a, b) => porCine.get(b).length - porCine.get(a).length
+        || CINES.get(a).nombre.localeCompare(CINES.get(b).nombre, "es"));
+    const vis = orden.slice(0, CINES_VISIBLES).map((cid) => fila(cid, porCine)).join("");
+    const resto = orden.slice(CINES_VISIBLES);
+    const mas = resto.length
+      ? `<details class="mas-cines"${abierto}><summary>Ver ${resto.length} cine${resto.length > 1 ? "s" : ""} más</summary>
+          ${resto.map((cid) => fila(cid, porCine)).join("")}</details>`
+      : "";
     const poster = urlSegura(p.poster);
     const esp = ses.filter((s) => s.e && s.e.length).length;
     const meta = [p.duracion ? `${p.duracion} min` : "", `${porCine.size} cine${porCine.size > 1 ? "s" : ""}`,
       `${ses.length} pase${ses.length > 1 ? "s" : ""}`, esp ? `★ ${esp} especial${esp > 1 ? "es" : ""}` : ""]
       .filter(Boolean).join(" · ");
-    return `<article class="card${poster ? "" : " sin-poster"}">
+    return `<article class="card peli${poster ? "" : " sin-poster"}">
       ${poster ? `<img class="poster" loading="lazy" src="${esc(poster)}" alt="" onerror="this.closest('.card').classList.add('sin-poster');this.remove()">` : ""}
-      <div><h2><a href="pelicula/${encodeURIComponent(pid)}/">${esc(p.titulo)}</a></h2><div class="meta">${meta}</div>${grupos}${htmlTambien()}</div></article>`;
+      <div class="cuerpo"><h2><a href="pelicula/${encodeURIComponent(pid)}/">${esc(p.titulo)}</a></h2><div class="meta">${meta}</div>${vis}${mas}</div></article>`;
   }).join("");
 }
 
@@ -368,10 +383,50 @@ async function render() {
   else if (!lista.length) cont.innerHTML = quedadaLista()
     ? `<p class="vacio">Ningún cine a menos de ${st.quedada.radio} km para los dos. Sube el máximo por persona.</p>`
     : `<p class="vacio">Nada con estos filtros. Prueba a quitar alguno.</p>`;
-  else cont.innerHTML = (st.vista === "cines" ? pintarPorCine(lista) : pintarPorPelicula(lista))
+  else cont.innerHTML = (st.vista === "cines" ? pintarPorCine(lista) : htmlTambien() + pintarPorPelicula(lista))
     + (st.vista === "cines" ? htmlCinesEnlace() : "");
+  limitarFilas(cont);
   pintarMapa(lista);
 }
+
+// Vista de películas: como mucho FILAS_PASES filas de horas por cine; lo que no cabe, tras un «+N».
+// Se mide en pantalla (las etiquetas VOSE, rebaja, precio… cambian el ancho de cada pase).
+function limitarFilas(raiz) {
+  raiz.querySelectorAll(".card.peli .pases:not([data-todo])").forEach((caja) => {
+    if (!caja.offsetParent) return; // dentro de un desplegable cerrado: se hace al abrirlo
+    caja.querySelector(":scope > .mas-pases")?.remove();
+    const pases = [...caja.children];
+    pases.forEach((el) => { el.hidden = false; });
+    const filas = [...new Set(pases.map((el) => el.offsetTop))];
+    if (filas.length <= FILAS_PASES) return;
+    const ultima = filas[FILAS_PASES - 1];
+    const btn = document.createElement("button");
+    btn.type = "button"; btn.className = "mas-pases";
+    btn.title = "Ver todas las horas de este cine";
+    btn.addEventListener("click", () => {
+      caja.dataset.todo = "1"; btn.remove();
+      pases.forEach((el) => { el.hidden = false; });
+    });
+    caja.appendChild(btn);
+    let visibles = pases.filter((el) => el.offsetTop <= ultima).length;
+    pases.slice(visibles).forEach((el) => { el.hidden = true; });
+    // hueco para el «+N» al final de la última fila
+    for (;;) {
+      btn.textContent = `+${pases.length - visibles}`;
+      if (btn.offsetTop <= ultima || visibles === 1) break;
+      pases[--visibles].hidden = true;
+    }
+  });
+}
+let tRedim = null;
+addEventListener("resize", () => {
+  clearTimeout(tRedim);
+  tRedim = setTimeout(() => limitarFilas($("#resultados")), 150);
+});
+// Al abrir «Ver N cines más», recortar también esas filas
+document.addEventListener("toggle", (e) => {
+  if (e.target.matches?.(".mas-cines") && e.target.open) limitarFilas(e.target);
+}, true);
 
 // ------------------------------------------------------------------ UI
 function montarUI() {
