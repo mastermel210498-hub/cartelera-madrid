@@ -19,6 +19,10 @@
   "a": "momonsters-la-pelicula-de-navidad",
   "visto": "2026-12-14"
  },
+ "oro-sin-ley-el-peso-de-la-libertad": {
+  "a": "oro-sin-ley",
+  "visto": "2026-12-14"
+ },
  "primavera-2026": {
   "a": "primavera",
   "visto": "2026-12-14"
@@ -29,6 +33,14 @@
  },
  "spider-man-brand-new-day-re": {
   "a": "spider-man-brand-new-day",
+  "visto": "2026-12-14"
+ },
+ "spider-man-brand-new-day-reestreno": {
+  "a": "spider-man-brand-new-day",
+  "visto": "2026-12-14"
+ },
+ "the-holiday-cinema-crochet": {
+  "a": "the-holiday",
   "visto": "2026-12-14"
  },
  "the-holiday-vacaciones": {
@@ -45,6 +57,14 @@
  },
  "the-holiday-vacaciones-reestreno": {
   "a": "the-holiday",
+  "visto": "2026-12-14"
+ },
+ "vengadores-doomsday-infinity-vision": {
+  "a": "vengadores-doomsday",
+  "visto": "2026-12-14"
+ },
+ "vengadores-doomsday-infinity-vision-debatazo": {
+  "a": "vengadores-doomsday",
   "visto": "2026-12-14"
  },
  "wildwood-el-bosque-salvaje": {

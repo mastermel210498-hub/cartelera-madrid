@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T12:13",
+ "generado": "2026-12-14T12:22",
  "dias": [
   "2026-12-14",
   "2026-12-15",
@@ -13,76 +13,62 @@
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 16,
-   "segundos": 1.7
+   "segundos": 1.2
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 2.6
+   "segundos": 1.4
+  },
+  "Golem": {
+   "ok": true,
+   "sesiones": 68,
+   "segundos": 2.2
   },
   "Callao": {
    "ok": true,
    "sesiones": 22,
+   "segundos": 2.4
+  },
+  "Renoir": {
+   "ok": true,
+   "sesiones": 266,
    "segundos": 2.7
   },
   "MK2": {
    "ok": true,
    "sesiones": 179,
-   "segundos": 3.0
-  },
-  "Golem": {
-   "ok": true,
-   "sesiones": 68,
-   "segundos": 3.0
-  },
-  "Renoir": {
-   "ok": true,
-   "sesiones": 266,
-   "segundos": 3.3
-  },
-  "Círculo de Bellas Artes": {
-   "ok": true,
-   "sesiones": 18,
-   "segundos": 5.1
-  },
-  "Palacio de la Prensa": {
-   "ok": true,
-   "sesiones": 14,
-   "segundos": 10.4
+   "segundos": 3.1
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 25,
-   "segundos": 12.3
+   "segundos": 8.1
+  },
+  "Palacio de la Prensa": {
+   "ok": true,
+   "sesiones": 14,
+   "segundos": 8.1
+  },
+  "Círculo de Bellas Artes": {
+   "ok": true,
+   "sesiones": 18,
+   "segundos": 20.8
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 70,
-   "segundos": 32.6
+   "segundos": 30.9
+  },
+  "Ocine": {
+   "ok": true,
+   "sesiones": 580,
+   "segundos": 142.4
   },
   "Capitol": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 182.6
-  },
-  "Ocine": {
-   "ok": true,
-   "sesiones": 502,
-   "segundos": 416.2
-  },
-  "Berlanga": {
-   "ok": true,
-   "sesiones": 7,
-   "segundos": 0.6,
-   "no_ejecutada": true,
-   "reutilizadas": 7
-  },
-  "Yelmo": {
-   "ok": true,
-   "sesiones": 1754,
-   "segundos": 142.3,
-   "no_ejecutada": true,
-   "reutilizadas": 1749
+   "segundos": 183.3
   },
   "Verdi": {
    "ok": true,
@@ -91,12 +77,26 @@
    "no_ejecutada": true,
    "reutilizadas": 87
   },
+  "Yelmo": {
+   "ok": true,
+   "sesiones": 1754,
+   "segundos": 142.3,
+   "no_ejecutada": true,
+   "reutilizadas": 1748
+  },
   "Zoco": {
    "ok": true,
    "sesiones": 39,
    "segundos": 0.9,
    "no_ejecutada": true,
    "reutilizadas": 39
+  },
+  "Berlanga": {
+   "ok": true,
+   "sesiones": 7,
+   "segundos": 0.6,
+   "no_ejecutada": true,
+   "reutilizadas": 7
   },
   "Cinesa": {
    "ok": true,
@@ -1455,12 +1455,6 @@
    ]
   },
   {
-   "id": "oro-sin-ley-el-peso-de-la-libertad",
-   "titulo": "Oro sin ley: El peso de la libertad",
-   "poster": "https://media.pillalas.com/imagenes/38827a7f8fdbd2896d7346ba4823848e8e9185446a5dcc7b8022ca14.jpg",
-   "duracion": 113
-  },
-  {
    "id": "palestina-en-pantalla-todos-somos-gaza",
    "titulo": "Palestina en pantalla: Todos somos Gaza",
    "poster": "https://cinesembajadores.es/wp-content/uploads/2026/12/CARTEL-TODOSOMOSGAZA-A3-scaled-1-280x400.jpg",
@@ -1767,16 +1761,6 @@
    ]
   },
   {
-   "id": "vengadores-doomsday-infinity-vision-debatazo",
-   "titulo": "Vengadores: Doomsday (Infinity Vision)+Debatazo"
-  },
-  {
-   "id": "vengadores-doomsday-infinity-vision",
-   "titulo": "Vengadores: Doomsday (Infinity Visión)",
-   "poster": "https://www.mk2palaciodehielo.es/data/fotos/17-dic-doom.jpg",
-   "duracion": 165
-  },
-  {
    "id": "volver-a-sonar-flow-un-mundo-que-salvar",
    "titulo": "Volver a soñar: Flow, un mundo que salvar",
    "poster": "https://cinesembajadores.es/wp-content/uploads/2025/01/flow-280x400.jpg",
@@ -1789,7 +1773,7 @@
   },
   {
    "id": "we-are-aliens",
-   "titulo": "We Are Aliens",
+   "titulo": "We are aliens",
    "poster": "https://image.tmdb.org/t/p/w342/kAdUvzdNEgacFJ8O35uA64wl2Q1.jpg",
    "duracion": 116,
    "generos": [
