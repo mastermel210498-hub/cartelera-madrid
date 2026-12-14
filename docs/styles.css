@@ -155,6 +155,7 @@ footer { padding: 1.5rem 1.25rem 2rem; font-size: .8rem; text-align: center; }
 }
 .mas-pases:hover { border-color: var(--accent-2); }
 .pase[hidden] { display: none; }
+.card.peli .pases:not([data-todo]):not(.midiendo) { flex-wrap: nowrap; overflow: hidden; }
 .mas { display: contents; }
 .mas > summary {
   cursor: pointer; color: var(--accent-2); list-style: none; display: inline-flex; align-items: center;

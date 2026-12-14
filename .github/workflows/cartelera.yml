@@ -19,7 +19,9 @@ on:
         default: "7"
   push:
     branches: [main]
-    paths: ["src/**", "contenido/**", "pyproject.toml", ".github/workflows/cartelera.yml"]
+    # docs/app.js y los CSS: para regenerar las páginas con el ?v= nuevo (si no, se sirve la versión en caché)
+    paths: ["src/**", "contenido/**", "pyproject.toml", ".github/workflows/cartelera.yml",
+            "docs/app.js", "docs/styles.css", "docs/sitio.css"]
 
 permissions:
   contents: write

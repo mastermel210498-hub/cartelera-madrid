@@ -15,7 +15,9 @@ Actions → Variables):
 
 from __future__ import annotations
 
+import hashlib
 import html
+import re
 import json
 import os
 import shutil
@@ -803,7 +805,31 @@ agrupados por zona. Entra en cada uno para ver su cartelera, precios y cines cer
 
     # La app lee la configuración de anuncios desde aquí
     (data / "sitio.json").write_text(json.dumps({"adsense": c["adsense"]}), "utf-8")
+    versionar_assets(docs)
     return {"paginas": len(urls), "peliculas": len(por_peli), "cines": len(cines)}
+
+
+ASSETS = ("app.js", "styles.css", "sitio.css")
+_RE_ASSET = re.compile(r'((?:href|src)="(?:\.\./|\./)*)(' + "|".join(re.escape(a) for a in ASSETS)
+                       + r')(?:\?v=[0-9a-f]+)?"')
+
+
+def versionar_assets(docs: Path) -> int:
+    """Pone `?v=<hash del contenido>` a app.js y a las hojas de estilo en todas las páginas.
+
+    GitHub Pages sirve los estáticos con caché; sin esto, tras cambiar el JS o el CSS
+    los visitantes siguen ejecutando la versión vieja un rato. Con el hash, la URL
+    cambia solo cuando cambia el fichero. Devuelve cuántas páginas se han tocado."""
+    ver = {a: hashlib.sha1((docs / a).read_bytes()).hexdigest()[:10]
+           for a in ASSETS if (docs / a).exists()}
+    tocadas = 0
+    for f in docs.rglob("*.html"):
+        t = f.read_text("utf-8")
+        n = _RE_ASSET.sub(lambda m: f'{m[1]}{m[2]}?v={ver[m[2]]}"' if m[2] in ver else m[0], t)
+        if n != t:
+            f.write_text(n, "utf-8")
+            tocadas += 1
+    return tocadas
 
 
 def paginas_fijas(c: dict) -> dict[str, tuple[str, str]]:
