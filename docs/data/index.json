@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T08:35",
+ "generado": "2026-12-14T08:40",
  "dias": [
   "2026-12-14",
   "2026-12-15",
@@ -10,72 +10,65 @@
   "2026-12-20"
  ],
  "estado": {
-  "Zoco": {
-   "ok": false,
-   "sesiones": 0,
-   "error": "RuntimeError(\"/cartelera/ sin tabla de sesiones (12114 B, title='Un momento…'): ¿bloqueo por IP?\")",
-   "segundos": 0.4,
-   "reutilizadas": 43
-  },
-  "Filmoteca Española": {
-   "ok": true,
-   "sesiones": 16,
-   "segundos": 1.5
-  },
   "Cineteca": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 1.7
+   "segundos": 2.3
   },
   "Callao": {
    "ok": true,
    "sesiones": 22,
-   "segundos": 2.4
+   "segundos": 3.2
   },
-  "MK2": {
+  "Filmoteca Española": {
    "ok": true,
-   "sesiones": 178,
-   "segundos": 2.8
+   "sesiones": 16,
+   "segundos": 3.3
   },
   "Golem": {
    "ok": true,
    "sesiones": 68,
-   "segundos": 3.1
+   "segundos": 3.6
   },
   "Renoir": {
    "ok": true,
    "sesiones": 265,
-   "segundos": 3.6
+   "segundos": 4.1
   },
-  "Palacio de la Prensa": {
+  "MK2": {
    "ok": true,
-   "sesiones": 14,
-   "segundos": 10.6
-  },
-  "Conde Duque": {
-   "ok": true,
-   "sesiones": 25,
-   "segundos": 12.3
+   "sesiones": 244,
+   "segundos": 5.1
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 16.1
+   "segundos": 5.1
+  },
+  "Conde Duque": {
+   "ok": true,
+   "sesiones": 25,
+   "segundos": 9.7
+  },
+  "Palacio de la Prensa": {
+   "ok": true,
+   "sesiones": 14,
+   "segundos": 10.8
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 70,
-   "segundos": 35.9
+   "segundos": 19.5
   },
   "Ocine": {
    "ok": true,
    "sesiones": 582,
-   "segundos": 145.3
+   "segundos": 145.6
   },
   "Capitol": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 184.3
+   "segundos": 182.6
   },
   "Yelmo": {
    "ok": true,
@@ -83,6 +76,21 @@
    "segundos": 110.1,
    "no_ejecutada": true,
    "reutilizadas": 1564
+  },
+  "Berlanga": {
+   "ok": true,
+   "sesiones": 7,
+   "segundos": 0.6,
+   "no_ejecutada": true,
+   "reutilizadas": 7
+  },
+  "Zoco": {
+   "ok": false,
+   "sesiones": 0,
+   "error": "RuntimeError(\"/cartelera/ sin tabla de sesiones (12114 B, title='Un momento…'): ¿bloqueo por IP?\")",
+   "segundos": 0.4,
+   "reutilizadas": 43,
+   "no_ejecutada": true
   },
   "Cinesa": {
    "ok": true,
@@ -97,13 +105,6 @@
    "segundos": 2.3,
    "no_ejecutada": true,
    "reutilizadas": 90
-  },
-  "Berlanga": {
-   "ok": true,
-   "sesiones": 7,
-   "segundos": 0.6,
-   "no_ejecutada": true,
-   "reutilizadas": 7
   }
  },
  "cines": [
@@ -146,6 +147,16 @@
    "web": "https://www.mk2palaciodehielo.es/es/cartelera",
    "zona": "este",
    "localidad": "Madrid (Hortaleza)"
+  },
+  {
+   "id": "mk2-cine-paz",
+   "nombre": "MK2 Cine Paz",
+   "cadena": "MK2",
+   "lat": 40.430995,
+   "lon": -3.702535,
+   "web": "https://www.cinepazmadrid.es/es/cartelera",
+   "zona": "centro",
+   "localidad": "Madrid (Chamberí)"
   },
   {
    "id": "verdi-madrid",
@@ -675,6 +686,12 @@
    ]
   },
   {
+   "id": "aeterna-horizonte-final",
+   "titulo": "Aeterna: Horizonte final",
+   "poster": "https://www.cinepazmadrid.es/data/fotos/horizonte-final--diciembre.jpg",
+   "duracion": 96
+  },
+  {
    "id": "ahora-los-suegros-son-ellos",
    "titulo": "Ahora los suegros son ellos",
    "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
@@ -1140,6 +1157,15 @@
    ]
   },
   {
+   "id": "forque-el-oficio-de-hacer-cine",
+   "titulo": "Forqué. El oficio de hacer cine",
+   "poster": "https://image.tmdb.org/t/p/w342/xaJ67tGcPNzjrHugxWc11cqz7Rf.jpg",
+   "duracion": 102,
+   "generos": [
+    "Documental"
+   ]
+  },
+  {
    "id": "funcion-de-noche",
    "titulo": "Función de noche",
    "poster": "https://image.tmdb.org/t/p/w342/1P5TfVURGXWJqN1O1BEIM75bFNN.jpg",
@@ -1212,6 +1238,16 @@
    ]
   },
   {
+   "id": "ink-el-escandalo-es-noticia",
+   "titulo": "Ink. El escándalo es noticia",
+   "poster": "https://image.tmdb.org/t/p/w342/szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
+   "duracion": 116,
+   "generos": [
+    "Drama",
+    "Historia"
+   ]
+  },
+  {
    "id": "kinra",
    "titulo": "Kinra",
    "poster": "https://image.tmdb.org/t/p/w342/vsoKrN6TCfvjQQjuVBAEpzvKI9J.jpg",
@@ -1233,6 +1269,17 @@
   {
    "id": "la-historia-por-venir-la-escucha-del-archivo-en-la-creacion-y-la-investigacion-artistica",
    "titulo": "La historia por venir. La escucha del archivo en la creación y la investigación artística"
+  },
+  {
+   "id": "la-invasion-de-los-barbaros",
+   "titulo": "La invasión de los bárbaros",
+   "poster": "https://image.tmdb.org/t/p/w342/5AukJWy9GMeFUOS0L6ls3bYJlJk.jpg",
+   "duracion": 117,
+   "generos": [
+    "Aventura",
+    "Drama",
+    "Historia"
+   ]
   },
   {
    "id": "la-invitacion",
@@ -1492,6 +1539,16 @@
    ]
   },
   {
+   "id": "por-que-no-escribo-nada",
+   "titulo": "Por qué no escribo nada",
+   "poster": "https://image.tmdb.org/t/p/w342/vuY2A58jHTA0VMU2y5rYr6Vttp3.jpg",
+   "duracion": 103,
+   "generos": [
+    "Documental",
+    "Historia"
+   ]
+  },
+  {
    "id": "positivo-25-con-coloquio-cine-y-derechos-humanos-2026",
    "titulo": "Positivo +25 con Coloquio – Cine y Derechos Humanos 2026",
    "poster": "https://salaberlanga.com/wp-content/uploads/2026/11/CINE-Y-DERECHOS-HUMANOS-2026-DISPLAY-300x169.png"
@@ -1692,7 +1749,7 @@
    "id": "sucedera-esta-noche",
    "titulo": "Sucederá esta noche",
    "poster": "https://image.tmdb.org/t/p/w342/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
-   "duracion": 90,
+   "duracion": 103,
    "generos": [
     "Drama",
     "Romance",
@@ -1897,11 +1954,8 @@
    "verificado": "2026-12-07"
   },
   "MK2": {
-   "ok": false,
-   "faltan": [
-    8.0,
-    10.9
-   ],
+   "ok": true,
+   "faltan": [],
    "verificado": "2026-12-07"
   },
   "Callao": {
@@ -1910,12 +1964,8 @@
    "verificado": "2026-12-07"
   },
   "Zoco": {
-   "ok": false,
-   "faltan": [
-    5.5,
-    8.0,
-    9.0
-   ],
+   "ok": true,
+   "faltan": [],
    "verificado": "2026-12-07"
   },
   "Conde Duque": {
