@@ -9,7 +9,7 @@ const $ = (s, el = document) => el.querySelector(s);
 const DIAS_SEM = ["dom", "lun", "mar", "mié", "jue", "vie", "sáb"];
 const MAX_PASES_COLAPSADO = 12;
 const CINES_VISIBLES = 3;   // cines por película antes del desplegable
-const FILAS_PASES = 2;      // filas de horas por cine en la vista de películas; el resto tras «+N»
+const FILAS_PASES = 1;      // una sola fila de horas por cine en la vista de películas; lo que no cabe, tras «+N»
 const BARATO = 6; // € (igual que precios.BARATO)
 
 const st = {
