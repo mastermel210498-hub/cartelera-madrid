@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T17:59",
+ "generado": "2026-12-14T20:19",
  "dias": [
   "2026-12-14",
   "2026-12-15",
@@ -13,69 +13,76 @@
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 16,
-   "segundos": 1.9
+   "segundos": 1.2
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 2.7
+   "segundos": 1.4
+  },
+  "Callao": {
+   "ok": true,
+   "sesiones": 20,
+   "segundos": 2.1
   },
   "Golem": {
    "ok": true,
    "sesiones": 66,
-   "segundos": 3.2
+   "segundos": 2.1
   },
-  "Callao": {
+  "MK2": {
    "ok": true,
-   "sesiones": 22,
-   "segundos": 3.4
+   "sesiones": 167,
+   "segundos": 2.2
   },
   "Renoir": {
    "ok": true,
    "sesiones": 266,
-   "segundos": 3.9
+   "segundos": 2.7
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 5.3
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 236,
-   "segundos": 5.9
-  },
-  "Conde Duque": {
-   "ok": true,
-   "sesiones": 40,
-   "segundos": 12.4
+   "segundos": 4.1
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 14,
-   "segundos": 13.2
+   "segundos": 8.1
+  },
+  "Conde Duque": {
+   "ok": true,
+   "sesiones": 53,
+   "segundos": 8.6
   },
   "Embajadores": {
    "ok": true,
-   "sesiones": 70,
-   "segundos": 23.2
+   "sesiones": 71,
+   "segundos": 31.3
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 617,
-   "segundos": 144.9
+   "sesiones": 614,
+   "segundos": 141.7
   },
   "Capitol": {
    "ok": true,
    "sesiones": 27,
-   "segundos": 183.4
+   "segundos": 183.2
   },
-  "Yelmo": {
+  "Zoco": {
    "ok": true,
-   "sesiones": 1725,
-   "segundos": 138.4,
+   "sesiones": 42,
+   "segundos": 1.9,
    "no_ejecutada": true,
-   "reutilizadas": 1657
+   "reutilizadas": 31
+  },
+  "Cinesa": {
+   "ok": true,
+   "sesiones": 2570,
+   "segundos": 123.6,
+   "no_ejecutada": true,
+   "reutilizadas": 2394
   },
   "Berlanga": {
    "ok": true,
@@ -84,26 +91,19 @@
    "no_ejecutada": true,
    "reutilizadas": 7
   },
-  "Cinesa": {
+  "Yelmo": {
    "ok": true,
-   "sesiones": 2570,
-   "segundos": 123.6,
+   "sesiones": 1725,
+   "segundos": 138.4,
    "no_ejecutada": true,
-   "reutilizadas": 2536
+   "reutilizadas": 1564
   },
   "Verdi": {
    "ok": true,
    "sesiones": 87,
    "segundos": 1.6,
    "no_ejecutada": true,
-   "reutilizadas": 82
-  },
-  "Zoco": {
-   "ok": true,
-   "sesiones": 42,
-   "segundos": 1.9,
-   "no_ejecutada": true,
-   "reutilizadas": 37
+   "reutilizadas": 74
   }
  },
  "cines": [
@@ -146,16 +146,6 @@
    "web": "https://www.mk2palaciodehielo.es/es/cartelera",
    "zona": "este",
    "localidad": "Madrid (Hortaleza)"
-  },
-  {
-   "id": "mk2-cine-paz",
-   "nombre": "MK2 Cine Paz",
-   "cadena": "MK2",
-   "lat": 40.430995,
-   "lon": -3.702535,
-   "web": "https://www.cinepazmadrid.es/es/cartelera",
-   "zona": "centro",
-   "localidad": "Madrid (Chamberí)"
   },
   {
    "id": "verdi-madrid",
@@ -685,12 +675,6 @@
    ]
   },
   {
-   "id": "aeterna-horizonte-final",
-   "titulo": "Aeterna: Horizonte final",
-   "poster": "https://www.cinepazmadrid.es/data/fotos/horizonte-final--diciembre.jpg",
-   "duracion": 96
-  },
-  {
    "id": "ahora-los-suegros-son-ellos",
    "titulo": "Ahora los suegros son ellos",
    "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
@@ -855,12 +839,6 @@
    "titulo": "Cortometrajes: Disonancia + Espejismos",
    "poster": "https://salaberlanga.com/wp-content/uploads/2026/11/CINE-Y-DERECHOS-HUMANOS-2026-DISPLAY-300x169.png",
    "duracion": 59
-  },
-  {
-   "id": "cortos-en-el-cine-el-dia-mas-corto",
-   "titulo": "Cortos en el cine: el día más corto",
-   "poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg004tn.jpg",
-   "duracion": 125
   },
   {
    "id": "cuentos-inmorales",
@@ -1157,15 +1135,6 @@
    ]
   },
   {
-   "id": "forque-el-oficio-de-hacer-cine",
-   "titulo": "Forqué. El oficio de hacer cine",
-   "poster": "https://image.tmdb.org/t/p/w342/xaJ67tGcPNzjrHugxWc11cqz7Rf.jpg",
-   "duracion": 102,
-   "generos": [
-    "Documental"
-   ]
-  },
-  {
    "id": "funcion-de-noche",
    "titulo": "Función de noche",
    "poster": "https://image.tmdb.org/t/p/w342/1P5TfVURGXWJqN1O1BEIM75bFNN.jpg",
@@ -1269,17 +1238,6 @@
   {
    "id": "la-historia-por-venir-la-escucha-del-archivo-en-la-creacion-y-la-investigacion-artistica",
    "titulo": "La historia por venir. La escucha del archivo en la creación y la investigación artística"
-  },
-  {
-   "id": "la-invasion-de-los-barbaros",
-   "titulo": "La invasión de los bárbaros",
-   "poster": "https://image.tmdb.org/t/p/w342/5AukJWy9GMeFUOS0L6ls3bYJlJk.jpg",
-   "duracion": 117,
-   "generos": [
-    "Aventura",
-    "Drama",
-    "Historia"
-   ]
   },
   {
    "id": "la-invitacion",
@@ -1518,16 +1476,6 @@
    ]
   },
   {
-   "id": "por-que-no-escribo-nada",
-   "titulo": "Por qué no escribo nada",
-   "poster": "https://image.tmdb.org/t/p/w342/vuY2A58jHTA0VMU2y5rYr6Vttp3.jpg",
-   "duracion": 103,
-   "generos": [
-    "Documental",
-    "Historia"
-   ]
-  },
-  {
    "id": "positivo-25-con-coloquio-cine-y-derechos-humanos-2026",
    "titulo": "Positivo +25 con Coloquio – Cine y Derechos Humanos 2026",
    "poster": "https://salaberlanga.com/wp-content/uploads/2026/11/CINE-Y-DERECHOS-HUMANOS-2026-DISPLAY-300x169.png"
@@ -1662,11 +1610,6 @@
    ]
   },
   {
-   "id": "secret-flashback-14-diciembre-2026",
-   "titulo": "SECRET FLASHBACK (14 Diciembre 2026)",
-   "poster": "https://vwc.cinesa.es/CDN/media/entity/get/FilmPosterGraphic/HO00003911?width=400"
-  },
-  {
    "id": "sentido-y-sensibilidad",
    "titulo": "Sentido y sensibilidad",
    "poster": "https://image.tmdb.org/t/p/w342/9BvQHFAQ3BhKk5NSYxtYSMn5lrb.jpg",
@@ -1706,7 +1649,7 @@
    "id": "sucedera-esta-noche",
    "titulo": "Sucederá esta noche",
    "poster": "https://image.tmdb.org/t/p/w342/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
-   "duracion": 103,
+   "duracion": 90,
    "generos": [
     "Drama",
     "Romance",
@@ -1878,8 +1821,11 @@
    "verificado": "2026-12-07"
   },
   "MK2": {
-   "ok": true,
-   "faltan": [],
+   "ok": false,
+   "faltan": [
+    8.0,
+    10.9
+   ],
    "verificado": "2026-12-07"
   },
   "Callao": {
@@ -1888,8 +1834,12 @@
    "verificado": "2026-12-07"
   },
   "Zoco": {
-   "ok": true,
-   "faltan": [],
+   "ok": false,
+   "faltan": [
+    5.5,
+    8.0,
+    9.0
+   ],
    "verificado": "2026-12-07"
   },
   "Conde Duque": {
