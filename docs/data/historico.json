@@ -148,7 +148,7 @@
 "la-oveja-shaun-mision-calabaza": {
 "primera": "2026-11-16",
 "titulo": "La oveja Shaun: Misión calabaza",
-"ultima": "2026-12-16",
+"ultima": "2026-12-20",
 "poster": "https://image.tmdb.org/t/p/w342/ajiSFBxo1h0MNbu7q9I5aSVHUgE.jpg"
 },
 "la-violinista": {
@@ -427,7 +427,7 @@
 "fatherland": {
 "primera": "2026-11-25",
 "titulo": "Fatherland",
-"ultima": "2026-12-17",
+"ultima": "2026-12-20",
 "poster": "https://image.tmdb.org/t/p/w342/mb1lrVrsCumVG9MApkTJLu58CZC.jpg"
 },
 "con-la-muerte-en-los-talones": {
@@ -814,7 +814,7 @@
 "el-dia-que-ella-volvio": {
 "primera": "2026-12-09",
 "titulo": "El día que ella volvió",
-"ultima": "2026-12-17",
+"ultima": "2026-12-20",
 "poster": "https://image.tmdb.org/t/p/w342/pzAR32SOHwYT9OebuPh7jiSWapf.jpg"
 },
 "inauguracion-viva-carmen-daughters-of-the-late-colonel": {
@@ -916,7 +916,7 @@
 "lejos-de-los-arboles": {
 "primera": "2026-12-09",
 "titulo": "Lejos de los árboles",
-"ultima": "2026-12-19",
+"ultima": "2026-12-20",
 "poster": "https://image.tmdb.org/t/p/w342/4iWLfuS9TWyl0KPJtfBnrs95Iq7.jpg"
 },
 "la-tumba-de-las-luciernagas": {
@@ -1528,7 +1528,7 @@
 "dune-parte-tres": {
 "primera": "2026-12-15",
 "titulo": "Dune Parte Tres",
-"ultima": "2026-12-19",
+"ultima": "2026-12-20",
 "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg"
 },
 "sucedera-esta-noche": {
@@ -1705,7 +1705,7 @@
 "vengadores-doomsday-infinity-vision": {
 "primera": "2026-12-17",
 "titulo": "Vengadores: Doomsday (Infinity Visión)",
-"ultima": "2026-12-19",
+"ultima": "2026-12-20",
 "poster": "https://www.mk2palaciodehielo.es/data/fotos/17-dic-doom.jpg"
 },
 "a-long-shot-lao-qiang": {
@@ -1823,7 +1823,7 @@
 "vengadores-doomsday": {
 "primera": "2026-12-17",
 "titulo": "Vengadores: Doomsday",
-"ultima": "2026-12-19",
+"ultima": "2026-12-20",
 "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg"
 },
 "la-noche-mas-larga": {
@@ -1972,5 +1972,34 @@
 "titulo": "El vuelo de la paloma",
 "ultima": "2026-12-19",
 "poster": "https://image.tmdb.org/t/p/w342/vmCoUhUe5BDG3tfjkEVzeUdxC6M.jpg"
+},
+"domingo-de-clasicos-bailar-en-la-oscuridad": {
+"primera": "2026-12-20",
+"titulo": "Domingo de clásicos: Bailar en la oscuridad",
+"ultima": "2026-12-20",
+"poster": "https://cinesembajadores.es/wp-content/uploads/2026/10/dancer_in_the_dark-526263578-large-280x400.jpg"
+},
+"primavera-en-un-pueblo-pequeno-xiaocheng-zhi-chun": {
+"primera": "2026-12-20",
+"titulo": "Primavera en un pueblo pequeño (小城之春, Xiǎochéng zhī Chūn)",
+"ultima": "2026-12-20",
+"poster": "https://image.tmdb.org/t/p/w342/eCtv3xw44b3eUE2LGTgmfmQopKf.jpg"
+},
+"bajo-los-techos-de-paris": {
+"primera": "2026-12-20",
+"titulo": "Bajo los techos de París",
+"ultima": "2026-12-20",
+"poster": "https://image.tmdb.org/t/p/w342/6izhdEkAkqZoA5C2eOu1ckjaHpv.jpg"
+},
+"mailin-the-spiral": {
+"primera": "2026-12-20",
+"titulo": "Mailin + The Spiral",
+"ultima": "2026-12-20"
+},
+"ejecucion-inminente": {
+"primera": "2026-12-20",
+"titulo": "Ejecución inminente",
+"ultima": "2026-12-20",
+"poster": "https://image.tmdb.org/t/p/w342/68rY8lVr8rSg5Lh0PNyvhxuDWKU.jpg"
 }
 }

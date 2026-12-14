@@ -1,95 +1,81 @@
 {
- "generado": "2026-12-13T18:46",
+ "generado": "2026-12-14T02:28",
  "dias": [
-  "2026-12-13",
   "2026-12-14",
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
   "2026-12-18",
-  "2026-12-19"
+  "2026-12-19",
+  "2026-12-20"
  ],
  "estado": {
   "Zoco": {
    "ok": false,
    "sesiones": 0,
    "error": "0 sesiones",
-   "segundos": 0.4,
-   "reutilizadas": 47
+   "segundos": 0.2,
+   "reutilizadas": 43
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 16,
-   "segundos": 1.7
+   "segundos": 1.1
   },
   "Cineteca": {
    "ok": true,
-   "sesiones": 24,
-   "segundos": 2.8
+   "sesiones": 18,
+   "segundos": 1.6
   },
   "Golem": {
    "ok": true,
-   "sesiones": 85,
-   "segundos": 2.9
+   "sesiones": 68,
+   "segundos": 2.1
   },
   "Callao": {
    "ok": true,
-   "sesiones": 21,
-   "segundos": 3.4
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 186,
-   "segundos": 4.2
+   "sesiones": 22,
+   "segundos": 2.1
   },
   "Renoir": {
    "ok": true,
-   "sesiones": 340,
-   "segundos": 4.2
+   "sesiones": 265,
+   "segundos": 2.8
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 178,
+   "segundos": 3.1
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 6.1
-  },
-  "Conde Duque": {
-   "ok": true,
-   "sesiones": 40,
-   "segundos": 9.6
+   "segundos": 3.6
   },
   "Palacio de la Prensa": {
    "ok": true,
-   "sesiones": 18,
-   "segundos": 10.1
+   "sesiones": 4,
+   "segundos": 7.8
+  },
+  "Conde Duque": {
+   "ok": true,
+   "sesiones": 25,
+   "segundos": 8.3
   },
   "Embajadores": {
    "ok": true,
-   "sesiones": 92,
-   "segundos": 24.1
+   "sesiones": 70,
+   "segundos": 31.6
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 675,
-   "segundos": 161.1
+   "sesiones": 582,
+   "segundos": 146.6
   },
   "Capitol": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 183.8
-  },
-  "Yelmo": {
-   "ok": true,
-   "sesiones": 1839,
-   "segundos": 110.1,
-   "no_ejecutada": true,
-   "reutilizadas": 1736
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 110,
-   "segundos": 2.3,
-   "no_ejecutada": true,
-   "reutilizadas": 100
+   "segundos": 183.3
   },
   "Berlanga": {
    "ok": true,
@@ -98,12 +84,26 @@
    "no_ejecutada": true,
    "reutilizadas": 7
   },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 110,
+   "segundos": 2.3,
+   "no_ejecutada": true,
+   "reutilizadas": 90
+  },
   "Cinesa": {
    "ok": true,
    "sesiones": 2943,
    "segundos": 66.7,
    "no_ejecutada": true,
-   "reutilizadas": 2838
+   "reutilizadas": 2555
+  },
+  "Yelmo": {
+   "ok": true,
+   "sesiones": 1839,
+   "segundos": 110.1,
+   "no_ejecutada": true,
+   "reutilizadas": 1564
   }
  },
  "cines": [
@@ -691,11 +691,6 @@
    "duracion": 128
   },
   {
-   "id": "animacion-de-estonia-clasicos-deliciosos-para-peques",
-   "titulo": "Animación de Estonia: Clásicos deliciosos para peques",
-   "duracion": 58
-  },
-  {
    "id": "ashima-ashima",
    "titulo": "Ashima (阿诗玛, Āshīmǎ)",
    "poster": "https://www.circulobellasartes.com/wp-content/uploads/2026/11/cine-1920x600-2026-11-26T114845.235.jpg"
@@ -707,6 +702,16 @@
    "duracion": 90,
    "generos": [
     "Drama"
+   ]
+  },
+  {
+   "id": "bajo-los-techos-de-paris",
+   "titulo": "Bajo los techos de París",
+   "poster": "https://image.tmdb.org/t/p/w342/6izhdEkAkqZoA5C2eOu1ckjaHpv.jpg",
+   "duracion": 92,
+   "generos": [
+    "Drama",
+    "Romance"
    ]
   },
   {
@@ -798,12 +803,6 @@
    "poster": "https://cineszocomajadahonda.org/wp-content/uploads/splendor_in_the_grass-565460530-large.jpg"
   },
   {
-   "id": "cine-para-perdedores-club-kid",
-   "titulo": "Cine para perdedores: Club Kid",
-   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-09-a-las-13.12.07-280x400.png",
-   "duracion": 126
-  },
-  {
    "id": "citas",
    "titulo": "Citas",
    "poster": "https://image.tmdb.org/t/p/w342/72GJrAcO1ktIXusioMntAhkJsFQ.jpg",
@@ -811,11 +810,6 @@
    "generos": [
     "Comedia"
    ]
-  },
-  {
-   "id": "clausura-blaise-cuatro-perros",
-   "titulo": "Clausura: Blaise + Cuatro perros",
-   "duracion": 120
   },
   {
    "id": "club-kid",
@@ -862,10 +856,6 @@
    "duracion": 125
   },
   {
-   "id": "cuando-el-guion-impulsa-la-tecnologia-seminario-impartido-por-priit-y-olga-parn",
-   "titulo": "Cuando el guion impulsa la tecnología: Seminario impartido por Priit y Olga Pärn"
-  },
-  {
    "id": "cuentos-inmorales",
    "titulo": "Cuentos inmorales",
    "poster": "https://image.tmdb.org/t/p/w342/7avkPYSXPhl2G0FH4lLQozWo1Pl.jpg",
@@ -904,10 +894,10 @@
    ]
   },
   {
-   "id": "domingo-de-clasicos-salvar-al-soldado-ryan",
-   "titulo": "Domingo de clásicos: Salvar al soldado Ryan",
-   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/10/unnamed-1-280x400.jpg",
-   "duracion": 170
+   "id": "domingo-de-clasicos-bailar-en-la-oscuridad",
+   "titulo": "Domingo de clásicos: Bailar en la oscuridad",
+   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/10/dancer_in_the_dark-526263578-large-280x400.jpg",
+   "duracion": 140
   },
   {
    "id": "dos-dos",
@@ -957,6 +947,17 @@
    ]
   },
   {
+   "id": "ejecucion-inminente",
+   "titulo": "Ejecución inminente",
+   "poster": "https://image.tmdb.org/t/p/w342/68rY8lVr8rSg5Lh0PNyvhxuDWKU.jpg",
+   "duracion": 127,
+   "generos": [
+    "Crimen",
+    "Suspense",
+    "Misterio"
+   ]
+  },
+  {
    "id": "el-bazar-de-las-sorpresas",
    "titulo": "El bazar de las sorpresas",
    "poster": "https://image.tmdb.org/t/p/w342/ylExFY65lH1WIg7KQrTa8Zqz6nc.jpg",
@@ -983,15 +984,6 @@
    "duracion": 60,
    "generos": [
     "Comedia",
-    "Drama"
-   ]
-  },
-  {
-   "id": "el-corazon-del-lobo",
-   "titulo": "El corazón del lobo",
-   "poster": "https://image.tmdb.org/t/p/w342/5UJEZkSp9G58KXgyHtQFnmRTmah.jpg",
-   "duracion": 100,
-   "generos": [
     "Drama"
    ]
   },
@@ -1085,10 +1077,6 @@
    ]
   },
   {
-   "id": "el-personaje-animado-taller-para-jovenes",
-   "titulo": "El personaje animado: Taller para jóvenes"
-  },
-  {
    "id": "el-ser-querido",
    "titulo": "El ser querido",
    "poster": "https://image.tmdb.org/t/p/w342/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
@@ -1142,16 +1130,6 @@
    ]
   },
   {
-   "id": "excalibur",
-   "titulo": "Excalibur",
-   "poster": "https://image.tmdb.org/t/p/w342/oPAC1Bso6KsViv8YhzJ60pl9y04.jpg",
-   "duracion": 140,
-   "generos": [
-    "Aventura",
-    "Fantasía"
-   ]
-  },
-  {
    "id": "fatherland",
    "titulo": "Fatherland",
    "poster": "https://image.tmdb.org/t/p/w342/mb1lrVrsCumVG9MApkTJLu58CZC.jpg",
@@ -1159,16 +1137,6 @@
    "generos": [
     "Drama",
     "Historia"
-   ]
-  },
-  {
-   "id": "fuga",
-   "titulo": "Fuga",
-   "poster": "https://image.tmdb.org/t/p/w342/niqdMprsDT7O7P1m2zDiYvVI0AX.jpg",
-   "duracion": 103,
-   "generos": [
-    "Suspense",
-    "Drama"
    ]
   },
   {
@@ -1213,21 +1181,6 @@
    ]
   },
   {
-   "id": "hadoota",
-   "titulo": "Hadoota",
-   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/11/Captura-de-pantalla-2026-11-06-121644-280x400.png",
-   "duracion": 120
-  },
-  {
-   "id": "hansel-y-gretel-mision-bella-durmiente",
-   "titulo": "Hansel y Gretel: Misión Bella Durmiente",
-   "poster": "https://image.tmdb.org/t/p/w342/zkxuUmyKYirrtzhasEHYCRIEDOv.jpg",
-   "duracion": 95,
-   "generos": [
-    "Animación"
-   ]
-  },
-  {
    "id": "hechizo-bienvenidos-a-hexe",
    "titulo": "Hechizo: Bienvenidos a Hexe",
    "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
@@ -1256,21 +1209,6 @@
     "Comedia",
     "Suspense",
     "Misterio"
-   ]
-  },
-  {
-   "id": "iron-boy",
-   "titulo": "Iron Boy",
-   "duracion": 89
-  },
-  {
-   "id": "islandia",
-   "titulo": "Islandia",
-   "poster": "https://image.tmdb.org/t/p/w342/xKk0CrI6dPqyvtwceccqIEiDE0c.jpg",
-   "duracion": 93,
-   "generos": [
-    "Música",
-    "Documental"
    ]
   },
   {
@@ -1366,7 +1304,7 @@
    "id": "la-oveja-shaun-mision-calabaza",
    "titulo": "La oveja Shaun: Misión calabaza",
    "poster": "https://image.tmdb.org/t/p/w342/ajiSFBxo1h0MNbu7q9I5aSVHUgE.jpg",
-   "duracion": 81,
+   "duracion": 80,
    "generos": [
     "Animación",
     "Ciencia ficción",
@@ -1435,6 +1373,11 @@
    ]
   },
   {
+   "id": "mailin-the-spiral",
+   "titulo": "Mailin + The Spiral",
+   "duracion": 108
+  },
+  {
    "id": "meditar",
    "titulo": "Meditar",
    "poster": "https://image.tmdb.org/t/p/w342/opxZAzG8pg6NOSugqt3qgWIMtGC.jpg",
@@ -1451,22 +1394,6 @@
    "generos": [
     "Drama"
    ]
-  },
-  {
-   "id": "mientras-dure-la-guerra",
-   "titulo": "Mientras dure la guerra",
-   "poster": "https://image.tmdb.org/t/p/w342/AojRnYAdJEScffAOlFpOHs5iy0i.jpg",
-   "duracion": 108,
-   "generos": [
-    "Drama",
-    "Historia",
-    "Bélica"
-   ]
-  },
-  {
-   "id": "mirando-al-futuro",
-   "titulo": "Mirando al futuro",
-   "duracion": 76
   },
   {
    "id": "momonsters-la-pelicula-de-navidad",
@@ -1510,15 +1437,6 @@
    "id": "mas-que-una-casa",
    "titulo": "Más que una casa",
    "duracion": 80
-  },
-  {
-   "id": "naquerar",
-   "titulo": "Naquerar",
-   "poster": "https://image.tmdb.org/t/p/w342/fCr4wSJKrsPJcyucydxzTKe2bkI.jpg",
-   "duracion": 78,
-   "generos": [
-    "Documental"
-   ]
   },
   {
    "id": "noche-de-paz-2",
@@ -1599,6 +1517,16 @@
    "titulo": "Primavera (2026)",
    "poster": "https://www.condeduquemorasol.com/obj/LCinesD_dat/eventos/JPg001nc.jpg",
    "duracion": 111
+  },
+  {
+   "id": "primavera-en-un-pueblo-pequeno-xiaocheng-zhi-chun",
+   "titulo": "Primavera en un pueblo pequeño (小城之春, Xiǎochéng zhī Chūn)",
+   "poster": "https://image.tmdb.org/t/p/w342/eCtv3xw44b3eUE2LGTgmfmQopKf.jpg",
+   "duracion": 94,
+   "generos": [
+    "Drama",
+    "Romance"
+   ]
   },
   {
    "id": "ratones-al-ataque-operacion-navidad",
@@ -1719,16 +1647,6 @@
    ]
   },
   {
-   "id": "sesion-2-animario-26",
-   "titulo": "Sesión 2 / ANIMARIO 26",
-   "duracion": 69
-  },
-  {
-   "id": "sesion-3-animario-26",
-   "titulo": "Sesión 3 / ANIMARIO 26",
-   "duracion": 75
-  },
-  {
    "id": "sesion-de-cortometrajes-el-dia-mas-corto-ed-c-2026",
    "titulo": "Sesión de cortometrajes: El día más corto [ed+c 2026]",
    "poster": "https://media.pillalas.com/imagenes/8ca087e4dd9c30b7131c78f903b1e4eb46dab2abc5012505c5b88d18.jpg",
@@ -1816,10 +1734,6 @@
    "id": "the-holiday-vacaciones-re",
    "titulo": "The Holiday (Vacaciones)(re)",
    "poster": "https://film-cdn.moviexchange.com/api/cdn/release/10a49b34-fbfb-4532-8bf0-f7b6fef332c3/media/Poster?width=400"
-  },
-  {
-   "id": "the-holiday-cinema-crochet",
-   "titulo": "The Holiday - Cinema & Crochet"
   },
   {
    "id": "the-rocky-horror-picture-show",
@@ -1953,11 +1867,6 @@
     "Aventura",
     "Fantasía"
    ]
-  },
-  {
-   "id": "xiii-aniversario-czm-exclusivo-para-socios-concierto-con-el-trio-7thjazz-coctel-navideno",
-   "titulo": "XIII ANIVERSARIO CZM (exclusivo para socios). CONCIERTO con el Trío 7thJAZZ + CÓCTEL NAVIDEÑO",
-   "poster": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4OTYiIGhlaWdodD0iMTIwMCIgdmlld0JveD0iMCAwIDg5NiAxMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg=="
   },
   {
    "id": "que-bello-es-vivir",

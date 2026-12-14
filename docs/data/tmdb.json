@@ -766,7 +766,7 @@
 "url": "https://www.themoviedb.org/movie/1433583"
 },
 "oro-sin-ley-el-peso-de-la-libertad": {
-"no": "2026-12-11"
+"no": "2026-12-14"
 },
 "primavera": {
 "id": 1365683,
@@ -3360,7 +3360,7 @@
 "url": "https://www.themoviedb.org/movie/1223178"
 },
 "cortos-en-el-cine-el-dia-mas-corto": {
-"no": "2026-12-11"
+"no": "2026-12-14"
 },
 "cuentos-inmorales": {
 "id": 46581,
@@ -3468,10 +3468,10 @@
 "url": "https://www.themoviedb.org/movie/877669"
 },
 "secret-flashback-14-diciembre-2026": {
-"no": "2026-12-11"
+"no": "2026-12-14"
 },
 "palestina-en-pantalla-todos-somos-gaza": {
-"no": "2026-12-11"
+"no": "2026-12-14"
 },
 "cineforum-portico-de-la-cultura-emilio-peral-vega-presenta-la-bola-negra": {
 "no": "2026-12-11"
@@ -4059,7 +4059,7 @@
 "url": "https://www.themoviedb.org/movie/1657234"
 },
 "a-long-shot-lao-qiang": {
-"no": "2026-12-11"
+"no": "2026-12-14"
 },
 "bajo-sospecha-zokunentu": {
 "id": 1046243,
@@ -4078,19 +4078,19 @@
 "url": "https://www.themoviedb.org/movie/1046243"
 },
 "carefree-days-xiaoyao-you": {
-"no": "2026-12-11"
+"no": "2026-12-14"
 },
 "christmas-in-versalles-recital-diferido-de-navidad": {
-"no": "2026-12-11"
+"no": "2026-12-14"
 },
 "cometiendo-aciertos": {
-"no": "2026-12-11"
+"no": "2026-12-14"
 },
 "concierto-christmas-in-versailles-sonya-yoncheva": {
-"no": "2026-12-11"
+"no": "2026-12-14"
 },
 "directores-en-el-zoco-chema-de-la-pena-presenta-cecilia-una-luz-de-manana": {
-"no": "2026-12-11"
+"no": "2026-12-14"
 },
 "el-bueno-el-feo-y-el-malo": {
 "id": 429,
@@ -4147,7 +4147,7 @@
 "url": "https://www.themoviedb.org/movie/10722"
 },
 "en-la-trastienda-de-la-musica-jeff-buckley-live-in-chicago": {
-"no": "2026-12-11"
+"no": "2026-12-14"
 },
 "gremlins": {
 "id": 1423577,
@@ -4167,7 +4167,7 @@
 "url": "https://www.themoviedb.org/movie/1423577"
 },
 "la-historia-por-venir-la-escucha-del-archivo-en-la-creacion-y-la-investigacion-artistica": {
-"no": "2026-12-11"
+"no": "2026-12-14"
 },
 "las-bicicletas-son-para-el-verano": {
 "id": 82265,
@@ -4280,13 +4280,13 @@
 "url": "https://www.themoviedb.org/movie/1018"
 },
 "pinito-del-oro-a-ras-de-cielo": {
-"no": "2026-12-11"
+"no": "2026-12-14"
 },
 "sesion-de-cortometrajes-el-dia-mas-corto-ed-c-2026": {
-"no": "2026-12-11"
+"no": "2026-12-14"
 },
 "vengadores-doomsday-infinity-vision": {
-"no": "2026-12-11"
+"no": "2026-12-14"
 },
 "el-chico": {
 "id": 10098,
@@ -4677,5 +4677,93 @@
 "poster": "https://image.tmdb.org/t/p/w342/aqkbZqmW7Vwkp9OnidyM1u3CKsF.jpg",
 "fondo": "https://image.tmdb.org/t/p/w780/sqcYhtIl7TZUnbfMDrA8hezhm3b.jpg",
 "url": "https://www.themoviedb.org/movie/189291"
+},
+"bajo-los-techos-de-paris": {
+"id": 54419,
+"titulo": "Bajo los techos de París",
+"original": "Sous les toits de Paris",
+"sinopsis": "En los años 30, bajo los tejados del París, en las buhardillas, viven los bohemios, los pobres, los artistas y los extranjeros. Entre ellos está Albert, un cantante callejero que se ha enamorado de Pola, una inmigrante polaca a la que también persigue Fred, jefe de una banda de gángsters. Albert y Pola viven juntos hasta que a Albert lo encarcelan por un robo que no ha cometido. Louis, su mejor amigo, se hará cargo entonces de la chica. (FILMAFFINITY)",
+"generos": [
+"Drama",
+"Romance"
+],
+"director": [
+"René Clair"
+],
+"reparto": [
+"Albert Préjean",
+"Pola Illéry",
+"Edmond T. Gréville",
+"Bill Bocket",
+"Gaston Modot",
+"Paul Ollivier"
+],
+"estreno": "1930-04-28",
+"duracion": 92,
+"nota": 6.6,
+"poster": "https://image.tmdb.org/t/p/w342/6izhdEkAkqZoA5C2eOu1ckjaHpv.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/ufiS5eOoVdBOzuemG52My8skGO3.jpg",
+"url": "https://www.themoviedb.org/movie/54419"
+},
+"domingo-de-clasicos-bailar-en-la-oscuridad": {
+"no": "2026-12-14"
+},
+"ejecucion-inminente": {
+"id": 10354,
+"titulo": "Ejecución inminente",
+"original": "True Crime",
+"sinopsis": "Steve Everett es un periodista de investigación que tiene serios problemas: es un alcohólico que lleva sólo dos meses sin beber, pero es, sobre todo, un mujeriego impenitente. Este tipo de vida no sólo lo ha desprestigiado profesionalmente, sino que también ha arruinado su matrimonio. Encuentra una inesperada oportunidad de rehabilitación cuando le encargan una entrevista con un condenado a muerte en la víspera de su ejecución. A pesar de ello, decide investigar por su cuenta y ciertos indicios le hacen sospechar que el hombre que va a ser ejecutado es inocente. Sin embargo, dispone de muy poco tiempo para conseguir la información necesaria que haga posible el indulto e impida la ejecución de la sentencia.",
+"generos": [
+"Crimen",
+"Suspense",
+"Misterio",
+"Drama"
+],
+"director": [
+"Clint Eastwood"
+],
+"reparto": [
+"Clint Eastwood",
+"Isaiah Washington",
+"LisaGay Hamilton",
+"James Woods",
+"Denis Leary",
+"Bernard Hill"
+],
+"estreno": "1999-03-19",
+"duracion": 127,
+"nota": 6.5,
+"poster": "https://image.tmdb.org/t/p/w342/68rY8lVr8rSg5Lh0PNyvhxuDWKU.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/891kxjT04dJNMhbsyMOlycO5wAN.jpg",
+"url": "https://www.themoviedb.org/movie/10354"
+},
+"mailin-the-spiral": {
+"no": "2026-12-14"
+},
+"primavera-en-un-pueblo-pequeno-xiaocheng-zhi-chun": {
+"id": 21058,
+"titulo": "Primavera en un pequeño pueblo",
+"original": "小城之春",
+"sinopsis": "Tras ocho años de matrimonio con Liyan -anteriormente rico, pero ahora una sombra de sí mismo tras una larga y ruinosa guerra-, Yuwen apenas hace otra cosa que comprar víveres y medicamentos. Una visita sorpresa de Zhang, amigo de Liyan, revitaliza el hogar, pero también despierta sentimientos y resentimientos reprimidos durante mucho tiempo.",
+"generos": [
+"Drama",
+"Romance"
+],
+"director": [
+"Mu Fei"
+],
+"reparto": [
+"Wei Wei",
+"Yu Shi",
+"Li Wei",
+"Cui Chaoming",
+"Zhang Hongmei"
+],
+"estreno": "1948-02-01",
+"duracion": 94,
+"nota": 7.2,
+"poster": "https://image.tmdb.org/t/p/w342/eCtv3xw44b3eUE2LGTgmfmQopKf.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/cr5fnofjFTKoUwgbyHzeZdkYMz4.jpg",
+"url": "https://www.themoviedb.org/movie/21058"
 }
 }
