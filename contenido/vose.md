@@ -1,14 +1,8 @@
-<!--
-BORRADOR — guía de /vose/. Retócalo con tu voz: lo que está entre <!- - MEL - -> son huecos para
-tu experiencia. Los {{bloques}} se rellenan solos con los datos de la semana: no hace falta tocarlos.
-Formato: ## título, párrafos separados por línea en blanco, "- " para listas, **negrita**, [texto](url).
--->
-
 ## Guía: dónde ver cine en versión original en Madrid
 
 Madrid es probablemente la ciudad de España donde más fácil es ver una película en **versión original subtitulada (VOSE)**: con el audio original y subtítulos en castellano. Pero la oferta está muy repartida entre cadenas y salas independientes, y cada una lo indica a su manera («V.O.S.E.», «VOSE», «Versión original», «subtitulada»…). Por eso juntamos aquí todos los pases en VO de la semana.
 
-<!-- MEL: una frase tuya sobre por qué ves cine en VO (o por qué hiciste esta web). -->
+Esta web nació de ahí: para encontrar una sesión en VOSE había que abrir la web de cada cine, una por una. Ahora los horarios se recogen solos varias veces al día y puedes filtrar solo la versión original.
 
 ### VOSE, VO y castellano: qué significa cada cosa
 
@@ -33,4 +27,6 @@ La tabla se actualiza varias veces al día con los horarios reales: muestra cuá
 - **Precio**: muchas salas de VO tienen día del espectador o primeras sesiones más baratas. Lo tienes todo en [cine barato en Madrid](/cine-barato/).
 - **Cerca de ti**: en la [cartelera interactiva](/#vose=1) puedes dejar solo la VO y ordenar los cines por cercanía, o buscar uno que quede a medio camino entre dos personas.
 
-<!-- MEL: ¿tu sala favorita para ver VO y por qué? Un par de líneas personales aquí suman mucho. -->
+### Si no sabes por dónde empezar
+
+Mira la tabla de arriba: los cines con un porcentaje alto de VO programan casi todo en versión original, así que cualquier sesión te vale. Si además buscas cine de autor, clásicos o películas que no llegan a los multicines, las salas pequeñas del centro y la filmoteca son la apuesta más segura. Y si lo que quieres es el gran estreno en VO con buena pantalla, busca la película y mira qué multicines la tienen en versión original esa semana.

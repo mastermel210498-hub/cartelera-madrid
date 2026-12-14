@@ -1,15 +1,8 @@
-<!--
-BORRADOR — página nueva /cines/ (todos los cines por zona). Retócalo con tu voz.
-{{cines_por_zona}} se rellena solo: cada cine con lo que proyecta esta semana.
--->
-
 ## Cómo elegir cine en Madrid
 
 En Madrid y su área metropolitana conviven dos tipos de cine muy distintos. Los **multicines** de las grandes cadenas, muchos en centros comerciales, tienen muchas salas, los grandes estrenos y formatos especiales. Las **salas independientes y culturales**, casi todas en el centro, programan más cine de autor, clásicos, ciclos y casi siempre versión original.
 
-<!-- MEL: ¿qué tipo de cine eres tú? Una línea personal aquí. -->
-
-Para elegir, nos fijaríamos en tres cosas:
+Para elegir, conviene fijarse en tres cosas:
 
 - **Versión original**: si la buscas, el centro es la apuesta segura. La página de [cine en VOSE](/vose/) te dice qué cines tienen más pases en VO esta semana.
 - **Precio**: varía mucho según el día y la hora. Mira [cine barato en Madrid](/cine-barato/) antes de comprar.

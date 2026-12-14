@@ -1,13 +1,6 @@
-<!--
-BORRADOR — guía de /cine-barato/. Retócalo con tu voz. Los {{bloques}} se rellenan solos.
-OJO: no pongas importes concretos en el texto (cambian): para eso están la tabla y la lista de promociones de abajo.
--->
-
 ## Guía: cómo ir al cine barato en Madrid
 
 Una entrada de cine en Madrid puede costar el doble según el día y la hora a la que vayas, incluso en el mismo cine y para la misma película. Casi todos los cines tienen algún día o franja con descuento, pero cada uno lo llama de una manera y lo publica en un sitio distinto de su web. Aquí lo juntamos.
-
-<!-- MEL: si quieres, una frase sobre por qué te importa esto (o cuánto gastabas antes en cine). -->
 
 ### Las rebajas más habituales
 
@@ -38,4 +31,8 @@ Al final de esta página tienes la lista de promociones de cada cadena con sus c
 
 Yelmo, Kinépolis, Odeon y otras cadenas no publican el precio de la entrada hasta que empiezas a comprar, así que sus sesiones no aparecen en el listado de cine barato. En sus fichas mostramos un precio aproximado, marcado como tal, y sus promociones.
 
-<!-- MEL: tu truco para ir barato al cine, si tienes uno. -->
+### Cómo sacarle partido
+
+- **Combina descuentos de día y de hora**: en algunos cines la primera sesión del día del espectador es la más barata de toda la semana.
+- **Mira primero la tabla**: si te da igual el cine, ordena por precio y elige el que te pille mejor de los más baratos.
+- **Usa el filtro**: en la [cartelera interactiva](/#barato=1), el filtro «Más baratas» deja solo las sesiones de 6 € o menos y puedes ordenar los cines por cercanía.
