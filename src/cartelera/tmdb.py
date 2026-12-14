@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import json
 import logging
+import re
 import os
 import unicodedata
 from datetime import date, timedelta
@@ -32,6 +33,37 @@ def _norm(t: str) -> str:
 
 def _sim(a: str, b: str) -> float:
     return SequenceMatcher(None, _norm(a), _norm(b)).ratio()
+
+
+# Emparejamientos a mano cuando la búsqueda elige mal (slug → id de TMDB)
+FORZADOS: dict[str, int] = {
+    "la-tumba-de-las-luciernagas": 12477,  # la de Takahata (1988), no la serie de TV de 2005
+    "dune-parte-1": 438631,
+    "dune-parte-uno": 438631,
+}
+
+_COLAS = re.compile(
+    r"\s*(?:[-–:·]\s*)?(?:\(\s*)?(?:re|re-?estreno|reposici[oó]n|v\.?o\.?s\.?e\.?|vose|v\.?o\.?|"
+    r"versi[oó]n original(?: subtitulada)?|\d{1,2}[ºª]?\s*aniversario|(?<=\()(?:19|20)\d\d)(?:\s*\))?\s*$",
+    re.I)
+
+
+def consulta(titulo: str) -> str:
+    """Título para buscar en TMDB sin las colas de cartelera: "(Re)", "Reestreno", "VOSE",
+    "20 aniversario", "(2026)"… ("The Holiday (Vacaciones) - Reestreno" → "The Holiday (Vacaciones)")."""
+    t = (titulo or "").strip()
+    for _ in range(3):
+        n = _COLAS.sub("", t).strip()
+        if n == t or not n:
+            break
+        t = n
+    return t
+
+
+def anio(titulo: str) -> int | None:
+    """Año entre paréntesis al final del título ("Primavera (2026)") → filtro de la búsqueda."""
+    m = re.search(r"\((19|20)(\d\d)\)\s*$", titulo or "")
+    return int(m.group(1) + m.group(2)) if m else None
 
 
 def elegir(titulo: str, resultados: list[dict], hoy: date | None = None) -> dict | None:
@@ -105,15 +137,31 @@ def enriquecer(data_dir: Path, token: str | None = None, cliente=None) -> dict:
             )
         for p in idx["peliculas"]:
             c = cache.get(p["id"])
-            if c and (c.get("id") or c.get("no") and c["no"] > (hoy - timedelta(days=3)).isoformat()):
+            q = consulta(p["titulo"])
+            forzado = FORZADOS.get(p["id"])
+            if forzado:
+                if c and c.get("id") == forzado:
+                    continue
+            elif c and (c.get("id") or c.get("no") and c["no"] > (hoy - timedelta(days=3)).isoformat()
+                        and c.get("q", p["titulo"]) == q):  # consulta nueva (sin colas): reintentar ya
                 continue
             try:
-                r = cliente.get("/search/movie", params={"query": p["titulo"], "language": "es-ES",
-                                                         "region": "ES", "include_adult": "false"})
-                r.raise_for_status()
-                cand = elegir(p["titulo"], r.json().get("results", []), hoy)
+                if forzado:
+                    cand = {"id": forzado}
+                else:
+                    params = {"query": q, "language": "es-ES", "region": "ES", "include_adult": "false"}
+                    if anio(p["titulo"]):
+                        params["year"] = anio(p["titulo"])
+                    r = cliente.get("/search/movie", params=params)
+                    r.raise_for_status()
+                    cand = elegir(q, r.json().get("results", []), hoy)
+                    if not cand and "year" in params:  # el año puede ser el del pase, no el del estreno
+                        params.pop("year")
+                        r = cliente.get("/search/movie", params=params)
+                        r.raise_for_status()
+                        cand = elegir(q, r.json().get("results", []), hoy)
                 if not cand:
-                    cache[p["id"]] = {"no": hoy.isoformat()}
+                    cache[p["id"]] = {"no": hoy.isoformat(), "q": q}
                     continue
                 d = cliente.get(f"/movie/{cand['id']}", params={"language": "es-ES",
                                                                 "append_to_response": "credits"})
@@ -128,6 +176,20 @@ def enriquecer(data_dir: Path, token: str | None = None, cliente=None) -> dict:
                     break
         cache_f.write_text(json.dumps(cache, ensure_ascii=False, indent=0), "utf-8")
 
+    # Duplicados: slugs con el mismo id de TMDB → uno canónico (alias.json) en índice y sesiones
+    from collections import Counter
+
+    from .alias import aplicar_en_disco, cargar, detectar, guardar
+    ses_por_peli: Counter = Counter()
+    for f in (data_dir / "dias").glob("*.json"):
+        ses_por_peli.update(s["p"] for s in json.loads(f.read_text("utf-8")))
+    hist_f = data_dir / "historico.json"
+    hist = json.loads(hist_f.read_text("utf-8")) if hist_f.exists() else {}
+    alias = detectar(cache, ses_por_peli, hist, cargar(data_dir), hoy)
+    guardar(data_dir, alias, hoy)
+    fusionadas = aplicar_en_disco(data_dir, alias) if alias else 0
+    idx = json.loads(idx_f.read_text("utf-8"))
+
     # Cartel de TMDB (API con atribución) en vez del de la cadena; si TMDB no lo tiene, se queda el de la cadena
     for p in idx["peliculas"]:
         t = cache.get(p["id"]) or {}
@@ -140,4 +202,4 @@ def enriquecer(data_dir: Path, token: str | None = None, cliente=None) -> dict:
     idx_f.write_text(json.dumps(idx, ensure_ascii=False, indent=1), "utf-8")
     con = sum(1 for p in idx["peliculas"] if (cache.get(p["id"]) or {}).get("id"))
     return {"tmdb_nuevos": nuevos, "tmdb_con_ficha": con, "peliculas": len(idx["peliculas"]),
-            "fallos": fallos, "token": bool(token)}
+            "fallos": fallos, "token": bool(token), "fusionadas": fusionadas, "alias": len(alias)}

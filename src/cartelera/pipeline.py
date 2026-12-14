@@ -187,6 +187,10 @@ def escribir(res: Resultado, out_dir: Path) -> dict:
                     peliculas.append(old[s["p"]])
                     ids.add(s["p"])
 
+    # Películas duplicadas (mismo id de TMDB): slug canónico (ver alias.py)
+    from .alias import aplicar, cargar
+    peliculas, sesiones = aplicar(peliculas, sesiones, cargar(out_dir))
+
     por_dia: dict[str, list[dict]] = defaultdict(list)
     for s in sesiones:
         por_dia[s["t"][:10]].append(s)
