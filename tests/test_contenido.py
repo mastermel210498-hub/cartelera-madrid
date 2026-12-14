@@ -1,0 +1,64 @@
+"""Duplicados por TMDB, consultas limpias y texto propio de las fichas (contenido de valor para Google/AdSense)."""
+
+from collections import Counter
+from datetime import date
+
+from cartelera.alias import aplicar, detectar, resolver
+from cartelera.textos import resumen_cine, resumen_peli
+from cartelera.tmdb import FORZADOS, anio, consulta
+
+
+def test_consulta_quita_colas_de_cartelera():
+    assert consulta("The Holiday (Vacaciones) - Reestreno") == "The Holiday (Vacaciones)"
+    assert consulta("Spider-Man: Brand New Day (Re)") == "Spider-Man: Brand New Day"
+    assert consulta("The Holiday (Vacaciones) 20 aniversario") == "The Holiday (Vacaciones)"
+    assert consulta("Amores perros (VOSE)") == "Amores perros"
+    assert consulta("Primavera (2026)") == "Primavera" and anio("Primavera (2026)") == 2026
+    # el año solo se quita entre paréntesis; títulos que son números se quedan
+    assert consulta("Blade Runner 2049") == "Blade Runner 2049" and consulta("1917") == "1917"
+    assert FORZADOS["la-tumba-de-las-luciernagas"] == 12477
+
+
+def test_alias_mismo_tmdb_fusiona_y_conserva_la_url_mas_antigua():
+    tmdb = {"wildwood": {"id": 7}, "wildwood-el-bosque-salvaje": {"id": 7}, "otra": {"id": 8}}
+    hist = {"wildwood": {"primera": "2026-10-22"}, "wildwood-el-bosque-salvaje": {"primera": "2026-11-30"}}
+    alias = detectar(tmdb, Counter({"wildwood-el-bosque-salvaje": 20, "wildwood": 3}), hist, {}, date(2026, 12, 14))
+    assert alias == {"wildwood-el-bosque-salvaje": {"a": "wildwood", "visto": "2026-12-14"}}
+    assert resolver("wildwood-el-bosque-salvaje", alias) == "wildwood"
+    pel = [{"id": "wildwood", "titulo": "Wildwood"},
+           {"id": "wildwood-el-bosque-salvaje", "titulo": "Wildwood (El bosque salvaje)", "poster": "x"}]
+    ses = [{"p": "wildwood", "c": "a", "t": "2026-12-14T18:00"},
+           {"p": "wildwood-el-bosque-salvaje", "c": "a", "t": "2026-12-14T18:00"},  # mismo pase: fuera
+           {"p": "wildwood-el-bosque-salvaje", "c": "b", "t": "2026-12-14T20:00"}]
+    p2, s2 = aplicar(pel, ses, alias)
+    assert p2 == [{"id": "wildwood", "titulo": "Wildwood", "poster": "x"}]
+    assert [(s["p"], s["c"]) for s in s2] == [("wildwood", "a"), ("wildwood", "b")]
+
+
+def _datos():
+    cines = {"a": {"id": "a", "nombre": "Cine A", "lat": 40.42, "lon": -3.70, "zona": "centro"},
+             "b": {"id": "b", "nombre": "Cine B", "lat": 40.43, "lon": -3.70, "zona": "norte"}}
+    pelis = {"x": {"titulo": "Peli X"}, "y": {"titulo": "Peli Y"}}
+    tmdb = {"x": {"generos": ["Drama"]}, "y": {"generos": ["Drama", "Comedia"]}}
+    por_cine = {"a": {"2026-12-14": {"x": [{"p": "x", "t": "2026-12-14T11:00", "v": "VOSE", "pr": 5.5, "px": 1,
+                                            "r": "Matinal"},
+                                           {"p": "x", "t": "2026-12-14T22:00", "v": "VOSE", "pr": 9}],
+                                     "y": [{"p": "y", "t": "2026-12-14T18:00", "s": "2"}]}},
+                "b": {"2026-12-15": {"x": [{"p": "x", "t": "2026-12-15T20:00"}]}}}
+    por_peli = {"x": {"2026-12-14": {"a": por_cine["a"]["2026-12-14"]["x"]}, "2026-12-15": {"b": por_cine["b"]["2026-12-15"]["x"]}},
+                "y": {"2026-12-14": {"a": por_cine["a"]["2026-12-14"]["y"]}}}
+    return cines, pelis, tmdb, por_cine, por_peli
+
+
+def test_resumen_cine_con_datos_de_la_semana():
+    cines, pelis, tmdb, por_cine, por_peli = _datos()
+    h = resumen_cine("a", cines["a"], por_cine["a"], por_peli, pelis, tmdb)
+    assert "2 películas en 3 sesiones" in h and "67 % de los pases (2)" in h
+    assert "matinales desde las 11:00" in h and "Solo aquí" in h and "Peli Y" in h
+
+
+def test_resumen_peli_vose_precio_y_parecidas():
+    cines, pelis, tmdb, por_cine, por_peli = _datos()
+    h = resumen_peli("x", por_peli["x"], cines, pelis, tmdb, por_peli)
+    assert "3 sesiones" in h and "2 cines" in h and "VOSE/VO) la puedes ver en Cine A" in h
+    assert "5,50 € en Cine A (Matinal)" in h and "2 zonas" in h and 'pelicula/y/' in h

@@ -24,7 +24,9 @@ from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 from pathlib import Path
 
+from .alias import cargar as cargar_alias, resolver
 from .precios import APROX, BARATO, PROMOS, promos_de
+from .textos import bloque_cercanos, resumen_cine, resumen_peli
 
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 MESES = ["", "enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
@@ -141,6 +143,20 @@ def pagina(c: dict, titulo: str, descripcion: str, cuerpo: str, ruta: str,
 </body>
 </html>
 """
+
+
+def redirigir(out: Path, url: str, titulo: str) -> None:
+    """Página mínima que manda a la URL buena (GitHub Pages no admite redirecciones 301)."""
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "index.html").write_text(f"""<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>{e(titulo)} | Cartelera Madrid</title>
+<link rel="canonical" href="{e(url)}">
+<meta name="robots" content="noindex, follow">
+<meta http-equiv="refresh" content="0; url={e(url)}">
+</head><body><p>Esta página se ha movido a <a href="{e(url)}">{e(titulo)}</a>.</p>
+<script>location.replace({json.dumps(url)})</script></body></html>
+""", "utf-8")
 
 
 def iconos(raiz: str) -> str:
@@ -414,6 +430,7 @@ def generar(docs: Path) -> dict:
         cuerpo = f"""{nav}<article class="card ficha">{poster}<div>
 <h2>{e(p['titulo'])}: horarios en cines de Madrid</h2><p class="meta">{e(meta_txt)}</p>
 {info}
+{resumen_peli(pid, porDia, cines, pelis, tmdb, por_peli)}
 <h3 class="titulo-horarios">Dónde verla en Madrid</h3>
 <p>Dónde ver <strong>{e(p['titulo'])}</strong> en Madrid hoy y esta semana. Pulsa una hora para ir a la compra de
 entradas en la web del cine.</p>
@@ -447,8 +464,15 @@ entradas en la web del cine.</p>
         urls.append(f"pelicula/{pid}/")
 
     # Películas que ya no están en cartelera: la URL sigue viva 60 días (no perder posicionamiento)
+    alias = cargar_alias(data)
     for pid, h in hist.items():
         if pid in por_peli:
+            continue
+        destino = resolver(pid, alias)
+        if destino != pid:  # duplicado fusionado: la URL vieja lleva a la buena
+            redirigir(docs / "pelicula" / pid, f"https://{c['dominio']}/pelicula/{destino}/",
+                      pelis.get(destino, {}).get("titulo") or h["titulo"])
+            noindex.add(f"pelicula/{pid}/")
             continue
         nav, bc = migas(c, [("Películas", ""), (h["titulo"], f"pelicula/{pid}/")], "../../")
         cuerpo = f"""{nav}<article class="card ficha"><div>
@@ -469,6 +493,7 @@ La vimos en cartelera por última vez el {e(fecha_larga(h['ultima']))}.</p>
         noindex.add(f"pelicula/{pid}/")
 
     # ---- cines
+    con_datos = {cid for cid in cines if por_cine.get(cid)}
     for cid, cine in cines.items():
         porDia = por_cine.get(cid, {})
         zona = ZONAS.get(cine.get("zona", ""), ("", "Madrid", ""))[1]
@@ -481,7 +506,8 @@ La vimos en cartelera por última vez el {e(fecha_larga(h['ultima']))}.</p>
 <p class="meta">{e(cine['cadena'])} · {e(loc)}</p>
 <p>Consulta la cartelera y los horarios de {e(cine['nombre'])} directamente en
 <a href="{e(web)}" rel="noopener" target="_blank">la web de {e(cine['cadena'])} ↗</a>.</p>{aprox_cine(cid)}{promos_html(promos_de(cid, cine['cadena']))}
-<p>Otros cines cerca: <a href="../../zona/{e(cine.get('zona', ''))}/">cines en {e(zona)}</a>.</p></div></article>"""
+{bloque_cercanos(cid, cines, "../../", con_datos)}
+<p>Más cines: <a href="../../zona/{e(cine.get('zona', ''))}/">cines en {e(zona)}</a>.</p></div></article>"""
             desc = f"Cartelera y horarios de {cine['nombre']} ({cine['cadena']}) en {loc}."
             evs = []
         else:
@@ -505,7 +531,9 @@ La vimos en cartelera por última vez el {e(fecha_larga(h['ultima']))}.</p>
 <p class="meta">{e(cine['cadena'])} · {e(loc)} · {npel} películas · <a href="{e(web)}" rel="noopener" target="_blank">web del cine ↗</a></p>
 {promos_html(promos_de(cid, cine['cadena']))}
 {''.join(bloques)}
-<p>Otros cines cerca: <a href="../../zona/{e(cine.get('zona', ''))}/">cines en {e(zona)}</a>.</p></div></article>"""
+{resumen_cine(cid, cine, porDia, por_peli, pelis, tmdb)}
+{bloque_cercanos(cid, cines, "../../", con_datos)}
+<p>Más cines: <a href="../../zona/{e(cine.get('zona', ''))}/">cines en {e(zona)}</a>.</p></div></article>"""
             evs = [(x, pelis[pid], cine) for d in porDia.values() for pid, ss in d.items() for x in ss]
         teatro = {"@context": "https://schema.org", "@type": "MovieTheater", "name": cine["nombre"],
                   "url": f"https://{c['dominio']}/cine/{cid}/",

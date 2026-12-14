@@ -1,0 +1,212 @@
+"""Texto propio de las fichas, calculado con los datos de la semana.
+
+Las fichas eran casi sólo horarios (70-160 palabras): Google las rastrea pero no las indexa y
+AdSense las ve como contenido de poco valor. Aquí se redacta, para cada cine y cada película,
+un resumen que no existe en ningún otro sitio: cuántas películas y pases hay, cuánto VOSE, a qué
+horas, qué se ve sólo allí, qué cines quedan cerca, dónde es más barata… Todo sale de los datos;
+nada se inventa (sin direcciones ni metro escritos a mano).
+"""
+
+from __future__ import annotations
+
+import html
+from collections import Counter
+from math import asin, cos, radians, sin, sqrt
+
+DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
+
+
+def e(s: object) -> str:
+    return html.escape(str(s or ""), quote=True)
+
+
+def km(a: dict, b: dict) -> float:
+    la1, lo1, la2, lo2 = map(radians, (a["lat"], a["lon"], b["lat"], b["lon"]))
+    h = sin((la2 - la1) / 2) ** 2 + cos(la1) * cos(la2) * sin((lo2 - lo1) / 2) ** 2
+    return 6371 * 2 * asin(sqrt(h))
+
+
+def km_txt(d: float) -> str:
+    return f"{round(d * 1000, -1):.0f} m" if d < 1 else f"{d:.1f} km".replace(".", ",")
+
+
+def lista(xs: list[str], y: str = "y") -> str:
+    xs = [x for x in xs if x]
+    return xs[0] if len(xs) == 1 else f"{', '.join(xs[:-1])} {y} {xs[-1]}" if xs else ""
+
+
+def plural(n: int, uno: str, varios: str) -> str:
+    return f"{n} {uno if n == 1 else varios}"
+
+
+def es_vo(s: dict) -> bool:
+    return s.get("v") in ("VOSE", "VO")
+
+
+def cercanos(cid: str, cines: dict[str, dict], n: int = 4, con_datos: set[str] | None = None) -> list[tuple[dict, float]]:
+    yo = cines[cid]
+    if yo.get("lat") is None:
+        return []
+    otros = [(x, km(yo, x)) for k, x in cines.items() if k != cid and x.get("lat") is not None]
+    if con_datos is not None:  # primero los que tienen horarios
+        otros.sort(key=lambda t: (t[0]["id"] not in con_datos, t[1]))
+        otros = sorted(otros[: n * 3], key=lambda t: t[1])
+    else:
+        otros.sort(key=lambda t: t[1])
+    return otros[:n]
+
+
+def mapa_url(x: dict) -> str:
+    return f"https://www.openstreetmap.org/?mlat={x['lat']}&mlon={x['lon']}#map=17/{x['lat']}/{x['lon']}"
+
+
+def bloque_cercanos(cid: str, cines: dict[str, dict], raiz: str, con_datos: set[str]) -> str:
+    cer = cercanos(cid, cines, 4, con_datos)
+    if not cer:
+        return ""
+    lis = "".join(f'<li><a href="{raiz}cine/{e(x["id"])}/">{e(x["nombre"])}</a> <small class="muted">a {km_txt(d)}'
+                  f'{" · solo enlace a su web" if x["id"] not in con_datos else ""}</small></li>' for x, d in cer)
+    yo = cines[cid]
+    return (f'<h3>Cines cerca de {e(yo["nombre"])}</h3><ul class="cercanos">{lis}</ul>'
+            f'<p><a href="{e(mapa_url(yo))}" rel="noopener" target="_blank">Ver {e(yo["nombre"])} en el mapa ↗</a> '
+            f'<small class="muted">(OpenStreetMap: cómo llegar en transporte público o andando)</small></p>')
+
+
+def resumen_cine(cid: str, cine: dict, por_dia: dict[str, dict[str, list]], por_peli: dict,
+                 pelis: dict[str, dict], tmdb: dict[str, dict], raiz: str = "../../") -> str:
+    """Párrafos «Esta semana en …» para la ficha de un cine con sesiones."""
+    ses = [s for d in por_dia.values() for ss in d.values() for s in ss]
+    if not ses:
+        return ""
+    nom = e(cine["nombre"])
+    pids = Counter(s["p"] for s in ses)
+    npel, nses = len(pids), len(ses)
+    nvo = sum(1 for s in ses if es_vo(s))
+    ndias = len(por_dia)
+    out = [f"<p>Esta semana <strong>{nom}</strong> proyecta {plural(npel, 'película', 'películas')} en "
+           f"{plural(nses, 'sesión', 'sesiones')} repartidas en {plural(ndias, 'día', 'días')}."]
+    if nvo == nses:
+        out.append(" Todas las sesiones son en versión original (VO o VOSE), así que es una buena opción si buscas cine sin doblar.")
+    elif nvo:
+        pct = round(100 * nvo / nses)
+        pel_vo = sorted({pelis[s["p"]]["titulo"] for s in ses if es_vo(s)})
+        out.append(f" El {pct} % de los pases ({nvo}) son en versión original"
+                   + (f": {e(lista(pel_vo[:4]))}{' y otras' if len(pel_vo) > 4 else ''}." if pel_vo else "."))
+    else:
+        out.append(" Esta semana no tiene sesiones en versión original: todas son en castellano.")
+    out.append("</p>")
+
+    horas = sorted(s["t"][11:16] for s in ses)
+    primeras = Counter(min(s["t"][11:16] for ss in d.values() for s in ss) for d in por_dia.values())
+    ultimas = Counter(max(s["t"][11:16] for ss in d.values() for s in ss) for d in por_dia.values())
+    p = [f"<p>La primera sesión suele ser a las {primeras.most_common(1)[0][0]} y la última a las "
+         f"{ultimas.most_common(1)[0][0]}"]
+    if horas[0] < "13:00":
+        p.append(f" (hay matinales desde las {horas[0]})")
+    finde = sum(1 for d in por_dia for ss in por_dia[d].values() for _ in ss if _es_finde(d))
+    if finde and ndias >= 5:
+        p.append(f"; el fin de semana concentra {plural(finde, 'pase', 'pases')}")
+    p.append(".")
+    salas = {s.get("s") for s in ses if s.get("s")}
+    if len(salas) > 1:
+        p.append(f" Las sesiones se reparten en {len(salas)} salas.")
+    eventos = Counter(ev for s in ses for ev in s.get("e", []))
+    if eventos:
+        p.append(f" Además hay {plural(sum(eventos.values()), 'sesión especial', 'sesiones especiales')} "
+                 f"({e(lista([k.lower() for k, _ in eventos.most_common(3)]))}); las tienes todas en "
+                 f'<a href="{raiz}especiales/">sesiones especiales</a>.')
+    p.append("</p>")
+    out += p
+
+    top = [pid for pid, _ in pids.most_common(5)]
+    lis = "".join(f'<li><a href="{raiz}pelicula/{e(pid)}/">{e(pelis[pid]["titulo"])}</a> '
+                  f'<small class="muted">{plural(pids[pid], "pase", "pases")}</small></li>' for pid in top)
+    out.append(f"<h3>Lo más programado en {nom}</h3><ol class=\"mas-programadas\">{lis}</ol>")
+
+    solo = sorted(pelis[pid]["titulo"] for pid in pids
+                  if {c for dd in por_peli.get(pid, {}).values() for c in dd} == {cid})
+    if solo:
+        out.append(f"<p><strong>Solo aquí</strong> (de los cines que seguimos en Madrid): "
+                   f"{e(lista(solo[:8]))}{' y más' if len(solo) > 8 else ''}.</p>")
+    gen = Counter(g for pid in pids for g in (tmdb.get(pid) or {}).get("generos", [])[:2])
+    if len(gen) >= 2:
+        out.append(f"<p>Por géneros, predominan {e(lista([g.lower() for g, _ in gen.most_common(3)]))}.</p>")
+    return f'<section class="resumen"><h3>Esta semana en {nom}</h3>{"".join(out)}</section>'
+
+
+def _es_finde(iso: str) -> bool:
+    from datetime import date
+    return date.fromisoformat(iso).weekday() >= 5
+
+
+def resumen_peli(pid: str, por_dia: dict[str, dict[str, list]], cines: dict[str, dict], pelis: dict[str, dict],
+                 tmdb: dict[str, dict], por_peli: dict, raiz: str = "../../") -> str:
+    """«En Madrid esta semana»: dónde hay más pases, VOSE, precios, horarios y películas parecidas."""
+    ses = [(cid, s) for d in por_dia.values() for cid, ss in d.items() for s in ss]
+    if not ses:
+        return ""
+    tit = e(pelis[pid]["titulo"])
+    por_cine = Counter(cid for cid, _ in ses)
+    ncin = len(por_cine)
+    out = [f"<p>Esta semana hay {plural(len(ses), 'sesión', 'sesiones')} de <strong>{tit}</strong> en "
+           f"{plural(ncin, 'cine', 'cines')} de Madrid"]
+    if ncin > 1:
+        top = [cines[c]["nombre"] for c, _ in por_cine.most_common(3)]
+        out.append(f"; donde más se proyecta es en {e(lista(top))}")
+    out.append(".")
+    vo_cines = sorted({cines[c]["nombre"] for c, s in ses if es_vo(s)})
+    if vo_cines and len(vo_cines) == ncin:
+        out.append(" Todas las sesiones son en versión original.")
+    elif vo_cines:
+        out.append(f" En versión original (VOSE/VO) la puedes ver en {e(lista(vo_cines[:5]))}"
+                   f"{' y otros' if len(vo_cines) > 5 else ''}.")
+    else:
+        out.append(" Esta semana no hay pases en versión original.")
+    out.append("</p>")
+
+    horas = sorted(s["t"] for _, s in ses)
+    temprano, tarde = horas[0], horas[-1]
+    p = [f"<p>El pase más temprano es el {DIAS[_wd(temprano)]} a las {temprano[11:16]}"
+         f" y el más tardío, el {DIAS[_wd(tarde)]} a las {tarde[11:16]}."]
+    exactos = [(s["pr"], cid, s) for cid, s in ses if s.get("pr") is not None and not s.get("pa")]
+    if exactos:
+        pr, cid, s = min(exactos, key=lambda t: (t[0], t[2]["t"]))
+        if pr == 0:
+            p.append(f" Hay pases gratis en {e(cines[cid]['nombre'])}.")
+        else:
+            reb = f" ({e(s['r'])})" if s.get("r") else ""
+            p.append(f" La entrada más barata con precio publicado es de {_eur(pr)} en {e(cines[cid]['nombre'])}{reb}.")
+    zonas = Counter(cines[c].get("zona") for c in por_cine if cines[c].get("zona"))
+    if len(zonas) > 1:
+        p.append(f" Se puede ver en {plural(len(zonas), 'zona', 'zonas')} distintas de Madrid, así que es fácil encontrar un cine cerca.")
+    p.append("</p>")
+    out += p
+
+    # Parecidas: mismas cosas de TMDB (género) que están en cartelera esta semana
+    gens = set((tmdb.get(pid) or {}).get("generos", [])[:2])
+    if gens:
+        cands = []
+        for otro in por_peli:
+            if otro == pid:
+                continue
+            g2 = set((tmdb.get(otro) or {}).get("generos", []))
+            comun = len(gens & g2)
+            if comun:
+                n = sum(len(ss) for d in por_peli[otro].values() for ss in d.values())
+                cands.append((-comun, -n, pelis[otro]["titulo"], otro))
+        cands.sort()
+        if cands:
+            lis = " · ".join(f'<a href="{raiz}pelicula/{e(o)}/">{e(t)}</a>' for _, _, t, o in cands[:6])
+            out.append(f"<h3>Si te interesa {tit}, también en cartelera</h3>"
+                       f"<p>Otras películas de {e(lista([g.lower() for g in sorted(gens)], 'o'))} en los cines de Madrid "
+                       f"esta semana: {lis}.</p>")
+    return f'<section class="resumen"><h3>{tit} en Madrid esta semana</h3>{"".join(out)}</section>'
+
+
+def _wd(t: str) -> int:
+    from datetime import date
+    return date.fromisoformat(t[:10]).weekday()
+
+
+def _eur(x: float) -> str:
+    return (f"{x:.2f}".replace(".", ",") if x % 1 else f"{x:.0f}") + " €"
