@@ -64,7 +64,9 @@ ACTIVAS: dict[str, type[Scraper]] = {
 # Cinesa: Cloudflare bloquea al runner; desde una IP española sale bien (750 pases en 2 días, 7-dic)
 # y su robots.txt lo permite (Allow: /). Kinépolis y Odeon dan 403 al cliente automático también
 # desde una IP española (bloqueo por huella de bot, no por IP): siguen en SOLO_ENLACE.
-SOLO_LOCAL: set[str] = {"yelmo", "berlanga", "verdi", "cinesa"}
+# Zoco: desde el 13-dic el runner recibe un 200 sin cartelera ni eventos (hosting LiteSpeed); con
+# navegador y desde España la web sale entera (14-dic).
+SOLO_LOCAL: set[str] = {"yelmo", "berlanga", "verdi", "cinesa", "zoco"}
 CADENAS_LOCALES: set[str] = {TODAS[k].cadena for k in SOLO_LOCAL}
 
 # Lo que ejecuta `cartelera` sin -c (es decir, Actions)
