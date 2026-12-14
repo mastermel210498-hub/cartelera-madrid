@@ -70,6 +70,16 @@ def detectar(tmdb: dict, sesiones_por_peli: Counter, historico: dict, alias: dic
         for p in pids:
             if p != canon:
                 nuevo[p] = {"a": canon, "visto": alias.get(p, {}).get("visto", hoy_s)}
+    # Respaldo para variantes sin ficha de TMDB: "oro-sin-ley-el-peso-de-la-libertad" o
+    # "vengadores-doomsday-infinity-vision" → la película con ficha cuyo slug es su prefijo más largo.
+    # El prefijo ha de tener 2+ palabras para no pegar títulos cortos ("up", "her") a otros.
+    con_id = sorted((p for p, t in tmdb.items() if t.get("id")), key=len, reverse=True)
+    for pid, t in tmdb.items():
+        if t.get("id") or pid in nuevo:
+            continue
+        base = next((c for c in con_id if "-" in c and pid.startswith(c + "-")), None)
+        if base:
+            nuevo[pid] = {"a": resolver(base, nuevo), "visto": alias.get(pid, {}).get("visto", hoy_s)}
     for p, v in alias.items():  # alias viejos sin ficha de TMDB ya: se quedan (redirección)
         if p not in nuevo and not any(p in g for g in grupos.values() if len(g) > 1):
             nuevo[p] = v
