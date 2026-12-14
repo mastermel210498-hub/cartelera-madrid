@@ -63,3 +63,19 @@ def test_jsonld_lleva_precio_solo_si_es_oficial():
     assert ev["offers"]["price"] == "5.40" and ev["offers"]["priceCurrency"] == "EUR"
     (ev,) = eventos_ld([({**base, "pr": 12.4, "pa": 1}, p, cine)], c)
     assert "price" not in ev["offers"]  # el aproximado no se declara como precio
+
+
+def test_pagina_sin_cartel_usa_og_generica_y_favicon_real():
+    from cartelera import sitio
+    c = {"dominio": "carteleramadrid.es", "adsense": ""}
+    h = sitio.pagina(c, "T", "D", "<p>x</p>", "zona/centro/", raiz="../../")
+    assert 'og:image" content="https://carteleramadrid.es/og.png"' in h
+    assert "summary_large_image" in h
+    assert 'href="../../favicon.ico"' in h and "data:image/svg" not in h
+
+
+def test_404_noindex_sin_anuncios_y_rutas_absolutas():
+    from cartelera import sitio
+    h = sitio.pagina_404({"dominio": "carteleramadrid.es", "adsense": "ca-pub-1"})
+    assert "noindex" in h and "adsbygoogle" not in h
+    assert 'href="/styles.css"' in h and 'href="/favicon.ico"' in h
