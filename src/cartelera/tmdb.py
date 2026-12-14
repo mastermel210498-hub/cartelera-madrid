@@ -191,8 +191,11 @@ def enriquecer(data_dir: Path, token: str | None = None, cliente=None) -> dict:
     idx = json.loads(idx_f.read_text("utf-8"))
 
     # Cartel de TMDB (API con atribución) en vez del de la cadena; si TMDB no lo tiene, se queda el de la cadena
+    canonicas = {v["a"] for v in alias.values()}
     for p in idx["peliculas"]:
         t = cache.get(p["id"]) or {}
+        if p["id"] in canonicas and t.get("titulo"):  # película fusionada: título de TMDB (estable entre runs)
+            p["titulo"] = t["titulo"]
         if t.get("poster"):
             p["poster"] = t["poster"]
         if t.get("duracion") and not p.get("duracion"):
