@@ -31,3 +31,17 @@
 .fuente { font-size: .75rem; color: var(--muted); }
 .titulo-horarios { color: var(--txt) !important; font-size: 1.05rem !important; margin-top: 1.4rem !important; }
 .pie .tmdb { font-size: .72rem; }
+/* Guías (contenido/*.md) y tablas con datos de la semana */
+.guia { line-height: 1.6; max-width: 760px; }
+.guia p, .guia li { font-size: .98rem; }
+.guia li { margin: .25rem 0; }
+.saltar { font-size: .85rem; }
+.datos-semana { width: 100%; border-collapse: collapse; font-size: .85rem; margin: .6rem 0 1rem; display: block; overflow-x: auto; }
+.datos-semana caption { text-align: left; color: var(--muted); font-size: .8rem; padding-bottom: .3rem; }
+.datos-semana th, .datos-semana td { text-align: left; padding: .35rem .5rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+.datos-semana th { color: var(--muted); font-weight: 600; }
+.datos-semana td:nth-child(n+2) { white-space: nowrap; }
+.datos-semana td:last-child { white-space: normal; }
+@media (max-width: 700px) { .datos-semana { font-size: .78rem; } .datos-semana th, .datos-semana td { padding: .3rem .3rem; } }
+.estrenos-destacados { padding-left: 1.1rem; }
+.estrenos-destacados li { margin: .6rem 0; }

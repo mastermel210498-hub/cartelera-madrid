@@ -26,6 +26,8 @@ from pathlib import Path
 
 from .alias import cargar as cargar_alias, resolver
 from .precios import APROX, BARATO, PROMOS, promos_de
+from .guias import cines_por_zona, estrenos_destacados, markdown as md, tabla_cines_vose, tabla_rebajas
+from .guias import cargar as cargar_guias
 from .textos import bloque_cercanos, resumen_cine, resumen_peli
 
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
@@ -189,7 +191,7 @@ def pie(raiz: str) -> str:
     return f"""<footer class="muted pie">
 <nav><a href="{raiz}">Cartelera</a> · <a href="{raiz}vose/">Cine en VOSE</a> ·
 <a href="{raiz}especiales/">Sesiones especiales</a> · <a href="{raiz}cine-barato/">Cine barato</a> ·
-<a href="{raiz}estrenos/">Estrenos</a> ·
+<a href="{raiz}estrenos/">Estrenos</a> · <a href="{raiz}cines/">Todos los cines</a> ·
 <a href="{raiz}sobre/">Sobre el proyecto</a> ·
 <a href="{raiz}aviso-legal/">Aviso legal</a> · <a href="{raiz}privacidad/">Privacidad</a> ·
 <a href="{raiz}cookies/">Cookies</a></nav>
@@ -594,10 +596,28 @@ esta semana, o usa la <a href="../../">cartelera interactiva</a> para ordenarlos
         f'<li><a href="../pelicula/{e(pid)}/"><strong>{e(pelis[pid]["titulo"])}</strong></a> — en '
         f'{len({cid for d in por_peli[pid].values() for cid in d})} cines desde el {e(fecha_larga(hist[pid]["primera"]))}</li>'
         for pid in nuevos)
+    guias = cargar_guias(docs.parent / "contenido")
+    bloques_guia = {
+        "tabla_cines_vose": tabla_cines_vose(por_cine, cines, ZONAS),
+        "tabla_rebajas": tabla_rebajas(por_cine, cines),
+        "estrenos_destacados": estrenos_destacados(nuevos, por_peli, pelis, tmdb),
+        "cines_por_zona": cines_por_zona(cines, por_cine, ZONAS),
+    }
+
+    def guia(ruta: str, raiz: str = "../", saltar: bool = True) -> str:
+        if ruta not in guias:
+            return ""
+        txt = f'<section class="guia">{md(guias[ruta], bloques_guia, raiz)}</section>'
+        if not saltar:
+            return txt
+        return (f'<p class="saltar"><a href="#horarios">Ir directamente a los horarios ↓</a></p>'
+                f'{txt}<h3 id="horarios" class="titulo-horarios">Horarios</h3>')
+
     nav, bc = migas(c, [("Estrenos de la semana", "estrenos/")], "../")
     cuerpo = f"""{nav}<article class="card ficha"><div><h2>Estrenos de cine en Madrid esta semana</h2>
 <p>Películas que llegan o han llegado esta semana a los cines de Madrid{f": {len(nuevos)} novedades" if nuevos else ""}.
 Entra en cada una para ver dónde y a qué hora se proyecta.</p>
+{guia("estrenos")}
 {f'<ul class="lista-cines">{items}</ul>' if nuevos else '<p>Esta semana todavía no hemos detectado estrenos. Vuelve en unos días o mira <a href="../">la cartelera de hoy</a>.</p>'}
 </div></article>"""
     out = docs / "estrenos"
@@ -647,7 +667,7 @@ Entra en cada una para ver dónde y a qué hora se proyecta.</p>
 para los próximos días, agrupadas por día y película: {p_vose} películas y {n_vose} pases. Ideal si buscas ver una
 película con su audio original sin tener que mirar cine por cine.</p>
 <p>¿Prefieres filtrar por hora, por cine o por cercanía? Usa la <a href="../#vose=1">cartelera interactiva con el
-filtro «Sólo VOSE/VO»</a>.</p>{vose_html or "<p>No hay sesiones en VOSE estos días.</p>"}""",
+filtro «Sólo VOSE/VO»</a>.</p>{guia("vose")}{vose_html or "<p>No hay sesiones en VOSE estos días.</p>"}""",
             n_vose > 0,
         ),
         "especiales": (
@@ -681,11 +701,23 @@ carnés, socios o mayores aparte). Tenemos en cuenta los festivos de Madrid, per
 cine antes de comprar. Cines con precio: {e(", ".join(cines_con_precio)) or "—"}. Yelmo, Kinépolis, Odeon y otras
 cadenas no publican el precio fuera de la compra, así que aquí no aparecen sus sesiones: mira abajo sus promociones.</p>
 <p>¿Quieres verlo por hora o cerca de ti? Usa la <a href="../#barato=1">cartelera con el filtro «Más baratas»</a>.</p>
+{guia("cine-barato")}
 {barato_html or "<p>No hay sesiones baratas estos días.</p>"}
 <h3>Promociones de las cadenas</h3>
 <p>Descuentos que no podemos poner sesión a sesión porque son sólo en taquilla, para socios (registro gratuito) o
 para colectivos. Revisados a mano; confirma las condiciones en cada enlace.</p>{promos_cadenas}""",
         n_barato > 0,
+    )
+    n_cines_datos = sum(1 for x in cines.values() if por_cine.get(x["id"]))
+    tematicas["cines"] = (
+        "Cines de Madrid por zona: cuáles hay, qué ponen y cómo elegir | Cartelera Madrid",
+        f"Los {len(cines)} cines de Madrid y alrededores que seguimos, por zona: qué proyectan esta semana, "
+        f"cuáles tienen versión original y cómo llegar.",
+        f"""<h2>Cines de Madrid por zona</h2>
+<p>Los {len(cines)} cines de Madrid y alrededores que seguimos ({n_cines_datos} con horarios esta semana),
+agrupados por zona. Entra en cada uno para ver su cartelera, precios y cines cercanos.</p>
+{guia("cines", saltar=False) or f'<section class="guia">{bloques_guia["cines_por_zona"]}</section>'}""",
+        True,
     )
     for ruta, (titulo, desc, cuerpo, con_ads) in tematicas.items():
         out = docs / ruta
