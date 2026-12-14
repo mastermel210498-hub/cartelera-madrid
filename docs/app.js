@@ -397,8 +397,9 @@ function limitarFilas(raiz) {
     caja.querySelector(":scope > .mas-pases")?.remove();
     const pases = [...caja.children];
     pases.forEach((el) => { el.hidden = false; });
+    caja.classList.add("midiendo"); // se mide con salto de línea; fuera de aquí la fila no salta
     const filas = [...new Set(pases.map((el) => el.offsetTop))];
-    if (filas.length <= FILAS_PASES) return;
+    if (filas.length <= FILAS_PASES) { caja.classList.remove("midiendo"); return; }
     const ultima = filas[FILAS_PASES - 1];
     const btn = document.createElement("button");
     btn.type = "button"; btn.className = "mas-pases";
@@ -416,13 +417,18 @@ function limitarFilas(raiz) {
       if (btn.offsetTop <= ultima || visibles === 1) break;
       pases[--visibles].hidden = true;
     }
+    caja.classList.remove("midiendo");
   });
 }
-let tRedim = null;
-addEventListener("resize", () => {
+// Recalcular si cambia el ancho (ventana, barra de scroll, anuncios que se cargan después…)
+let tRedim = null, anchoPrevio = 0;
+new ResizeObserver(([e]) => {
+  const w = Math.round(e.contentRect.width);
+  if (w === anchoPrevio) return;
+  anchoPrevio = w;
   clearTimeout(tRedim);
-  tRedim = setTimeout(() => limitarFilas($("#resultados")), 150);
-});
+  tRedim = setTimeout(() => limitarFilas($("#resultados")), 100);
+}).observe($("#resultados"));
 // Al abrir «Ver N cines más», recortar también esas filas
 document.addEventListener("toggle", (e) => {
   if (e.target.matches?.(".mas-cines") && e.target.open) limitarFilas(e.target);
