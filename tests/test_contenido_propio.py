@@ -22,3 +22,10 @@ def test_intro_portada():
     assert "Peli A</a> (drama), con 4 pases en 1 cine" in html
     assert "la más barata, a 5,40 € en Cine Uno" in html
     assert intro_portada({}, {}, {}, {}, []) == ""
+
+
+def test_goatcounter_solo_con_codigo_valido():
+    from cartelera.sitio import goatcounter_tag
+    assert goatcounter_tag({"goatcounter": ""}) == ""
+    assert goatcounter_tag({"goatcounter": "mal código<script>"}) == ""
+    assert 'data-goatcounter="https://carteleramadrid.goatcounter.com/count"' in goatcounter_tag({"goatcounter": "carteleramadrid"})
