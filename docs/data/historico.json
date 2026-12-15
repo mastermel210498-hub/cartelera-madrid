@@ -23,7 +23,7 @@
 "wild-horse-nine": {
 "primera": "2026-11-16",
 "titulo": "Wild horse nine",
-"ultima": "2026-12-17",
+"ultima": "2026-12-21",
 "poster": "https://image.tmdb.org/t/p/w342/bLDrHn76oiNYiELv1qw3Tfdkqc8.jpg"
 },
 "el-gato-con-sombrero": {
@@ -248,7 +248,7 @@
 "el-mal-padre": {
 "primera": "2026-11-17",
 "titulo": "El mal padre",
-"ultima": "2026-12-17",
+"ultima": "2026-12-21",
 "poster": "https://image.tmdb.org/t/p/w342/6mkvrIjJ7913uXrUuTpaER7cijQ.jpg"
 },
 "dersu-uzala-el-cazador": {
@@ -1433,7 +1433,7 @@
 "2-2": {
 "primera": "2026-12-11",
 "titulo": "2+2",
-"ultima": "2026-12-16",
+"ultima": "2026-12-17",
 "poster": "https://media.pillalas.com/imagenes/b043e232806371dee3d56723ab222bff1f4648278b17b67b4b5277d5.jpg"
 },
 "salen-las-lobas": {
@@ -1575,7 +1575,7 @@
 "cartas-de-estado": {
 "primera": "2026-12-11",
 "titulo": "Cartas de estado",
-"ultima": "2026-12-17",
+"ultima": "2026-12-21",
 "poster": "https://image.tmdb.org/t/p/w342/r7bPLdUvv1q8NPz4Ddl6gINi0wk.jpg"
 },
 "the-holiday-vacaciones-reestreno": {
@@ -2049,5 +2049,11 @@
 "titulo": "Los que se quedan",
 "ultima": "2026-12-21",
 "poster": "https://image.tmdb.org/t/p/w342/zHXjxnSWfQ4O4B68inSlnesINyk.jpg"
+},
+"ciclo-de-arte-ester-arconada-presenta-tiziano-el-imperio-del-color": {
+"primera": "2026-12-21",
+"titulo": "CICLO DE ARTE. ESTER ARCONADA presenta: «Tiziano, el imperio del color»",
+"ultima": "2026-12-21",
+"poster": "https://cineszocomajadahonda.org/wp-content/uploads/titian_the_empire_of_color-333663823-large.jpg"
 }
 }
