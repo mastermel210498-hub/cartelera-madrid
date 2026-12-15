@@ -30,6 +30,7 @@ from .alias import cargar as cargar_alias, resolver
 from .precios import APROX, BARATO, PROMOS, promos_de
 from .guias import cines_por_zona, estrenos_destacados, markdown as md, tabla_cines_vose, tabla_rebajas
 from .guias import cargar as cargar_guias
+from . import carteles
 from .textos import bloque_cercanos, descripcion_peli, resumen_cine, resumen_peli
 
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
@@ -92,8 +93,7 @@ def eventos_ld(ses: list[tuple[dict, dict, dict]], c: dict, limite: int = 60) ->
             ev["offers"] = {"@type": "Offer", "url": s["u"], "availability": "https://schema.org/InStock"}
             if s.get("pr") is not None and not s.get("pa"):  # solo precio oficial, nunca el aproximado
                 ev["offers"].update(price=f"{s['pr']:.2f}", priceCurrency="EUR")
-        if p.get("poster"):
-            ev["image"] = p["poster"]
+        ev["image"] = f"https://{c['dominio']}/cartel/{p['id']}.svg"  # cartel propio (carteles.py)
         out.append(ev)
     return out
 
@@ -344,6 +344,8 @@ def generar(docs: Path) -> dict:
     tmdb_f = data / "tmdb.json"
     tmdb = json.loads(tmdb_f.read_text("utf-8")) if tmdb_f.exists() else {}
     noindex: set[str] = set()
+    # Carteles propios (no los de TMDB ni los de las cadenas: tienen derechos de autor)
+    carteles.generar(docs, {pid: p["titulo"] for pid, p in pelis.items()}, tmdb)
 
     por_peli: dict[str, dict[str, dict[str, list]]] = defaultdict(lambda: defaultdict(lambda: defaultdict(list)))
     por_cine: dict[str, dict[str, dict[str, list]]] = defaultdict(lambda: defaultdict(lambda: defaultdict(list)))
@@ -376,8 +378,7 @@ def generar(docs: Path) -> dict:
         h = hist.setdefault(pid, {"primera": min(porDia)})
         h.update(titulo=pelis[pid]["titulo"], ultima=max(porDia, default=h.get("ultima", hoy)))
         h["primera"] = min(h["primera"], min(porDia))
-        if pelis[pid].get("poster"):
-            h["poster"] = pelis[pid]["poster"]
+        h.pop("poster", None)  # ya no se guardan carteles de terceros
     limite = (date.fromisoformat(hoy) - timedelta(days=60)).isoformat()
     hist = {k: v for k, v in hist.items() if v.get("ultima", hoy) >= limite}
     hist_f.write_text(json.dumps({"_meta": meta, **hist}, ensure_ascii=False, indent=0), "utf-8")
@@ -404,11 +405,11 @@ def generar(docs: Path) -> dict:
                 for cid, ss in sorted(porDia[d].items(), key=lambda kv: cines[kv[0]]["nombre"])
             )
             bloques.append(f"<section><h3>{e(fecha_larga(d)).capitalize()}</h3>{filas}</section>")
-        poster = (f'<img class="poster grande" src="{e(p["poster"])}" alt="Cartel de {e(p["titulo"])}" loading="lazy" onerror="this.remove()">'
-                  if str(p.get("poster", "")).startswith("http") else "")
+        poster = (f'<img class="poster grande" src="../../cartel/{e(pid)}.svg" '
+                  f'alt="Cartel de {e(p["titulo"])}" loading="lazy" onerror="this.remove()">')
         meta_txt = " · ".join(x for x in [f"{p['duracion']} min" if p.get("duracion") else "",
-                                          f"{ncines} cines en Madrid",
-                                          f"{nvose} sesiones en VOSE" if nvose else ""] if x)
+                                          f"{ncines} cine{'s' if ncines != 1 else ''} en Madrid",
+                                          f"{nvose} sesi{'ones' if nvose != 1 else 'ón'} en VOSE" if nvose else ""] if x)
         nav, bc = migas(c, [("Películas", ""), (p["titulo"], f"pelicula/{pid}/")], "../../")
         t = tmdb.get(pid) or {}
         info = ""
@@ -445,8 +446,7 @@ entradas en la web del cine.</p>
         evs = [(x, p, cines[cid]) for d in porDia.values() for cid, ss in d.items() for x in ss]
         movie = {"@context": "https://schema.org", "@type": "Movie", "name": p["titulo"],
                  "url": f"https://{c['dominio']}/pelicula/{pid}/"}
-        if p.get("poster"):
-            movie["image"] = p["poster"]
+        movie["image"] = f"https://{c['dominio']}/cartel/{pid}.svg"
         if p.get("duracion") or t.get("duracion"):
             movie["duration"] = f"PT{p.get('duracion') or t['duracion']}M"
         if descripcion_peli(p["titulo"], t):
@@ -465,7 +465,7 @@ entradas en la web del cine.</p>
         out.mkdir(parents=True, exist_ok=True)
         (out / "index.html").write_text(
             pagina(c, titulo_peli(p["titulo"], ncines, bool(nvose)), desc, cuerpo,
-                   f"pelicula/{pid}/", [movie, bc, lista], imagen=p.get("poster")), "utf-8")
+                   f"pelicula/{pid}/", [movie, bc, lista]), "utf-8")
         urls.append(f"pelicula/{pid}/")
 
     # Películas que ya no están en cartelera: la URL sigue viva 60 días (no perder posicionamiento)
@@ -494,7 +494,7 @@ La vimos en cartelera por última vez el {e(fecha_larga(h['ultima']))}.</p>
             pagina(c, f"{h['titulo']}: ya no está en cartelera en Madrid | Cartelera Madrid",
                    f"{h['titulo']} ya no tiene sesiones en los cines de Madrid. Última vez en cartelera: "
                    f"{fecha_larga(h['ultima'])}.", cuerpo, f"pelicula/{pid}/", [bc], anuncios=False,
-                   imagen=h.get("poster"), indexar=False), "utf-8")
+                   indexar=False), "utf-8")
         noindex.add(f"pelicula/{pid}/")
 
     # ---- cines

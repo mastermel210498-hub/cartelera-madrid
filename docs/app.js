@@ -244,7 +244,7 @@ function pintarPorPelicula(lista) {
       ? `<details class="mas-cines"${abierto}><summary>Ver ${resto.length} cine${resto.length > 1 ? "s" : ""} más</summary>
           ${resto.map((cid) => fila(cid, porCine)).join("")}</details>`
       : "";
-    const poster = urlSegura(p.poster);
+    const poster = `cartel/${encodeURIComponent(pid)}.svg`; // cartel propio (carteles.py)
     const esp = ses.filter((s) => s.e && s.e.length).length;
     const meta = [p.duracion ? `${p.duracion} min` : "", `${porCine.size} cine${porCine.size > 1 ? "s" : ""}`,
       `${ses.length} pase${ses.length > 1 ? "s" : ""}`, esp ? `★ ${esp} especial${esp > 1 ? "es" : ""}` : ""]
