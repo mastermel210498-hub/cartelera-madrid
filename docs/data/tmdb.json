@@ -2571,7 +2571,8 @@
 "url": "https://www.themoviedb.org/movie/1744346"
 },
 "2-2": {
-"no": "2026-12-13"
+"no": "2026-12-16",
+"q": "2+2"
 },
 "cartas-de-estado-yellow-letters": {
 "id": 1315657,
@@ -3639,16 +3640,20 @@
 "url": "https://www.themoviedb.org/movie/1581"
 },
 "ashima-ashima": {
-"no": "2026-12-13"
+"no": "2026-12-16",
+"q": "Ashima (阿诗玛, Āshīmǎ)"
 },
 "chinatown-cha-cha-nuren-shijie": {
-"no": "2026-12-13"
+"no": "2026-12-16",
+"q": "Chinatown Cha-Cha (女人世界, Nǚrén Shìjiè)"
 },
 "cima-conversa-fuera-de-campo-edadismo-y-genero-en-el-audiovisual": {
-"no": "2026-12-13"
+"no": "2026-12-16",
+"q": "CIMA Conversa: Fuera de campo, Edadismo y género en el audiovisual"
 },
 "clasicos-al-detalle-taller-de-analisis-filmico-y-metacine-sobre-amor-en-el-trabajo": {
-"no": "2026-12-13"
+"no": "2026-12-16",
+"q": "Clásicos al detalle – taller de análisis fílmico y metacine sobre amor en el trabajo"
 },
 "el-milagro": {
 "id": 1709557,
@@ -3736,7 +3741,8 @@
 "url": "https://www.themoviedb.org/movie/47576"
 },
 "sostener-el-ruido-estrategias-para-el-apoyo-y-la-difusion-del-arte-sonoro-y-las-musicas-experimentales-en-espana": {
-"no": "2026-12-13"
+"no": "2026-12-16",
+"q": "Sostener el ruido. Estrategias para el apoyo y la difusión del arte sonoro y las músicas experimentales en España"
 },
 "xiii-aniversario-czm-exclusivo-para-socios-concierto-con-el-trio-7thjazz-coctel-navideno": {
 "no": "2026-12-13"
@@ -3761,7 +3767,8 @@
 "url": "https://www.themoviedb.org/movie/1666864"
 },
 "positivo-25-con-coloquio-cine-y-derechos-humanos-2026": {
-"no": "2026-12-13"
+"no": "2026-12-16",
+"q": "Positivo +25 con Coloquio – Cine y Derechos Humanos 2026"
 },
 "tabu-egon-schiele": {
 "id": 1657234,
@@ -4215,13 +4222,16 @@
 "no": "2026-12-12"
 },
 "a-story-about-fire-ran-bi-wa": {
-"no": "2026-12-13"
+"no": "2026-12-16",
+"q": "A Story About Fire (燃比娃, Rán Bǐ Wá)"
 },
 "aeterna-horizonte-final": {
-"no": "2026-12-13"
+"no": "2026-12-16",
+"q": "Aeterna: Horizonte final"
 },
 "cartografias-de-lo-invisible-musica-de-angelica-castello": {
-"no": "2026-12-13"
+"no": "2026-12-16",
+"q": "Cartografías de lo invisible: Música de Angélica Castelló"
 },
 "el-libro-de-imagenes": {
 "id": 414030,
@@ -4272,7 +4282,8 @@
 "url": "https://www.themoviedb.org/movie/15393"
 },
 "presentacion-de-from-where-do-you-start-when-drawing-a-flower": {
-"no": "2026-12-13"
+"no": "2026-12-16",
+"q": "Presentación de From Where Do You Start When Drawing a Flower?"
 },
 "santa-claus-conquista-a-los-marcianos": {
 "id": 32307,
@@ -4300,7 +4311,8 @@
 "url": "https://www.themoviedb.org/movie/32307"
 },
 "silvia-criatura": {
-"no": "2026-12-13"
+"no": "2026-12-16",
+"q": "Silvia + Criatura"
 },
 "todos-mienten": {
 "id": 128062,
@@ -4325,7 +4337,8 @@
 "url": "https://www.themoviedb.org/movie/128062"
 },
 "volver-a-sonar-flow-un-mundo-que-salvar": {
-"no": "2026-12-13"
+"no": "2026-12-16",
+"q": "Volver a soñar: Flow, un mundo que salvar"
 },
 "el-vuelo-de-la-paloma": {
 "id": 189329,
@@ -4574,5 +4587,179 @@
 "duracion": 120,
 "nota": 7.1,
 "url": "https://www.themoviedb.org/movie/1433339"
+},
+"cristal-oscuro": {
+"id": 11639,
+"titulo": "Cristal oscuro",
+"original": "The Dark Crystal",
+"generos": [
+"Aventura",
+"Familia",
+"Fantasía"
+],
+"director": [
+"Frank Oz",
+"Jim Henson"
+],
+"reparto": [
+"Jim Henson",
+"Kathryn Mullen",
+"Frank Oz",
+"Dave Goelz",
+"Steve Whitmire",
+"Louise Gold"
+],
+"estreno": "1982-12-17",
+"duracion": 89,
+"nota": 7.2,
+"url": "https://www.themoviedb.org/movie/11639"
+},
+"deseando-amar": {
+"id": 843,
+"titulo": "Deseando amar",
+"original": "花樣年華",
+"generos": [
+"Drama",
+"Romance"
+],
+"director": [
+"Wong Kar-wai"
+],
+"reparto": [
+"張曼玉",
+"Tony Leung Chiu-Wai",
+"萧炳林",
+"潘迪华",
+"雷震",
+"張同祖"
+],
+"estreno": "2000-09-29",
+"duracion": 95,
+"nota": 8.1,
+"url": "https://www.themoviedb.org/movie/843"
+},
+"desmadre-en-la-granja": {
+"id": 539745,
+"titulo": "Rebelión en la Granja",
+"original": "Animal Farm",
+"generos": [
+"Animación",
+"Comedia",
+"Drama",
+"Familia",
+"Ciencia ficción"
+],
+"director": [
+"Andy Serkis"
+],
+"reparto": [
+"Seth Rogen",
+"Gaten Matarazzo",
+"Steve Buscemi",
+"Glenn Close",
+"Laverne Cox",
+"Kieran Culkin"
+],
+"estreno": "2026-04-30",
+"duracion": 136,
+"nota": 6.2,
+"url": "https://www.themoviedb.org/movie/539745"
+},
+"el-cascanueces-roh": {
+"no": "2026-12-16",
+"q": "El cascanueces (ROH)"
+},
+"la-hora-de-los-valientes": {
+"id": 1589891,
+"titulo": "La hora de los valientes",
+"original": "La hora de los valientes",
+"generos": [
+"Comedia",
+"Acción"
+],
+"director": [
+"Ariel Winograd"
+],
+"reparto": [
+"Luis Gerardo Méndez",
+"Memo Villegas",
+"Christian Tappan",
+"Verónica Bravo",
+"Enrique Arreola",
+"Noé Hernández"
+],
+"estreno": "2025-12-18",
+"duracion": 107,
+"nota": 7.5,
+"url": "https://www.themoviedb.org/movie/1589891"
+},
+"mi-vecino-totoro": {
+"id": 8392,
+"titulo": "Mi vecino Totoro",
+"original": "となりのトトロ",
+"generos": [
+"Fantasía",
+"Animación",
+"Familia"
+],
+"director": [
+"Hayao Miyazaki"
+],
+"reparto": [
+"Noriko Hidaka",
+"坂本千夏",
+"高木均",
+"糸井重里",
+"Sumi Shimamoto",
+"Tanie Kitabayashi"
+],
+"estreno": "1988-04-16",
+"duracion": 86,
+"nota": 8.1,
+"url": "https://www.themoviedb.org/movie/8392"
+},
+"orlando": {
+"id": 1385098,
+"titulo": "Orlando",
+"original": "Orlando",
+"generos": [
+"Documental"
+],
+"director": [
+"Joachim Thôme"
+],
+"reparto": [
+"La Tempête",
+"Marie-alexis Colin",
+"Henri Vanhulst",
+"Béatrice Didier",
+"Laurent Guillo"
+],
+"estreno": "2024-11-07",
+"duracion": 75,
+"url": "https://www.themoviedb.org/movie/1385098"
+},
+"placido": {
+"id": 51317,
+"titulo": "Plácido",
+"original": "Plácido",
+"generos": [
+"Comedia"
+],
+"director": [
+"Luis García Berlanga"
+],
+"reparto": [
+"Cassen",
+"José Luis López Vázquez",
+"Elvira Quintillá",
+"Manuel Alexandre",
+"Mario Bustos",
+"María Francés"
+],
+"estreno": "1962-06-27",
+"duracion": 84,
+"nota": 7.7,
+"url": "https://www.themoviedb.org/movie/51317"
 }
 }
