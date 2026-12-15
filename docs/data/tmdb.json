@@ -1972,7 +1972,8 @@
 "url": "https://www.themoviedb.org/movie/1657477"
 },
 "clasicos-al-detalle-el-apartamento": {
-"no": "2026-12-12"
+"no": "2026-12-15",
+"q": "Clásicos al detalle: El Apartamento"
 },
 "contemporaneos-cuerpos-instintos-y-otros-monstruos": {
 "no": "2026-12-12"
@@ -3687,7 +3688,8 @@
 "url": "https://www.themoviedb.org/movie/1581"
 },
 "directores-en-el-zoco-juanjo-castro-presenta-29-o-dana": {
-"no": "2026-12-12"
+"no": "2026-12-15",
+"q": "Directores en el zoco. Juanjo castro presenta: «29-o dana»"
 },
 "dune-parte-tres": {
 "id": 1170608,
@@ -3765,7 +3767,8 @@
 "url": "https://www.themoviedb.org/movie/320037"
 },
 "relatos-de-los-relatos-historias-y-genealogias-de-las-musicas-experimentales-y-el-arte-sonoro-en-espana": {
-"no": "2026-12-12"
+"no": "2026-12-15",
+"q": "Relatos de los relatos. Historias y genealogías de las músicas experimentales y el arte sonoro en España"
 },
 "sucedera-esta-noche": {
 "id": 1499546,
@@ -3823,10 +3826,12 @@
 "url": "https://www.themoviedb.org/movie/1585"
 },
 "cortometrajes-disonancia-espejismos": {
-"no": "2026-12-12"
+"no": "2026-12-15",
+"q": "Cortometrajes: Disonancia + Espejismos"
 },
 "samson-et-dalila-saint-saens-grabado-met-26-27": {
-"no": "2026-12-12"
+"no": "2026-12-15",
+"q": "SAMSON ET DALILA (Saint-Saëns) - GRABADO MET 26-27"
 },
 "the-holiday-cinema-crochet": {
 "no": "2026-12-12"
@@ -4566,7 +4571,8 @@
 "url": "https://www.themoviedb.org/movie/243928"
 },
 "cine-clasico-ma-eugenia-guzman-y-javier-lopez-otaola-presentan-esplendor-en-la-hierba": {
-"no": "2026-12-12"
+"no": "2026-12-15",
+"q": "CINE CLÁSICO. Mª EUGENIA GUZMÁN Y JAVIER LÓPEZ OTAOLA presentan: «Esplendor en la hierba»"
 },
 "mas-que-una-casa": {
 "id": 1326868,
@@ -4580,7 +4586,8 @@
 "url": "https://www.themoviedb.org/movie/1326868"
 },
 "pegasus-feichi-rensheng": {
-"no": "2026-12-12"
+"no": "2026-12-15",
+"q": "Pegasus (飞驰人生, Fēichí Rénshēng)"
 },
 "un-botin-de-500-000-dolares": {
 "id": 8348,
@@ -4612,10 +4619,12 @@
 "url": "https://www.themoviedb.org/movie/8348"
 },
 "vuela-con-ellas": {
-"no": "2026-12-12"
+"no": "2026-12-15",
+"q": "Vuela con ellas"
 },
 "que-es-el-cine-3-capitulos": {
-"no": "2026-12-12"
+"no": "2026-12-15",
+"q": "¿Qué es el cine? (3 capítulos)"
 },
 "amy-la-chica-de-tras-del-nombre": {
 "no": "2026-12-14",
@@ -4947,5 +4956,74 @@
 "vengadores-doomsday-debatazo": {
 "no": "2026-12-14",
 "q": "Vengadores: Doomsday +Debatazo"
+},
+"cortos-tai-1": {
+"no": "2026-12-15",
+"q": "Cortos TAI 1"
+},
+"cortos-tai-2": {
+"no": "2026-12-15",
+"q": "Cortos TAI 2"
+},
+"cortos-tai-3": {
+"no": "2026-12-15",
+"q": "Cortos TAI 3"
+},
+"los-que-se-quedan": {
+"id": 1719517,
+"titulo": "Los que se quedan",
+"original": "Los que se quedan",
+"sinopsis": "ISMAEL camina por su ciudad como siempre, con mochila y bate de baseball en mano. Sin embargo, un par de perros tras una reja le hará tomar otro giro a su dia... ¿Pero por qué ISMAEL quiere tomar en brazos a estas mascotas?",
+"generos": [
+"Drama",
+"Acción",
+"Terror"
+],
+"director": [
+"Aldo M. V. Gallardo"
+],
+"reparto": [
+"MISAEL VIZCAINO ROSALES",
+"Tania M. V. Gallardo",
+"Princess Coquetina",
+"Chencha Coquetina"
+],
+"estreno": "2026-06-14",
+"duracion": 3,
+"poster": "https://image.tmdb.org/t/p/w342/zHXjxnSWfQ4O4B68inSlnesINyk.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/lmLNUTHTFZpkTbd3DFY2mQxUHdv.jpg",
+"url": "https://www.themoviedb.org/movie/1719517"
+},
+"palestina-en-pantalla-no-other-land": {
+"no": "2026-12-15",
+"q": "Palestina en pantalla: No Other Land"
+},
+"talento-para-matar": {
+"id": 1084409,
+"titulo": "Talento para matar",
+"original": "A Talent for Murder",
+"sinopsis": "Un joven agente literario (Alden Ehrenreich) es enviado a Suiza para convencer a la famosa escritora Patricia Highsmith (Helen Mirren) de que escriba una última entrega de la antología de Ripley. La confrontación inicial entre la autora y el editor derivará rápidamente en una relación cada vez más extraña y retorcida.",
+"generos": [
+"Suspense",
+"Drama",
+"Crimen"
+],
+"director": [
+"Anton Corbijn"
+],
+"reparto": [
+"Helen Mirren",
+"Alden Ehrenreich",
+"Olivia Cooke",
+"Juliet Stevenson",
+"James Faulkner",
+"Brid Brennan"
+],
+"estreno": "2026-10-23",
+"duracion": 106,
+"nota": 7.2,
+"poster": "https://image.tmdb.org/t/p/w342/gqDV7JMDGjcdcrhMWh1N2sPK1Fj.jpg",
+"fondo": "https://image.tmdb.org/t/p/w780/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
+"url": "https://www.themoviedb.org/movie/1084409"
 }
 }

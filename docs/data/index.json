@@ -1,88 +1,81 @@
 {
- "generado": "2026-12-14T20:19",
+ "generado": "2026-12-15T08:11",
  "dias": [
-  "2026-12-14",
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-21"
  ],
  "estado": {
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 16,
-   "segundos": 1.2
+   "segundos": 1.6
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 1.4
-  },
-  "Callao": {
-   "ok": true,
-   "sesiones": 20,
-   "segundos": 2.1
+   "segundos": 1.8
   },
   "Golem": {
    "ok": true,
-   "sesiones": 66,
-   "segundos": 2.1
+   "sesiones": 49,
+   "segundos": 2.4
   },
-  "MK2": {
+  "Callao": {
    "ok": true,
-   "sesiones": 167,
-   "segundos": 2.2
+   "sesiones": 21,
+   "segundos": 2.7
   },
   "Renoir": {
    "ok": true,
-   "sesiones": 266,
-   "segundos": 2.7
+   "sesiones": 190,
+   "segundos": 3.4
   },
   "Círculo de Bellas Artes": {
    "ok": true,
-   "sesiones": 18,
-   "segundos": 4.1
+   "sesiones": 15,
+   "segundos": 3.7
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 335,
+   "segundos": 5.0
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 14,
-   "segundos": 8.1
+   "segundos": 9.2
   },
   "Conde Duque": {
    "ok": true,
-   "sesiones": 53,
-   "segundos": 8.6
+   "sesiones": 46,
+   "segundos": 10.0
   },
   "Embajadores": {
    "ok": true,
-   "sesiones": 71,
-   "segundos": 31.3
+   "sesiones": 58,
+   "segundos": 29.1
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 614,
-   "segundos": 141.7
+   "sesiones": 559,
+   "segundos": 128.7
   },
   "Capitol": {
    "ok": true,
-   "sesiones": 27,
-   "segundos": 183.2
+   "sesiones": 33,
+   "segundos": 184.2
   },
   "Zoco": {
    "ok": true,
    "sesiones": 42,
    "segundos": 1.9,
    "no_ejecutada": true,
-   "reutilizadas": 31
-  },
-  "Cinesa": {
-   "ok": true,
-   "sesiones": 2570,
-   "segundos": 123.6,
-   "no_ejecutada": true,
-   "reutilizadas": 2394
+   "reutilizadas": 30
   },
   "Berlanga": {
    "ok": true,
@@ -91,19 +84,26 @@
    "no_ejecutada": true,
    "reutilizadas": 7
   },
+  "Cinesa": {
+   "ok": true,
+   "sesiones": 2570,
+   "segundos": 123.6,
+   "no_ejecutada": true,
+   "reutilizadas": 2246
+  },
   "Yelmo": {
    "ok": true,
    "sesiones": 1725,
    "segundos": 138.4,
    "no_ejecutada": true,
-   "reutilizadas": 1564
+   "reutilizadas": 1457
   },
   "Verdi": {
    "ok": true,
    "sesiones": 87,
    "segundos": 1.6,
    "no_ejecutada": true,
-   "reutilizadas": 74
+   "reutilizadas": 67
   }
  },
  "cines": [
@@ -146,6 +146,16 @@
    "web": "https://www.mk2palaciodehielo.es/es/cartelera",
    "zona": "este",
    "localidad": "Madrid (Hortaleza)"
+  },
+  {
+   "id": "mk2-cine-paz",
+   "nombre": "MK2 Cine Paz",
+   "cadena": "MK2",
+   "lat": 40.430995,
+   "lon": -3.702535,
+   "web": "https://www.cinepazmadrid.es/es/cartelera",
+   "zona": "centro",
+   "localidad": "Madrid (Chamberí)"
   },
   {
    "id": "verdi-madrid",
@@ -675,6 +685,12 @@
    ]
   },
   {
+   "id": "aeterna-horizonte-final",
+   "titulo": "Aeterna: Horizonte final",
+   "poster": "https://www.cinepazmadrid.es/data/fotos/horizonte-final--diciembre.jpg",
+   "duracion": 96
+  },
+  {
    "id": "ahora-los-suegros-son-ellos",
    "titulo": "Ahora los suegros son ellos",
    "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
@@ -774,17 +790,6 @@
    "poster": "https://www.condeduquemorasol.com/obj/LCinesD_dat/eventos/JPg001lw.jpg"
   },
   {
-   "id": "chungking-express",
-   "titulo": "Chungking express",
-   "poster": "https://image.tmdb.org/t/p/w342/nl246bqCp6lmRF4mHF293F9w42O.jpg",
-   "duracion": 103,
-   "generos": [
-    "Drama",
-    "Comedia",
-    "Romance"
-   ]
-  },
-  {
    "id": "cima-conversa-fuera-de-campo-edadismo-y-genero-en-el-audiovisual",
    "titulo": "CIMA Conversa: Fuera de campo, Edadismo y género en el audiovisual"
   },
@@ -841,14 +846,19 @@
    "duracion": 59
   },
   {
-   "id": "cuentos-inmorales",
-   "titulo": "Cuentos inmorales",
-   "poster": "https://image.tmdb.org/t/p/w342/7avkPYSXPhl2G0FH4lLQozWo1Pl.jpg",
-   "duracion": 125,
-   "generos": [
-    "Drama",
-    "Romance"
-   ]
+   "id": "cortos-tai-1",
+   "titulo": "Cortos TAI 1",
+   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-14-a-las-13.35.19-280x400.png"
+  },
+  {
+   "id": "cortos-tai-2",
+   "titulo": "Cortos TAI 2",
+   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-14-a-las-13.40.29-280x400.png"
+  },
+  {
+   "id": "cortos-tai-3",
+   "titulo": "Cortos TAI 3",
+   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-14-a-las-13.36.24-280x400.png"
   },
   {
    "id": "desposados",
@@ -1135,6 +1145,15 @@
    ]
   },
   {
+   "id": "forque-el-oficio-de-hacer-cine",
+   "titulo": "Forqué. El oficio de hacer cine",
+   "poster": "https://image.tmdb.org/t/p/w342/xaJ67tGcPNzjrHugxWc11cqz7Rf.jpg",
+   "duracion": 102,
+   "generos": [
+    "Documental"
+   ]
+  },
+  {
    "id": "funcion-de-noche",
    "titulo": "Función de noche",
    "poster": "https://image.tmdb.org/t/p/w342/1P5TfVURGXWJqN1O1BEIM75bFNN.jpg",
@@ -1217,15 +1236,6 @@
    ]
   },
   {
-   "id": "kinra",
-   "titulo": "Kinra",
-   "poster": "https://image.tmdb.org/t/p/w342/vsoKrN6TCfvjQQjuVBAEpzvKI9J.jpg",
-   "duracion": 157,
-   "generos": [
-    "Drama"
-   ]
-  },
-  {
    "id": "la-bola-negra",
    "titulo": "La bola negra",
    "poster": "https://image.tmdb.org/t/p/w342/t1azKLExwUxKj6v6m2L535evuRa.jpg",
@@ -1238,6 +1248,17 @@
   {
    "id": "la-historia-por-venir-la-escucha-del-archivo-en-la-creacion-y-la-investigacion-artistica",
    "titulo": "La historia por venir. La escucha del archivo en la creación y la investigación artística"
+  },
+  {
+   "id": "la-invasion-de-los-barbaros",
+   "titulo": "La invasión de los bárbaros",
+   "poster": "https://image.tmdb.org/t/p/w342/5AukJWy9GMeFUOS0L6ls3bYJlJk.jpg",
+   "duracion": 117,
+   "generos": [
+    "Aventura",
+    "Drama",
+    "Historia"
+   ]
   },
   {
    "id": "la-invitacion",
@@ -1332,7 +1353,7 @@
    "id": "lejos-de-los-arboles",
    "titulo": "Lejos de los árboles",
    "poster": "https://image.tmdb.org/t/p/w342/4iWLfuS9TWyl0KPJtfBnrs95Iq7.jpg",
-   "duracion": 120,
+   "duracion": 121,
    "generos": [
     "Aventura",
     "Drama"
@@ -1342,7 +1363,7 @@
    "id": "los-juegos-del-hambre-amanecer-en-la-cosecha",
    "titulo": "Los juegos del hambre: Amanecer en la cosecha",
    "poster": "https://image.tmdb.org/t/p/w342/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
-   "duracion": 150,
+   "duracion": 157,
    "generos": [
     "Ciencia ficción",
     "Acción",
@@ -1358,6 +1379,17 @@
     "Drama",
     "Terror",
     "Suspense"
+   ]
+  },
+  {
+   "id": "los-que-se-quedan",
+   "titulo": "Los que se quedan",
+   "poster": "https://image.tmdb.org/t/p/w342/zHXjxnSWfQ4O4B68inSlnesINyk.jpg",
+   "duracion": 133,
+   "generos": [
+    "Drama",
+    "Acción",
+    "Terror"
    ]
   },
   {
@@ -1449,10 +1481,10 @@
    ]
   },
   {
-   "id": "palestina-en-pantalla-todos-somos-gaza",
-   "titulo": "Palestina en pantalla: Todos somos Gaza",
-   "poster": "https://cinesembajadores.es/wp-content/uploads/2026/12/CARTEL-TODOSOMOSGAZA-A3-scaled-1-280x400.jpg",
-   "duracion": 106
+   "id": "palestina-en-pantalla-no-other-land",
+   "titulo": "Palestina en pantalla: No Other Land",
+   "poster": "https://cinesembajadores.es/wp-content/uploads/2025/05/No_Other_Land-557635922-large-280x400.jpg",
+   "duracion": 95
   },
   {
    "id": "pegasus-feichi-rensheng",
@@ -1473,6 +1505,16 @@
     "Aventura",
     "Animación",
     "Familia"
+   ]
+  },
+  {
+   "id": "por-que-no-escribo-nada",
+   "titulo": "Por qué no escribo nada",
+   "poster": "https://image.tmdb.org/t/p/w342/vuY2A58jHTA0VMU2y5rYr6Vttp3.jpg",
+   "duracion": 103,
+   "generos": [
+    "Documental",
+    "Historia"
    ]
   },
   {
@@ -1649,7 +1691,7 @@
    "id": "sucedera-esta-noche",
    "titulo": "Sucederá esta noche",
    "poster": "https://image.tmdb.org/t/p/w342/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
-   "duracion": 90,
+   "duracion": 103,
    "generos": [
     "Drama",
     "Romance",
@@ -1666,6 +1708,17 @@
    ]
   },
   {
+   "id": "talento-para-matar",
+   "titulo": "Talento para matar",
+   "poster": "https://image.tmdb.org/t/p/w342/gqDV7JMDGjcdcrhMWh1N2sPK1Fj.jpg",
+   "duracion": 106,
+   "generos": [
+    "Suspense",
+    "Drama",
+    "Crimen"
+   ]
+  },
+  {
    "id": "taller-de-analisis-filmico-22a-sesion-del-ciclo-clasicos-al-detalle-el-apartamento",
    "titulo": "TALLER DE ANÁLISIS FÍLMICO – 22ª Sesión del CICLO CLÁSICOS AL DETALLE: «El Apartamento»",
    "poster": "https://cineszocomajadahonda.org/wp-content/uploads/clasicos-al-detalle-el-apartamento.png"
@@ -1678,15 +1731,6 @@
    "generos": [
     "Comedia",
     "Romance"
-   ]
-  },
-  {
-   "id": "the-rocky-horror-picture-show",
-   "titulo": "The Rocky Horror Picture Show",
-   "poster": "https://image.tmdb.org/t/p/w342/dsmzcTYLKrHLeZZZXiLPN0uUuYH.jpg",
-   "duracion": 100,
-   "generos": [
-    "Documental"
    ]
   },
   {
@@ -1730,15 +1774,6 @@
    ]
   },
   {
-   "id": "un-mundo-para-julius",
-   "titulo": "Un mundo para Julius",
-   "poster": "https://image.tmdb.org/t/p/w342/tcXyHceQxSvViCKgI8XvGV8rDqp.jpg",
-   "duracion": 104,
-   "generos": [
-    "Drama"
-   ]
-  },
-  {
    "id": "vengadores-doomsday",
    "titulo": "Vengadores: Doomsday",
    "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
@@ -1764,7 +1799,7 @@
    "id": "we-are-aliens",
    "titulo": "We are aliens",
    "poster": "https://image.tmdb.org/t/p/w342/kAdUvzdNEgacFJ8O35uA64wl2Q1.jpg",
-   "duracion": 116,
+   "duracion": 117,
    "generos": [
     "Animación",
     "Drama"
@@ -1821,11 +1856,8 @@
    "verificado": "2026-12-07"
   },
   "MK2": {
-   "ok": false,
-   "faltan": [
-    8.0,
-    10.9
-   ],
+   "ok": true,
+   "faltan": [],
    "verificado": "2026-12-07"
   },
   "Callao": {
@@ -1834,12 +1866,8 @@
    "verificado": "2026-12-07"
   },
   "Zoco": {
-   "ok": false,
-   "faltan": [
-    5.5,
-    8.0,
-    9.0
-   ],
+   "ok": true,
+   "faltan": [],
    "verificado": "2026-12-07"
   },
   "Conde Duque": {
