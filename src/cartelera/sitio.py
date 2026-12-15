@@ -28,7 +28,8 @@ from pathlib import Path
 
 from .alias import cargar as cargar_alias, resolver
 from .precios import APROX, BARATO, PROMOS, promos_de
-from .guias import cines_por_zona, estrenos_destacados, markdown as md, tabla_cines_vose, tabla_rebajas
+from .guias import cines_por_zona, es_familiar, estrenos_destacados, markdown as md, proximos_festivos, tabla_cines_vose
+from .guias import tabla_infantil, tabla_rebajas
 from .guias import cargar as cargar_guias
 from . import carteles
 from .textos import bloque_cercanos, descripcion_peli, intro_portada, resumen_cine, resumen_peli
@@ -204,7 +205,8 @@ def pie(raiz: str) -> str:
     return f"""<footer class="muted pie">
 <nav><a href="{raiz}">Cartelera</a> · <a href="{raiz}vose/">Cine en VOSE</a> ·
 <a href="{raiz}especiales/">Sesiones especiales</a> · <a href="{raiz}cine-barato/">Cine barato</a> ·
-<a href="{raiz}estrenos/">Estrenos</a> · <a href="{raiz}cines/">Todos los cines</a> ·
+<a href="{raiz}estrenos/">Estrenos</a> · <a href="{raiz}cine-infantil/">Cine para niños</a> ·
+<a href="{raiz}festivos/">Cine en festivos</a> · <a href="{raiz}cines/">Todos los cines</a> ·
 <a href="{raiz}sobre/">Sobre el proyecto</a> ·
 <a href="{raiz}aviso-legal/">Aviso legal</a> · <a href="{raiz}privacidad/">Privacidad</a> ·
 <a href="{raiz}cookies/">Cookies</a></nav>
@@ -632,6 +634,8 @@ esta semana, o usa la <a href="../../">cartelera interactiva</a> para ordenarlos
         "tabla_rebajas": tabla_rebajas(por_cine, cines),
         "estrenos_destacados": estrenos_destacados(nuevos, por_peli, pelis, tmdb),
         "cines_por_zona": cines_por_zona(cines, por_cine, ZONAS),
+        "tabla_infantil": tabla_infantil(por_peli, pelis, tmdb),
+        "proximos_festivos": proximos_festivos(hoy, dias),
     }
 
     def guia(ruta: str, raiz: str = "../", saltar: bool = True) -> str:
@@ -737,6 +741,27 @@ cadenas no publican el precio fuera de la compra, así que aquí no aparecen sus
 <p>Descuentos que no podemos poner sesión a sesión porque son sólo en taquilla, para socios (registro gratuito) o
 para colectivos. Revisados a mano; confirma las condiciones en cada enlace.</p>{promos_cadenas}""",
         n_barato > 0,
+    )
+    infantil_html, n_inf, p_inf = listado_tematico(lambda s: es_familiar(s["p"], tmdb))
+    tematicas["cine-infantil"] = (
+        "Cine para niños en Madrid esta semana: películas familiares y horarios | Cartelera Madrid",
+        f"{p_inf} películas de animación y para toda la familia en cines de Madrid esta semana ({n_inf} sesiones): "
+        f"duración, pases de mañana y de fin de semana, y dónde verlas.",
+        f"""<h2>Cine para niños y en familia en Madrid</h2>
+<p>Las películas de <strong>animación y para toda la familia</strong> que se proyectan esta semana en los cines de
+Madrid: {p_inf} películas y {n_inf} sesiones. Abajo tienes la tabla para elegir y, después, todos los horarios
+por día.</p>
+{guia("cine-infantil")}
+{infantil_html or "<p>Esta semana no hay películas familiares en cartelera.</p>"}""",
+        n_inf > 0,
+    )
+    tematicas["festivos"] = (
+        "Ir al cine en festivos en Madrid: horarios y precios | Cartelera Madrid",
+        "Próximos festivos en Madrid y qué pasa con el precio del cine: qué cines cobran tarifa de fin de semana, "
+        "dónde no vale el día del espectador y cómo ver los horarios de ese día.",
+        f"""<h2>Ir al cine en festivos en Madrid</h2>
+{guia("festivos", saltar=False) or bloques_guia["proximos_festivos"]}""",
+        True,
     )
     n_cines_datos = sum(1 for x in cines.values() if por_cine.get(x["id"]))
     tematicas["cines"] = (
@@ -919,6 +944,7 @@ aniversarios, «VOSE» en el título…), se juntan en una sola ficha.</li>
 <h3>Guías</h3>
 <p><a href="../vose/">Cine en versión original</a> · <a href="../cine-barato/">Cine barato en Madrid</a> ·
 <a href="../estrenos/">Estrenos de la semana</a> · <a href="../especiales/">Sesiones especiales</a> ·
+<a href="../cine-infantil/">Cine para niños</a> · <a href="../festivos/">Cine en festivos</a> ·
 <a href="../cines/">Todos los cines</a></p>
 <h3>Errores y contacto</h3>
 <p>Si ves un horario o un precio que no cuadra con la web del cine, o echas en falta una sala, escribe a

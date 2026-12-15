@@ -183,3 +183,63 @@ def cines_por_zona(cines: dict, por_cine: dict, zonas: dict, raiz: str = "../") 
 
 def palabras(html_txt: str) -> int:
     return len(re.sub(r"<[^>]+>", " ", html_txt).split())
+
+
+GENEROS_FAMILIA = {"Animación", "Familia"}
+
+
+def es_familiar(pid: str, tmdb: dict) -> bool:
+    """Película para ir con niños: TMDB la clasifica como animación o familiar."""
+    return bool(set((tmdb.get(pid) or {}).get("generos", [])) & GENEROS_FAMILIA)
+
+
+def tabla_infantil(por_peli: dict, pelis: dict, tmdb: dict, raiz: str = "../") -> str:
+    """Películas familiares de la semana: género, duración, cines, pases de mañana y de fin de semana."""
+    filas = []
+    for pid, pd in por_peli.items():
+        if not es_familiar(pid, tmdb):
+            continue
+        t = tmdb.get(pid) or {}
+        ses = [(cid, s) for d in pd.values() for cid, ss in d.items() for s in ss]
+        manana = [s for _, s in ses if s["t"][11:13] < "14"]
+        finde = sorted(s["t"] for _, s in ses if _wd(s["t"]) >= 5)
+        dur = t.get("duracion") or pelis[pid].get("duracion")
+        filas.append((-len(ses), pelis[pid]["titulo"], pid, ", ".join(t.get("generos", [])[:2]),
+                      f"{dur} min" if dur else "—", len({c for c, _ in ses}), len(ses), len(manana),
+                      f"{DIAS_SING[_wd(finde[0])]} {finde[0][11:16]}" if finde else "—"))
+    if not filas:
+        return ""
+    filas.sort()
+    tr = "".join(f'<tr><td><a href="{raiz}pelicula/{e(pid)}/">{e(tit)}</a></td><td>{e(g)}</td><td>{e(d)}</td>'
+                 f'<td>{nc}</td><td>{ns}</td><td>{nm}</td><td>{e(fs)}</td></tr>'
+                 for _, tit, pid, g, d, nc, ns, nm, fs in filas)
+    return ('<table class="datos-semana"><caption>Películas de animación y para toda la familia esta semana</caption>'
+            '<thead><tr><th>Película</th><th>Género</th><th>Duración</th><th>Cines</th><th>Pases</th>'
+            '<th>Antes de las 14 h</th><th>Primer pase del finde</th></tr></thead>'
+            f"<tbody>{tr}</tbody></table>")
+
+
+def proximos_festivos(desde: str, dias_cartelera: list[str], n: int = 10, raiz: str = "../") -> str:
+    """Los próximos festivos de Madrid (nacionales, regionales y de Madrid capital) y si ya hay horarios."""
+    from datetime import date as _date
+
+    from .festivos import FESTIVOS_MADRID_CAPITAL, FESTIVOS_REGIONALES
+    d0 = _date.fromisoformat(desde)
+    capital = {d for s in FESTIVOS_MADRID_CAPITAL.values() for d in s}
+    todos = sorted({d for s in FESTIVOS_REGIONALES.values() for d in s} | capital)
+    prox = [d for d in todos if d >= d0][:n]
+    if not prox:
+        return ""
+    meses = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
+             "octubre", "noviembre", "diciembre"]
+    tr = []
+    for d in prox:
+        iso = d.isoformat()
+        ambito = "Solo Madrid capital" if d in capital else "Toda la Comunidad"
+        horarios = (f'<a href="{raiz}#dia={iso}">ver la cartelera de ese día</a>' if iso in dias_cartelera
+                    else "aún no publicados")
+        tr.append(f"<tr><td>{DIAS_SING[d.weekday()]} {d.day} de {meses[d.month - 1]} de {d.year}</td>"
+                  f"<td>{ambito}</td><td>{horarios}</td></tr>")
+    return ('<table class="datos-semana"><caption>Próximos festivos en Madrid</caption>'
+            '<thead><tr><th>Día</th><th>Ámbito</th><th>Horarios</th></tr></thead>'
+            f'<tbody>{"".join(tr)}</tbody></table>')

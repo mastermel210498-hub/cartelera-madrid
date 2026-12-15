@@ -97,4 +97,5 @@ def test_guias_del_repo_usan_bloques_que_existen():
     import re
     from pathlib import Path
     usados = {m for f in Path("contenido").glob("*.md") for m in re.findall(r"\{\{\s*([\w-]+)\s*\}\}", re.sub(r"<!--.*?-->", "", f.read_text("utf-8"), flags=re.S))}
-    assert usados <= {"tabla_cines_vose", "tabla_rebajas", "estrenos_destacados", "cines_por_zona"}
+    assert usados <= {"tabla_cines_vose", "tabla_rebajas", "estrenos_destacados", "cines_por_zona",
+                      "tabla_infantil", "proximos_festivos"}

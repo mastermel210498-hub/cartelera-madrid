@@ -29,3 +29,16 @@ def test_goatcounter_solo_con_codigo_valido():
     assert goatcounter_tag({"goatcounter": ""}) == ""
     assert goatcounter_tag({"goatcounter": "mal código<script>"}) == ""
     assert 'data-goatcounter="https://carteleramadrid.goatcounter.com/count"' in goatcounter_tag({"goatcounter": "carteleramadrid"})
+
+
+def test_bloques_infantil_y_festivos():
+    from cartelera.guias import proximos_festivos, tabla_infantil
+    por_peli = {"a": {"2026-12-19": {"c1": [{"t": "2026-12-19T12:00"}, {"t": "2026-12-19T17:00"}]}},
+                "b": {"2026-12-19": {"c1": [{"t": "2026-12-19T20:00"}]}}}
+    pelis = {"a": {"titulo": "Peli A"}, "b": {"titulo": "Peli B"}}
+    tmdb = {"a": {"generos": ["Animación", "Aventura"], "duracion": 90}, "b": {"generos": ["Drama"]}}
+    t = tabla_infantil(por_peli, pelis, tmdb)
+    assert "Peli A" in t and "Peli B" not in t and "90 min" in t and "sábado 12:00" in t
+    f = proximos_festivos("2026-12-20", ["2026-12-25"])
+    assert "viernes 25 de diciembre de 2026" in f and 'href="../#dia=2026-12-25"' in f
+    assert "viernes 1 de enero de 2027" in f and "aún no publicados" in f
