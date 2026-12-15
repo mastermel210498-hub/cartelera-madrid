@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T10:32",
+ "generado": "2026-12-15T10:49",
  "dias": [
   "2026-12-15",
   "2026-12-16",
@@ -13,69 +13,62 @@
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 16,
-   "segundos": 1.2
+   "segundos": 1.5
   },
   "Golem": {
    "ok": true,
    "sesiones": 49,
-   "segundos": 2.0
-  },
-  "Callao": {
-   "ok": true,
-   "sesiones": 21,
-   "segundos": 2.3
+   "segundos": 2.6
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 2.9
-  },
-  "Renoir": {
-   "ok": true,
-   "sesiones": 190,
-   "segundos": 3.5
-  },
-  "Círculo de Bellas Artes": {
-   "ok": true,
-   "sesiones": 15,
-   "segundos": 3.7
+   "segundos": 3.1
   },
   "MK2": {
    "ok": true,
    "sesiones": 334,
-   "segundos": 7.0
+   "segundos": 3.2
   },
-  "Palacio de la Prensa": {
+  "Callao": {
    "ok": true,
-   "sesiones": 14,
-   "segundos": 8.1
+   "sesiones": 21,
+   "segundos": 3.4
+  },
+  "Renoir": {
+   "ok": true,
+   "sesiones": 190,
+   "segundos": 3.9
+  },
+  "Círculo de Bellas Artes": {
+   "ok": true,
+   "sesiones": 15,
+   "segundos": 4.4
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 46,
-   "segundos": 9.3
+   "segundos": 9.7
+  },
+  "Palacio de la Prensa": {
+   "ok": true,
+   "sesiones": 14,
+   "segundos": 10.8
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 58,
-   "segundos": 17.6
-  },
-  "Ocine": {
-   "ok": true,
-   "sesiones": 559,
-   "segundos": 127.9
+   "segundos": 17.5
   },
   "Capitol": {
    "ok": true,
    "sesiones": 33,
    "segundos": 182.4
   },
-  "Cinesa": {
+  "Ocine": {
    "ok": true,
-   "sesiones": 2699,
-   "segundos": 65.9,
-   "no_ejecutada": true,
-   "reutilizadas": 2695
+   "sesiones": 419,
+   "segundos": 405.5
   },
   "Verdi": {
    "ok": true,
@@ -91,12 +84,12 @@
    "no_ejecutada": true,
    "reutilizadas": 1876
   },
-  "Berlanga": {
+  "Cinesa": {
    "ok": true,
-   "sesiones": 7,
-   "segundos": 0.6,
+   "sesiones": 2699,
+   "segundos": 65.9,
    "no_ejecutada": true,
-   "reutilizadas": 7
+   "reutilizadas": 2695
   },
   "Zoco": {
    "ok": true,
@@ -104,6 +97,13 @@
    "segundos": 0.9,
    "no_ejecutada": true,
    "reutilizadas": 61
+  },
+  "Berlanga": {
+   "ok": true,
+   "sesiones": 7,
+   "segundos": 0.6,
+   "no_ejecutada": true,
+   "reutilizadas": 7
   }
  },
  "cines": [
@@ -1539,7 +1539,7 @@
   },
   {
    "id": "scrooge-y-los-fantasmas-de-la-navidad",
-   "titulo": "Scrooge y los fantasmas de la navidad",
+   "titulo": "Scrooge y los fantasmas de la Navidad",
    "duracion": 115,
    "generos": [
     "Fantasía",
