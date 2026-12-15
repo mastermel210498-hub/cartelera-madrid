@@ -4526,5 +4526,53 @@
 "ciclo-de-arte-ester-arconada-presenta-tiziano-el-imperio-del-color": {
 "no": "2026-12-15",
 "q": "CICLO DE ARTE. ESTER ARCONADA presenta: «Tiziano, el imperio del color»"
+},
+"dune-parte-3": {
+"id": 1170608,
+"titulo": "Dune: Parte tres",
+"original": "Dune: Part Three",
+"generos": [
+"Ciencia ficción",
+"Aventura"
+],
+"director": [
+"Denis Villeneuve"
+],
+"reparto": [
+"Timothée Chalamet",
+"Zendaya",
+"Jason Momoa",
+"Florence Pugh",
+"Rebecca Ferguson",
+"Isaach de Bankolé"
+],
+"estreno": "2026-12-15",
+"duracion": 150,
+"nota": 5.7,
+"url": "https://www.themoviedb.org/movie/1170608"
+},
+"tres-adioses": {
+"id": 1433339,
+"titulo": "Tres adioses",
+"original": "Tre ciotole",
+"generos": [
+"Drama",
+"Romance"
+],
+"director": [
+"Isabel Coixet"
+],
+"reparto": [
+"Alba Rohrwacher",
+"Elio Germano",
+"Francesco Carril",
+"Silvia D'Amico",
+"Sarita Choudhury",
+"Pietro Sparvoli"
+],
+"estreno": "2025-10-09",
+"duracion": 120,
+"nota": 7.1,
+"url": "https://www.themoviedb.org/movie/1433339"
 }
 }

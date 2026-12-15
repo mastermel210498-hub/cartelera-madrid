@@ -47,7 +47,7 @@
 "el-ser-querido": {
 "primera": "2026-11-16",
 "titulo": "El ser querido",
-"ultima": "2026-12-16"
+"ultima": "2026-12-17"
 },
 "esta-soledad": {
 "primera": "2026-11-16",
@@ -1075,7 +1075,7 @@
 "ray-gunn": {
 "primera": "2026-12-07",
 "titulo": "Ray gunn",
-"ultima": "2026-12-17"
+"ultima": "2026-12-19"
 },
 "el-hombre-robado": {
 "primera": "2026-12-09",
@@ -1467,7 +1467,7 @@
 },
 "dune-parte-tres": {
 "primera": "2026-12-15",
-"titulo": "Dune Parte Tres",
+"titulo": "Dune: Parte tres",
 "ultima": "2026-12-21"
 },
 "sucedera-esta-noche": {
@@ -1702,7 +1702,7 @@
 "concierto-christmas-in-versailles-sonya-yoncheva": {
 "primera": "2026-12-17",
 "titulo": "Concierto Christmas In Versailles – Sonya Yoncheva",
-"ultima": "2026-12-17"
+"ultima": "2026-12-20"
 },
 "directores-en-el-zoco-chema-de-la-pena-presenta-cecilia-una-luz-de-manana": {
 "primera": "2026-12-17",
@@ -1926,5 +1926,10 @@
 "primera": "2026-12-21",
 "titulo": "CICLO DE ARTE. ESTER ARCONADA presenta: «Tiziano, el imperio del color»",
 "ultima": "2026-12-21"
+},
+"tres-adioses": {
+"primera": "2026-12-17",
+"titulo": "Tres adioses",
+"ultima": "2026-12-17"
 }
 }
