@@ -110,8 +110,6 @@ def ficha(det: dict) -> dict:
         "estreno": det.get("release_date") or None,
         "duracion": det.get("runtime") or None,
         "nota": round(det["vote_average"], 1) if det.get("vote_count", 0) >= 20 else None,
-        "poster": f"{IMG}w342{det['poster_path']}" if det.get("poster_path") else None,
-        "fondo": f"{IMG}w780{det['backdrop_path']}" if det.get("backdrop_path") else None,
         "url": f"https://www.themoviedb.org/movie/{det['id']}",
     }
     return {k: v for k, v in out.items() if v not in (None, [], "")}
@@ -125,7 +123,8 @@ def enriquecer(data_dir: Path, token: str | None = None, cliente=None) -> dict:
     cache = json.loads(cache_f.read_text("utf-8")) if cache_f.exists() else {}
     for v in cache.values():  # fichas antiguas: fuera la sinopsis copiada de TMDB
         if isinstance(v, dict):
-            v.pop("sinopsis", None)
+            for k in ("sinopsis", "poster", "fondo"):  # texto e imágenes de la distribuidora: fuera
+                v.pop(k, None)
     idx_f = data_dir / "index.json"
     idx = json.loads(idx_f.read_text("utf-8"))
     hoy = date.today()
@@ -194,14 +193,13 @@ def enriquecer(data_dir: Path, token: str | None = None, cliente=None) -> dict:
     fusionadas = aplicar_en_disco(data_dir, alias) if alias else 0
     idx = json.loads(idx_f.read_text("utf-8"))
 
-    # Cartel de TMDB (API con atribución) en vez del de la cadena; si TMDB no lo tiene, se queda el de la cadena
+    # Título canónico y datos de TMDB en el índice (sin carteles: la web dibuja los suyos)
     canonicas = {v["a"] for v in alias.values()}
     for p in idx["peliculas"]:
         t = cache.get(p["id"]) or {}
         if p["id"] in canonicas and t.get("titulo"):  # película fusionada: título de TMDB (estable entre runs)
             p["titulo"] = t["titulo"]
-        if t.get("poster"):
-            p["poster"] = t["poster"]
+        p.pop("poster", None)  # ni el de TMDB ni el de la cadena: la web usa carteles propios (carteles.py)
         if t.get("duracion") and not p.get("duracion"):
             p["duracion"] = t["duracion"]
         if t.get("generos"):

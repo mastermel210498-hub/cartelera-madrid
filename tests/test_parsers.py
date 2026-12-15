@@ -137,7 +137,7 @@ def test_unificar_agrupa_y_deduplica():
     ]
     pelis, comp = unificar(ses)
     assert [p["id"] for p in pelis] == ["dune-parte-tres"]
-    assert pelis[0]["titulo"] == "Dune: Parte tres" and pelis[0]["poster"] == "p1"
+    assert pelis[0]["titulo"] == "Dune: Parte tres" and "poster" not in pelis[0]  # sin carteles de terceros
     assert len(comp) == 3 and comp[-1]["v"] == "VOSE"
 
 
@@ -327,11 +327,12 @@ def test_tmdb_eleccion_y_ficha_sin_tocar_carteles(tmp_path):
     out = enriquecer(tmp_path / "data", token="x", cliente=Cli())
     assert out["tmdb_con_ficha"] == 1
     idx = _j.loads((tmp_path / "data" / "index.json").read_text())
-    assert idx["peliculas"][0]["poster"] == "https://image.tmdb.org/t/p/w342/p.jpg"  # cartel de TMDB
+    assert "poster" not in idx["peliculas"][0]  # ni TMDB ni cadena
     generar(tmp_path)
     ficha = (tmp_path / "pelicula" / "hamnet" / "index.html").read_text()
     assert "Shakespeare y Agnes." not in ficha and "La dirige Chloé Zhao" in ficha and "Jessie Buckley" in ficha
-    assert "image.tmdb.org" in ficha and "no está respaldado ni certificado por TMDB" in ficha
+    assert "image.tmdb.org" not in ficha and "cadena/p.jpg" not in ficha and "../../cartel/hamnet.svg" in ficha
+    assert (tmp_path / "cartel" / "hamnet.svg").exists() and "no está respaldado ni certificado por TMDB" in ficha
     # sin token: no rompe nada
     assert enriquecer(tmp_path / "data", token="")["token"] is False
 

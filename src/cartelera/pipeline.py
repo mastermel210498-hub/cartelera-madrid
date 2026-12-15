@@ -124,8 +124,7 @@ def unificar(sesiones: list[Sesion]) -> tuple[list[dict], list[dict]]:
     peliculas = []
     for slug, tits in raw_titulos.items():
         p = {"id": slug, "titulo": _mejor_titulo(tits)}
-        if posters[slug]:
-            p["poster"] = posters[slug].most_common(1)[0][0]
+        # Sin cartel de la cadena: tiene derechos de autor (AdSense, 14-dic-2026); la web dibuja el suyo
         if duraciones[slug]:
             p["duracion"] = duraciones[slug].most_common(1)[0][0]
         peliculas.append(p)
