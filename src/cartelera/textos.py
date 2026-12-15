@@ -203,6 +203,51 @@ def resumen_peli(pid: str, por_dia: dict[str, dict[str, list]], cines: dict[str,
     return f'<section class="resumen"><h3>{tit} en Madrid esta semana</h3>{"".join(out)}</section>'
 
 
+def _duracion(m: int) -> str:
+    h, mm = divmod(int(m), 60)
+    return f"{h} h {mm} min" if h and mm else f"{h} h" if h else f"{mm} min"
+
+
+def _y(siguiente: str) -> str:
+    """«y» → «e» delante de palabra que empieza por sonido i (Isabel, Hiroshi, intriga)."""
+    s = siguiente.strip().lower()
+    return "e" if s.startswith(("i", "hi")) and not s.startswith(("hie", "hia", "hio")) else "y"
+
+
+def descripcion_peli(titulo: str, t: dict, anio_actual: int | None = None) -> str:
+    """Descripción propia de la película, sólo con datos (género, año, dirección, reparto,
+    duración). Sustituye a la sinopsis de TMDB, que es texto de la distribuidora y no se puede
+    copiar: AdSense lo marcó como material con derechos de autor (14-dic-2026)."""
+    if not t:
+        return ""
+    from datetime import date
+    anio_actual = anio_actual or date.today().year
+    partes = []
+    gens = [g.lower() for g in (t.get("generos") or [])[:3]]
+    frase = f"{titulo} es una película"
+    if gens:
+        frase += f" de {lista(gens, _y(gens[-1]))}"
+    anio = (t.get("estreno") or "")[:4]
+    if anio.isdigit():
+        frase += (f" de {anio} que vuelve a los cines" if int(anio) < anio_actual - 1
+                  else f" de {anio}")
+    if t.get("original") and t["original"].strip().lower() != titulo.strip().lower():
+        frase += f" (título original: {t['original']})"
+    partes.append(frase + ".")
+    dirs = t.get("director") or []
+    rep = (t.get("reparto") or [])[:4]
+    if dirs and rep:
+        partes.append(f"{'La dirige' if len(dirs) == 1 else 'La dirigen'} {lista(dirs, _y(dirs[-1]))}"
+                      f" y en el reparto están {lista(rep, _y(rep[-1]))}.")
+    elif dirs:
+        partes.append(f"{'La dirige' if len(dirs) == 1 else 'La dirigen'} {lista(dirs)}.")
+    elif rep:
+        partes.append(f"En el reparto están {lista(rep, _y(rep[-1]))}.")
+    if t.get("duracion"):
+        partes.append(f"Dura {_duracion(t['duracion'])}.")
+    return " ".join(partes) if len(partes) > 1 or gens or anio.isdigit() else ""
+
+
 def _wd(t: str) -> int:
     from datetime import date
     return date.fromisoformat(t[:10]).weekday()

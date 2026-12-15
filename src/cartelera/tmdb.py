@@ -6,7 +6,9 @@ Este producto usa la API de TMDB pero no está respaldado ni certificado por TMD
   el "API Read Access Token" v4, el largo que empieza por eyJ…).
 - Caché en docs/data/tmdb.json: cada película se consulta una vez (y los "no encontrados"
   se reintentan pasados 3 días), así no repetimos llamadas en cada run.
-- Sin token, no hace nada: la web funciona igual, sólo sin sinopsis/reparto.
+- Sin token, no hace nada: la web funciona igual, sólo sin reparto/géneros.
+- No se guarda la sinopsis (`overview`): es texto de la distribuidora con derechos de autor
+  (AdSense lo marcó el 14-dic-2026). La descripción de la ficha se redacta con datos (textos.py).
 """
 
 from __future__ import annotations
@@ -102,7 +104,6 @@ def ficha(det: dict) -> dict:
         "id": det["id"],
         "titulo": det.get("title"),
         "original": det.get("original_title"),
-        "sinopsis": (det.get("overview") or "").strip(),
         "generos": [g["name"] for g in det.get("genres", [])],
         "director": dirs[:2],
         "reparto": reparto,
@@ -122,6 +123,9 @@ def enriquecer(data_dir: Path, token: str | None = None, cliente=None) -> dict:
     token = token or os.getenv("TMDB_TOKEN") or ""
     cache_f = data_dir / "tmdb.json"
     cache = json.loads(cache_f.read_text("utf-8")) if cache_f.exists() else {}
+    for v in cache.values():  # fichas antiguas: fuera la sinopsis copiada de TMDB
+        if isinstance(v, dict):
+            v.pop("sinopsis", None)
     idx_f = data_dir / "index.json"
     idx = json.loads(idx_f.read_text("utf-8"))
     hoy = date.today()
@@ -174,7 +178,7 @@ def enriquecer(data_dir: Path, token: str | None = None, cliente=None) -> dict:
                 if fallos > 10:
                     log.warning("Demasiados fallos de TMDB, lo dejo para el siguiente run")
                     break
-        cache_f.write_text(json.dumps(cache, ensure_ascii=False, indent=0), "utf-8")
+    cache_f.write_text(json.dumps(cache, ensure_ascii=False, indent=0), "utf-8")
 
     # Duplicados: slugs con el mismo id de TMDB → uno canónico (alias.json) en índice y sesiones
     from collections import Counter

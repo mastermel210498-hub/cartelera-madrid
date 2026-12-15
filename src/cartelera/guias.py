@@ -152,9 +152,8 @@ def estrenos_destacados(nuevos: list[str], por_peli: dict, pelis: dict, tmdb: di
                                         f"dirige {t['director'][0]}" if t.get("director") else "",
                                         f"{t['duracion']} min" if t.get("duracion") else "",
                                         f"en {ncin} cine{'s' if ncin > 1 else ''}", "con pases en VOSE" if vo else ""] if x)
-        sin = (t.get("sinopsis") or "").strip()
-        if len(sin) > 240:
-            sin = sin[:240].rsplit(" ", 1)[0] + "…"
+        rep = t.get("reparto", [])[:3]
+        sin = f"Con {', '.join(rep[:-1]) + ' y ' + rep[-1] if len(rep) > 1 else rep[0]}." if rep else ""
         items.append(f'<li><a href="{raiz}pelicula/{e(pid)}/"><strong>{e(pelis[pid]["titulo"])}</strong></a>'
                      f'<br><small class="muted">{e(datos)}</small>{f"<br>{e(sin)}" if sin else ""}</li>')
     return f'<ul class="estrenos-destacados">{"".join(items)}</ul>'
