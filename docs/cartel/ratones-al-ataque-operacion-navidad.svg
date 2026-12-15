@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-label="Cartel de Ratones al ataque: Operación Navidad">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd3c7"/><stop offset="1" stop-color="#3c8dbc"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3c8dbc" stop-opacity="0"/><stop offset=".55" stop-color="#3c8dbc" stop-opacity=".9"/><stop offset="1" stop-color="#3c8dbc"/></linearGradient>
+<clipPath id="c"><rect width="400" height="600"/></clipPath></defs>
+<g clip-path="url(#c)" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<rect width="400" height="600" fill="url(#g)"/>
+<circle cx="109" cy="160" r="26" fill="#fff4c2" opacity="0.08"/><circle cx="229" cy="125" r="90" fill="#fff4c2" opacity="0.12"/><circle cx="124" cy="154" r="34" fill="#fff4c2" opacity="0.12"/><circle cx="373" cy="353" r="78" fill="#fff4c2" opacity="0.2"/><circle cx="201" cy="127" r="71" fill="#fff4c2" opacity="0.08"/><circle cx="22" cy="66" r="44" fill="#fff4c2" opacity="0.12"/><circle cx="322" cy="139" r="14" fill="#fff4c2" opacity="0.2"/><circle cx="368" cy="82" r="24" fill="#fff4c2" opacity="0.2"/><circle cx="309" cy="30" r="65" fill="#fff4c2" opacity="0.2"/><circle cx="13" cy="321" r="44" fill="#fff4c2" opacity="0.2"/><circle cx="304" cy="234" r="87" fill="#fff4c2" opacity="0.2"/><circle cx="5" cy="145" r="27" fill="#fff4c2" opacity="0.2"/><circle cx="238" cy="3" r="39" fill="#fff4c2" opacity="0.08"/><circle cx="342" cy="37" r="53" fill="#fff4c2" opacity="0.2"/>
+<rect y="300" width="400" height="300" fill="url(#s)"/>
+<text x="30" y="44" font-size="13" font-weight="700" letter-spacing="3" fill="#e6e6e6" opacity=".85">CARTELERA MADRID</text>
+<rect x="30" y="250" width="44" height="5" fill="#fff4c2"/>
+<text x="30" y="312" font-size="48" font-weight="800" fill="#ffffff" letter-spacing="-0.5">Ratones al</text><text x="30" y="364" font-size="48" font-weight="800" fill="#ffffff" letter-spacing="-0.5">ataque:</text><text x="30" y="416" font-size="48" font-weight="800" fill="#ffffff" letter-spacing="-0.5">Operación</text><text x="30" y="468" font-size="48" font-weight="800" fill="#ffffff" letter-spacing="-0.5">Navidad</text>
+<text x="30" y="502" font-size="15" font-weight="700" letter-spacing="1.5" fill="#e6e6e6">2025 · FAMILIA · ANIMACIÓN</text>
+<text x="30" y="526" font-size="15" fill="#e6e6e6">Dirección: Henrik Martin Dahlsbakken</text>
+<text x="370" y="580" font-size="13" text-anchor="end" fill="#e6e6e6" opacity=".8">80 min</text>
+</g></svg>

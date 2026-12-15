@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-label="Cartel de El vuelo de la paloma">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd34d"/><stop offset="1" stop-color="#ff9a3c"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9a3c" stop-opacity="0"/><stop offset=".55" stop-color="#ff9a3c" stop-opacity=".9"/><stop offset="1" stop-color="#ff9a3c"/></linearGradient>
+<clipPath id="c"><rect width="400" height="600"/></clipPath></defs>
+<g clip-path="url(#c)" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<rect width="400" height="600" fill="url(#g)"/>
+<circle cx="322" cy="308" r="45" fill="#2b1d4f" opacity="0.12"/><circle cx="108" cy="16" r="22" fill="#2b1d4f" opacity="0.08"/><circle cx="137" cy="323" r="14" fill="#2b1d4f" opacity="0.2"/><circle cx="333" cy="145" r="28" fill="#2b1d4f" opacity="0.08"/><circle cx="53" cy="64" r="62" fill="#2b1d4f" opacity="0.12"/><circle cx="150" cy="358" r="37" fill="#2b1d4f" opacity="0.08"/><circle cx="58" cy="199" r="39" fill="#2b1d4f" opacity="0.12"/><circle cx="118" cy="172" r="34" fill="#2b1d4f" opacity="0.08"/><circle cx="295" cy="146" r="66" fill="#2b1d4f" opacity="0.08"/><circle cx="321" cy="115" r="43" fill="#2b1d4f" opacity="0.08"/><circle cx="361" cy="268" r="17" fill="#2b1d4f" opacity="0.08"/><circle cx="67" cy="214" r="17" fill="#2b1d4f" opacity="0.12"/><circle cx="116" cy="144" r="63" fill="#2b1d4f" opacity="0.2"/><circle cx="217" cy="20" r="80" fill="#2b1d4f" opacity="0.08"/>
+<rect y="300" width="400" height="300" fill="url(#s)"/>
+<text x="30" y="44" font-size="13" font-weight="700" letter-spacing="3" fill="#333333" opacity=".85">CARTELERA MADRID</text>
+<rect x="30" y="252" width="44" height="5" fill="#2b1d4f"/>
+<text x="30" y="330" font-size="64" font-weight="800" fill="#1a1a1a" letter-spacing="-0.5">El vuelo</text><text x="30" y="399" font-size="64" font-weight="800" fill="#1a1a1a" letter-spacing="-0.5">de la</text><text x="30" y="468" font-size="64" font-weight="800" fill="#1a1a1a" letter-spacing="-0.5">paloma</text>
+<text x="30" y="502" font-size="15" font-weight="700" letter-spacing="1.5" fill="#333333">1989 · COMEDIA</text>
+<text x="30" y="526" font-size="15" fill="#333333">Dirección: José Luis García Sánchez</text>
+<text x="370" y="580" font-size="13" text-anchor="end" fill="#333333" opacity=".8">90 min</text>
+</g></svg>

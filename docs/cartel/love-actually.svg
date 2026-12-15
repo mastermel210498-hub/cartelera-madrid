@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-label="Cartel de Love Actually">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd34d"/><stop offset="1" stop-color="#ff9a3c"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9a3c" stop-opacity="0"/><stop offset=".55" stop-color="#ff9a3c" stop-opacity=".9"/><stop offset="1" stop-color="#ff9a3c"/></linearGradient>
+<clipPath id="c"><rect width="400" height="600"/></clipPath></defs>
+<g clip-path="url(#c)" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<rect width="400" height="600" fill="url(#g)"/>
+<circle cx="54" cy="80" r="63" fill="#2b1d4f" opacity="0.12"/><circle cx="41" cy="4" r="53" fill="#2b1d4f" opacity="0.08"/><circle cx="40" cy="185" r="46" fill="#2b1d4f" opacity="0.08"/><circle cx="113" cy="174" r="88" fill="#2b1d4f" opacity="0.2"/><circle cx="188" cy="154" r="87" fill="#2b1d4f" opacity="0.08"/><circle cx="54" cy="11" r="66" fill="#2b1d4f" opacity="0.12"/><circle cx="325" cy="238" r="22" fill="#2b1d4f" opacity="0.2"/><circle cx="231" cy="220" r="83" fill="#2b1d4f" opacity="0.2"/><circle cx="293" cy="212" r="15" fill="#2b1d4f" opacity="0.12"/><circle cx="308" cy="127" r="82" fill="#2b1d4f" opacity="0.12"/><circle cx="184" cy="161" r="60" fill="#2b1d4f" opacity="0.12"/><circle cx="54" cy="63" r="52" fill="#2b1d4f" opacity="0.08"/><circle cx="38" cy="263" r="39" fill="#2b1d4f" opacity="0.12"/><circle cx="299" cy="80" r="36" fill="#2b1d4f" opacity="0.2"/>
+<rect y="300" width="400" height="300" fill="url(#s)"/>
+<text x="30" y="44" font-size="13" font-weight="700" letter-spacing="3" fill="#333333" opacity=".85">CARTELERA MADRID</text>
+<rect x="30" y="321" width="44" height="5" fill="#2b1d4f"/>
+<text x="30" y="399" font-size="64" font-weight="800" fill="#1a1a1a" letter-spacing="-0.5">Love</text><text x="30" y="468" font-size="64" font-weight="800" fill="#1a1a1a" letter-spacing="-0.5">Actually</text>
+<text x="30" y="502" font-size="15" font-weight="700" letter-spacing="1.5" fill="#333333">2003 · COMEDIA · ROMANCE</text>
+<text x="30" y="526" font-size="15" fill="#333333">Dirección: Richard Curtis</text>
+<text x="370" y="580" font-size="13" text-anchor="end" fill="#333333" opacity=".8">135 min</text>
+</g></svg>

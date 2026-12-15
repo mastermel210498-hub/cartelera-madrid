@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-label="Cartel de El bueno, el feo y el malo">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1608"/><stop offset="1" stop-color="#7a3e12"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a3e12" stop-opacity="0"/><stop offset=".55" stop-color="#7a3e12" stop-opacity=".9"/><stop offset="1" stop-color="#7a3e12"/></linearGradient>
+<clipPath id="c"><rect width="400" height="600"/></clipPath></defs>
+<g clip-path="url(#c)" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<rect width="400" height="600" fill="url(#g)"/>
+<circle cx="200" cy="250" r="97" fill="#f0c27a" opacity=".75"/><rect x="0" y="270" width="400" height="6" fill="#2a1608" opacity=".55"/><rect x="0" y="284" width="400" height="6" fill="#2a1608" opacity=".55"/><rect x="0" y="298" width="400" height="6" fill="#2a1608" opacity=".55"/><rect x="0" y="312" width="400" height="6" fill="#2a1608" opacity=".55"/><rect x="0" y="326" width="400" height="6" fill="#2a1608" opacity=".55"/>
+<rect y="300" width="400" height="300" fill="url(#s)"/>
+<text x="30" y="44" font-size="13" font-weight="700" letter-spacing="3" fill="#e6e6e6" opacity=".85">CARTELERA MADRID</text>
+<rect x="30" y="252" width="44" height="5" fill="#f0c27a"/>
+<text x="30" y="330" font-size="64" font-weight="800" fill="#ffffff" letter-spacing="-0.5">El bueno,</text><text x="30" y="399" font-size="64" font-weight="800" fill="#ffffff" letter-spacing="-0.5">el feo y</text><text x="30" y="468" font-size="64" font-weight="800" fill="#ffffff" letter-spacing="-0.5">el malo</text>
+<text x="30" y="502" font-size="15" font-weight="700" letter-spacing="1.5" fill="#e6e6e6">1966 · WESTERN</text>
+<text x="30" y="526" font-size="15" fill="#e6e6e6">Dirección: Sergio Leone</text>
+<text x="370" y="580" font-size="13" text-anchor="end" fill="#e6e6e6" opacity=".8">161 min</text>
+</g></svg>

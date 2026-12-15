@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-label="Cartel de Pinito del Oro. A ras de cielo">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24314d"/><stop offset="1" stop-color="#3b4f7a"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b4f7a" stop-opacity="0"/><stop offset=".55" stop-color="#3b4f7a" stop-opacity=".9"/><stop offset="1" stop-color="#3b4f7a"/></linearGradient>
+<clipPath id="c"><rect width="400" height="600"/></clipPath></defs>
+<g clip-path="url(#c)" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<rect width="400" height="600" fill="url(#g)"/>
+<rect x="0" y="54" width="400" height="32" fill="#ffd166" opacity="0.16"/><rect x="0" y="107" width="400" height="32" fill="#ffd166" opacity="0.1"/><rect x="0" y="178" width="400" height="33" fill="#ffd166" opacity="0.1"/><rect x="0" y="240" width="400" height="7" fill="#ffd166" opacity="0.16"/><rect x="0" y="265" width="400" height="31" fill="#ffd166" opacity="0.06"/><rect x="0" y="336" width="400" height="14" fill="#ffd166" opacity="0.06"/><rect x="0" y="378" width="400" height="26" fill="#ffd166" opacity="0.06"/><rect x="227" y="65" width="120" height="120" fill="none" stroke="#ffd166" stroke-width="2" opacity=".35"/>
+<rect y="300" width="400" height="300" fill="url(#s)"/>
+<text x="30" y="44" font-size="13" font-weight="700" letter-spacing="3" fill="#e6e6e6" opacity=".85">CARTELERA MADRID</text>
+<rect x="30" y="277" width="44" height="5" fill="#ffd166"/>
+<text x="30" y="347" font-size="56" font-weight="800" fill="#ffffff" letter-spacing="-0.5">Pinito del</text><text x="30" y="408" font-size="56" font-weight="800" fill="#ffffff" letter-spacing="-0.5">Oro. A ras</text><text x="30" y="468" font-size="56" font-weight="800" fill="#ffffff" letter-spacing="-0.5">de cielo</text>
+<text x="30" y="502" font-size="15" font-weight="700" letter-spacing="1.5" fill="#e6e6e6"></text>
+<text x="30" y="526" font-size="15" fill="#e6e6e6"></text>
+<text x="370" y="580" font-size="13" text-anchor="end" fill="#e6e6e6" opacity=".8"></text>
+</g></svg>

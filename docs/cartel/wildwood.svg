@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-label="Cartel de Wildwood: El Bosque Salvaje">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffcf4a"/><stop offset="1" stop-color="#ff7a59"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7a59" stop-opacity="0"/><stop offset=".55" stop-color="#ff7a59" stop-opacity=".9"/><stop offset="1" stop-color="#ff7a59"/></linearGradient>
+<clipPath id="c"><rect width="400" height="600"/></clipPath></defs>
+<g clip-path="url(#c)" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<rect width="400" height="600" fill="url(#g)"/>
+<circle cx="265" cy="157" r="16" fill="#1d2a6b" opacity="0.08"/><circle cx="116" cy="307" r="31" fill="#1d2a6b" opacity="0.12"/><circle cx="216" cy="196" r="31" fill="#1d2a6b" opacity="0.12"/><circle cx="298" cy="219" r="30" fill="#1d2a6b" opacity="0.08"/><circle cx="306" cy="1" r="84" fill="#1d2a6b" opacity="0.12"/><circle cx="110" cy="119" r="57" fill="#1d2a6b" opacity="0.08"/><circle cx="72" cy="43" r="64" fill="#1d2a6b" opacity="0.08"/><circle cx="372" cy="268" r="18" fill="#1d2a6b" opacity="0.08"/><circle cx="76" cy="335" r="60" fill="#1d2a6b" opacity="0.2"/><circle cx="122" cy="49" r="88" fill="#1d2a6b" opacity="0.08"/><circle cx="237" cy="68" r="77" fill="#1d2a6b" opacity="0.08"/><circle cx="356" cy="250" r="81" fill="#1d2a6b" opacity="0.12"/><circle cx="174" cy="44" r="41" fill="#1d2a6b" opacity="0.12"/><circle cx="135" cy="230" r="42" fill="#1d2a6b" opacity="0.08"/>
+<rect y="300" width="400" height="300" fill="url(#s)"/>
+<text x="30" y="44" font-size="13" font-weight="700" letter-spacing="3" fill="#333333" opacity=".85">CARTELERA MADRID</text>
+<rect x="30" y="252" width="44" height="5" fill="#1d2a6b"/>
+<text x="30" y="330" font-size="64" font-weight="800" fill="#1a1a1a" letter-spacing="-0.5">Wildwood:</text><text x="30" y="399" font-size="64" font-weight="800" fill="#1a1a1a" letter-spacing="-0.5">El Bosque</text><text x="30" y="468" font-size="64" font-weight="800" fill="#1a1a1a" letter-spacing="-0.5">Salvaje</text>
+<text x="30" y="502" font-size="15" font-weight="700" letter-spacing="1.5" fill="#333333">2026 · ANIMACIÓN · AVENTURA</text>
+<text x="30" y="526" font-size="15" fill="#333333">Dirección: Travis Knight</text>
+<text x="370" y="580" font-size="13" text-anchor="end" fill="#333333" opacity=".8">132 min</text>
+</g></svg>

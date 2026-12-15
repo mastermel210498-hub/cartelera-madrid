@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-label="Cartel de La invitación">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd34d"/><stop offset="1" stop-color="#ff9a3c"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9a3c" stop-opacity="0"/><stop offset=".55" stop-color="#ff9a3c" stop-opacity=".9"/><stop offset="1" stop-color="#ff9a3c"/></linearGradient>
+<clipPath id="c"><rect width="400" height="600"/></clipPath></defs>
+<g clip-path="url(#c)" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<rect width="400" height="600" fill="url(#g)"/>
+<circle cx="84" cy="133" r="17" fill="#2b1d4f" opacity="0.08"/><circle cx="328" cy="123" r="73" fill="#2b1d4f" opacity="0.08"/><circle cx="40" cy="232" r="65" fill="#2b1d4f" opacity="0.2"/><circle cx="213" cy="317" r="67" fill="#2b1d4f" opacity="0.2"/><circle cx="88" cy="188" r="88" fill="#2b1d4f" opacity="0.12"/><circle cx="46" cy="207" r="66" fill="#2b1d4f" opacity="0.08"/><circle cx="214" cy="99" r="20" fill="#2b1d4f" opacity="0.12"/><circle cx="84" cy="219" r="60" fill="#2b1d4f" opacity="0.12"/><circle cx="379" cy="328" r="43" fill="#2b1d4f" opacity="0.08"/><circle cx="79" cy="209" r="89" fill="#2b1d4f" opacity="0.08"/><circle cx="110" cy="338" r="68" fill="#2b1d4f" opacity="0.08"/><circle cx="195" cy="153" r="37" fill="#2b1d4f" opacity="0.2"/><circle cx="142" cy="210" r="35" fill="#2b1d4f" opacity="0.08"/><circle cx="174" cy="351" r="30" fill="#2b1d4f" opacity="0.12"/>
+<rect y="300" width="400" height="300" fill="url(#s)"/>
+<text x="30" y="44" font-size="13" font-weight="700" letter-spacing="3" fill="#333333" opacity=".85">CARTELERA MADRID</text>
+<rect x="30" y="338" width="44" height="5" fill="#2b1d4f"/>
+<text x="30" y="408" font-size="56" font-weight="800" fill="#1a1a1a" letter-spacing="-0.5">La</text><text x="30" y="468" font-size="56" font-weight="800" fill="#1a1a1a" letter-spacing="-0.5">invitación</text>
+<text x="30" y="502" font-size="15" font-weight="700" letter-spacing="1.5" fill="#333333">2026 · COMEDIA · DRAMA</text>
+<text x="30" y="526" font-size="15" fill="#333333">Dirección: Olivia Wilde</text>
+<text x="370" y="580" font-size="13" text-anchor="end" fill="#333333" opacity=".8">107 min</text>
+</g></svg>

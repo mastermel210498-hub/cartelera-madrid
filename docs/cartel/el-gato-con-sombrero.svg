@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-label="Cartel de El gato con sombrero">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffcf4a"/><stop offset="1" stop-color="#ff7a59"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7a59" stop-opacity="0"/><stop offset=".55" stop-color="#ff7a59" stop-opacity=".9"/><stop offset="1" stop-color="#ff7a59"/></linearGradient>
+<clipPath id="c"><rect width="400" height="600"/></clipPath></defs>
+<g clip-path="url(#c)" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<rect width="400" height="600" fill="url(#g)"/>
+<circle cx="248" cy="60" r="20" fill="#1d2a6b" opacity="0.12"/><circle cx="359" cy="315" r="16" fill="#1d2a6b" opacity="0.2"/><circle cx="309" cy="255" r="45" fill="#1d2a6b" opacity="0.12"/><circle cx="394" cy="317" r="76" fill="#1d2a6b" opacity="0.2"/><circle cx="103" cy="218" r="84" fill="#1d2a6b" opacity="0.08"/><circle cx="328" cy="250" r="48" fill="#1d2a6b" opacity="0.08"/><circle cx="141" cy="288" r="77" fill="#1d2a6b" opacity="0.12"/><circle cx="90" cy="277" r="14" fill="#1d2a6b" opacity="0.2"/><circle cx="231" cy="284" r="77" fill="#1d2a6b" opacity="0.08"/><circle cx="217" cy="334" r="52" fill="#1d2a6b" opacity="0.12"/><circle cx="58" cy="20" r="52" fill="#1d2a6b" opacity="0.12"/><circle cx="291" cy="78" r="42" fill="#1d2a6b" opacity="0.08"/><circle cx="305" cy="360" r="69" fill="#1d2a6b" opacity="0.12"/><circle cx="382" cy="299" r="52" fill="#1d2a6b" opacity="0.08"/>
+<rect y="300" width="400" height="300" fill="url(#s)"/>
+<text x="30" y="44" font-size="13" font-weight="700" letter-spacing="3" fill="#333333" opacity=".85">CARTELERA MADRID</text>
+<rect x="30" y="252" width="44" height="5" fill="#1d2a6b"/>
+<text x="30" y="330" font-size="64" font-weight="800" fill="#1a1a1a" letter-spacing="-0.5">El gato</text><text x="30" y="399" font-size="64" font-weight="800" fill="#1a1a1a" letter-spacing="-0.5">con</text><text x="30" y="468" font-size="64" font-weight="800" fill="#1a1a1a" letter-spacing="-0.5">sombrero</text>
+<text x="30" y="502" font-size="15" font-weight="700" letter-spacing="1.5" fill="#333333">2026 · ANIMACIÓN · FANTASÍA</text>
+<text x="30" y="526" font-size="15" fill="#333333">Dirección: Erica Rivinoja, Alessandro Carloni</text>
+<text x="370" y="580" font-size="13" text-anchor="end" fill="#333333" opacity=".8">108 min</text>
+</g></svg>

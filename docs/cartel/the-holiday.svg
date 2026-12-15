@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-label="Cartel de The Holiday (Vacaciones)">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd34d"/><stop offset="1" stop-color="#ff9a3c"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9a3c" stop-opacity="0"/><stop offset=".55" stop-color="#ff9a3c" stop-opacity=".9"/><stop offset="1" stop-color="#ff9a3c"/></linearGradient>
+<clipPath id="c"><rect width="400" height="600"/></clipPath></defs>
+<g clip-path="url(#c)" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<rect width="400" height="600" fill="url(#g)"/>
+<circle cx="377" cy="22" r="72" fill="#2b1d4f" opacity="0.12"/><circle cx="281" cy="200" r="45" fill="#2b1d4f" opacity="0.08"/><circle cx="253" cy="62" r="42" fill="#2b1d4f" opacity="0.12"/><circle cx="316" cy="21" r="36" fill="#2b1d4f" opacity="0.08"/><circle cx="391" cy="116" r="37" fill="#2b1d4f" opacity="0.2"/><circle cx="260" cy="247" r="62" fill="#2b1d4f" opacity="0.2"/><circle cx="337" cy="257" r="67" fill="#2b1d4f" opacity="0.12"/><circle cx="351" cy="9" r="88" fill="#2b1d4f" opacity="0.08"/><circle cx="174" cy="31" r="63" fill="#2b1d4f" opacity="0.12"/><circle cx="178" cy="110" r="88" fill="#2b1d4f" opacity="0.08"/><circle cx="121" cy="350" r="45" fill="#2b1d4f" opacity="0.2"/><circle cx="205" cy="321" r="76" fill="#2b1d4f" opacity="0.08"/><circle cx="329" cy="261" r="90" fill="#2b1d4f" opacity="0.12"/><circle cx="251" cy="119" r="77" fill="#2b1d4f" opacity="0.08"/>
+<rect y="300" width="400" height="300" fill="url(#s)"/>
+<text x="30" y="44" font-size="13" font-weight="700" letter-spacing="3" fill="#333333" opacity=".85">CARTELERA MADRID</text>
+<rect x="30" y="354" width="44" height="5" fill="#2b1d4f"/>
+<text x="30" y="416" font-size="48" font-weight="800" fill="#1a1a1a" letter-spacing="-0.5">The Holiday</text><text x="30" y="468" font-size="48" font-weight="800" fill="#1a1a1a" letter-spacing="-0.5">(Vacaciones)</text>
+<text x="30" y="502" font-size="15" font-weight="700" letter-spacing="1.5" fill="#333333">2006 · COMEDIA · ROMANCE</text>
+<text x="30" y="526" font-size="15" fill="#333333">Dirección: Nancy Meyers</text>
+<text x="370" y="580" font-size="13" text-anchor="end" fill="#333333" opacity=".8">135 min</text>
+</g></svg>

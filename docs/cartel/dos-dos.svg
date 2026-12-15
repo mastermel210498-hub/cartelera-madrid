@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-label="Cartel de Dos +Dos">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd34d"/><stop offset="1" stop-color="#ff9a3c"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9a3c" stop-opacity="0"/><stop offset=".55" stop-color="#ff9a3c" stop-opacity=".9"/><stop offset="1" stop-color="#ff9a3c"/></linearGradient>
+<clipPath id="c"><rect width="400" height="600"/></clipPath></defs>
+<g clip-path="url(#c)" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<rect width="400" height="600" fill="url(#g)"/>
+<circle cx="25" cy="42" r="78" fill="#2b1d4f" opacity="0.12"/><circle cx="343" cy="282" r="63" fill="#2b1d4f" opacity="0.12"/><circle cx="368" cy="27" r="22" fill="#2b1d4f" opacity="0.12"/><circle cx="136" cy="285" r="64" fill="#2b1d4f" opacity="0.2"/><circle cx="293" cy="194" r="39" fill="#2b1d4f" opacity="0.12"/><circle cx="27" cy="239" r="23" fill="#2b1d4f" opacity="0.2"/><circle cx="187" cy="144" r="21" fill="#2b1d4f" opacity="0.12"/><circle cx="161" cy="77" r="70" fill="#2b1d4f" opacity="0.12"/><circle cx="189" cy="162" r="38" fill="#2b1d4f" opacity="0.2"/><circle cx="98" cy="58" r="70" fill="#2b1d4f" opacity="0.12"/><circle cx="27" cy="11" r="68" fill="#2b1d4f" opacity="0.08"/><circle cx="152" cy="2" r="15" fill="#2b1d4f" opacity="0.08"/><circle cx="86" cy="123" r="48" fill="#2b1d4f" opacity="0.2"/><circle cx="358" cy="80" r="68" fill="#2b1d4f" opacity="0.08"/>
+<rect y="300" width="400" height="300" fill="url(#s)"/>
+<text x="30" y="44" font-size="13" font-weight="700" letter-spacing="3" fill="#333333" opacity=".85">CARTELERA MADRID</text>
+<rect x="30" y="390" width="44" height="5" fill="#2b1d4f"/>
+<text x="30" y="468" font-size="64" font-weight="800" fill="#1a1a1a" letter-spacing="-0.5">Dos +Dos</text>
+<text x="30" y="502" font-size="15" font-weight="700" letter-spacing="1.5" fill="#333333">2010 · COMEDIA · ACCIÓN</text>
+<text x="30" y="526" font-size="15" fill="#333333">Dirección: Adam McKay</text>
+<text x="370" y="580" font-size="13" text-anchor="end" fill="#333333" opacity=".8">107 min</text>
+</g></svg>

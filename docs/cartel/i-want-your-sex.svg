@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-label="Cartel de I want your sex">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd34d"/><stop offset="1" stop-color="#ff9a3c"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9a3c" stop-opacity="0"/><stop offset=".55" stop-color="#ff9a3c" stop-opacity=".9"/><stop offset="1" stop-color="#ff9a3c"/></linearGradient>
+<clipPath id="c"><rect width="400" height="600"/></clipPath></defs>
+<g clip-path="url(#c)" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<rect width="400" height="600" fill="url(#g)"/>
+<circle cx="299" cy="265" r="33" fill="#2b1d4f" opacity="0.2"/><circle cx="293" cy="237" r="42" fill="#2b1d4f" opacity="0.08"/><circle cx="207" cy="45" r="67" fill="#2b1d4f" opacity="0.12"/><circle cx="148" cy="333" r="74" fill="#2b1d4f" opacity="0.08"/><circle cx="219" cy="338" r="32" fill="#2b1d4f" opacity="0.12"/><circle cx="349" cy="143" r="76" fill="#2b1d4f" opacity="0.12"/><circle cx="92" cy="35" r="81" fill="#2b1d4f" opacity="0.2"/><circle cx="269" cy="180" r="29" fill="#2b1d4f" opacity="0.08"/><circle cx="392" cy="33" r="62" fill="#2b1d4f" opacity="0.12"/><circle cx="387" cy="270" r="27" fill="#2b1d4f" opacity="0.12"/><circle cx="189" cy="206" r="59" fill="#2b1d4f" opacity="0.08"/><circle cx="206" cy="110" r="30" fill="#2b1d4f" opacity="0.12"/><circle cx="378" cy="142" r="86" fill="#2b1d4f" opacity="0.08"/><circle cx="124" cy="248" r="90" fill="#2b1d4f" opacity="0.08"/>
+<rect y="300" width="400" height="300" fill="url(#s)"/>
+<text x="30" y="44" font-size="13" font-weight="700" letter-spacing="3" fill="#333333" opacity=".85">CARTELERA MADRID</text>
+<rect x="30" y="321" width="44" height="5" fill="#2b1d4f"/>
+<text x="30" y="399" font-size="64" font-weight="800" fill="#1a1a1a" letter-spacing="-0.5">I want</text><text x="30" y="468" font-size="64" font-weight="800" fill="#1a1a1a" letter-spacing="-0.5">your sex</text>
+<text x="30" y="502" font-size="15" font-weight="700" letter-spacing="1.5" fill="#333333">2026 · COMEDIA · SUSPENSE</text>
+<text x="30" y="526" font-size="15" fill="#333333">Dirección: Gregg Araki</text>
+<text x="370" y="580" font-size="13" text-anchor="end" fill="#333333" opacity=".8">90 min</text>
+</g></svg>
