@@ -315,6 +315,7 @@ def intro_portada(por_peli: dict, pelis: dict, cines: dict, tmdb: dict, dias: li
         "«Quedar con alguien a medio camino» marcas dos puntos en el mapa y te propone los cines que quedan "
         "entre los dos. En la vista «Cines» tienes la programación completa de cada sala. Pulsa cualquier hora "
         "para ir a la compra de entradas en la web del cine.</p>"
-        '<p><a href="estrenos/">Estrenos de la semana</a> · <a href="cines/">Todos los cines por zona</a> · '
+        '<p><a href="estrenos/">Estrenos de la semana</a> · <a href="cine-infantil/">Cine para niños</a> · '
+        '<a href="festivos/">Cine en festivos</a> · <a href="cines/">Todos los cines por zona</a> · '
         '<a href="sobre/">Sobre el proyecto</a></p>')
     return f'<section class="card intro">{"".join(out)}</section>'
