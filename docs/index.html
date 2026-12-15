@@ -18,7 +18,8 @@
   <link rel="icon" href="favicon.ico" sizes="48x48" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" /></noscript>
   <link rel="stylesheet" href="styles.css?v=7547283920" />
   <link rel="stylesheet" href="sitio.css?v=05adff3451" />
   <!--ADSENSE--><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1255046853935813" crossorigin="anonymous"></script><!--/ADSENSE-->
@@ -32,19 +33,22 @@
     <nav class="vista" role="tablist" aria-label="Vista">
       <button role="tab" data-vista="peliculas" aria-selected="true">Películas</button>
       <button role="tab" data-vista="cines" aria-selected="false">Cines</button>
+      <button role="tab" data-vista="carteles" aria-selected="false">Carteles</button>
     </nav>
   </header>
 
-  <section class="dias" id="dias" aria-label="Día"></section>
+  <section class="dias" id="dias" aria-label="Día"><!--DIAS--><!--/DIAS--></section>
 
-  <section class="filtros" aria-label="Filtros">
+  <section class="filtros" id="filtros" aria-label="Filtros">
     <input id="q" type="search" placeholder="Buscar película…" autocomplete="off" />
+    <button id="btnFiltros" type="button" class="secundario solo-movil" aria-expanded="false" aria-controls="filtros">Filtros</button>
     <select id="cine" aria-label="Cine"><option value="">Todos los cines</option></select>
-    <div class="chips" id="cadenas" aria-label="Cadenas"></div>
+    <div class="chips" id="cadenas" aria-label="Cadenas"><!--CADENAS--><!--/CADENAS--></div>
     <select id="evento" aria-label="Tipo de sesión"><option value="">Todas las sesiones</option></select>
     <label class="toggle"><input type="checkbox" id="vose" /> Sólo VOSE/VO</label>
     <label class="toggle" title="Entrada de 6 € o menos (día del espectador, primera sesión, gratis…). Solo cines que publican precio."><input type="checkbox" id="barato" /> Más baratas</label>
     <label class="toggle"><input type="checkbox" id="pasadas" checked /> Ocultar pasadas</label>
+    <label class="toggle" title="Solo hoy: sesiones que empiezan desde ahora y hasta dentro de 2 horas"><input type="checkbox" id="pronto" /> Empieza en las próximas 2 h</label>
     <div class="horas" aria-label="Franja horaria">
       <label>Desde <input type="range" id="desde" min="10" max="24" step="1" value="10" /></label>
       <output id="franja">10:00 – 24:00</output>

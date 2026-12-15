@@ -49,7 +49,17 @@ def cfg() -> dict:
         "adsense": (os.getenv("ADSENSE_CLIENT") or "").strip(),
         "titular": os.getenv("SITIO_TITULAR") or "[TITULAR]",
         "contacto": os.getenv("SITIO_CONTACTO") or "[EMAIL DE CONTACTO]",
+        # GoatCounter (analítica sin cookies): el código de https://<código>.goatcounter.com
+        "goatcounter": (os.getenv("GOATCOUNTER") or "").strip().lower(),
     }
+
+
+def goatcounter_tag(c: dict) -> str:
+    cod = c.get("goatcounter") or ""
+    if not re.fullmatch(r"[a-z0-9-]{2,40}", cod):
+        return ""
+    return (f'<script data-goatcounter="https://{cod}.goatcounter.com/count" async '
+            f'src="https://gc.zgo.at/count.js"></script>')
 
 
 def fecha_larga(iso: str) -> str:
@@ -135,6 +145,7 @@ def pagina(c: dict, titulo: str, descripcion: str, cuerpo: str, ruta: str,
 <link rel="stylesheet" href="{raiz}styles.css">
 <link rel="stylesheet" href="{raiz}sitio.css">
 {ads}
+{goatcounter_tag(c)}
 {ld}
 </head>
 <body class="estatica">
@@ -790,6 +801,16 @@ agrupados por zona. Entra en cada uno para ver su cartelera, precios y cines cer
                 tag = (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
                        f'?client={e(c["adsense"])}" crossorigin="anonymous"></script>')
                 t = t.replace("</head>", f"  <!--ADSENSE-->{tag}<!--/ADSENSE-->\n</head>", 1)
+            # días y cadenas ya en el HTML (el JS los repinta igual): sin saltos de diseño al cargar (CLS)
+            sem = ["lun", "mar", "mié", "jue", "vie", "sáb", "dom"]
+            botones = "".join(
+                f'<button class="dia" data-dia="{d}" aria-pressed="{"true" if i == 0 else "false"}"><small>'
+                f'{"Hoy" if i == 0 else "Mañana" if i == 1 else sem[date.fromisoformat(d).weekday()]}</small>'
+                f'<strong>{date.fromisoformat(d).day}</strong></button>' for i, d in enumerate(dias))
+            t = _re.sub(r"<!--DIAS-->.*?<!--/DIAS-->", lambda m: f"<!--DIAS-->{botones}<!--/DIAS-->", t, flags=_re.S)
+            cadenas = sorted({x["cadena"] for x in cines.values() if not x.get("enlace")})  # = CADENAS de app.js
+            chips = "".join(f'<button class="chip" data-cadena="{e(x)}" aria-pressed="false">{e(x)}</button>' for x in cadenas)
+            t = _re.sub(r"<!--CADENAS-->.*?<!--/CADENAS-->", lambda m: f"<!--CADENAS-->{chips}<!--/CADENAS-->", t, flags=_re.S)
             intro = intro_portada(por_peli, pelis, cines, tmdb, dias, BARATO)
             if "<!--INTRO-->" in t:
                 t = _re.sub(r"<!--INTRO-->.*?<!--/INTRO-->", lambda m: f"<!--INTRO-->{intro}<!--/INTRO-->", t, flags=_re.S)
@@ -825,7 +846,7 @@ agrupados por zona. Entra en cada uno para ver su cartelera, precios y cines cer
         ads.unlink()
 
     # La app lee la configuración de anuncios desde aquí
-    (data / "sitio.json").write_text(json.dumps({"adsense": c["adsense"]}), "utf-8")
+    (data / "sitio.json").write_text(json.dumps({"adsense": c["adsense"], "goatcounter": c["goatcounter"]}), "utf-8")
     versionar_assets(docs)
     return {"paginas": len(urls), "peliculas": len(por_peli), "cines": len(cines)}
 
@@ -856,6 +877,12 @@ def versionar_assets(docs: Path) -> int:
 def paginas_fijas(c: dict, cines: dict | None = None, por_cine: dict | None = None) -> dict[str, tuple[str, str]]:
     t, m, dom = e(c["titular"]), e(c["contacto"]), e(c["dominio"])
     cines, por_cine = cines or {}, por_cine or {}
+    gc = bool(goatcounter_tag(c))
+    analitica_priv = ("<p><strong>Estadísticas de uso:</strong> contamos visitas y algunos clics (por ejemplo, "
+                      "«ver más cines» o «cerca de mí») con GoatCounter, que no usa cookies ni guarda tu IP ni otros "
+                      "datos personales; solo cifras agregadas para saber qué partes de la web se usan.</p>") if gc else ""
+    analitica_cookies = ("<p>Para las estadísticas de uso usamos GoatCounter, que <strong>no instala cookies</strong> "
+                         "ni guarda datos personales.</p>") if gc else ""
     con_datos = [x for x in cines.values() if por_cine.get(x["id"])]
     solo_enlace = sorted({x["cadena"] for x in cines.values() if not por_cine.get(x["id"])})
     cadenas = sorted({x["cadena"] for x in con_datos})
@@ -920,6 +947,7 @@ pueden usar cookies e identificadores para mostrar anuncios, personalizados o no
 y para medir su rendimiento. Más información en
 <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">cómo usa Google los datos</a>.
 Puedes gestionar tu consentimiento en cualquier momento desde el enlace de preferencias de privacidad.</p>
+{analitica_priv}
 <p><strong>Alojamiento:</strong> la web se sirve desde GitHub Pages (GitHub, Inc.), que puede registrar la
 IP de las visitas por motivos de seguridad.</p>
 <p><strong>Derechos:</strong> puedes ejercer tus derechos de acceso, rectificación, supresión, oposición,
@@ -932,6 +960,7 @@ navegador tu ubicación aproximada para recordarla en la próxima visita (no se 
 se borra con «olvidar ubicación»). Usa cookies de terceros sólo si das tu consentimiento:</p>
 <ul><li><strong>Google AdSense</strong> (publicidad): para mostrar y medir anuncios, personalizados o no.</li>
 <li><strong>Mapa</strong> (OpenStreetMap/CARTO): carga teselas del mapa; no instala cookies de seguimiento.</li></ul>
+{analitica_cookies}
 <p>Al entrar se muestra un aviso de consentimiento (CMP certificada por Google) donde puedes aceptar,
 rechazar o configurar las cookies. Puedes cambiar tu elección en cualquier momento desde el enlace de
 preferencias del aviso, o borrar las cookies desde la configuración de tu navegador.</p>

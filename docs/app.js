@@ -14,7 +14,7 @@ const BARATO = 6; // € (igual que precios.BARATO)
 
 const st = {
   vista: "peliculas", dia: null, q: "", cine: "", cadenas: new Set(),
-  vose: false, barato: false, ocultarPasadas: true, desde: 10, hasta: 24, pos: null, evento: "",
+  vose: false, barato: false, ocultarPasadas: true, desde: 10, hasta: 24, pos: null, evento: "", pronto: false,
   quedada: null, // {paso: "a"|"b"|"listo", a: {lat,lon}, b: {lat,lon}, radio: km}
 };
 let IDX = null, PELIS = new Map(), CINES = new Map(), CADENAS = [], ENLACES = [], OTRAS = [];
@@ -64,6 +64,7 @@ function leerHash() {
   st.vose = h.get("vose") === "1";
   st.barato = h.get("barato") === "1";
   st.evento = h.get("evento") || "";
+  st.pronto = h.get("pronto") === "1";
 }
 function escribirHash() {
   const h = new URLSearchParams();
@@ -75,6 +76,7 @@ function escribirHash() {
   if (st.vose) h.set("vose", "1");
   if (st.barato) h.set("barato", "1");
   if (st.evento) h.set("evento", st.evento);
+  if (st.pronto) h.set("pronto", "1");
   history.replaceState(null, "", "#" + h.toString());
 }
 
@@ -96,9 +98,16 @@ async function cargarDia(dia) {
   return cacheDias.get(dia);
 }
 
+// «Empieza en las próximas 2 h»: de ahora a ahora + 2 h (mismo formato que s.t, hora local)
+const enDosHoras = () => {
+  const d = new Date(); d.setMinutes(d.getMinutes() - d.getTimezoneOffset() + 120);
+  return d.toISOString().slice(0, 16);
+};
+
 function filtrar(sesiones) {
   const q = norm(st.q.trim());
   const ahora = ahoraISO();
+  const limitePronto = st.pronto ? enDosHoras() : null;
   const dMin = st.desde * 60, hMax = st.hasta * 60;
   return sesiones.filter((s) => {
     const cine = CINES.get(s.c), peli = PELIS.get(s.p);
@@ -111,6 +120,7 @@ function filtrar(sesiones) {
     if (st.evento && st.evento !== "*" && !(s.e || []).includes(st.evento)) return false;
     if (quedadaLista() && !(cine.lat && (st.quedada.radio > 30 || puntuacion(cine) <= st.quedada.radio))) return false;
     if (st.ocultarPasadas && s.t < ahora) return false;
+    if (limitePronto && (s.t < ahora || s.t > limitePronto)) return false;
     const m = minutos(s.t);
     // pases de madrugada (00:00–05:59) cuentan como "tarde" para el filtro horario
     const mm = m < 360 ? m + 1440 : m;
@@ -255,6 +265,32 @@ function pintarPorPelicula(lista) {
   }).join("");
 }
 
+// Vista «Carteles»: rejilla para explorar; al pulsar uno, la vista de películas filtrada por ese título
+function pintarCarteles(lista) {
+  const porPeli = agrupar(lista, "p");
+  const ahora = ahoraISO();
+  const ids = [...porPeli.keys()].sort((a, b) => porPeli.get(b).length - porPeli.get(a).length
+    || PELIS.get(a).titulo.localeCompare(PELIS.get(b).titulo, "es"));
+  return `<div class="rejilla">${ids.map((pid) => {
+    const p = PELIS.get(pid), ses = porPeli.get(pid);
+    const ncin = new Set(ses.map((s) => s.c)).size;
+    const prox = ses.map((s) => s.t).filter((t) => t >= ahora).sort()[0];
+    return `<button type="button" class="cartel" data-titulo="${esc(p.titulo)}">
+      <img loading="lazy" src="cartel/${encodeURIComponent(pid)}.svg" alt="" onerror="this.style.visibility='hidden'">
+      <strong>${esc(p.titulo)}</strong>
+      <small>${ses.length} pase${ses.length > 1 ? "s" : ""} · ${ncin} cine${ncin > 1 ? "s" : ""}${prox && st.dia === hoyISO() ? ` · <span class="proximo">próximo ${hora(prox)}</span>` : ""}</small></button>`;
+  }).join("")}</div>`;
+}
+document.addEventListener("click", (e) => {
+  const c = e.target.closest?.(".rejilla .cartel");
+  if (!c) return;
+  st.q = c.dataset.titulo; $("#q").value = st.q;
+  st.vista = "peliculas";
+  document.querySelectorAll(".vista button").forEach((x) => x.setAttribute("aria-selected", x.dataset.vista === "peliculas"));
+  contar("cartel-abierto");
+  render().then(() => $("#resultados").scrollIntoView({ block: "start" }));
+});
+
 function htmlTambien() {
   if (!OTRAS.length) return "";
   const links = OTRAS.map((o) => {
@@ -380,6 +416,7 @@ function ponPunto(lat, lon) {
 }
 function montarQuedada() {
   $("#btnQuedada").onclick = () => {
+    contar("quedada");
     st.quedada = { paso: "a", radio: +$("#qRadio").value };
     ayudaQuedada();
     $("#map").scrollIntoView({ behavior: "smooth", block: "center" });
@@ -417,8 +454,10 @@ async function render() {
   else if (!lista.length) cont.innerHTML = quedadaLista()
     ? `<p class="vacio">Ningún cine a menos de ${st.quedada.radio} km para los dos. Sube el máximo por persona.</p>`
     : `<p class="vacio">Nada con estos filtros. Prueba a quitar alguno.</p>`;
-  else cont.innerHTML = (st.vista === "cines" ? pintarPorCine(lista) : htmlTambien() + pintarPorPelicula(lista))
-    + (st.vista === "cines" ? htmlCinesEnlace() : "");
+  else cont.innerHTML = st.vista === "cines" ? pintarPorCine(lista) + htmlCinesEnlace()
+    : st.vista === "carteles" ? pintarCarteles(lista)
+    : htmlTambien() + pintarPorPelicula(lista);
+  marcarFiltros();
   limitarFilas(cont);
   pintarMapa(lista);
 }
@@ -439,6 +478,7 @@ function limitarFilas(raiz) {
     btn.type = "button"; btn.className = "mas-pases";
     btn.title = "Ver todas las horas de este cine";
     btn.addEventListener("click", () => {
+      contar("mas-pases");
       caja.dataset.todo = "1"; btn.remove();
       pases.forEach((el) => { el.hidden = false; });
     });
@@ -465,7 +505,7 @@ new ResizeObserver(([e]) => {
 }).observe($("#resultados"));
 // Al abrir «Ver N cines más», recortar también esas filas
 document.addEventListener("toggle", (e) => {
-  if (e.target.matches?.(".mas-cines") && e.target.open) limitarFilas(e.target);
+  if (e.target.matches?.(".mas-cines") && e.target.open) { limitarFilas(e.target); contar("ver-mas-cines"); }
 }, true);
 
 // ------------------------------------------------------------------ UI
@@ -482,6 +522,7 @@ function montarUI() {
     const b = e.target.closest(".dia"); if (!b) return;
     st.dia = b.dataset.dia;
     document.querySelectorAll(".dia").forEach((x) => x.setAttribute("aria-pressed", x === b));
+    if (st.pronto && st.dia !== hoyISO()) { st.pronto = false; $("#pronto").checked = false; }
     render();
   };
 
@@ -505,6 +546,7 @@ function montarUI() {
     b.setAttribute("aria-selected", b.dataset.vista === st.vista);
     b.onclick = () => {
       st.vista = b.dataset.vista;
+      contar("vista-" + st.vista);
       document.querySelectorAll(".vista button").forEach((x) => x.setAttribute("aria-selected", x === b));
       render();
     };
@@ -522,6 +564,26 @@ function montarUI() {
   $("#barato").checked = st.barato;
   $("#barato").onchange = (e) => { st.barato = e.target.checked; render(); };
   $("#pasadas").onchange = (e) => { st.ocultarPasadas = e.target.checked; render(); };
+  $("#pronto").checked = st.pronto;
+  $("#pronto").onchange = (e) => {
+    st.pronto = e.target.checked;
+    if (st.pronto) {  // solo tiene sentido hoy
+      contar("proximas-2h");
+      const hoyD = hoyISO();
+      if (IDX.dias.includes(hoyD) && st.dia !== hoyD) {
+        st.dia = hoyD;
+        document.querySelectorAll(".dia").forEach((x) => x.setAttribute("aria-pressed", x.dataset.dia === hoyD));
+      }
+    }
+    render();
+  };
+  // móvil: filtros plegados
+  $("#btnFiltros").onclick = () => {
+    const f = $("#filtros"), abierto = !f.classList.contains("abierto");
+    f.classList.toggle("abierto", abierto);
+    $("#btnFiltros").setAttribute("aria-expanded", abierto);
+    if (abierto) contar("filtros-movil");
+  };
   const franja = () => {
     let d = +$("#desde").value, h = +$("#hasta").value;
     if (d > h) [d, h] = [h, d];
@@ -531,7 +593,8 @@ function montarUI() {
   $("#desde").oninput = $("#hasta").oninput = () => { franja(); clearTimeout(t); t = setTimeout(render, 120); };
   franja();
   $("#limpiar").onclick = () => {
-    Object.assign(st, { q: "", cine: "", vose: false, desde: 10, hasta: 24, evento: "" });
+    Object.assign(st, { q: "", cine: "", vose: false, desde: 10, hasta: 24, evento: "", pronto: false });
+    $("#pronto").checked = false;
     st.cadenas.clear();
     $("#q").value = ""; $("#cine").value = ""; $("#vose").checked = false; $("#barato").checked = false; st.barato = false;
     $("#desde").value = 10; $("#hasta").value = 24; franja();
@@ -554,6 +617,7 @@ function montarUI() {
       textoCerca(); render(); return;
     }
     if (!navigator.geolocation) return;
+    contar("cercania");
     $("#cerca").textContent = "Buscando tu ubicación…";
     navigator.geolocation.getCurrentPosition(
       (p) => {
@@ -577,15 +641,37 @@ function montarUI() {
   }).join("");
 }
 
+// Analítica sin cookies (GoatCounter): sólo si data/sitio.json trae el código (variable GOATCOUNTER
+// del repo). Cuenta visitas y unos pocos clics (+N, ver más cines, cercanía, quedada, carteles,
+// próximas 2 h, filtros en móvil) sin cookies ni datos personales.
+function cargarGoatCounter(codigo) {
+  if (!/^[a-z0-9-]{2,40}$/.test(codigo || "") || document.querySelector("script[data-goatcounter]")) return;
+  const s = document.createElement("script");
+  s.async = true; s.src = "https://gc.zgo.at/count.js";
+  s.dataset.goatcounter = `https://${codigo}.goatcounter.com/count`;
+  document.head.appendChild(s);
+}
+function contar(evento) {
+  try { window.goatcounter?.count?.({ path: "evento/" + evento, title: evento, event: true }); } catch { /* */ }
+}
+
+// Móvil: el botón «Filtros» dice cuántos hay activos
+function marcarFiltros() {
+  const n = [st.cine, st.cadenas.size, st.vose, st.barato, st.evento, st.pronto, !st.ocultarPasadas,
+    st.desde !== 10 || st.hasta !== 24].filter(Boolean).length;
+  $("#btnFiltros").innerHTML = n ? `Filtros <span class="n">${n}</span>` : "Filtros";
+}
+
 // AdSense: sólo si data/sitio.json trae el ID de editor (variable ADSENSE_CLIENT del repo).
 // El aviso de consentimiento lo pone la CMP de Google configurada en el panel de AdSense.
 async function cargarAnuncios() {
   try {
-    // Si la portada ya trae la etiqueta en el HTML (la pone sitio.py), no cargarla dos veces.
-    if (document.querySelector('script[src*="adsbygoogle.js"]')) return;
     const r = await fetch("data/sitio.json", { cache: "no-cache" });
     if (!r.ok) return;
-    const { adsense } = await r.json();
+    const { adsense, goatcounter } = await r.json();
+    cargarGoatCounter(goatcounter);
+    // Si la portada ya trae la etiqueta en el HTML (la pone sitio.py), no cargarla dos veces.
+    if (document.querySelector('script[src*="adsbygoogle.js"]')) return;
     if (!/^ca-pub-\d+$/.test(adsense || "")) return;
     const s = document.createElement("script");
     s.async = true; s.crossOrigin = "anonymous";

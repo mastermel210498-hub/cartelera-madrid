@@ -289,6 +289,8 @@ def test_seo_zonas_historico_estrenos_y_eventos(tmp_path, monkeypatch):
     portada = (tmp_path / "index.html").read_text()
     assert '"@type": "ItemList"' in portada
     assert "La cartelera de Madrid esta semana" in portada and "Cómo usar la cartelera" in portada
+    assert '<button class="dia" data-dia="' in portada and 'aria-pressed="true"><small>Hoy</small>' in portada
+    assert '<button class="chip" data-cadena="Verdi"' in portada  # días y cadenas prerenderizados (CLS)
     sobre = (tmp_path / "sobre" / "index.html").read_text()
     assert "proyecto independiente" in sobre and "No reproducimos carteles ni sinopsis" in sobre
 
