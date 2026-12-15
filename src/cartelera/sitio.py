@@ -31,7 +31,7 @@ from .precios import APROX, BARATO, PROMOS, promos_de
 from .guias import cines_por_zona, estrenos_destacados, markdown as md, tabla_cines_vose, tabla_rebajas
 from .guias import cargar as cargar_guias
 from . import carteles
-from .textos import bloque_cercanos, descripcion_peli, resumen_cine, resumen_peli
+from .textos import bloque_cercanos, descripcion_peli, intro_portada, resumen_cine, resumen_peli
 
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 MESES = ["", "enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
@@ -199,7 +199,7 @@ def pie(raiz: str) -> str:
 <a href="{raiz}cookies/">Cookies</a></nav>
 <nav class="zonas">Cines por zona: {zonas_links(raiz)}</nav>
 <p>Horarios obtenidos de las webs públicas de cada cine. Pueden cambiar: confirma siempre en la web del cine.</p>
-<p class="tmdb">Sinopsis y fichas: <a href="https://www.themoviedb.org/" rel="noopener" target="_blank">TMDB</a>.
+<p class="tmdb">Datos de las fichas: <a href="https://www.themoviedb.org/" rel="noopener" target="_blank">TMDB</a>.
 Este producto usa la API de TMDB pero no está respaldado ni certificado por TMDB.</p>
 </footer>"""
 
@@ -260,6 +260,18 @@ def pases_html(ses: list[dict]) -> str:
         out.append(f'<a class="pase" href="{e(u)}" rel="nofollow noopener" target="_blank">{h}{tags}</a>'
                    if u else f'<span class="pase">{h}{tags}</span>')
     return "".join(out)
+
+
+PASES_MIN_INDEXAR = 3
+
+
+def es_floja(por_dia: dict, t: dict | None) -> bool:
+    """Ficha con poco contenido propio: menos de 3 pases en la semana (sesión suelta, evento,
+    ciclo) o sin datos de TMDB (sin género, reparto ni descripción). AdSense las cuenta como
+    «contenido de poco valor» (14-dic-2026): siguen publicadas para quien llega desde la
+    portada, pero con noindex, fuera del sitemap y sin anuncios."""
+    pases = sum(len(ss) for d in por_dia.values() for ss in d.values())
+    return pases < PASES_MIN_INDEXAR or not (t or {}).get("id")
 
 
 def titulo_peli(titulo: str, ncines: int, vose: bool, maximo: int = 62) -> str:
@@ -386,6 +398,7 @@ def generar(docs: Path) -> dict:
     # ---- películas
     for pid, porDia in por_peli.items():
         p = pelis[pid]
+        floja = es_floja(porDia, tmdb.get(pid))
         ncines = len({cid for d in porDia.values() for cid in d})
         nvose = sum(1 for d in porDia.values() for ss in d.values() for x in ss if x.get("v") in ("VOSE", "VO"))
         _t = tmdb.get(pid) or {}
@@ -465,8 +478,11 @@ entradas en la web del cine.</p>
         out.mkdir(parents=True, exist_ok=True)
         (out / "index.html").write_text(
             pagina(c, titulo_peli(p["titulo"], ncines, bool(nvose)), desc, cuerpo,
-                   f"pelicula/{pid}/", [movie, bc, lista]), "utf-8")
-        urls.append(f"pelicula/{pid}/")
+                   f"pelicula/{pid}/", [movie, bc, lista], anuncios=not floja, indexar=not floja), "utf-8")
+        if floja:  # pase suelto o sin ficha: la página sirve al usuario, pero ni Google ni anuncios
+            noindex.add(f"pelicula/{pid}/")
+        else:
+            urls.append(f"pelicula/{pid}/")
 
     # Películas que ya no están en cartelera: la URL sigue viva 60 días (no perder posicionamiento)
     alias = cargar_alias(data)
@@ -743,13 +759,14 @@ agrupados por zona. Entra en cada uno para ver su cartelera, precios y cines cer
             primeras = sorted({s["t"][11:16] for v in dia.values() for s in v})[:6]
             items.append(
                 f'<li><a href="pelicula/{e(pid)}/">{e(pelis[pid]["titulo"])}</a> — {ncin} cine{"s" if ncin > 1 else ""}, '
-                f'{nses} sesiones ({", ".join(primeras)}…)</li>')
+                f'{nses} sesi{"ones" if nses != 1 else "ón"} ({", ".join(primeras)}…)</li>')
         pre = (f'<article class="card sin-poster prerender"><div><h2>Cartelera de Madrid para {e(fecha_larga(hoy_d))}</h2>'
                f'<p>{len(items)} películas en {len({cid for p in por_peli.values() for cid in p.get(hoy_d, {})})} cines. '
                f'Consulta también el <a href="vose/">cine en VOSE</a>, las <a href="especiales/">sesiones especiales</a> '
                f'y el <a href="cine-barato/">cine barato</a>.</p>'
                f'<ul class="lista-pre">{"".join(items)}</ul></div></article>')
-        pids_hoy = [pid for pid in por_peli if por_peli[pid].get(hoy_d)]
+        pids_hoy = [pid for pid in sorted(por_peli, key=lambda x: -sum(len(v) for v in por_peli[x].get(hoy_d, {}).values()))
+                    if por_peli[pid].get(hoy_d)]  # mismo orden que la lista visible
         ld_home = [
             {"@context": "https://schema.org", "@type": "WebSite", "name": "Cartelera Madrid",
              "url": f"https://{c['dominio']}/", "inLanguage": "es-ES"},
@@ -773,10 +790,13 @@ agrupados por zona. Entra en cada uno para ver su cartelera, precios y cines cer
                 tag = (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
                        f'?client={e(c["adsense"])}" crossorigin="anonymous"></script>')
                 t = t.replace("</head>", f"  <!--ADSENSE-->{tag}<!--/ADSENSE-->\n</head>", 1)
+            intro = intro_portada(por_peli, pelis, cines, tmdb, dias, BARATO)
+            if "<!--INTRO-->" in t:
+                t = _re.sub(r"<!--INTRO-->.*?<!--/INTRO-->", lambda m: f"<!--INTRO-->{intro}<!--/INTRO-->", t, flags=_re.S)
             idx_html.write_text(t, "utf-8")
 
     # ---- páginas fijas
-    for ruta, (titulo, cuerpo) in paginas_fijas(c).items():
+    for ruta, (titulo, cuerpo) in paginas_fijas(c, cines, por_cine).items():
         out = docs / ruta
         out.mkdir(parents=True, exist_ok=True)
         (out / "index.html").write_text(
@@ -833,26 +853,56 @@ def versionar_assets(docs: Path) -> int:
     return tocadas
 
 
-def paginas_fijas(c: dict) -> dict[str, tuple[str, str]]:
+def paginas_fijas(c: dict, cines: dict | None = None, por_cine: dict | None = None) -> dict[str, tuple[str, str]]:
     t, m, dom = e(c["titular"]), e(c["contacto"]), e(c["dominio"])
+    cines, por_cine = cines or {}, por_cine or {}
+    con_datos = [x for x in cines.values() if por_cine.get(x["id"])]
+    solo_enlace = sorted({x["cadena"] for x in cines.values() if not por_cine.get(x["id"])})
+    cadenas = sorted({x["cadena"] for x in con_datos})
+    cobertura = (f"<p>Ahora mismo seguimos <strong>{len(con_datos)} cines</strong> de Madrid y su área: "
+                 f"{e(', '.join(cadenas))}. Los tienes todos, por zonas, en <a href=\"../cines/\">todos los cines</a>."
+                 + (f" De {e(' y '.join(solo_enlace) if len(solo_enlace) < 3 else ', '.join(solo_enlace))} solo enlazamos "
+                    f"a su web, porque no permiten que se lean sus horarios automáticamente." if solo_enlace else "")
+                 + "</p>") if con_datos else ""
     return {
         "sobre": ("Sobre Cartelera Madrid", f"""
 <h2>Sobre Cartelera Madrid</h2>
-<p>Cartelera Madrid reúne en una sola página los horarios de varios cines de Madrid para que encuentres
+<p>Cartelera Madrid reúne en una sola página los horarios de los cines de Madrid para que encuentres
 rápido dónde y cuándo ver una película: por película o por cine, en versión original (VOSE), por franja
-horaria, cerca de ti o a medio camino entre dos personas.</p>
-<p>Los horarios se actualizan automáticamente varias veces al día a partir de la información pública de
-cada cine. Pueden cambiar sin aviso: confirma siempre en la web del cine antes de ir. Cada sesión enlaza a
-la compra de entradas en la web oficial.</p>
-<p>Algunas cadenas no permiten que mostremos sus horarios; para ellas enlazamos directamente a su web.</p>
-<p>Contacto: <a href="mailto:{m}">{m}</a></p>"""),
+horaria, por precio, cerca de ti o a medio camino entre dos personas.</p>
+<p>Es un proyecto independiente de {t}. No pertenece a ningún cine, cadena ni distribuidora, no vende
+entradas y no cobra por aparecer: cada sesión enlaza a la compra en la web oficial del cine.</p>
+<h3>Qué cines incluye</h3>
+{cobertura}
+<h3>De dónde salen los datos</h3>
+<ul>
+<li><strong>Horarios:</strong> se leen de la información pública de cada cine varias veces al día. Pueden
+cambiar sin aviso: confirma siempre en la web del cine antes de ir.</li>
+<li><strong>Precios:</strong> cuando el cine publica la tarifa, mostramos el precio oficial de cada sesión
+y las rebajas (día del espectador, matinales, primeras sesiones…). Cuando no la publica, damos un precio
+aproximado y lo marcamos con «≈ aprox.» para que se vea que no es oficial.</li>
+<li><strong>Fichas de las películas:</strong> el género, el reparto, la dirección y la duración vienen de
+<a href="https://www.themoviedb.org/" rel="noopener">TMDB</a>. Los textos de cada ficha («esta semana en
+Madrid», dónde verla en VOSE, el pase más barato…) se escriben a partir de esos datos y de los horarios.</li>
+<li><strong>Carteles:</strong> los diseña esta web para cada película (título, año, género y dirección).
+No reproducimos carteles ni sinopsis de las distribuidoras.</li>
+<li><strong>Duplicados:</strong> cuando dos cines llaman distinto a la misma película (reestrenos,
+aniversarios, «VOSE» en el título…), se juntan en una sola ficha.</li>
+</ul>
+<h3>Guías</h3>
+<p><a href="../vose/">Cine en versión original</a> · <a href="../cine-barato/">Cine barato en Madrid</a> ·
+<a href="../estrenos/">Estrenos de la semana</a> · <a href="../especiales/">Sesiones especiales</a> ·
+<a href="../cines/">Todos los cines</a></p>
+<h3>Errores y contacto</h3>
+<p>Si ves un horario o un precio que no cuadra con la web del cine, o echas en falta una sala, escribe a
+<a href="mailto:{m}">{m}</a>.</p>"""),
         "aviso-legal": ("Aviso legal", f"""
 <h2>Aviso legal</h2>
 <p>En cumplimiento de la Ley 34/2002 de Servicios de la Sociedad de la Información y de Comercio
 Electrónico (LSSI-CE) se informa:</p>
 <ul><li>Titular: {t}</li><li>Contacto: <a href="mailto:{m}">{m}</a></li><li>Sitio web: {dom}</li></ul>
-<p>Los horarios, títulos y carteles se muestran con fines informativos y pertenecen a sus respectivos
-titulares. Los horarios pueden contener errores o cambiar sin previo aviso; el titular no se hace
+<p>Los horarios y títulos se muestran con fines informativos y pertenecen a sus respectivos titulares.
+Los carteles y los textos de las fichas son de elaboración propia. Los horarios pueden contener errores o cambiar sin previo aviso; el titular no se hace
 responsable de las decisiones tomadas en base a ellos. Los enlaces a webs de terceros no implican
 relación ni responsabilidad sobre sus contenidos.</p>
 <p>Si eres titular de algún contenido y deseas que se retire, escribe a <a href="mailto:{m}">{m}</a> y se

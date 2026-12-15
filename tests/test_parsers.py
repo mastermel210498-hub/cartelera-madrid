@@ -208,10 +208,12 @@ def test_sitio_genera_paginas(tmp_path, monkeypatch):
     res = generar(tmp_path)
     assert res["peliculas"] == 1
     ficha = (tmp_path / "pelicula" / "wild-horse-nine" / "index.html").read_text()
-    assert "Wild Horse Nine" in ficha and "Sesión TETA" in ficha and "adsbygoogle" in ficha
+    # 1 pase y sin TMDB → ficha floja: publicada, pero sin anuncios, noindex y fuera del sitemap
+    assert "Wild Horse Nine" in ficha and "Sesión TETA" in ficha and "adsbygoogle" not in ficha
+    assert 'content="noindex, follow"' in ficha
     assert (tmp_path / "cine" / "cinesa-proyecciones" / "index.html").exists()  # sólo-enlace
     assert "pub-1234567890, DIRECT" in (tmp_path / "ads.txt").read_text()
-    assert "/pelicula/wild-horse-nine/" in (tmp_path / "sitemap.xml").read_text()
+    assert "/pelicula/wild-horse-nine/" not in (tmp_path / "sitemap.xml").read_text()
     assert _j.loads((tmp_path / "data" / "sitio.json").read_text())["adsense"] == "ca-pub-1234567890"
 
 
@@ -283,9 +285,12 @@ def test_seo_zonas_historico_estrenos_y_eventos(tmp_path, monkeypatch):
     assert 'content="noindex, follow"' in vieja
     assert 'noindex' in (tmp_path / "aviso-legal" / "index.html").read_text()
     assert "/aviso-legal/" not in (tmp_path / "sitemap.xml").read_text()
-    assert 'noindex' not in ficha
+    assert 'noindex' in ficha  # un solo pase: ficha floja
     portada = (tmp_path / "index.html").read_text()
     assert '"@type": "ItemList"' in portada
+    assert "La cartelera de Madrid esta semana" in portada and "Cómo usar la cartelera" in portada
+    sobre = (tmp_path / "sobre" / "index.html").read_text()
+    assert "proyecto independiente" in sobre and "No reproducimos carteles ni sinopsis" in sobre
 
 
 def test_tmdb_eleccion_y_ficha_sin_tocar_carteles(tmp_path):

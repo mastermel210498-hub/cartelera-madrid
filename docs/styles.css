@@ -212,3 +212,9 @@ footer { padding: 1.5rem 1.25rem 2rem; font-size: .8rem; text-align: center; }
 .pase.rebaja { border-color: color-mix(in srgb, #22c55e 60%, transparent); background: color-mix(in srgb, #22c55e 12%, transparent); }
 .pase .tag.pr.rebaja { color: #bbf7d0; border-color: color-mix(in srgb, #22c55e 50%, transparent); font-weight: 600; }
 .precio-cine.rebaja { color: #86efac; }
+
+/* Texto propio de la portada (sitio.intro_portada) */
+.intro-portada { padding: 0 1.25rem; }
+.intro-portada .intro { display: block; padding: 1rem 1.25rem; line-height: 1.55; }
+.intro-portada .intro h2 { margin-top: 0; font-size: 1.2rem; }
+.intro-portada .intro h3 { font-size: 1rem; margin: 1rem 0 .3rem; }

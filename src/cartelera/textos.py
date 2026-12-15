@@ -255,3 +255,66 @@ def _wd(t: str) -> int:
 
 def _eur(x: float) -> str:
     return (f"{x:.2f}".replace(".", ",") if x % 1 else f"{x:.0f}") + " €"
+
+
+MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
+         "octubre", "noviembre", "diciembre"]
+
+
+def _fecha(iso: str) -> str:
+    from datetime import date
+    d = date.fromisoformat(iso)
+    return f"{DIAS[d.weekday()]} {d.day} de {MESES[d.month - 1]}"
+
+
+def intro_portada(por_peli: dict, pelis: dict, cines: dict, tmdb: dict, dias: list[str],
+                  barato: float = 6.0) -> str:
+    """Texto propio de la portada (fuera de la app, siempre visible): la semana en cifras, lo más
+    programado, lo más barato y cómo usar la cartelera. Todo sale de los datos."""
+    ses = [(pid, cid, s) for pid, pd in por_peli.items() for d in pd.values() for cid, ss in d.items() for s in ss]
+    if not ses or not dias:
+        return ""
+    ncines = len({cid for _, cid, _ in ses})
+    vo = [(cid, s) for _, cid, s in ses if es_vo(s)]
+    pct = round(100 * len(vo) / len(ses))
+    out = [f"<h2>La cartelera de Madrid esta semana</h2>",
+           f"<p>Del {_fecha(dias[0])} al {_fecha(dias[-1])} hay {plural(len(ses), 'sesión', 'sesiones')} de "
+           f"{plural(len(por_peli), 'película', 'películas')} en {plural(ncines, 'cine', 'cines')} de Madrid y alrededores."]
+    if vo:
+        out.append(f" El {pct} % son en versión original ({plural(len(vo), 'sesión', 'sesiones')} en "
+                   f"{plural(len({c for c, _ in vo}), 'cine', 'cines')}): las tienes todas en la "
+                   f'<a href="vose/">guía de cine en VOSE</a>.')
+    out.append("</p>")
+    top = Counter(pid for pid, _, _ in ses).most_common(3)
+    if top:
+        items = []
+        for pid, n in top:
+            nc = len({cid for d in por_peli[pid].values() for cid in d})
+            g = ((tmdb.get(pid) or {}).get("generos") or [""])[0].lower()
+            items.append(f'<a href="pelicula/{e(pid)}/">{e(pelis[pid]["titulo"])}</a>'
+                         f'{f" ({e(g)})" if g else ""}, con {plural(n, "pase", "pases")} en {plural(nc, "cine", "cines")}')
+        out.append(f"<p>Las más programadas son {lista(items)}.")
+    oficiales = [(s["pr"], cid, s) for _, cid, s in ses if s.get("pr") is not None and not s.get("pa")]
+    baratas = [x for x in oficiales if x[0] <= barato]
+    if baratas:
+        pr, cid, s = min(baratas, key=lambda x: (x[0], x[2]["t"]))
+        reb = f" ({e(s['r'])})" if s.get("r") else ""
+        quien = "gratis" if pr == 0 else f"a {_eur(pr)}"
+        out.append(f" Hay {plural(len(baratas), 'sesión', 'sesiones')} a {_eur(barato)} o menos con precio oficial; "
+                   f"la más barata, {quien} en {e(cines[cid]['nombre'])}{reb}. Cuándo y dónde sale más barato el cine, "
+                   f'en <a href="cine-barato/">cine barato en Madrid</a>.')
+    esp = [s for _, _, s in ses if s.get("e")]
+    if esp:
+        out.append(f" Además hay {plural(len(esp), 'sesión especial', 'sesiones especiales')} (coloquios, "
+                   f'preestrenos, maratones…) en <a href="especiales/">sesiones especiales</a>.')
+    out.append("</p>")
+    out.append(
+        "<h3>Cómo usar la cartelera</h3>"
+        "<p>Elige el día arriba y busca una película, o filtra por cine, cadena, versión original, precio o "
+        "franja horaria. Con «Ordenar cines por cercanía» verás primero los cines más próximos a ti, y con "
+        "«Quedar con alguien a medio camino» marcas dos puntos en el mapa y te propone los cines que quedan "
+        "entre los dos. En la vista «Cines» tienes la programación completa de cada sala. Pulsa cualquier hora "
+        "para ir a la compra de entradas en la web del cine.</p>"
+        '<p><a href="estrenos/">Estrenos de la semana</a> · <a href="cines/">Todos los cines por zona</a> · '
+        '<a href="sobre/">Sobre el proyecto</a></p>')
+    return f'<section class="card intro">{"".join(out)}</section>'
