@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T11:10",
+ "generado": "2026-12-15T11:26",
  "dias": [
   "2026-12-15",
   "2026-12-16",
@@ -13,62 +13,62 @@
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 16,
-   "segundos": 1.4
-  },
-  "Golem": {
-   "ok": true,
-   "sesiones": 50,
-   "segundos": 2.2
-  },
-  "Callao": {
-   "ok": true,
-   "sesiones": 21,
-   "segundos": 2.4
+   "segundos": 1.6
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 2.7
+   "segundos": 2.3
+  },
+  "Golem": {
+   "ok": true,
+   "sesiones": 50,
+   "segundos": 2.5
+  },
+  "Callao": {
+   "ok": true,
+   "sesiones": 21,
+   "segundos": 3.0
   },
   "Renoir": {
    "ok": true,
    "sesiones": 190,
-   "segundos": 3.0
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 334,
-   "segundos": 7.5
+   "segundos": 3.8
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 15,
-   "segundos": 8.7
+   "segundos": 4.8
   },
-  "Palacio de la Prensa": {
+  "MK2": {
    "ok": true,
-   "sesiones": 14,
-   "segundos": 9.8
+   "sesiones": 334,
+   "segundos": 6.8
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 46,
-   "segundos": 10.0
+   "segundos": 9.3
+  },
+  "Palacio de la Prensa": {
+   "ok": true,
+   "sesiones": 14,
+   "segundos": 10.2
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 58,
-   "segundos": 29.3
+   "segundos": 25.3
   },
   "Ocine": {
    "ok": true,
    "sesiones": 559,
-   "segundos": 129.6
+   "segundos": 130.2
   },
   "Capitol": {
    "ok": true,
    "sesiones": 33,
-   "segundos": 182.5
+   "segundos": 182.2
   },
   "Berlanga": {
    "ok": true,
@@ -77,13 +77,6 @@
    "no_ejecutada": true,
    "reutilizadas": 7
   },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 67,
-   "segundos": 1.3,
-   "no_ejecutada": true,
-   "reutilizadas": 67
-  },
   "Cinesa": {
    "ok": true,
    "sesiones": 2699,
@@ -91,12 +84,12 @@
    "no_ejecutada": true,
    "reutilizadas": 2695
   },
-  "Zoco": {
+  "Verdi": {
    "ok": true,
-   "sesiones": 61,
-   "segundos": 0.9,
+   "sesiones": 67,
+   "segundos": 1.3,
    "no_ejecutada": true,
-   "reutilizadas": 61
+   "reutilizadas": 67
   },
   "Yelmo": {
    "ok": true,
@@ -104,6 +97,13 @@
    "segundos": 147.0,
    "no_ejecutada": true,
    "reutilizadas": 1876
+  },
+  "Zoco": {
+   "ok": true,
+   "sesiones": 61,
+   "segundos": 0.9,
+   "no_ejecutada": true,
+   "reutilizadas": 61
   }
  },
  "cines": [
