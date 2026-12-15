@@ -30,7 +30,7 @@ from .alias import cargar as cargar_alias, resolver
 from .precios import APROX, BARATO, PROMOS, promos_de
 from .guias import cines_por_zona, estrenos_destacados, markdown as md, tabla_cines_vose, tabla_rebajas
 from .guias import cargar as cargar_guias
-from .textos import bloque_cercanos, resumen_cine, resumen_peli
+from .textos import bloque_cercanos, descripcion_peli, resumen_cine, resumen_peli
 
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 MESES = ["", "enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
@@ -426,9 +426,10 @@ def generar(docs: Path) -> dict:
                 datos.append(f"<dt>Título original</dt><dd>{e(t['original'])}</dd>")
             if t.get("nota"):
                 datos.append(f'<dt>Nota TMDB</dt><dd>{t["nota"]}/10</dd>')
-            sinopsis = f'<p class="sinopsis">{e(t["sinopsis"])}</p>' if t.get("sinopsis") else ""
-            info = (f'{sinopsis}<dl class="datos">{"".join(datos)}</dl>'
-                    f'<p class="fuente">Ficha: <a href="{e(t.get("url", ""))}" rel="noopener" target="_blank">TMDB</a></p>')
+            texto = descripcion_peli(p["titulo"], t)
+            sobre = f'<p class="sinopsis">{e(texto)}</p>' if texto else ""
+            info = (f'{sobre}<dl class="datos">{"".join(datos)}</dl>'
+                    f'<p class="fuente">Datos de la ficha: <a href="{e(t.get("url", ""))}" rel="noopener" target="_blank">TMDB</a></p>')
             if not meta_txt.startswith(str(t.get("duracion", "x"))) and t.get("duracion") and not p.get("duracion"):
                 meta_txt = f"{t['duracion']} min · " + meta_txt
         cuerpo = f"""{nav}<article class="card ficha">{poster}<div>
@@ -448,8 +449,8 @@ entradas en la web del cine.</p>
             movie["image"] = p["poster"]
         if p.get("duracion") or t.get("duracion"):
             movie["duration"] = f"PT{p.get('duracion') or t['duracion']}M"
-        if t.get("sinopsis"):
-            movie["description"] = t["sinopsis"]
+        if descripcion_peli(p["titulo"], t):
+            movie["description"] = descripcion_peli(p["titulo"], t)
         if t.get("director"):
             movie["director"] = [{"@type": "Person", "name": n} for n in t["director"]]
         if t.get("reparto"):

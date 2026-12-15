@@ -330,7 +330,7 @@ def test_tmdb_eleccion_y_ficha_sin_tocar_carteles(tmp_path):
     assert idx["peliculas"][0]["poster"] == "https://image.tmdb.org/t/p/w342/p.jpg"  # cartel de TMDB
     generar(tmp_path)
     ficha = (tmp_path / "pelicula" / "hamnet" / "index.html").read_text()
-    assert "Shakespeare y Agnes." in ficha and "Chloé Zhao" in ficha and "Jessie Buckley" in ficha
+    assert "Shakespeare y Agnes." not in ficha and "La dirige Chloé Zhao" in ficha and "Jessie Buckley" in ficha
     assert "image.tmdb.org" in ficha and "no está respaldado ni certificado por TMDB" in ficha
     # sin token: no rompe nada
     assert enriquecer(tmp_path / "data", token="")["token"] is False
