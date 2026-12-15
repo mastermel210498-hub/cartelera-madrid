@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T11:26",
+ "generado": "2026-12-15T11:55",
  "dias": [
   "2026-12-15",
   "2026-12-16",
@@ -13,69 +13,62 @@
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 16,
-   "segundos": 1.6
+   "segundos": 1.3
+  },
+  "Golem": {
+   "ok": true,
+   "sesiones": 50,
+   "segundos": 2.3
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 18,
    "segundos": 2.3
   },
-  "Golem": {
-   "ok": true,
-   "sesiones": 50,
-   "segundos": 2.5
-  },
   "Callao": {
    "ok": true,
    "sesiones": 21,
-   "segundos": 3.0
+   "segundos": 2.4
   },
   "Renoir": {
    "ok": true,
    "sesiones": 190,
-   "segundos": 3.8
+   "segundos": 3.2
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 282,
+   "segundos": 3.5
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 15,
-   "segundos": 4.8
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 334,
-   "segundos": 6.8
-  },
-  "Conde Duque": {
-   "ok": true,
-   "sesiones": 46,
-   "segundos": 9.3
+   "segundos": 3.6
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 14,
-   "segundos": 10.2
+   "segundos": 8.5
+  },
+  "Conde Duque": {
+   "ok": true,
+   "sesiones": 46,
+   "segundos": 8.6
   },
   "Embajadores": {
    "ok": true,
-   "sesiones": 58,
-   "segundos": 25.3
+   "sesiones": 59,
+   "segundos": 32.8
   },
   "Ocine": {
    "ok": true,
    "sesiones": 559,
-   "segundos": 130.2
+   "segundos": 129.5
   },
   "Capitol": {
    "ok": true,
    "sesiones": 33,
-   "segundos": 182.2
-  },
-  "Berlanga": {
-   "ok": true,
-   "sesiones": 7,
-   "segundos": 0.6,
-   "no_ejecutada": true,
-   "reutilizadas": 7
+   "segundos": 183.1
   },
   "Cinesa": {
    "ok": true,
@@ -84,19 +77,26 @@
    "no_ejecutada": true,
    "reutilizadas": 2695
   },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 67,
-   "segundos": 1.3,
-   "no_ejecutada": true,
-   "reutilizadas": 67
-  },
   "Yelmo": {
    "ok": true,
    "sesiones": 1877,
    "segundos": 147.0,
    "no_ejecutada": true,
    "reutilizadas": 1876
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 67,
+   "segundos": 1.3,
+   "no_ejecutada": true,
+   "reutilizadas": 64
+  },
+  "Berlanga": {
+   "ok": true,
+   "sesiones": 7,
+   "segundos": 0.6,
+   "no_ejecutada": true,
+   "reutilizadas": 7
   },
   "Zoco": {
    "ok": true,
@@ -146,16 +146,6 @@
    "web": "https://www.mk2palaciodehielo.es/es/cartelera",
    "zona": "este",
    "localidad": "Madrid (Hortaleza)"
-  },
-  {
-   "id": "mk2-cine-paz",
-   "nombre": "MK2 Cine Paz",
-   "cadena": "MK2",
-   "lat": 40.430995,
-   "lon": -3.702535,
-   "web": "https://www.cinepazmadrid.es/es/cartelera",
-   "zona": "centro",
-   "localidad": "Madrid (Chamberí)"
   },
   {
    "id": "verdi-madrid",
@@ -681,11 +671,6 @@
    ]
   },
   {
-   "id": "aeterna-horizonte-final",
-   "titulo": "Aeterna: Horizonte final",
-   "duracion": 96
-  },
-  {
    "id": "ahora-los-suegros-son-ellos",
    "titulo": "Ahora los suegros son ellos",
    "duracion": 105,
@@ -1090,14 +1075,6 @@
    ]
   },
   {
-   "id": "forque-el-oficio-de-hacer-cine",
-   "titulo": "Forqué. El oficio de hacer cine",
-   "duracion": 102,
-   "generos": [
-    "Documental"
-   ]
-  },
-  {
    "id": "funcion-de-noche",
    "titulo": "Función de noche",
    "duracion": 90,
@@ -1183,16 +1160,6 @@
   {
    "id": "la-historia-por-venir-la-escucha-del-archivo-en-la-creacion-y-la-investigacion-artistica",
    "titulo": "La historia por venir. La escucha del archivo en la creación y la investigación artística"
-  },
-  {
-   "id": "la-invasion-de-los-barbaros",
-   "titulo": "La invasión de los bárbaros",
-   "duracion": 117,
-   "generos": [
-    "Aventura",
-    "Drama",
-    "Historia"
-   ]
   },
   {
    "id": "la-invitacion",
@@ -1418,15 +1385,6 @@
    ]
   },
   {
-   "id": "por-que-no-escribo-nada",
-   "titulo": "Por qué no escribo nada",
-   "duracion": 103,
-   "generos": [
-    "Documental",
-    "Historia"
-   ]
-  },
-  {
    "id": "positivo-25-con-coloquio-cine-y-derechos-humanos-2026",
    "titulo": "Positivo +25 con Coloquio – Cine y Derechos Humanos 2026"
   },
@@ -1582,7 +1540,7 @@
   {
    "id": "sucedera-esta-noche",
    "titulo": "Sucederá esta noche",
-   "duracion": 103,
+   "duracion": 90,
    "generos": [
     "Drama",
     "Romance",
@@ -1727,8 +1685,11 @@
    "verificado": "2026-12-07"
   },
   "MK2": {
-   "ok": true,
-   "faltan": [],
+   "ok": false,
+   "faltan": [
+    8.0,
+    10.9
+   ],
    "verificado": "2026-12-07"
   },
   "Callao": {
@@ -1737,8 +1698,12 @@
    "verificado": "2026-12-07"
   },
   "Zoco": {
-   "ok": true,
-   "faltan": [],
+   "ok": false,
+   "faltan": [
+    5.5,
+    8.0,
+    9.0
+   ],
    "verificado": "2026-12-07"
   },
   "Conde Duque": {
