@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T20:44",
+ "generado": "2026-12-16T23:44",
  "dias": [
   "2026-12-16",
   "2026-12-17",
@@ -11,11 +11,9 @@
  ],
  "estado": {
   "Callao": {
-   "ok": false,
-   "sesiones": 0,
-   "error": "RuntimeError('ReservaEntradas sin películas para Callao (78869 bytes, ¿caída?)')",
-   "segundos": 0.8,
-   "reutilizadas": 15
+   "ok": true,
+   "sesiones": 15,
+   "segundos": 1.1
   },
   "Filmoteca Española": {
    "ok": true,
@@ -30,54 +28,61 @@
   "Golem": {
    "ok": true,
    "sesiones": 113,
-   "segundos": 3.1
+   "segundos": 2.3
   },
   "Renoir": {
    "ok": true,
    "sesiones": 519,
-   "segundos": 4.0
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 371,
-   "segundos": 4.7
+   "segundos": 4.2
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 15,
-   "segundos": 6.7
+   "segundos": 4.7
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 355,
+   "segundos": 6.9
   },
   "Conde Duque": {
    "ok": true,
-   "sesiones": 28,
-   "segundos": 9.7
+   "sesiones": 20,
+   "segundos": 8.4
   },
   "Palacio de la Prensa": {
    "ok": true,
-   "sesiones": 24,
-   "segundos": 10.3
+   "sesiones": 21,
+   "segundos": 9.1
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 141,
-   "segundos": 24.9
+   "segundos": 25.2
   },
   "Ocine": {
    "ok": true,
    "sesiones": 797,
-   "segundos": 162.6
+   "segundos": 163.2
   },
   "Capitol": {
    "ok": true,
    "sesiones": 29,
-   "segundos": 183.8
+   "segundos": 183.3
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 148,
+   "segundos": 1.5,
+   "no_ejecutada": true,
+   "reutilizadas": 128
   },
   "Yelmo": {
    "ok": true,
    "sesiones": 2327,
    "segundos": 108.2,
    "no_ejecutada": true,
-   "reutilizadas": 2141
+   "reutilizadas": 2058
   },
   "Zoco": {
    "ok": true,
@@ -93,19 +98,12 @@
    "no_ejecutada": true,
    "reutilizadas": 7
   },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 148,
-   "segundos": 1.5,
-   "no_ejecutada": true,
-   "reutilizadas": 133
-  },
   "Cinesa": {
    "ok": true,
    "sesiones": 3255,
    "segundos": 65.7,
    "no_ejecutada": true,
-   "reutilizadas": 3015
+   "reutilizadas": 2855
   }
  },
  "cines": [
@@ -794,14 +792,6 @@
    "titulo": "CINE CLÁSICO. Mª EUGENIA GUZMÁN Y JAVIER LÓPEZ OTAOLA presentan: «Esplendor en la hierba»"
   },
   {
-   "id": "citas",
-   "titulo": "Citas",
-   "duracion": 95,
-   "generos": [
-    "Comedia"
-   ]
-  },
-  {
    "id": "club-kid",
    "titulo": "Club kid",
    "duracion": 126,
@@ -876,7 +866,6 @@
   {
    "id": "desposados",
    "titulo": "Desposados",
-   "duracion": 87,
    "generos": [
     "Comedia"
    ]
@@ -912,18 +901,18 @@
    ]
   },
   {
-   "id": "dune-parte-dos",
-   "titulo": "Dune: Parte dos",
-   "duracion": 167,
+   "id": "dune-parte-tres",
+   "titulo": "Dune: Parte tres",
+   "duracion": 150,
    "generos": [
     "Ciencia ficción",
     "Aventura"
    ]
   },
   {
-   "id": "dune-parte-tres",
-   "titulo": "Dune: Parte tres",
-   "duracion": 150,
+   "id": "dune-parte-dos",
+   "titulo": "Dune: Parte dos",
+   "duracion": 167,
    "generos": [
     "Ciencia ficción",
     "Aventura"
@@ -1268,14 +1257,6 @@
     "Aventura",
     "Acción",
     "Fantasía"
-   ]
-  },
-  {
-   "id": "la-otra-madre",
-   "titulo": "La otra madre",
-   "duracion": 93,
-   "generos": [
-    "Terror"
    ]
   },
   {
