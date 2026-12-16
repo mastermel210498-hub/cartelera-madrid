@@ -26,7 +26,7 @@
 "el-gato-con-sombrero": {
 "primera": "2026-11-16",
 "titulo": "El gato con sombrero",
-"ultima": "2026-12-21"
+"ultima": "2026-12-22"
 },
 "scrooge-y-los-fantasmas-de-la-navidad": {
 "primera": "2026-11-16",
@@ -36,7 +36,7 @@
 "sentido-y-sensibilidad": {
 "primera": "2026-11-16",
 "titulo": "Sentido y sensibilidad",
-"ultima": "2026-12-16"
+"ultima": "2026-12-22"
 },
 "el-precio-de-la-red": {
 "primera": "2026-11-16",
@@ -347,7 +347,7 @@
 "la-odisea": {
 "primera": "2026-11-21",
 "titulo": "La Odisea",
-"ultima": "2026-12-17"
+"ultima": "2026-12-22"
 },
 "diarios-de-ozu": {
 "primera": "2026-11-20",
@@ -375,7 +375,7 @@
 "hermanas": {
 "primera": "2026-11-24",
 "titulo": "Hermanas",
-"ultima": "2026-12-17"
+"ultima": "2026-12-22"
 },
 "telefono-rojo-volamos-hacia-moscu": {
 "primera": "2026-11-24",
@@ -630,7 +630,7 @@
 "momonsters-la-pelicula-de-navidad": {
 "primera": "2026-12-04",
 "titulo": "Momonsters. La película de Navidad",
-"ultima": "2026-12-16"
+"ultima": "2026-12-20"
 },
 "noche-de-paz-2": {
 "primera": "2026-12-04",
@@ -681,7 +681,7 @@
 "meditar": {
 "primera": "2026-12-11",
 "titulo": "Meditar",
-"ultima": "2026-12-21"
+"ultima": "2026-12-22"
 },
 "ghost-in-the-shell-2-innocence": {
 "primera": "2026-12-11",
@@ -1072,7 +1072,7 @@
 "ray-gunn": {
 "primera": "2026-12-07",
 "titulo": "Ray gunn",
-"ultima": "2026-12-19"
+"ultima": "2026-12-20"
 },
 "el-hombre-robado": {
 "primera": "2026-12-09",
@@ -1470,7 +1470,7 @@
 "sucedera-esta-noche": {
 "primera": "2026-12-15",
 "titulo": "Sucederá esta noche",
-"ultima": "2026-12-15"
+"ultima": "2026-12-22"
 },
 "que-bello-es-vivir": {
 "primera": "2026-12-15",
@@ -1597,7 +1597,7 @@
 },
 "ink-el-escandalo-es-noticia": {
 "primera": "2026-12-16",
-"titulo": "Ink. El escándalo es noticia",
+"titulo": "Ink el escándalo es noticia",
 "ultima": "2026-12-22"
 },
 "memorias-del-subdesarrollo": {
@@ -1699,7 +1699,7 @@
 "concierto-christmas-in-versailles-sonya-yoncheva": {
 "primera": "2026-12-17",
 "titulo": "Concierto Christmas In Versailles – Sonya Yoncheva",
-"ultima": "2026-12-20"
+"ultima": "2026-12-17"
 },
 "directores-en-el-zoco-chema-de-la-pena-presenta-cecilia-una-luz-de-manana": {
 "primera": "2026-12-17",
@@ -1987,6 +1987,26 @@
 "sesion-de-cortometrajes-el-dia-mas-corto-2026": {
 "primera": "2026-12-22",
 "titulo": "Sesión de cortometrajes: El día más corto 2026",
+"ultima": "2026-12-22"
+},
+"las-maestras-de-la-republica": {
+"primera": "2026-12-20",
+"titulo": "Las maestras de la República",
+"ultima": "2026-12-20"
+},
+"querido-diario-caro-diario": {
+"primera": "2026-12-20",
+"titulo": "Querido diario (Caro diario)",
+"ultima": "2026-12-20"
+},
+"f-espectador-la-casa-de-mis-abuelos": {
+"primera": "2026-12-22",
+"titulo": "F. Espectador: La casa de mis abuelos",
+"ultima": "2026-12-22"
+},
+"chicho-o-mientras-el-cuerpo-aguante-una-comedia-didactica-version-remasterizada": {
+"primera": "2026-12-22",
+"titulo": "Chicho o Mientras el cuerpo aguante (una comedia didáctica) / Versión remasterizada",
 "ultima": "2026-12-22"
 }
 }

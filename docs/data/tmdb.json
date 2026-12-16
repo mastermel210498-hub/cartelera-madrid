@@ -4792,5 +4792,68 @@
 "sesion-de-cortometrajes-el-dia-mas-corto-2026": {
 "no": "2026-12-16",
 "q": "Sesión de cortometrajes: El día más corto 2026"
+},
+"chicho-o-mientras-el-cuerpo-aguante-una-comedia-didactica-version-remasterizada": {
+"id": 336782,
+"titulo": "Chicho o Mientras el cuerpo aguante (una comedia didáctica)",
+"original": "Chicho o Mientras el cuerpo aguante (una comedia didáctica)",
+"generos": [
+"Documental"
+],
+"director": [
+"Fernando Trueba"
+],
+"reparto": [
+"Chicho Sánchez Ferlosio"
+],
+"estreno": "1982-09-26",
+"duracion": 89,
+"url": "https://www.themoviedb.org/movie/336782"
+},
+"f-espectador-la-casa-de-mis-abuelos": {
+"no": "2026-12-16",
+"q": "F. Espectador: La casa de mis abuelos"
+},
+"las-maestras-de-la-republica": {
+"id": 222088,
+"titulo": "Las maestras de la República",
+"original": "Las maestras de la República",
+"generos": [
+"Documental"
+],
+"director": [
+"Pilar Pérez Solano"
+],
+"reparto": [
+"Marta Barriuso",
+"Laura de Pedro"
+],
+"estreno": "2013-03-14",
+"duracion": 63,
+"url": "https://www.themoviedb.org/movie/222088"
+},
+"querido-diario-caro-diario": {
+"id": 801876,
+"titulo": "Querido diario: Las primeras bromas del mundo",
+"original": "Dear Diary: World's First Pranks",
+"generos": [
+"Animación",
+"Comedia",
+"Familia"
+],
+"director": [
+"Januel Mercado"
+],
+"reparto": [
+"Emma Stone",
+"Kelly Marie Tran",
+"Nicolas Cage",
+"Ryan Reynolds",
+"Catherine Keener",
+"Cloris Leachman"
+],
+"estreno": "2021-02-09",
+"duracion": 3,
+"url": "https://www.themoviedb.org/movie/801876"
 }
 }

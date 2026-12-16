@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-label="Cartel de Querido diario (Caro diario)">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffcf4a"/><stop offset="1" stop-color="#ff7a59"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7a59" stop-opacity="0"/><stop offset=".55" stop-color="#ff7a59" stop-opacity=".9"/><stop offset="1" stop-color="#ff7a59"/></linearGradient>
+<clipPath id="c"><rect width="400" height="600"/></clipPath></defs>
+<g clip-path="url(#c)" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<rect width="400" height="600" fill="url(#g)"/>
+<circle cx="72" cy="218" r="61" fill="#1d2a6b" opacity="0.08"/><circle cx="251" cy="253" r="54" fill="#1d2a6b" opacity="0.12"/><circle cx="350" cy="262" r="77" fill="#1d2a6b" opacity="0.08"/><circle cx="188" cy="181" r="47" fill="#1d2a6b" opacity="0.08"/><circle cx="238" cy="19" r="70" fill="#1d2a6b" opacity="0.08"/><circle cx="8" cy="36" r="23" fill="#1d2a6b" opacity="0.08"/><circle cx="333" cy="236" r="25" fill="#1d2a6b" opacity="0.12"/><circle cx="249" cy="57" r="34" fill="#1d2a6b" opacity="0.12"/><circle cx="375" cy="29" r="57" fill="#1d2a6b" opacity="0.08"/><circle cx="267" cy="209" r="90" fill="#1d2a6b" opacity="0.2"/><circle cx="124" cy="175" r="41" fill="#1d2a6b" opacity="0.2"/><circle cx="214" cy="330" r="61" fill="#1d2a6b" opacity="0.12"/><circle cx="354" cy="273" r="63" fill="#1d2a6b" opacity="0.08"/><circle cx="52" cy="116" r="49" fill="#1d2a6b" opacity="0.12"/>
+<rect y="300" width="400" height="300" fill="url(#s)"/>
+<text x="30" y="44" font-size="13" font-weight="700" letter-spacing="3" fill="#333333" opacity=".85">CARTELERA MADRID</text>
+<rect x="30" y="302" width="44" height="5" fill="#1d2a6b"/>
+<text x="30" y="364" font-size="48" font-weight="800" fill="#1a1a1a" letter-spacing="-0.5">Querido</text><text x="30" y="416" font-size="48" font-weight="800" fill="#1a1a1a" letter-spacing="-0.5">diario (Caro</text><text x="30" y="468" font-size="48" font-weight="800" fill="#1a1a1a" letter-spacing="-0.5">diario)</text>
+<text x="30" y="502" font-size="15" font-weight="700" letter-spacing="1.5" fill="#333333">2021 · ANIMACIÓN · COMEDIA</text>
+<text x="30" y="526" font-size="15" fill="#333333">Dirección: Januel Mercado</text>
+<text x="370" y="580" font-size="13" text-anchor="end" fill="#333333" opacity=".8">3 min</text>
+</g></svg>
