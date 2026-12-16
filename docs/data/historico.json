@@ -773,7 +773,7 @@
 "el-dia-que-ella-volvio": {
 "primera": "2026-12-09",
 "titulo": "El día que ella volvió",
-"ultima": "2026-12-20"
+"ultima": "2026-12-22"
 },
 "inauguracion-viva-carmen-daughters-of-the-late-colonel": {
 "primera": "2026-12-10",
@@ -1382,7 +1382,7 @@
 "salen-las-lobas": {
 "primera": "2026-12-11",
 "titulo": "Salen las lobas",
-"ultima": "2026-12-17"
+"ultima": "2026-12-22"
 },
 "kinra": {
 "primera": "2026-12-14",
@@ -1598,7 +1598,7 @@
 "ink-el-escandalo-es-noticia": {
 "primera": "2026-12-16",
 "titulo": "Ink el escándalo es noticia",
-"ultima": "2026-12-17"
+"ultima": "2026-12-22"
 },
 "memorias-del-subdesarrollo": {
 "primera": "2026-12-16",
@@ -1699,7 +1699,7 @@
 "concierto-christmas-in-versailles-sonya-yoncheva": {
 "primera": "2026-12-17",
 "titulo": "Concierto Christmas In Versailles – Sonya Yoncheva",
-"ultima": "2026-12-20"
+"ultima": "2026-12-17"
 },
 "directores-en-el-zoco-chema-de-la-pena-presenta-cecilia-una-luz-de-manana": {
 "primera": "2026-12-17",
@@ -1967,6 +1967,26 @@
 "la-hora-de-los-valientes": {
 "primera": "2026-12-22",
 "titulo": "La hora de los valientes",
+"ultima": "2026-12-22"
+},
+"cortos-tai-4": {
+"primera": "2026-12-22",
+"titulo": "Cortos TAI 4",
+"ultima": "2026-12-22"
+},
+"cortos-tai-5": {
+"primera": "2026-12-22",
+"titulo": "Cortos TAI 5",
+"ultima": "2026-12-22"
+},
+"la-gran-familia": {
+"primera": "2026-12-22",
+"titulo": "La gran familia",
+"ultima": "2026-12-22"
+},
+"sesion-de-cortometrajes-el-dia-mas-corto-2026": {
+"primera": "2026-12-22",
+"titulo": "Sesión de cortometrajes: El día más corto 2026",
 "ultima": "2026-12-22"
 }
 }

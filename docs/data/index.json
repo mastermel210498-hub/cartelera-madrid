@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T00:09",
+ "generado": "2026-12-16T05:38",
  "dias": [
   "2026-12-16",
   "2026-12-17",
@@ -13,83 +13,62 @@
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 16,
-   "segundos": 1.6
-  },
-  "Callao": {
-   "ok": true,
-   "sesiones": 21,
-   "segundos": 3.6
+   "segundos": 1.3
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 3.7
+   "segundos": 1.5
   },
   "Golem": {
    "ok": true,
-   "sesiones": 33,
-   "segundos": 3.8
+   "sesiones": 113,
+   "segundos": 2.3
+  },
+  "Callao": {
+   "ok": true,
+   "sesiones": 21,
+   "segundos": 2.4
   },
   "Renoir": {
    "ok": true,
    "sesiones": 439,
-   "segundos": 5.5
+   "segundos": 3.0
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 283,
+   "segundos": 3.2
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 15,
-   "segundos": 6.2
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 405,
-   "segundos": 6.3
+   "segundos": 3.9
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 44,
-   "segundos": 11.7
+   "segundos": 8.5
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 23,
-   "segundos": 14.6
+   "segundos": 8.7
   },
   "Embajadores": {
    "ok": true,
-   "sesiones": 116,
-   "segundos": 29.4
+   "sesiones": 121,
+   "segundos": 33.7
   },
   "Ocine": {
    "ok": true,
    "sesiones": 800,
-   "segundos": 165.6
+   "segundos": 162.9
   },
   "Capitol": {
    "ok": true,
    "sesiones": 33,
-   "segundos": 184.3
-  },
-  "Yelmo": {
-   "ok": true,
-   "sesiones": 1889,
-   "segundos": 147.4,
-   "no_ejecutada": true,
-   "reutilizadas": 1630
-  },
-  "Berlanga": {
-   "ok": true,
-   "sesiones": 7,
-   "segundos": 0.6,
-   "no_ejecutada": true,
-   "reutilizadas": 6
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 147,
-   "segundos": 1.5,
-   "no_ejecutada": true,
-   "reutilizadas": 128
+   "segundos": 183.2
   },
   "Zoco": {
    "ok": true,
@@ -98,12 +77,33 @@
    "no_ejecutada": true,
    "reutilizadas": 49
   },
+  "Berlanga": {
+   "ok": true,
+   "sesiones": 7,
+   "segundos": 0.6,
+   "no_ejecutada": true,
+   "reutilizadas": 6
+  },
   "Cinesa": {
    "ok": true,
    "sesiones": 2569,
    "segundos": 65.3,
    "no_ejecutada": true,
    "reutilizadas": 2208
+  },
+  "Yelmo": {
+   "ok": true,
+   "sesiones": 1889,
+   "segundos": 147.4,
+   "no_ejecutada": true,
+   "reutilizadas": 1630
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 147,
+   "segundos": 1.5,
+   "no_ejecutada": true,
+   "reutilizadas": 128
   }
  },
  "cines": [
@@ -146,16 +146,6 @@
    "web": "https://www.mk2palaciodehielo.es/es/cartelera",
    "zona": "este",
    "localidad": "Madrid (Hortaleza)"
-  },
-  {
-   "id": "mk2-cine-paz",
-   "nombre": "MK2 Cine Paz",
-   "cadena": "MK2",
-   "lat": 40.430995,
-   "lon": -3.702535,
-   "web": "https://www.cinepazmadrid.es/es/cartelera",
-   "zona": "centro",
-   "localidad": "Madrid (Chamberí)"
   },
   {
    "id": "verdi-madrid",
@@ -681,11 +671,6 @@
    ]
   },
   {
-   "id": "aeterna-horizonte-final",
-   "titulo": "Aeterna: Horizonte final",
-   "duracion": 96
-  },
-  {
    "id": "ahora-los-suegros-son-ellos",
    "titulo": "Ahora los suegros son ellos",
    "duracion": 105,
@@ -828,6 +813,14 @@
    "titulo": "Cortos TAI 3"
   },
   {
+   "id": "cortos-tai-4",
+   "titulo": "Cortos TAI 4"
+  },
+  {
+   "id": "cortos-tai-5",
+   "titulo": "Cortos TAI 5"
+  },
+  {
    "id": "cristal-oscuro",
    "titulo": "Cristal oscuro",
    "duracion": 93,
@@ -905,18 +898,18 @@
    ]
   },
   {
-   "id": "dune-parte-dos",
-   "titulo": "Dune: Parte dos",
-   "duracion": 167,
+   "id": "dune-parte-tres",
+   "titulo": "Dune: Parte tres",
+   "duracion": 150,
    "generos": [
     "Ciencia ficción",
     "Aventura"
    ]
   },
   {
-   "id": "dune-parte-tres",
-   "titulo": "Dune: Parte tres",
-   "duracion": 150,
+   "id": "dune-parte-dos",
+   "titulo": "Dune: Parte dos",
+   "duracion": 167,
    "generos": [
     "Ciencia ficción",
     "Aventura"
@@ -1101,14 +1094,6 @@
    ]
   },
   {
-   "id": "forque-el-oficio-de-hacer-cine",
-   "titulo": "Forqué. El oficio de hacer cine",
-   "duracion": 102,
-   "generos": [
-    "Documental"
-   ]
-  },
-  {
    "id": "gremlins",
    "titulo": "Gremlins",
    "duracion": 106,
@@ -1174,6 +1159,14 @@
    ]
   },
   {
+   "id": "la-gran-familia",
+   "titulo": "La gran familia",
+   "duracion": 104,
+   "generos": [
+    "Drama"
+   ]
+  },
+  {
    "id": "la-historia-por-venir-la-escucha-del-archivo-en-la-creacion-y-la-investigacion-artistica",
    "titulo": "La historia por venir. La escucha del archivo en la creación y la investigación artística"
   },
@@ -1192,16 +1185,6 @@
    "duracion": 117,
    "generos": [
     "Drama"
-   ]
-  },
-  {
-   "id": "la-invasion-de-los-barbaros",
-   "titulo": "La invasión de los bárbaros",
-   "duracion": 117,
-   "generos": [
-    "Aventura",
-    "Drama",
-    "Historia"
    ]
   },
   {
@@ -1446,15 +1429,6 @@
    ]
   },
   {
-   "id": "por-que-no-escribo-nada",
-   "titulo": "Por qué no escribo nada",
-   "duracion": 103,
-   "generos": [
-    "Documental",
-    "Historia"
-   ]
-  },
-  {
    "id": "positivo-25-con-coloquio-cine-y-derechos-humanos-2026",
    "titulo": "Positivo +25 con Coloquio – Cine y Derechos Humanos 2026"
   },
@@ -1573,6 +1547,11 @@
     "Drama",
     "Romance"
    ]
+  },
+  {
+   "id": "sesion-de-cortometrajes-el-dia-mas-corto-2026",
+   "titulo": "Sesión de cortometrajes: El día más corto 2026",
+   "duracion": 86
   },
   {
    "id": "sesion-de-cortometrajes-el-dia-mas-corto-ed-c-2026",
@@ -1735,8 +1714,11 @@
    "verificado": "2026-12-07"
   },
   "MK2": {
-   "ok": true,
-   "faltan": [],
+   "ok": false,
+   "faltan": [
+    8.0,
+    10.9
+   ],
    "verificado": "2026-12-07"
   },
   "Callao": {
@@ -1745,8 +1727,12 @@
    "verificado": "2026-12-07"
   },
   "Zoco": {
-   "ok": true,
-   "faltan": [],
+   "ok": false,
+   "faltan": [
+    5.5,
+    8.0,
+    9.0
+   ],
    "verificado": "2026-12-07"
   },
   "Conde Duque": {

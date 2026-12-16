@@ -4761,5 +4761,36 @@
 "duracion": 84,
 "nota": 7.7,
 "url": "https://www.themoviedb.org/movie/51317"
+},
+"cortos-tai-4": {
+"no": "2026-12-16",
+"q": "Cortos TAI 4"
+},
+"cortos-tai-5": {
+"no": "2026-12-16",
+"q": "Cortos TAI 5"
+},
+"la-gran-familia": {
+"id": 1668404,
+"titulo": "La Gran Familia",
+"original": "La Gran Familia",
+"generos": [
+"Drama"
+],
+"director": [
+"Matías Meyer"
+],
+"reparto": [
+"Alán Hernández Vázquez",
+"Miguel Sánchez Paredes",
+"Raquel Rojas"
+],
+"estreno": "2026-11-17",
+"duracion": 85,
+"url": "https://www.themoviedb.org/movie/1668404"
+},
+"sesion-de-cortometrajes-el-dia-mas-corto-2026": {
+"no": "2026-12-16",
+"q": "Sesión de cortometrajes: El día más corto 2026"
 }
 }
