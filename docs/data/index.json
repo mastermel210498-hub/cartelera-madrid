@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T11:32",
+ "generado": "2026-12-17T11:47",
  "dias": [
   "2026-12-17",
   "2026-12-18",
@@ -11,18 +11,15 @@
  ],
  "estado": {
   "Callao": {
-   "ok": true,
-   "sesiones": 18,
-   "segundos": 1.0
+   "ok": false,
+   "sesiones": 0,
+   "error": "RuntimeError('ReservaEntradas sin películas para Callao (81533 bytes, ¿caída?)')",
+   "segundos": 1.0,
+   "reutilizadas": 18
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 16,
-   "segundos": 1.2
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 301,
    "segundos": 2.0
   },
   "Cineteca": {
@@ -30,45 +27,50 @@
    "sesiones": 15,
    "segundos": 2.8
   },
+  "Golem": {
+   "ok": true,
+   "sesiones": 112,
+   "segundos": 3.3
+  },
   "Renoir": {
    "ok": true,
    "sesiones": 516,
-   "segundos": 3.1
+   "segundos": 4.5
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 423,
+   "segundos": 4.8
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 15,
-   "segundos": 3.2
-  },
-  "Golem": {
-   "ok": true,
-   "sesiones": 112,
-   "segundos": 4.1
+   "segundos": 7.7
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 23,
-   "segundos": 7.9
+   "segundos": 11.0
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 30,
-   "segundos": 8.4
+   "segundos": 11.4
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 146,
-   "segundos": 29.0
+   "segundos": 21.0
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 785,
-   "segundos": 142.1
+   "sesiones": 784,
+   "segundos": 143.1
   },
   "Capitol": {
    "ok": true,
    "sesiones": 33,
-   "segundos": 181.6
+   "segundos": 182.8
   },
   "Yelmo": {
    "ok": true,
@@ -84,13 +86,6 @@
    "no_ejecutada": true,
    "reutilizadas": 3492
   },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 151,
-   "segundos": 1.6,
-   "no_ejecutada": true,
-   "reutilizadas": 148
-  },
   "Berlanga": {
    "ok": true,
    "sesiones": 9,
@@ -104,6 +99,13 @@
    "segundos": 1.1,
    "no_ejecutada": true,
    "reutilizadas": 49
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 151,
+   "segundos": 1.6,
+   "no_ejecutada": true,
+   "reutilizadas": 148
   }
  },
  "cines": [
@@ -146,6 +148,16 @@
    "web": "https://www.mk2palaciodehielo.es/es/cartelera",
    "zona": "este",
    "localidad": "Madrid (Hortaleza)"
+  },
+  {
+   "id": "mk2-cine-paz",
+   "nombre": "MK2 Cine Paz",
+   "cadena": "MK2",
+   "lat": 40.430995,
+   "lon": -3.702535,
+   "web": "https://www.cinepazmadrid.es/es/cartelera",
+   "zona": "centro",
+   "localidad": "Madrid (Chamberí)"
   },
   {
    "id": "verdi-madrid",
@@ -670,6 +682,11 @@
    ]
   },
   {
+   "id": "aeterna-horizonte-final",
+   "titulo": "Aeterna: Horizonte final",
+   "duracion": 96
+  },
+  {
    "id": "ahora-los-suegros-son-ellos",
    "titulo": "Ahora los suegros son ellos",
    "duracion": 105,
@@ -1088,6 +1105,14 @@
    ]
   },
   {
+   "id": "forque-el-oficio-de-hacer-cine",
+   "titulo": "Forqué. El oficio de hacer cine",
+   "duracion": 102,
+   "generos": [
+    "Documental"
+   ]
+  },
+  {
    "id": "gremlins",
    "titulo": "Gremlins",
    "duracion": 106,
@@ -1177,6 +1202,16 @@
    "duracion": 117,
    "generos": [
     "Drama"
+   ]
+  },
+  {
+   "id": "la-invasion-de-los-barbaros",
+   "titulo": "La invasión de los bárbaros",
+   "duracion": 117,
+   "generos": [
+    "Aventura",
+    "Drama",
+    "Historia"
    ]
   },
   {
@@ -1395,6 +1430,15 @@
     "Aventura",
     "Animación",
     "Familia"
+   ]
+  },
+  {
+   "id": "por-que-no-escribo-nada",
+   "titulo": "Por qué no escribo nada",
+   "duracion": 103,
+   "generos": [
+    "Documental",
+    "Historia"
    ]
   },
   {
@@ -1677,11 +1721,8 @@
    "verificado": "2026-12-07"
   },
   "MK2": {
-   "ok": false,
-   "faltan": [
-    8.0,
-    10.9
-   ],
+   "ok": true,
+   "faltan": [],
    "verificado": "2026-12-07"
   },
   "Callao": {
@@ -1690,12 +1731,8 @@
    "verificado": "2026-12-07"
   },
   "Zoco": {
-   "ok": false,
-   "faltan": [
-    5.5,
-    8.0,
-    9.0
-   ],
+   "ok": true,
+   "faltan": [],
    "verificado": "2026-12-07"
   },
   "Conde Duque": {
