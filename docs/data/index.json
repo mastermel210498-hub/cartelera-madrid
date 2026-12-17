@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T17:20",
+ "generado": "2026-12-17T20:51",
  "dias": [
   "2026-12-17",
   "2026-12-18",
@@ -13,97 +13,97 @@
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 16,
-   "segundos": 1.4
-  },
-  "Cineteca": {
-   "ok": true,
-   "sesiones": 15,
-   "segundos": 2.2
+   "segundos": 1.2
   },
   "Callao": {
    "ok": true,
-   "sesiones": 22,
-   "segundos": 2.4
+   "sesiones": 29,
+   "segundos": 1.7
   },
   "Golem": {
    "ok": true,
    "sesiones": 112,
-   "segundos": 2.6
+   "segundos": 2.3
+  },
+  "Cineteca": {
+   "ok": true,
+   "sesiones": 15,
+   "segundos": 2.8
   },
   "Renoir": {
    "ok": true,
    "sesiones": 516,
-   "segundos": 3.7
+   "segundos": 3.2
   },
   "MK2": {
    "ok": true,
-   "sesiones": 409,
-   "segundos": 5.1
+   "sesiones": 274,
+   "segundos": 3.2
+  },
+  "Palacio de la Prensa": {
+   "ok": true,
+   "sesiones": 27,
+   "segundos": 7.2
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 15,
-   "segundos": 6.0
-  },
-  "Palacio de la Prensa": {
-   "ok": true,
-   "sesiones": 28,
-   "segundos": 10.7
+   "segundos": 8.5
   },
   "Conde Duque": {
    "ok": true,
-   "sesiones": 37,
-   "segundos": 11.5
+   "sesiones": 117,
+   "segundos": 10.9
   },
   "Embajadores": {
    "ok": true,
-   "sesiones": 148,
-   "segundos": 26.1
-  },
-  "Capitol": {
-   "ok": true,
-   "sesiones": 33,
-   "segundos": 184.7
+   "sesiones": 147,
+   "segundos": 27.4
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 583,
-   "segundos": 784.5
+   "sesiones": 776,
+   "segundos": 129.2
+  },
+  "Capitol": {
+   "ok": true,
+   "sesiones": 29,
+   "segundos": 182.9
   },
   "Cinesa": {
    "ok": true,
    "sesiones": 3354,
    "segundos": 65.0,
    "no_ejecutada": true,
-   "reutilizadas": 3333
-  },
-  "Berlanga": {
-   "ok": true,
-   "sesiones": 9,
-   "segundos": 0.5,
-   "no_ejecutada": true,
-   "reutilizadas": 9
+   "reutilizadas": 3157
   },
   "Zoco": {
    "ok": true,
    "sesiones": 50,
    "segundos": 2.5,
    "no_ejecutada": true,
-   "reutilizadas": 45
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 148,
-   "segundos": 2.3,
-   "no_ejecutada": true,
-   "reutilizadas": 143
+   "reutilizadas": 37
   },
   "Yelmo": {
    "ok": true,
    "sesiones": 2362,
    "segundos": 97.0,
    "no_ejecutada": true,
-   "reutilizadas": 2338
+   "reutilizadas": 2226
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 148,
+   "segundos": 2.3,
+   "no_ejecutada": true,
+   "reutilizadas": 133
+  },
+  "Berlanga": {
+   "ok": true,
+   "sesiones": 9,
+   "segundos": 0.5,
+   "no_ejecutada": true,
+   "reutilizadas": 7
   }
  },
  "cines": [
@@ -146,16 +146,6 @@
    "web": "https://www.mk2palaciodehielo.es/es/cartelera",
    "zona": "este",
    "localidad": "Madrid (Hortaleza)"
-  },
-  {
-   "id": "mk2-cine-paz",
-   "nombre": "MK2 Cine Paz",
-   "cadena": "MK2",
-   "lat": 40.430995,
-   "lon": -3.702535,
-   "web": "https://www.cinepazmadrid.es/es/cartelera",
-   "zona": "centro",
-   "localidad": "Madrid (Chamberí)"
   },
   {
    "id": "verdi-madrid",
@@ -676,11 +666,6 @@
    ]
   },
   {
-   "id": "aeterna-horizonte-final",
-   "titulo": "Aeterna: Horizonte final",
-   "duracion": 96
-  },
-  {
    "id": "ahora-los-suegros-son-ellos",
    "titulo": "Ahora los suegros son ellos",
    "duracion": 105,
@@ -737,15 +722,6 @@
    ]
   },
   {
-   "id": "cabeza-borradora",
-   "titulo": "Cabeza borradora",
-   "duracion": 86,
-   "generos": [
-    "Terror",
-    "Ciencia ficción"
-   ]
-  },
-  {
    "id": "carefree-days-xiaoyao-you",
    "titulo": "Carefree Days (逍遥游, Xiāoyáo Yóu)"
   },
@@ -781,11 +757,6 @@
    ]
   },
   {
-   "id": "christmas-in-versalles-recital-diferido-de-navidad",
-   "titulo": "Christmas in versalles. Recital diferido de navidad",
-   "duracion": 65
-  },
-  {
    "id": "ciclo-de-arte-ester-arconada-presenta-tiziano-el-imperio-del-color",
    "titulo": "CICLO DE ARTE. ESTER ARCONADA presenta: «Tiziano, el imperio del color»"
   },
@@ -805,11 +776,6 @@
   {
    "id": "cometiendo-aciertos",
    "titulo": "Cometiendo aciertos"
-  },
-  {
-   "id": "concierto-christmas-in-versailles-sonya-yoncheva",
-   "titulo": "Concierto Christmas In Versailles – Sonya Yoncheva",
-   "duracion": 65
   },
   {
    "id": "cortos-tai-1",
@@ -868,10 +834,6 @@
    ]
   },
   {
-   "id": "directores-en-el-zoco-chema-de-la-pena-presenta-cecilia-una-luz-de-manana",
-   "titulo": "DIRECTORES EN EL ZOCO. CHEMA DE LA PEÑA presenta: «Cecilia. Una luz de mañana»"
-  },
-  {
    "id": "directores-en-el-zoco-gaizka-urresti-presenta-forque-el-oficio-de-hacer-cine",
    "titulo": "DIRECTORES EN EL ZOCO. GAIZKA URRESTI presenta: «Forqué. El oficio de hacer cine»"
   },
@@ -887,15 +849,6 @@
    "id": "domingo-de-clasicos-bailar-en-la-oscuridad",
    "titulo": "Domingo de clásicos: Bailar en la oscuridad",
    "duracion": 140
-  },
-  {
-   "id": "dune-parte-dos",
-   "titulo": "Dune: Parte dos",
-   "duracion": 167,
-   "generos": [
-    "Ciencia ficción",
-    "Aventura"
-   ]
   },
   {
    "id": "dune-parte-tres",
@@ -938,25 +891,6 @@
    "id": "el-cascanueces-roh",
    "titulo": "El cascanueces (ROH)",
    "duracion": 140
-  },
-  {
-   "id": "el-chico",
-   "titulo": "El chico",
-   "duracion": 60,
-   "generos": [
-    "Comedia",
-    "Drama"
-   ]
-  },
-  {
-   "id": "el-diario-de-bridget-jones",
-   "titulo": "El diario de bridget jones",
-   "duracion": 100,
-   "generos": [
-    "Comedia",
-    "Romance",
-    "Drama"
-   ]
   },
   {
    "id": "el-director",
@@ -1082,24 +1016,6 @@
    ]
   },
   {
-   "id": "forque-el-oficio-de-hacer-cine",
-   "titulo": "Forqué. El oficio de hacer cine",
-   "duracion": 102,
-   "generos": [
-    "Documental"
-   ]
-  },
-  {
-   "id": "gremlins",
-   "titulo": "Gremlins",
-   "duracion": 106,
-   "generos": [
-    "Comedia",
-    "Terror",
-    "Fantasía"
-   ]
-  },
-  {
    "id": "guru",
    "titulo": "Gurú",
    "duracion": 124,
@@ -1182,16 +1098,6 @@
    ]
   },
   {
-   "id": "la-invasion-de-los-barbaros",
-   "titulo": "La invasión de los bárbaros",
-   "duracion": 117,
-   "generos": [
-    "Aventura",
-    "Drama",
-    "Historia"
-   ]
-  },
-  {
    "id": "la-invitacion",
    "titulo": "La invitación",
    "duracion": 106,
@@ -1199,16 +1105,6 @@
     "Comedia",
     "Drama",
     "Romance"
-   ]
-  },
-  {
-   "id": "la-noche-mas-larga",
-   "titulo": "La noche más larga",
-   "duracion": 70,
-   "generos": [
-    "Drama",
-    "Suspense",
-    "Terror"
    ]
   },
   {
@@ -1245,14 +1141,6 @@
    "duracion": 63,
    "generos": [
     "Documental"
-   ]
-  },
-  {
-   "id": "las-truchas",
-   "titulo": "Las truchas",
-   "duracion": 99,
-   "generos": [
-    "Comedia"
    ]
   },
   {
@@ -1400,25 +1288,6 @@
    ]
   },
   {
-   "id": "polar-express",
-   "titulo": "Polar express",
-   "duracion": 100,
-   "generos": [
-    "Aventura",
-    "Animación",
-    "Familia"
-   ]
-  },
-  {
-   "id": "por-que-no-escribo-nada",
-   "titulo": "Por qué no escribo nada",
-   "duracion": 103,
-   "generos": [
-    "Documental",
-    "Historia"
-   ]
-  },
-  {
    "id": "presentacion-de-from-where-do-you-start-when-drawing-a-flower",
    "titulo": "Presentación de From Where Do You Start When Drawing a Flower?"
   },
@@ -1469,16 +1338,6 @@
     "Animación",
     "Ciencia ficción",
     "Crimen"
-   ]
-  },
-  {
-   "id": "resident-evil",
-   "titulo": "Resident Evil",
-   "duracion": 94,
-   "generos": [
-    "Terror",
-    "Ciencia ficción",
-    "Aventura"
    ]
   },
   {
@@ -1698,8 +1557,8 @@
    "verificado": "2026-12-07"
   },
   "MK2": {
-   "ok": true,
-   "faltan": [],
+   "ok": null,
+   "error": "la página llegó sin ningún precio (¿bloqueo?)",
    "verificado": "2026-12-17"
   },
   "Callao": {
@@ -1708,8 +1567,8 @@
    "verificado": "2026-12-07"
   },
   "Zoco": {
-   "ok": true,
-   "faltan": [],
+   "ok": null,
+   "error": "la página llegó sin ningún precio (¿bloqueo?)",
    "verificado": "2026-12-17"
   },
   "Conde Duque": {
