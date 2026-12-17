@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T11:47",
+ "generado": "2026-12-17T12:11",
  "dias": [
   "2026-12-17",
   "2026-12-18",
@@ -11,80 +11,71 @@
  ],
  "estado": {
   "Callao": {
-   "ok": false,
-   "sesiones": 0,
-   "error": "RuntimeError('ReservaEntradas sin películas para Callao (81533 bytes, ¿caída?)')",
-   "segundos": 1.0,
-   "reutilizadas": 18
+   "ok": true,
+   "sesiones": 18,
+   "segundos": 1.3
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 16,
-   "segundos": 2.0
+   "segundos": 1.3
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 15,
-   "segundos": 2.8
+   "segundos": 1.8
   },
   "Golem": {
    "ok": true,
    "sesiones": 112,
-   "segundos": 3.3
+   "segundos": 2.5
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 301,
+   "segundos": 3.1
   },
   "Renoir": {
    "ok": true,
    "sesiones": 516,
-   "segundos": 4.5
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 423,
-   "segundos": 4.8
-  },
-  "Círculo de Bellas Artes": {
-   "ok": true,
-   "sesiones": 15,
-   "segundos": 7.7
-  },
-  "Conde Duque": {
-   "ok": true,
-   "sesiones": 23,
-   "segundos": 11.0
+   "segundos": 3.2
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 30,
-   "segundos": 11.4
+   "segundos": 7.8
+  },
+  "Conde Duque": {
+   "ok": true,
+   "sesiones": 23,
+   "segundos": 8.0
+  },
+  "Círculo de Bellas Artes": {
+   "ok": true,
+   "sesiones": 15,
+   "segundos": 10.6
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 146,
-   "segundos": 21.0
+   "segundos": 30.6
   },
   "Ocine": {
    "ok": true,
    "sesiones": 784,
-   "segundos": 143.1
+   "segundos": 142.0
   },
   "Capitol": {
    "ok": true,
    "sesiones": 33,
-   "segundos": 182.8
+   "segundos": 182.9
   },
-  "Yelmo": {
+  "Zoco": {
    "ok": true,
-   "sesiones": 2449,
-   "segundos": 100.4,
+   "sesiones": 50,
+   "segundos": 1.1,
    "no_ejecutada": true,
-   "reutilizadas": 2443
-  },
-  "Cinesa": {
-   "ok": true,
-   "sesiones": 3504,
-   "segundos": 65.4,
-   "no_ejecutada": true,
-   "reutilizadas": 3492
+   "reutilizadas": 49
   },
   "Berlanga": {
    "ok": true,
@@ -93,12 +84,19 @@
    "no_ejecutada": true,
    "reutilizadas": 9
   },
-  "Zoco": {
+  "Yelmo": {
    "ok": true,
-   "sesiones": 50,
-   "segundos": 1.1,
+   "sesiones": 2449,
+   "segundos": 100.4,
    "no_ejecutada": true,
-   "reutilizadas": 49
+   "reutilizadas": 2442
+  },
+  "Cinesa": {
+   "ok": true,
+   "sesiones": 3504,
+   "segundos": 65.4,
+   "no_ejecutada": true,
+   "reutilizadas": 3492
   },
   "Verdi": {
    "ok": true,
@@ -148,16 +146,6 @@
    "web": "https://www.mk2palaciodehielo.es/es/cartelera",
    "zona": "este",
    "localidad": "Madrid (Hortaleza)"
-  },
-  {
-   "id": "mk2-cine-paz",
-   "nombre": "MK2 Cine Paz",
-   "cadena": "MK2",
-   "lat": 40.430995,
-   "lon": -3.702535,
-   "web": "https://www.cinepazmadrid.es/es/cartelera",
-   "zona": "centro",
-   "localidad": "Madrid (Chamberí)"
   },
   {
    "id": "verdi-madrid",
@@ -682,11 +670,6 @@
    ]
   },
   {
-   "id": "aeterna-horizonte-final",
-   "titulo": "Aeterna: Horizonte final",
-   "duracion": 96
-  },
-  {
    "id": "ahora-los-suegros-son-ellos",
    "titulo": "Ahora los suegros son ellos",
    "duracion": 105,
@@ -1105,14 +1088,6 @@
    ]
   },
   {
-   "id": "forque-el-oficio-de-hacer-cine",
-   "titulo": "Forqué. El oficio de hacer cine",
-   "duracion": 102,
-   "generos": [
-    "Documental"
-   ]
-  },
-  {
    "id": "gremlins",
    "titulo": "Gremlins",
    "duracion": 106,
@@ -1202,16 +1177,6 @@
    "duracion": 117,
    "generos": [
     "Drama"
-   ]
-  },
-  {
-   "id": "la-invasion-de-los-barbaros",
-   "titulo": "La invasión de los bárbaros",
-   "duracion": 117,
-   "generos": [
-    "Aventura",
-    "Drama",
-    "Historia"
    ]
   },
   {
@@ -1430,15 +1395,6 @@
     "Aventura",
     "Animación",
     "Familia"
-   ]
-  },
-  {
-   "id": "por-que-no-escribo-nada",
-   "titulo": "Por qué no escribo nada",
-   "duracion": 103,
-   "generos": [
-    "Documental",
-    "Historia"
    ]
   },
   {
@@ -1721,8 +1677,11 @@
    "verificado": "2026-12-07"
   },
   "MK2": {
-   "ok": true,
-   "faltan": [],
+   "ok": false,
+   "faltan": [
+    8.0,
+    10.9
+   ],
    "verificado": "2026-12-07"
   },
   "Callao": {
@@ -1731,8 +1690,12 @@
    "verificado": "2026-12-07"
   },
   "Zoco": {
-   "ok": true,
-   "faltan": [],
+   "ok": false,
+   "faltan": [
+    5.5,
+    8.0,
+    9.0
+   ],
    "verificado": "2026-12-07"
   },
   "Conde Duque": {
