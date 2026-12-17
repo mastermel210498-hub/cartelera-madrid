@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-label="Cartel de Allô Berlin? Ici Paris!">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd34d"/><stop offset="1" stop-color="#ff9a3c"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9a3c" stop-opacity="0"/><stop offset=".55" stop-color="#ff9a3c" stop-opacity=".9"/><stop offset="1" stop-color="#ff9a3c"/></linearGradient>
+<clipPath id="c"><rect width="400" height="600"/></clipPath></defs>
+<g clip-path="url(#c)" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<rect width="400" height="600" fill="url(#g)"/>
+<circle cx="188" cy="221" r="67" fill="#2b1d4f" opacity="0.2"/><circle cx="42" cy="261" r="51" fill="#2b1d4f" opacity="0.12"/><circle cx="344" cy="141" r="77" fill="#2b1d4f" opacity="0.08"/><circle cx="301" cy="275" r="23" fill="#2b1d4f" opacity="0.08"/><circle cx="392" cy="48" r="79" fill="#2b1d4f" opacity="0.12"/><circle cx="248" cy="188" r="44" fill="#2b1d4f" opacity="0.12"/><circle cx="269" cy="108" r="56" fill="#2b1d4f" opacity="0.08"/><circle cx="85" cy="211" r="32" fill="#2b1d4f" opacity="0.2"/><circle cx="133" cy="36" r="19" fill="#2b1d4f" opacity="0.2"/><circle cx="78" cy="198" r="30" fill="#2b1d4f" opacity="0.08"/><circle cx="335" cy="194" r="87" fill="#2b1d4f" opacity="0.08"/><circle cx="374" cy="186" r="19" fill="#2b1d4f" opacity="0.08"/><circle cx="149" cy="268" r="64" fill="#2b1d4f" opacity="0.2"/><circle cx="40" cy="134" r="74" fill="#2b1d4f" opacity="0.2"/>
+<rect y="300" width="400" height="300" fill="url(#s)"/>
+<text x="30" y="44" font-size="13" font-weight="700" letter-spacing="3" fill="#333333" opacity=".85">CARTELERA MADRID</text>
+<rect x="30" y="277" width="44" height="5" fill="#2b1d4f"/>
+<text x="30" y="347" font-size="56" font-weight="800" fill="#1a1a1a" letter-spacing="-0.5">Allô</text><text x="30" y="408" font-size="56" font-weight="800" fill="#1a1a1a" letter-spacing="-0.5">Berlin?</text><text x="30" y="468" font-size="56" font-weight="800" fill="#1a1a1a" letter-spacing="-0.5">Ici Paris!</text>
+<text x="30" y="502" font-size="15" font-weight="700" letter-spacing="1.5" fill="#333333">1932 · COMEDIA · ROMANCE</text>
+<text x="30" y="526" font-size="15" fill="#333333">Dirección: Julien Duvivier</text>
+<text x="370" y="580" font-size="13" text-anchor="end" fill="#333333" opacity=".8">89 min</text>
+</g></svg>

@@ -3792,7 +3792,8 @@
 "url": "https://www.themoviedb.org/movie/1657234"
 },
 "a-long-shot-lao-qiang": {
-"no": "2026-12-14"
+"no": "2026-12-17",
+"q": "A Long Shot (老枪, Lǎo Qiāng)"
 },
 "bajo-sospecha-zokunentu": {
 "id": 1046243,
@@ -3809,19 +3810,24 @@
 "url": "https://www.themoviedb.org/movie/1046243"
 },
 "carefree-days-xiaoyao-you": {
-"no": "2026-12-14"
+"no": "2026-12-17",
+"q": "Carefree Days (逍遥游, Xiāoyáo Yóu)"
 },
 "christmas-in-versalles-recital-diferido-de-navidad": {
-"no": "2026-12-14"
+"no": "2026-12-17",
+"q": "Christmas in versalles. Recital diferido de navidad"
 },
 "cometiendo-aciertos": {
-"no": "2026-12-14"
+"no": "2026-12-17",
+"q": "Cometiendo aciertos"
 },
 "concierto-christmas-in-versailles-sonya-yoncheva": {
-"no": "2026-12-14"
+"no": "2026-12-17",
+"q": "Concierto Christmas In Versailles – Sonya Yoncheva"
 },
 "directores-en-el-zoco-chema-de-la-pena-presenta-cecilia-una-luz-de-manana": {
-"no": "2026-12-14"
+"no": "2026-12-17",
+"q": "DIRECTORES EN EL ZOCO. CHEMA DE LA PEÑA presenta: «Cecilia. Una luz de mañana»"
 },
 "el-bueno-el-feo-y-el-malo": {
 "id": 429,
@@ -3872,7 +3878,8 @@
 "url": "https://www.themoviedb.org/movie/10722"
 },
 "en-la-trastienda-de-la-musica-jeff-buckley-live-in-chicago": {
-"no": "2026-12-14"
+"no": "2026-12-17",
+"q": "En la trastienda de la música: Jeff Buckley – Live in Chicago"
 },
 "gremlins": {
 "id": 1423577,
@@ -3890,7 +3897,8 @@
 "url": "https://www.themoviedb.org/movie/1423577"
 },
 "la-historia-por-venir-la-escucha-del-archivo-en-la-creacion-y-la-investigacion-artistica": {
-"no": "2026-12-14"
+"no": "2026-12-17",
+"q": "La historia por venir. La escucha del archivo en la creación y la investigación artística"
 },
 "las-bicicletas-son-para-el-verano": {
 "id": 82265,
@@ -3991,10 +3999,12 @@
 "url": "https://www.themoviedb.org/movie/1018"
 },
 "pinito-del-oro-a-ras-de-cielo": {
-"no": "2026-12-14"
+"no": "2026-12-17",
+"q": "Pinito del Oro. A ras de cielo"
 },
 "sesion-de-cortometrajes-el-dia-mas-corto-ed-c-2026": {
-"no": "2026-12-14"
+"no": "2026-12-17",
+"q": "Sesión de cortometrajes: El día más corto [ed+c 2026]"
 },
 "vengadores-doomsday-infinity-vision": {
 "no": "2026-12-14"
@@ -4169,7 +4179,7 @@
 "q": "¿Qué es el cine? (3 capítulos)"
 },
 "amy-la-chica-de-tras-del-nombre": {
-"no": "2026-12-14",
+"no": "2026-12-17",
 "q": "Amy (La chica de trás del nomb"
 },
 "divinas-palabras": {
@@ -4409,7 +4419,8 @@
 "url": "https://www.themoviedb.org/movie/54419"
 },
 "domingo-de-clasicos-bailar-en-la-oscuridad": {
-"no": "2026-12-14"
+"no": "2026-12-17",
+"q": "Domingo de clásicos: Bailar en la oscuridad"
 },
 "ejecucion-inminente": {
 "id": 10354,
@@ -4438,7 +4449,8 @@
 "url": "https://www.themoviedb.org/movie/10354"
 },
 "mailin-the-spiral": {
-"no": "2026-12-14"
+"no": "2026-12-17",
+"q": "Mailin + The Spiral"
 },
 "primavera-en-un-pueblo-pequeno-xiaocheng-zhi-chun": {
 "id": 21058,
@@ -4464,10 +4476,12 @@
 "url": "https://www.themoviedb.org/movie/21058"
 },
 "directores-en-el-zoco-gaizka-urresti-presenta-forque-el-oficio-de-hacer-cine": {
-"no": "2026-12-14"
+"no": "2026-12-17",
+"q": "DIRECTORES EN EL ZOCO. GAIZKA URRESTI presenta: «Forqué. El oficio de hacer cine»"
 },
 "taller-de-analisis-filmico-22a-sesion-del-ciclo-clasicos-al-detalle-el-apartamento": {
-"no": "2026-12-14"
+"no": "2026-12-17",
+"q": "TALLER DE ANÁLISIS FÍLMICO – 22ª Sesión del CICLO CLÁSICOS AL DETALLE: «El Apartamento»"
 },
 "vengadores-doomsday-debatazo": {
 "no": "2026-12-14",
@@ -4855,5 +4869,121 @@
 "estreno": "2021-02-09",
 "duracion": 3,
 "url": "https://www.themoviedb.org/movie/801876"
+},
+"allo-berlin-ici-paris": {
+"id": 494124,
+"titulo": "Allo Berlin? Ici Paris!",
+"original": "Allo Berlin? Ici Paris!",
+"generos": [
+"Comedia",
+"Romance"
+],
+"director": [
+"Julien Duvivier"
+],
+"reparto": [
+"Josette Day",
+"Germaine Aussey",
+"Wolfgang Klein",
+"Karl Stepanek",
+"Charles Redgie",
+"Hans Henninger"
+],
+"estreno": "1932-03-14",
+"duracion": 89,
+"url": "https://www.themoviedb.org/movie/494124"
+},
+"cabeza-borradora": {
+"id": 985,
+"titulo": "Cabeza borradora",
+"original": "Eraserhead",
+"generos": [
+"Terror",
+"Ciencia ficción"
+],
+"director": [
+"David Lynch"
+],
+"reparto": [
+"Jack Nance",
+"Charlotte Stewart",
+"Allen Joseph",
+"Jeanne Bates",
+"Judith Roberts",
+"Laurel Near"
+],
+"estreno": "1977-09-28",
+"duracion": 89,
+"nota": 7.3,
+"url": "https://www.themoviedb.org/movie/985"
+},
+"hopper-una-historia-de-amor-americana": {
+"id": 1031038,
+"titulo": "Hopper: Una historia de amor americana",
+"original": "Hopper: An American Love Story",
+"generos": [
+"Documental"
+],
+"director": [
+"Phil Grabsky"
+],
+"reparto": [
+"Josephine Hopper",
+"J.K. Simmons",
+"Christine Baranski"
+],
+"estreno": "2022-10-11",
+"duracion": 94,
+"url": "https://www.themoviedb.org/movie/1031038"
+},
+"pesadilla-antes-de-navidad": {
+"id": 9479,
+"titulo": "Pesadilla antes de Navidad",
+"original": "The Nightmare Before Christmas",
+"generos": [
+"Fantasía",
+"Animación",
+"Familia"
+],
+"director": [
+"Henry Selick"
+],
+"reparto": [
+"Danny Elfman",
+"Chris Sarandon",
+"Catherine O'Hara",
+"William Hickey",
+"Glenn Shadix",
+"Paul Reubens"
+],
+"estreno": "1993-10-09",
+"duracion": 75,
+"nota": 7.9,
+"url": "https://www.themoviedb.org/movie/9479"
+},
+"the-doom-generation": {
+"id": 13552,
+"titulo": "Maldita generación",
+"original": "The Doom Generation",
+"generos": [
+"Comedia",
+"Drama",
+"Crimen"
+],
+"director": [
+"Gregg Araki"
+],
+"reparto": [
+"Rose McGowan",
+"James Duval",
+"Johnathon Schaech",
+"Cress Williams",
+"Dustin Nguyễn",
+"Lauren Tewes"
+],
+"estreno": "1995-10-20",
+"duracion": 84,
+"nota": 6.5,
+"url": "https://www.themoviedb.org/movie/13552"
 }
 }

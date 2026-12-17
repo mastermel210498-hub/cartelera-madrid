@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-label="Cartel de Cabeza borradora">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0b0e"/><stop offset="1" stop-color="#3d0d12"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d0d12" stop-opacity="0"/><stop offset=".55" stop-color="#3d0d12" stop-opacity=".9"/><stop offset="1" stop-color="#3d0d12"/></linearGradient>
+<clipPath id="c"><rect width="400" height="600"/></clipPath></defs>
+<g clip-path="url(#c)" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<rect width="400" height="600" fill="url(#g)"/>
+<circle cx="247" cy="179" r="88" fill="#e0303f" opacity=".85"/><circle cx="281" cy="161" r="80" fill="#1a0b0e"/><rect x="7" y="324" width="4" height="94" fill="#000" opacity=".5"/><rect x="271" y="319" width="8" height="87" fill="#000" opacity=".5"/><rect x="396" y="325" width="7" height="107" fill="#000" opacity=".5"/><rect x="153" y="335" width="4" height="111" fill="#000" opacity=".5"/><rect x="328" y="362" width="4" height="157" fill="#000" opacity=".5"/><rect x="34" y="375" width="3" height="69" fill="#000" opacity=".5"/><rect x="173" y="366" width="5" height="109" fill="#000" opacity=".5"/><rect x="2" y="338" width="4" height="82" fill="#000" opacity=".5"/><rect x="11" y="324" width="6" height="118" fill="#000" opacity=".5"/>
+<rect y="300" width="400" height="300" fill="url(#s)"/>
+<text x="30" y="44" font-size="13" font-weight="700" letter-spacing="3" fill="#e6e6e6" opacity=".85">CARTELERA MADRID</text>
+<rect x="30" y="321" width="44" height="5" fill="#e0303f"/>
+<text x="30" y="399" font-size="64" font-weight="800" fill="#ffffff" letter-spacing="-0.5">Cabeza</text><text x="30" y="468" font-size="64" font-weight="800" fill="#ffffff" letter-spacing="-0.5">borradora</text>
+<text x="30" y="502" font-size="15" font-weight="700" letter-spacing="1.5" fill="#e6e6e6">1977 · TERROR · CIENCIA FICCIÓN</text>
+<text x="30" y="526" font-size="15" fill="#e6e6e6">Dirección: David Lynch</text>
+<text x="370" y="580" font-size="13" text-anchor="end" fill="#e6e6e6" opacity=".8">89 min</text>
+</g></svg>

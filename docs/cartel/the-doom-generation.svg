@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-label="Cartel de The Doom Generation">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd34d"/><stop offset="1" stop-color="#ff9a3c"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9a3c" stop-opacity="0"/><stop offset=".55" stop-color="#ff9a3c" stop-opacity=".9"/><stop offset="1" stop-color="#ff9a3c"/></linearGradient>
+<clipPath id="c"><rect width="400" height="600"/></clipPath></defs>
+<g clip-path="url(#c)" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<rect width="400" height="600" fill="url(#g)"/>
+<circle cx="0" cy="114" r="27" fill="#2b1d4f" opacity="0.12"/><circle cx="378" cy="152" r="69" fill="#2b1d4f" opacity="0.12"/><circle cx="101" cy="25" r="15" fill="#2b1d4f" opacity="0.2"/><circle cx="135" cy="279" r="25" fill="#2b1d4f" opacity="0.2"/><circle cx="73" cy="80" r="37" fill="#2b1d4f" opacity="0.2"/><circle cx="251" cy="11" r="76" fill="#2b1d4f" opacity="0.2"/><circle cx="187" cy="50" r="87" fill="#2b1d4f" opacity="0.08"/><circle cx="145" cy="214" r="63" fill="#2b1d4f" opacity="0.12"/><circle cx="205" cy="329" r="75" fill="#2b1d4f" opacity="0.2"/><circle cx="344" cy="25" r="35" fill="#2b1d4f" opacity="0.12"/><circle cx="200" cy="88" r="27" fill="#2b1d4f" opacity="0.08"/><circle cx="236" cy="92" r="85" fill="#2b1d4f" opacity="0.12"/><circle cx="110" cy="265" r="77" fill="#2b1d4f" opacity="0.08"/><circle cx="217" cy="234" r="88" fill="#2b1d4f" opacity="0.2"/>
+<rect y="300" width="400" height="300" fill="url(#s)"/>
+<text x="30" y="44" font-size="13" font-weight="700" letter-spacing="3" fill="#333333" opacity=".85">CARTELERA MADRID</text>
+<rect x="30" y="338" width="44" height="5" fill="#2b1d4f"/>
+<text x="30" y="408" font-size="56" font-weight="800" fill="#1a1a1a" letter-spacing="-0.5">The Doom</text><text x="30" y="468" font-size="56" font-weight="800" fill="#1a1a1a" letter-spacing="-0.5">Generation</text>
+<text x="30" y="502" font-size="15" font-weight="700" letter-spacing="1.5" fill="#333333">1995 · COMEDIA · DRAMA</text>
+<text x="30" y="526" font-size="15" fill="#333333">Dirección: Gregg Araki</text>
+<text x="370" y="580" font-size="13" text-anchor="end" fill="#333333" opacity=".8">84 min</text>
+</g></svg>
