@@ -40,3 +40,18 @@ def test_parse_ficha_re():
 
 def test_ficha_re_sin_sesiones():
     assert callao.parse_ficha_re("<html>sin datos</html>", CINE, "x") == []
+
+
+def test_fichas_re_href_relativo_o_sin_www():
+    html = ('<a href="/sesiones/madrid/callao/vengadores-doomsday/567/">x</a>'
+            "<a href='https://reservaentradas.com/sesiones/madrid/callao/club-kid/571'>y</a>")
+    assert callao.fichas_re(html) == [
+        ("https://www.reservaentradas.com/sesiones/madrid/callao/vengadores-doomsday/567/", "vengadores-doomsday"),
+        ("https://www.reservaentradas.com/sesiones/madrid/callao/club-kid/571/", "club-kid"),
+    ]
+
+
+def test_resumen_html():
+    r = callao.resumen_html("<html><head><title>CINES CALLAO</title></head><body><script>x</script>"
+                            "<p>Menú</p><p>Sesiones</p><p>No hay sesiones disponibles</p></body></html>")
+    assert r.startswith("«CINES CALLAO»: Sesiones") and "No hay sesiones" in r and "x" not in r.split("»")[1]
