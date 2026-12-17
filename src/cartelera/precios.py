@@ -83,9 +83,13 @@ def _golem(p: Pase):
 
 
 def _mk2_paz(p: Pase):
+    # Pestaña «Precios» de cinepazmadrid.es (revisada 17-dic-2026): matinales antes de las 15:59 y
+    # «Miércoles al cine» (no festivos ni vísperas) a 8 €; el resto, 10,90 €.
     if p.eventos:
         return None
-    if p.wd == X and not p.festivo:
+    if p.minutos <= 15 * 60 + 59:
+        return 8.00, "Matinal"
+    if p.wd == X and not p.festivo and not p.vispera:
         return 8.00, "Miércoles al cine"
     return 10.90, None
 
@@ -190,11 +194,11 @@ TARIFAS: dict[str, Tarifa] = {
     "Golem": Tarifa(_golem, {"golem-madrid"},
                     "https://www.golem.es/golem/golem-madrid", {8.30, 9.50, 5.90, 6.90}, "2026-12-07"),
     "MK2": Tarifa(_mk2_paz, {"mk2-cine-paz"},  # Palacio de Hielo no publica tabla
-                  "https://www.cinepazmadrid.es/es/cartelera", {10.90, 8.00}, "2026-12-07"),
+                  "https://www.cinepazmadrid.es/es/cartelera", {10.90, 8.00}, "2026-12-17"),
     "Callao": Tarifa(_callao, {"cines-callao"},
                      "https://cinescallao.es/", {8.00, 7.50, 4.50, 9.00}, "2026-12-07"),
     "Zoco": Tarifa(_zoco, {"zoco-majadahonda"},
-                   "https://cineszocomajadahonda.org/precios-horarios/", {8.00, 5.50, 9.00}, "2026-12-07"),
+                   "https://cineszocomajadahonda.org/precios-horarios/", {8.00, 5.50, 9.00}, "2026-12-17"),
     "Conde Duque": Tarifa(_conde_duque, {"conde-duque-morasol"},
                           "https://www.condeduquemorasol.com/index?pag=promociones",
                           {10.80, 5.90, 7.90}, "2026-12-07"),
@@ -312,7 +316,13 @@ async def verificar(fetch) -> dict[str, dict]:
         except Exception as e:  # la web caída no es un cambio de tarifas
             out[cadena] = {"ok": None, "error": repr(e)[:200]}
             continue
-        faltan = sorted(tarifa.importes - importes_en(texto))
+        vistos = importes_en(texto)
+        if not vistos:  # ni un solo precio: página de bloqueo/captcha (Zoco y MK2 desde Actions), no un cambio
+            out[cadena] = {"ok": None, "error": "la página llegó sin ningún precio (¿bloqueo?)",
+                           "verificado": tarifa.verificado}
+            log.info("Tarifas %s: la página llegó sin ningún precio, no se puede comprobar (%s)", cadena, tarifa.url)
+            continue
+        faltan = sorted(tarifa.importes - vistos)
         out[cadena] = {"ok": not faltan, "faltan": faltan, "verificado": tarifa.verificado}
         if faltan:
             log.warning("Tarifas %s: la web ya no muestra %s € (%s). Revisa la regla en precios.py",

@@ -224,3 +224,28 @@ def test_cine_senior_confirmados():
                      ("cinesa-proyecciones", "Cinesa"), ("yelmo-ideal", "Yelmo")]:
         assert any("2 €" in p.texto and "65" in p.texto for p in promos_de(cid, cad)), cid
     assert not any("2 €" in p.texto for p in promos_de("verdi-madrid", "Verdi"))
+
+
+def test_mk2_paz_matinal_y_miercoles_sin_visperas():
+    s = [ses("mk2-cine-paz", "2026-12-10T12:00"),   # jueves, matinal
+         ses("mk2-cine-paz", "2026-12-10T16:00"),   # jueves tarde
+         ses("mk2-cine-paz", "2026-12-16T18:00"),   # miércoles laborable
+         ses("mk2-cine-paz", "2026-12-24T18:00"),   # jueves (víspera de Navidad): tarifa normal
+         ses("mk2-cine-paz", "2026-12-30T18:00")]   # miércoles laborable
+    aplicar(s)
+    assert [(x["pr"], x.get("r")) for x in s] == [
+        (8.00, "Matinal"), (10.90, None), (8.00, "Miércoles al cine"), (10.90, None), (8.00, "Miércoles al cine")]
+
+
+def test_verificar_pagina_sin_precios_no_avisa():
+    import asyncio
+
+    from cartelera import precios
+
+    class F:
+        async def get_text(self, url):
+            return "<html><title>Just a moment...</title></html>" if "zoco" in url else "8,00 € 10,90 €"
+
+    out = asyncio.run(precios.verificar(F()))
+    assert out["Zoco"]["ok"] is None and "bloqueo" in out["Zoco"]["error"]
+    assert out["MK2"]["ok"] is True
