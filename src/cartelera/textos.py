@@ -319,3 +319,91 @@ def intro_portada(por_peli: dict, pelis: dict, cines: dict, tmdb: dict, dias: li
         '<a href="festivos/">Cine en festivos</a> · <a href="cines/">Todos los cines por zona</a> · '
         '<a href="sobre/">Sobre el proyecto</a></p>')
     return f'<section class="card intro">{"".join(out)}</section>'
+
+
+def resumen_zona(nombre: str, de_zona: list[dict], por_cine: dict, por_peli: dict, pelis: dict[str, dict],
+                 familiar=None, raiz: str = "../../") -> str:
+    """Párrafos propios de una página /zona/: qué se proyecta, precios, VOSE, exclusivas, niños.
+
+    Antes la página era sólo la lista de cines (Search Console: «Rastreada: actualmente sin
+    indexar», 17-dic-2026). Todo sale de las sesiones de la semana; nada escrito a mano.
+    """
+    ids = {x["id"] for x in de_zona}
+    nombres = {x["id"]: x["nombre"] for x in de_zona}
+    ses = [s for cid in ids for d in por_cine.get(cid, {}).values() for ss in d.values() for s in ss]
+    if not ses:
+        return ""
+    con = sorted({s["c"] for s in ses}, key=lambda c: nombres[c])
+    pids = Counter(s["p"] for s in ses)
+    cadenas = sorted({x["cadena"] for x in de_zona})
+    zona = e(nombre)
+    de_la = ("del " + zona[3:]) if zona.startswith("el ") else "de " + zona
+
+    def varios(xs: list[str], n: int) -> str:  # "a, b, c y más" (sin dos "y" seguidas)
+        return lista(xs) if len(xs) <= n else ", ".join(xs[:n]) + " y más"
+    out = [f"<p>Esta semana los {plural(len(con), 'cine', 'cines')} con horarios {de_la} "
+           f"proyectan {plural(len(pids), 'película', 'películas')} en {plural(len(ses), 'sesión', 'sesiones')}"
+           + (f", de {e(lista(cadenas))}" if len(cadenas) > 1 else "") + ".</p>"]
+
+    # Precios: sólo los exactos (los aproximados son tarifas generales de la cadena)
+    exactos = [s for s in ses if s.get("pr") is not None and not s.get("pa")]
+    if exactos:
+        m = min(exactos, key=lambda s: (s["pr"], s["t"]))
+        p = [f"<p>La entrada más barata de la zona esta semana cuesta <strong>{_eur(m['pr'])}</strong> en "
+             f'<a href="{raiz}cine/{e(m["c"])}/">{e(nombres[m["c"]])}</a>, el {DIAS[_wd(m["t"])]}']
+        por_dia = {}
+        for s in exactos:
+            por_dia.setdefault(_wd(s["t"]), []).append(s["pr"])
+        if len(por_dia) >= 4:
+            medio = {d: sorted(v)[len(v) // 2] for d, v in por_dia.items() if len(v) >= 3}
+            if len(medio) >= 4:
+                barato, caro = min(medio, key=medio.get), max(medio, key=medio.get)
+                if medio[caro] - medio[barato] >= 0.5:
+                    p.append(f". Por día, el {DIAS[barato]} es el más barato (precio típico {_eur(medio[barato])}) "
+                             f"y el {DIAS[caro]} el más caro ({_eur(medio[caro])})")
+        p.append(".")
+        rebajas = Counter((s["c"], s["r"]) for s in exactos if s.get("r"))
+        if rebajas:
+            por_c: dict[str, list[str]] = {}
+            for (c, r), _ in rebajas.most_common():
+                por_c.setdefault(c, []).append(r.lower())
+            p.append(" Descuentos: " + e("; ".join(f"{nombres[c]}, {lista(rs[:2])}"
+                                                    for c, rs in list(por_c.items())[:3])) + ".")
+        p.append(f' Más trucos para pagar menos en <a href="{raiz}cine-barato/">cine barato en Madrid</a>.</p>')
+        out.append("".join(p))
+
+    # Versión original
+    vo = Counter(s["c"] for s in ses if es_vo(s))
+    if vo:
+        out.append(f"<p><strong>Versión original:</strong> {plural(sum(vo.values()), 'pase', 'pases')} en VO o VOSE, en "
+                   + e(lista([f"{nombres[c]} ({n})" for c, n in vo.most_common()]) if len(vo) <= 5 else
+                       ", ".join(f"{nombres[c]} ({n})" for c, n in vo.most_common(5))
+                       + f" y {plural(len(vo) - 5, 'cine', 'cines')} más") + ".</p>")
+    else:
+        out.append(f'<p><strong>Versión original:</strong> esta semana ningún cine de {zona} tiene sesiones en VO; '
+                   f'las de toda la Comunidad están en <a href="{raiz}vose/">cine en VOSE</a>.</p>')
+
+    # Horarios
+    horas = sorted(s["t"][11:16] for s in ses)
+    h = [f"<p>La primera sesión de la semana empieza a las {horas[0]} y la última a las {horas[-1]}"]
+    tarde = Counter(s["c"] for s in ses if s["t"][11:16] >= "22:00")
+    if tarde:
+        h.append(f"; para ir de noche (a partir de las 22:00), {e(nombres[tarde.most_common(1)[0][0]])} es el que más pases tiene")
+    out.append("".join(h) + ".</p>")
+
+    # Lo más programado y lo que sólo se ve aquí
+    lis = "".join(f'<li><a href="{raiz}pelicula/{e(pid)}/">{e(pelis[pid]["titulo"])}</a> '
+                  f'<small class="muted">{plural(n, "pase", "pases")}</small></li>' for pid, n in pids.most_common(5))
+    out.append(f'<h3>Lo más programado en {zona}</h3><ol class="mas-programadas">{lis}</ol>')
+    solo = sorted(pelis[pid]["titulo"] for pid in pids
+                  if {c for dd in por_peli.get(pid, {}).values() for c in dd} <= ids)
+    if solo:
+        out.append(f"<p><strong>Solo en esta zona</strong> (de los cines que seguimos): "
+                   f"{e(varios(solo, 8))}.</p>")
+    if familiar:
+        fam = [pid for pid, _ in pids.most_common() if familiar(pid)]
+        if fam:
+            out.append(f"<p><strong>Con niños:</strong> {plural(len(fam), 'película familiar', 'películas familiares')} "
+                       f"esta semana ({e(varios([pelis[p]['titulo'] for p in fam], 4))}). Horarios y duración en "
+                       f'<a href="{raiz}cine-infantil/">cine para niños</a>.</p>')
+    return f'<section class="resumen"><h3>Esta semana en {zona}</h3>{"".join(out)}</section>'
