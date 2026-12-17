@@ -32,7 +32,7 @@ from .base import Ctx, Scraper
 URL = "https://cinescallao.es/cartelera-de-cine/"
 RE_BASE = "https://www.reservaentradas.com"
 RE_CINE = RE_BASE + "/cine/madrid/callao"
-_FICHA_RE = re.compile(r"""href=["'](https://www\.reservaentradas\.com/sesiones/madrid/callao/([\w-]+)/(\d+))""")
+_FICHA_RE = re.compile(r"""href=["']((?:https?://(?:www\.)?reservaentradas\.com)?/sesiones/madrid/callao/([\w-]+)/(\d+))""")
 _SESIONES_JS = re.compile(r"Sesiones\s*=\s*\{")
 _DIAS = r"(?:Lunes|Martes|Mi[eé]rcoles|Jueves|Viernes|S[aá]bado|Domingo)"
 _LINEA = re.compile(_DIAS + r"\s+(\d{1,2})/(\d{1,2})\s+([0-9:.,\sy]+)", re.I)
@@ -56,10 +56,22 @@ def fichas_re(html: str) -> list[tuple[str, str]]:
     """[(url de la ficha, slug)] sin repetir."""
     out: list[tuple[str, str]] = []
     for m in _FICHA_RE.finditer(html):
-        par = (m.group(1) + "/", m.group(2))
+        url = f"{RE_BASE}/sesiones/madrid/callao/{m.group(2)}/{m.group(3)}/"  # relativo o sin www → absoluto
+        par = (url, m.group(2))
         if par not in out:
             out.append(par)
     return out
+
+
+def resumen_html(html: str) -> str:
+    """Título y principio del texto visible: para saber en el log qué página ha llegado."""
+    soup = BeautifulSoup(html or "", "lxml")
+    titulo = soup.title.get_text(strip=True) if soup.title else "sin <title>"
+    for t in soup(["script", "style", "noscript"]):
+        t.decompose()
+    texto = " ".join(soup.get_text(" ").split())
+    i = texto.find("Sesiones")
+    return f"«{titulo}»: {texto[max(i, 0):max(i, 0) + 160]}"
 
 
 def parse_ficha_re(html: str, cine: Cine, slug: str) -> list[Sesion]:
@@ -145,22 +157,47 @@ class Callao(Scraper):
         lista = await ctx.fetch.get_text(RE_CINE)
         fichas = fichas_re(lista)
         if not fichas:
+            # Desde el 16-dic-2026 la página llega a Actions sin enlaces a las fichas (~80 KB, misma
+            # plantilla), aunque desde un navegador normal sí los tiene: se prueba renderizándola.
+            self.log.info("Callao: sin fichas por HTTP (%s), pruebo con navegador", resumen_html(lista))
+            try:
+                async with ctx.fetch.page() as page:
+                    await page.goto(RE_CINE, wait_until="networkidle", timeout=60_000)
+                    lista = await page.content()
+                    await ctx.fetch.dump_page(page, "callao_re_navegador")
+                fichas = fichas_re(lista)
+            except Exception as e:
+                self.log.warning("Callao con navegador: %s", e)
+        if not fichas:
             # Página de mantenimiento (/fault/downtime) o respuesta rara: mejor error, así el pipeline
             # reutiliza los datos del run anterior en vez de dejar Callao vacío como "aviso".
-            raise RuntimeError(f"ReservaEntradas sin películas para Callao ({len(lista)} bytes, ¿caída?)")
+            raise RuntimeError(f"ReservaEntradas sin películas para Callao ({len(lista)} bytes, "
+                               f"{resumen_html(lista)})")
         res: list[Sesion] = []
         vistos: set[tuple] = set()
+        leidas = 0  # sesiones legibles, aunque caigan fuera de la semana
         for url, slug in fichas:
             try:
                 html = await ctx.fetch.get_text(url)
             except Exception as e:  # una ficha caída no tumba la cadena
                 self.log.warning("%s: %s", url, e)
-                continue
-            for s in parse_ficha_re(html, cine, slug):
+                html = ""
+            sesiones = parse_ficha_re(html, cine, slug)
+            if not sesiones and not _SESIONES_JS.search(html):  # misma rareza que la lista: con navegador
+                try:
+                    async with ctx.fetch.page(url) as page:
+                        await page.wait_for_load_state("networkidle", timeout=30_000)
+                        sesiones = parse_ficha_re(await page.content(), cine, slug)
+                except Exception as e:
+                    self.log.warning("%s con navegador: %s", url, e)
+            leidas += len(sesiones)
+            for s in sesiones:
                 k = (s.titulo, s.inicio, s.sala)
                 if k in vistos or not ctx.en_rango(s.inicio.date()):
                     continue
                 vistos.add(k)
                 res.append(s)
+        if not leidas:  # fichas sin el bloque Sesiones: casi seguro la web, no que no haya cine → reutilizar
+            raise RuntimeError(f"ReservaEntradas: {len(fichas)} fichas de Callao sin sesiones legibles")
         self.log.info("%s: %d sesiones (%d fichas)", cine.nombre, len(res), len(fichas))
         return res
