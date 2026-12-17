@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T10:53",
+ "generado": "2026-12-17T11:32",
  "dias": [
   "2026-12-17",
   "2026-12-18",
@@ -10,65 +10,72 @@
   "2026-12-23"
  ],
  "estado": {
-  "Filmoteca Española": {
-   "ok": true,
-   "sesiones": 16,
-   "segundos": 1.4
-  },
   "Callao": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 1.4
+   "segundos": 1.0
   },
-  "Golem": {
+  "Filmoteca Española": {
    "ok": true,
-   "sesiones": 112,
-   "segundos": 2.5
+   "sesiones": 16,
+   "segundos": 1.2
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 301,
+   "segundos": 2.0
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 15,
-   "segundos": 3.6
+   "segundos": 2.8
   },
   "Renoir": {
    "ok": true,
    "sesiones": 516,
-   "segundos": 4.3
+   "segundos": 3.1
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 15,
-   "segundos": 4.8
+   "segundos": 3.2
   },
-  "MK2": {
+  "Golem": {
    "ok": true,
-   "sesiones": 423,
-   "segundos": 5.9
-  },
-  "Palacio de la Prensa": {
-   "ok": true,
-   "sesiones": 30,
-   "segundos": 10.0
+   "sesiones": 112,
+   "segundos": 4.1
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 23,
-   "segundos": 10.4
+   "segundos": 7.9
+  },
+  "Palacio de la Prensa": {
+   "ok": true,
+   "sesiones": 30,
+   "segundos": 8.4
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 146,
-   "segundos": 22.5
+   "segundos": 29.0
   },
   "Ocine": {
    "ok": true,
    "sesiones": 785,
-   "segundos": 160.1
+   "segundos": 142.1
   },
   "Capitol": {
    "ok": true,
    "sesiones": 33,
-   "segundos": 183.9
+   "segundos": 181.6
+  },
+  "Yelmo": {
+   "ok": true,
+   "sesiones": 2449,
+   "segundos": 100.4,
+   "no_ejecutada": true,
+   "reutilizadas": 2443
   },
   "Cinesa": {
    "ok": true,
@@ -77,12 +84,12 @@
    "no_ejecutada": true,
    "reutilizadas": 3492
   },
-  "Zoco": {
+  "Verdi": {
    "ok": true,
-   "sesiones": 50,
-   "segundos": 1.1,
+   "sesiones": 151,
+   "segundos": 1.6,
    "no_ejecutada": true,
-   "reutilizadas": 49
+   "reutilizadas": 148
   },
   "Berlanga": {
    "ok": true,
@@ -91,19 +98,12 @@
    "no_ejecutada": true,
    "reutilizadas": 9
   },
-  "Verdi": {
+  "Zoco": {
    "ok": true,
-   "sesiones": 151,
-   "segundos": 1.6,
+   "sesiones": 50,
+   "segundos": 1.1,
    "no_ejecutada": true,
-   "reutilizadas": 151
-  },
-  "Yelmo": {
-   "ok": true,
-   "sesiones": 2449,
-   "segundos": 100.4,
-   "no_ejecutada": true,
-   "reutilizadas": 2443
+   "reutilizadas": 49
   }
  },
  "cines": [
@@ -146,16 +146,6 @@
    "web": "https://www.mk2palaciodehielo.es/es/cartelera",
    "zona": "este",
    "localidad": "Madrid (Hortaleza)"
-  },
-  {
-   "id": "mk2-cine-paz",
-   "nombre": "MK2 Cine Paz",
-   "cadena": "MK2",
-   "lat": 40.430995,
-   "lon": -3.702535,
-   "web": "https://www.cinepazmadrid.es/es/cartelera",
-   "zona": "centro",
-   "localidad": "Madrid (Chamberí)"
   },
   {
    "id": "verdi-madrid",
@@ -680,11 +670,6 @@
    ]
   },
   {
-   "id": "aeterna-horizonte-final",
-   "titulo": "Aeterna: Horizonte final",
-   "duracion": 96
-  },
-  {
    "id": "ahora-los-suegros-son-ellos",
    "titulo": "Ahora los suegros son ellos",
    "duracion": 105,
@@ -902,18 +887,18 @@
    ]
   },
   {
-   "id": "dune-parte-dos",
-   "titulo": "Dune: Parte dos",
-   "duracion": 167,
+   "id": "dune-parte-tres",
+   "titulo": "Dune: Parte tres",
+   "duracion": 150,
    "generos": [
     "Ciencia ficción",
     "Aventura"
    ]
   },
   {
-   "id": "dune-parte-tres",
-   "titulo": "Dune: Parte tres",
-   "duracion": 150,
+   "id": "dune-parte-dos",
+   "titulo": "Dune: Parte dos",
+   "duracion": 167,
    "generos": [
     "Ciencia ficción",
     "Aventura"
@@ -1103,14 +1088,6 @@
    ]
   },
   {
-   "id": "forque-el-oficio-de-hacer-cine",
-   "titulo": "Forqué. El oficio de hacer cine",
-   "duracion": 102,
-   "generos": [
-    "Documental"
-   ]
-  },
-  {
    "id": "gremlins",
    "titulo": "Gremlins",
    "duracion": 106,
@@ -1200,16 +1177,6 @@
    "duracion": 117,
    "generos": [
     "Drama"
-   ]
-  },
-  {
-   "id": "la-invasion-de-los-barbaros",
-   "titulo": "La invasión de los bárbaros",
-   "duracion": 117,
-   "generos": [
-    "Aventura",
-    "Drama",
-    "Historia"
    ]
   },
   {
@@ -1428,15 +1395,6 @@
     "Aventura",
     "Animación",
     "Familia"
-   ]
-  },
-  {
-   "id": "por-que-no-escribo-nada",
-   "titulo": "Por qué no escribo nada",
-   "duracion": 103,
-   "generos": [
-    "Documental",
-    "Historia"
    ]
   },
   {
@@ -1719,8 +1677,11 @@
    "verificado": "2026-12-07"
   },
   "MK2": {
-   "ok": true,
-   "faltan": [],
+   "ok": false,
+   "faltan": [
+    8.0,
+    10.9
+   ],
    "verificado": "2026-12-07"
   },
   "Callao": {
@@ -1729,8 +1690,12 @@
    "verificado": "2026-12-07"
   },
   "Zoco": {
-   "ok": true,
-   "faltan": [],
+   "ok": false,
+   "faltan": [
+    5.5,
+    8.0,
+    9.0
+   ],
    "verificado": "2026-12-07"
   },
   "Conde Duque": {

@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://carteleramadrid.es/</loc><lastmod>2026-12-17</lastmod></url>
-<url><loc>https://carteleramadrid.es/pelicula/cartas-de-estado/</loc><lastmod>2026-12-17</lastmod></url>
-<url><loc>https://carteleramadrid.es/pelicula/fatherland/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://carteleramadrid.es/pelicula/la-bola-negra/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://carteleramadrid.es/pelicula/ruega-por-nosotras/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://carteleramadrid.es/pelicula/scrooge-y-los-fantasmas-de-la-navidad/</loc><lastmod>2026-12-17</lastmod></url>
@@ -17,13 +15,14 @@
 <url><loc>https://carteleramadrid.es/pelicula/guru/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://carteleramadrid.es/pelicula/spider-man-brand-new-day/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://carteleramadrid.es/pelicula/charlie-el-superperro/</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://carteleramadrid.es/pelicula/fatherland/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://carteleramadrid.es/pelicula/club-kid/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://carteleramadrid.es/pelicula/desposados/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://carteleramadrid.es/pelicula/el-gato-con-sombrero/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://carteleramadrid.es/pelicula/el-mal-padre/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://carteleramadrid.es/pelicula/primavera/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://carteleramadrid.es/pelicula/wild-horse-nine/</loc><lastmod>2026-12-17</lastmod></url>
-<url><loc>https://carteleramadrid.es/pelicula/la-invasion-de-los-barbaros/</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://carteleramadrid.es/pelicula/cartas-de-estado/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://carteleramadrid.es/pelicula/hermanas/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://carteleramadrid.es/pelicula/meditar/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://carteleramadrid.es/pelicula/rose/</loc><lastmod>2026-12-17</lastmod></url>
@@ -48,7 +47,6 @@
 <url><loc>https://carteleramadrid.es/cine/renoir-retiro/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://carteleramadrid.es/cine/renoir-plaza-de-espana/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://carteleramadrid.es/cine/mk2-palacio-de-hielo/</loc><lastmod>2026-12-17</lastmod></url>
-<url><loc>https://carteleramadrid.es/cine/mk2-cine-paz/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://carteleramadrid.es/cine/verdi-madrid/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://carteleramadrid.es/cine/cinesa-equinoccio/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://carteleramadrid.es/cine/cinesa-xanadu/</loc><lastmod>2026-12-17</lastmod></url>
@@ -97,6 +95,7 @@
 <url><loc>https://carteleramadrid.es/cine/odeon-tres-cantos/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://carteleramadrid.es/cine/kinepolis-ciudad-de-la-imagen/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://carteleramadrid.es/cine/kinepolis-diversia/</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://carteleramadrid.es/cine/mk2-cine-paz/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://carteleramadrid.es/zona/centro/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://carteleramadrid.es/zona/norte/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://carteleramadrid.es/zona/este/</loc><lastmod>2026-12-17</lastmod></url>
