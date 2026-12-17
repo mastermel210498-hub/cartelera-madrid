@@ -32,7 +32,7 @@ from .guias import cines_por_zona, es_familiar, estrenos_destacados, markdown as
 from .guias import tabla_infantil, tabla_rebajas
 from .guias import cargar as cargar_guias
 from . import carteles
-from .textos import bloque_cercanos, descripcion_peli, intro_portada, resumen_cine, resumen_peli
+from .textos import bloque_cercanos, descripcion_peli, intro_portada, resumen_cine, resumen_peli, resumen_zona
 
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 MESES = ["", "enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
@@ -606,7 +606,8 @@ La vimos en cartelera por última vez el {e(fecha_larga(h['ultima']))}.</p>
 <h2>Cines en {e(nombre)}: cartelera y horarios</h2>
 <p>{len(de_zona)} cines en {e(nombre)}: {e(barrios)}. Entra en cada uno para ver sus horarios de hoy y de
 esta semana, o usa la <a href="../../">cartelera interactiva</a> para ordenarlos por cercanía.</p>
-<ul class="lista-cines">{''.join(filas)}</ul></div></article>"""
+<ul class="lista-cines">{''.join(filas)}</ul>
+{resumen_zona(nombre, de_zona, por_cine, por_peli, pelis, lambda pid: es_familiar(pid, tmdb))}</div></article>"""
         lista = {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [
             {"@type": "ListItem", "position": i + 1, "url": f"https://{c['dominio']}/cine/{x['id']}/",
              "name": x["nombre"]} for i, x in enumerate(de_zona)]}
