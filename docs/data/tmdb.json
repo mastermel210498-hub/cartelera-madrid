@@ -4993,5 +4993,29 @@
 "go-funeral": {
 "no": "2026-12-18",
 "q": "Go! Funeral"
+},
+"tadeo-jones-y-la-lampara-maravillosa": {
+"id": 1187326,
+"titulo": "Tadeo Jones y la lámpara maravillosa",
+"original": "Tadeo Jones y la lámpara maravillosa",
+"generos": [
+"Animación",
+"Comedia",
+"Familia"
+],
+"director": [
+"Enrique Gato"
+],
+"reparto": [
+"Óscar Barberán",
+"Michelle Jenner",
+"Luis Posada",
+"Joseph Balderrama",
+"Trevor White"
+],
+"estreno": "2026-08-26",
+"duracion": 94,
+"nota": 8.3,
+"url": "https://www.themoviedb.org/movie/1187326"
 }
 }

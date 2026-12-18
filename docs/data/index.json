@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T10:39",
+ "generado": "2026-12-18T17:01",
  "dias": [
   "2026-12-18",
   "2026-12-19",
@@ -13,62 +13,90 @@
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 13,
-   "segundos": 1.5
+   "segundos": 1.7
   },
   "Callao": {
    "ok": true,
-   "sesiones": 28,
-   "segundos": 2.1
-  },
-  "Golem": {
-   "ok": true,
-   "sesiones": 97,
-   "segundos": 3.9
+   "sesiones": 27,
+   "segundos": 1.8
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 11,
-   "segundos": 4.0
+   "segundos": 1.8
   },
-  "Círculo de Bellas Artes": {
+  "Golem": {
    "ok": true,
-   "sesiones": 12,
-   "segundos": 4.7
+   "sesiones": 97,
+   "segundos": 2.4
   },
   "Renoir": {
    "ok": true,
    "sesiones": 479,
-   "segundos": 4.8
+   "segundos": 4.1
   },
   "MK2": {
    "ok": true,
-   "sesiones": 398,
-   "segundos": 5.5
+   "sesiones": 383,
+   "segundos": 7.2
+  },
+  "Círculo de Bellas Artes": {
+   "ok": true,
+   "sesiones": 12,
+   "segundos": 7.6
   },
   "Palacio de la Prensa": {
    "ok": true,
-   "sesiones": 28,
-   "segundos": 10.1
+   "sesiones": 25,
+   "segundos": 11.3
   },
   "Conde Duque": {
    "ok": true,
-   "sesiones": 144,
-   "segundos": 11.3
+   "sesiones": 138,
+   "segundos": 12.3
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 143,
-   "segundos": 30.7
+   "segundos": 32.5
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 717,
-   "segundos": 125.8
+   "sesiones": 729,
+   "segundos": 133.4
   },
   "Capitol": {
    "ok": true,
    "sesiones": 29,
-   "segundos": 184.1
+   "segundos": 184.6
+  },
+  "Yelmo": {
+   "ok": true,
+   "sesiones": 2299,
+   "segundos": 97.6,
+   "no_ejecutada": true,
+   "reutilizadas": 2139
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 144,
+   "segundos": 1.6,
+   "no_ejecutada": true,
+   "reutilizadas": 137
+  },
+  "Zoco": {
+   "ok": true,
+   "sesiones": 78,
+   "segundos": 0.9,
+   "no_ejecutada": true,
+   "reutilizadas": 73
+  },
+  "Cinesa": {
+   "ok": true,
+   "sesiones": 3369,
+   "segundos": 65.0,
+   "no_ejecutada": true,
+   "reutilizadas": 3208
   },
   "Berlanga": {
    "ok": true,
@@ -76,34 +104,6 @@
    "segundos": 0.6,
    "no_ejecutada": true,
    "reutilizadas": 7
-  },
-  "Yelmo": {
-   "ok": true,
-   "sesiones": 2299,
-   "segundos": 97.6,
-   "no_ejecutada": true,
-   "reutilizadas": 2291
-  },
-  "Zoco": {
-   "ok": true,
-   "sesiones": 78,
-   "segundos": 0.9,
-   "no_ejecutada": true,
-   "reutilizadas": 77
-  },
-  "Cinesa": {
-   "ok": true,
-   "sesiones": 3369,
-   "segundos": 65.0,
-   "no_ejecutada": true,
-   "reutilizadas": 3360
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 144,
-   "segundos": 1.6,
-   "no_ejecutada": true,
-   "reutilizadas": 144
   }
  },
  "cines": [
@@ -1385,6 +1385,16 @@
     "Drama",
     "Romance",
     "Comedia"
+   ]
+  },
+  {
+   "id": "tadeo-jones-y-la-lampara-maravillosa",
+   "titulo": "Tadeo Jones y la lámpara maravillosa",
+   "duracion": 94,
+   "generos": [
+    "Animación",
+    "Comedia",
+    "Familia"
    ]
   },
   {
