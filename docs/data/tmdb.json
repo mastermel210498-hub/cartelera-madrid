@@ -4127,7 +4127,7 @@
 "url": "https://www.themoviedb.org/movie/243928"
 },
 "cine-clasico-ma-eugenia-guzman-y-javier-lopez-otaola-presentan-esplendor-en-la-hierba": {
-"no": "2026-12-15",
+"no": "2026-12-18",
 "q": "CINE CLÁSICO. Mª EUGENIA GUZMÁN Y JAVIER LÓPEZ OTAOLA presentan: «Esplendor en la hierba»"
 },
 "mas-que-una-casa": {
@@ -4141,7 +4141,7 @@
 "url": "https://www.themoviedb.org/movie/1326868"
 },
 "pegasus-feichi-rensheng": {
-"no": "2026-12-15",
+"no": "2026-12-18",
 "q": "Pegasus (飞驰人生, Fēichí Rénshēng)"
 },
 "un-botin-de-500-000-dolares": {
@@ -4171,11 +4171,11 @@
 "url": "https://www.themoviedb.org/movie/8348"
 },
 "vuela-con-ellas": {
-"no": "2026-12-15",
+"no": "2026-12-18",
 "q": "Vuela con ellas"
 },
 "que-es-el-cine-3-capitulos": {
-"no": "2026-12-15",
+"no": "2026-12-18",
 "q": "¿Qué es el cine? (3 capítulos)"
 },
 "amy-la-chica-de-tras-del-nombre": {
@@ -4488,15 +4488,15 @@
 "q": "Vengadores: Doomsday +Debatazo"
 },
 "cortos-tai-1": {
-"no": "2026-12-15",
+"no": "2026-12-18",
 "q": "Cortos TAI 1"
 },
 "cortos-tai-2": {
-"no": "2026-12-15",
+"no": "2026-12-18",
 "q": "Cortos TAI 2"
 },
 "cortos-tai-3": {
-"no": "2026-12-15",
+"no": "2026-12-18",
 "q": "Cortos TAI 3"
 },
 "los-que-se-quedan": {
@@ -4522,7 +4522,7 @@
 "url": "https://www.themoviedb.org/movie/1719517"
 },
 "palestina-en-pantalla-no-other-land": {
-"no": "2026-12-15",
+"no": "2026-12-18",
 "q": "Palestina en pantalla: No Other Land"
 },
 "talento-para-matar": {
@@ -4551,7 +4551,7 @@
 "url": "https://www.themoviedb.org/movie/1084409"
 },
 "ciclo-de-arte-ester-arconada-presenta-tiziano-el-imperio-del-color": {
-"no": "2026-12-15",
+"no": "2026-12-18",
 "q": "CICLO DE ARTE. ESTER ARCONADA presenta: «Tiziano, el imperio del color»"
 },
 "dune-parte-3": {
@@ -4985,5 +4985,13 @@
 "duracion": 84,
 "nota": 6.5,
 "url": "https://www.themoviedb.org/movie/13552"
+},
+"divinas-palabras-con-coloquio": {
+"no": "2026-12-18",
+"q": "Divinas palabras con coloquio"
+},
+"go-funeral": {
+"no": "2026-12-18",
+"q": "Go! Funeral"
 }
 }
