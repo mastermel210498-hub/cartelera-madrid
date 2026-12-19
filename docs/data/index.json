@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T17:08",
+ "generado": "2026-12-19T20:13",
  "dias": [
   "2026-12-19",
   "2026-12-20",
@@ -10,115 +10,102 @@
   "2026-12-25"
  ],
  "estado": {
-  "Berlanga": {
-   "ok": true,
-   "sesiones": 6,
-   "segundos": 0.6
-  },
-  "Zoco": {
-   "ok": true,
-   "sesiones": 64,
-   "segundos": 0.9
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 123,
-   "segundos": 2.7
-  },
-  "Yelmo": {
-   "ok": true,
-   "sesiones": 1831,
-   "segundos": 56.3
-  },
-  "Cinesa": {
-   "ok": true,
-   "sesiones": 2797,
-   "segundos": 65.5
-  },
-  "Embajadores": {
-   "ok": true,
-   "sesiones": 125,
-   "segundos": 36.0,
-   "no_ejecutada": true,
-   "reutilizadas": 114
-  },
-  "Golem": {
-   "ok": true,
-   "sesiones": 81,
-   "segundos": 3.2,
-   "no_ejecutada": true,
-   "reutilizadas": 76
-  },
-  "Callao": {
-   "ok": true,
-   "sesiones": 24,
-   "segundos": 1.7,
-   "no_ejecutada": true,
-   "reutilizadas": 24
-  },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 10,
-   "segundos": 1.5,
-   "no_ejecutada": true,
-   "reutilizadas": 10
-  },
-  "Renoir": {
-   "ok": true,
-   "sesiones": 406,
-   "segundos": 3.5,
-   "no_ejecutada": true,
-   "reutilizadas": 386
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 231,
-   "segundos": 3.3,
-   "no_ejecutada": true,
-   "reutilizadas": 224
-  },
-  "Círculo de Bellas Artes": {
-   "ok": true,
-   "sesiones": 10,
-   "segundos": 7.9,
-   "no_ejecutada": true,
-   "reutilizadas": 9
-  },
-  "Palacio de la Prensa": {
-   "ok": true,
-   "sesiones": 28,
-   "segundos": 13.4,
-   "no_ejecutada": true,
-   "reutilizadas": 28
-  },
-  "Conde Duque": {
-   "ok": false,
-   "sesiones": 0,
-   "error": "0 sesiones",
-   "segundos": 2.7,
-   "reutilizadas": 114,
-   "no_ejecutada": true
-  },
-  "Ocine": {
-   "ok": true,
-   "sesiones": 616,
-   "segundos": 120.0,
-   "no_ejecutada": true,
-   "reutilizadas": 560
+   "segundos": 1.6
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 8,
-   "segundos": 2.1,
-   "no_ejecutada": true,
-   "reutilizadas": 8
+   "segundos": 2.5
+  },
+  "Golem": {
+   "ok": true,
+   "sesiones": 81,
+   "segundos": 2.6
+  },
+  "Renoir": {
+   "ok": true,
+   "sesiones": 406,
+   "segundos": 3.8
+  },
+  "Círculo de Bellas Artes": {
+   "ok": true,
+   "sesiones": 10,
+   "segundos": 4.4
+  },
+  "Callao": {
+   "ok": false,
+   "sesiones": 0,
+   "error": "RuntimeError('ReservaEntradas sin películas para Callao (92115 bytes, «CINES CALLAO - ReservaEntradas»: Sesiones Toca en el título o \"Ver más\" para ver todas las sesiones. Visualización Sesiones con guardería Sesiones de madrugada RUEGA POR NOSOTRAS Trailer Sinops)')",
+   "segundos": 5.4,
+   "reutilizadas": 23
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 289,
+   "segundos": 7.7
+  },
+  "Conde Duque": {
+   "ok": true,
+   "sesiones": 103,
+   "segundos": 9.4
+  },
+  "Palacio de la Prensa": {
+   "ok": true,
+   "sesiones": 28,
+   "segundos": 14.2
+  },
+  "Embajadores": {
+   "ok": true,
+   "sesiones": 125,
+   "segundos": 24.8
+  },
+  "Ocine": {
+   "ok": true,
+   "sesiones": 411,
+   "segundos": 114.2
   },
   "Capitol": {
    "ok": true,
-   "sesiones": 25,
-   "segundos": 184.1,
+   "sesiones": 24,
+   "segundos": 183.8
+  },
+  "Berlanga": {
+   "ok": true,
+   "sesiones": 6,
+   "segundos": 0.6,
    "no_ejecutada": true,
-   "reutilizadas": 24
+   "reutilizadas": 5
+  },
+  "Zoco": {
+   "ok": true,
+   "sesiones": 64,
+   "segundos": 0.9,
+   "no_ejecutada": true,
+   "reutilizadas": 53
+  },
+  "Yelmo": {
+   "ok": true,
+   "sesiones": 1831,
+   "segundos": 56.3,
+   "no_ejecutada": true,
+   "reutilizadas": 1702
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 123,
+   "segundos": 2.7,
+   "no_ejecutada": true,
+   "reutilizadas": 111
+  },
+  "Cinesa": {
+   "ok": true,
+   "sesiones": 2797,
+   "segundos": 65.5,
+   "no_ejecutada": true,
+   "reutilizadas": 2622
   }
  },
  "cines": [
@@ -161,6 +148,16 @@
    "web": "https://www.mk2palaciodehielo.es/es/cartelera",
    "zona": "este",
    "localidad": "Madrid (Hortaleza)"
+  },
+  {
+   "id": "mk2-cine-paz",
+   "nombre": "MK2 Cine Paz",
+   "cadena": "MK2",
+   "lat": 40.430995,
+   "lon": -3.702535,
+   "web": "https://www.cinepazmadrid.es/es/cartelera",
+   "zona": "centro",
+   "localidad": "Madrid (Chamberí)"
   },
   {
    "id": "verdi-madrid",
@@ -311,16 +308,6 @@
    "web": "https://www.cinesa.es/cines/principe-pio/",
    "zona": "centro",
    "localidad": "Madrid (Moncloa-Aravaca)"
-  },
-  {
-   "id": "ocine-urban-xmadrid",
-   "nombre": "Ocine Urban X-Madrid (Alcorcón)",
-   "cadena": "Ocine",
-   "lat": 40.340216,
-   "lon": -3.846967,
-   "web": "https://www.ocineurbanxmadrid.es/",
-   "zona": "sur",
-   "localidad": "Alcorcón"
   },
   {
    "id": "ocine-urban-caleido",
@@ -663,6 +650,10 @@
  ],
  "peliculas": [
   {
+   "id": "a-story-about-fire-ran-bi-wa",
+   "titulo": "A Story About Fire (燃比娃, Rán Bǐ Wá)"
+  },
+  {
    "id": "adolescencia-sexo-y-muerte-en-campamento-miasma",
    "titulo": "Adolescencia sexo y muerte en campamento miasma",
    "duracion": 111,
@@ -673,9 +664,18 @@
    ]
   },
   {
+   "id": "aeterna-horizonte-final",
+   "titulo": "Aeterna: Horizonte final",
+   "duracion": 96
+  },
+  {
    "id": "ahora-los-suegros-son-ellos",
    "titulo": "Ahora los suegros son ellos",
-   "duracion": 120
+   "duracion": 105,
+   "generos": [
+    "Comedia",
+    "Romance"
+   ]
   },
   {
    "id": "allo-berlin-ici-paris",
@@ -688,7 +688,12 @@
   },
   {
    "id": "ano-cero-el-nacimiento-de-cristo",
-   "titulo": "Año cero: el nacimiento de Cristo"
+   "titulo": "Año cero: el nacimiento de Cristo",
+   "duracion": 115,
+   "generos": [
+    "Drama",
+    "Suspense"
+   ]
   },
   {
    "id": "bajo-los-techos-de-paris",
@@ -709,8 +714,11 @@
   },
   {
    "id": "cartas-de-estado",
-   "titulo": "Cartas de estado (Yellow Letters)",
-   "duracion": 127
+   "titulo": "Cartas de estado",
+   "duracion": 128,
+   "generos": [
+    "Drama"
+   ]
   },
   {
    "id": "cartografias-de-lo-invisible-musica-de-angelica-castello",
@@ -719,12 +727,21 @@
   },
   {
    "id": "charlie-el-superperro",
-   "titulo": "Charlie el Superperro",
-   "duracion": 98
+   "titulo": "Charlie el superperro",
+   "duracion": 91,
+   "generos": [
+    "Animación",
+    "Acción",
+    "Aventura"
+   ]
   },
   {
    "id": "chicho-o-mientras-el-cuerpo-aguante-una-comedia-didactica-version-remasterizada",
-   "titulo": "Chicho o Mientras el cuerpo aguante (una comedia didáctica) / Versión remasterizada"
+   "titulo": "Chicho o Mientras el cuerpo aguante (una comedia didáctica) / Versión remasterizada",
+   "duracion": 89,
+   "generos": [
+    "Documental"
+   ]
   },
   {
    "id": "ciclo-de-arte-ester-arconada-presenta-tiziano-el-imperio-del-color",
@@ -732,8 +749,21 @@
   },
   {
    "id": "club-kid",
-   "titulo": "Club Kid",
-   "duracion": 121
+   "titulo": "Club kid",
+   "duracion": 126,
+   "generos": [
+    "Comedia",
+    "Drama"
+   ]
+  },
+  {
+   "id": "cometiendo-aciertos",
+   "titulo": "Cometiendo aciertos"
+  },
+  {
+   "id": "concierto-christmas-in-versailles-sonya-yoncheva",
+   "titulo": "Concierto Christmas In Versailles – Sonya Yoncheva",
+   "duracion": 65
   },
   {
    "id": "cortos-tai-1",
@@ -768,12 +798,19 @@
   {
    "id": "desmadre-en-la-granja",
    "titulo": "Desmadre en la granja",
-   "duracion": 95
+   "duracion": 96,
+   "generos": [
+    "Animación",
+    "Comedia",
+    "Drama"
+   ]
   },
   {
    "id": "desposados",
    "titulo": "Desposados",
-   "duracion": 120
+   "generos": [
+    "Comedia"
+   ]
   },
   {
    "id": "directores-en-el-zoco-gaizka-urresti-presenta-forque-el-oficio-de-hacer-cine",
@@ -786,8 +823,12 @@
   },
   {
    "id": "dune-parte-tres",
-   "titulo": "Dune: Parte Tres",
-   "duracion": 120
+   "titulo": "Dune: Parte tres",
+   "duracion": 150,
+   "generos": [
+    "Ciencia ficción",
+    "Aventura"
+   ]
   },
   {
    "id": "ejecucion-inminente",
@@ -806,8 +847,11 @@
   },
   {
    "id": "el-director",
-   "titulo": "El Director",
-   "duracion": 120
+   "titulo": "El director",
+   "duracion": 115,
+   "generos": [
+    "Drama"
+   ]
   },
   {
    "id": "el-dia-que-ella-volvio",
@@ -820,7 +864,12 @@
   {
    "id": "el-gato-con-sombrero",
    "titulo": "El gato con sombrero",
-   "duracion": 90
+   "duracion": 105,
+   "generos": [
+    "Animación",
+    "Fantasía",
+    "Aventura"
+   ]
   },
   {
    "id": "el-libro-de-imagenes",
@@ -833,7 +882,12 @@
   },
   {
    "id": "el-mal-padre",
-   "titulo": "El mal padre"
+   "titulo": "El mal padre",
+   "duracion": 120,
+   "generos": [
+    "Comedia",
+    "Drama"
+   ]
   },
   {
    "id": "el-odio",
@@ -846,15 +900,27 @@
   {
    "id": "el-ser-querido",
    "titulo": "El ser querido",
-   "duracion": 135
+   "duracion": 135,
+   "generos": [
+    "Drama"
+   ]
   },
   {
    "id": "el-vuelo-de-la-paloma",
-   "titulo": "El vuelo de la paloma"
+   "titulo": "El vuelo de la paloma",
+   "duracion": 90,
+   "generos": [
+    "Comedia"
+   ]
   },
   {
    "id": "en-el-corazon-de-la-bestia",
-   "titulo": "En el corazón de la bestia"
+   "titulo": "En el corazón de la bestia",
+   "duracion": 101,
+   "generos": [
+    "Aventura",
+    "Suspense"
+   ]
   },
   {
    "id": "escalofrio-en-la-noche",
@@ -873,7 +939,11 @@
   {
    "id": "fatherland",
    "titulo": "Fatherland",
-   "duracion": 82
+   "duracion": 82,
+   "generos": [
+    "Drama",
+    "Historia"
+   ]
   },
   {
    "id": "go-funeral",
@@ -881,22 +951,38 @@
   },
   {
    "id": "guru",
-   "titulo": "Gurú"
+   "titulo": "Gurú",
+   "duracion": 124,
+   "generos": [
+    "Drama",
+    "Suspense"
+   ]
   },
   {
    "id": "hechizo-bienvenidos-a-hexe",
    "titulo": "Hechizo: Bienvenidos a Hexe",
-   "duracion": 100
+   "duracion": 103,
+   "generos": [
+    "Animación",
+    "Aventura",
+    "Fantasía"
+   ]
   },
   {
    "id": "hermanas",
    "titulo": "Hermanas",
-   "duracion": 102
+   "duracion": 102,
+   "generos": [
+    "Drama"
+   ]
   },
   {
    "id": "hopper-una-historia-de-amor-americana",
    "titulo": "Hopper: Una historia de amor americana",
-   "duracion": 94
+   "duracion": 94,
+   "generos": [
+    "Documental"
+   ]
   },
   {
    "id": "ink-el-escandalo-es-noticia",
@@ -910,12 +996,21 @@
   {
    "id": "jumanji-mundo-abierto",
    "titulo": "Jumanji: Mundo Abierto",
-   "duracion": 100
+   "duracion": 100,
+   "generos": [
+    "Aventura",
+    "Comedia",
+    "Fantasía"
+   ]
   },
   {
    "id": "la-bola-negra",
-   "titulo": "La Bola Negra",
-   "duracion": 159
+   "titulo": "La bola negra",
+   "duracion": 155,
+   "generos": [
+    "Drama",
+    "Bélica"
+   ]
   },
   {
    "id": "la-gran-familia",
@@ -943,6 +1038,16 @@
    ]
   },
   {
+   "id": "la-invasion-de-los-barbaros",
+   "titulo": "La invasión de los bárbaros",
+   "duracion": 117,
+   "generos": [
+    "Aventura",
+    "Drama",
+    "Historia"
+   ]
+  },
+  {
    "id": "la-invitacion",
    "titulo": "La invitación",
    "duracion": 106,
@@ -954,11 +1059,23 @@
   },
   {
    "id": "la-odisea",
-   "titulo": "La odisea"
+   "titulo": "La Odisea",
+   "duracion": 173,
+   "generos": [
+    "Aventura",
+    "Acción",
+    "Fantasía"
+   ]
   },
   {
    "id": "la-oveja-shaun-mision-calabaza",
-   "titulo": "La oveja Shaun: Misión calabaza"
+   "titulo": "La oveja Shaun: Misión calabaza",
+   "duracion": 80,
+   "generos": [
+    "Animación",
+    "Ciencia ficción",
+    "Comedia"
+   ]
   },
   {
    "id": "las-maestras-de-la-republica",
@@ -980,7 +1097,12 @@
   {
    "id": "los-juegos-del-hambre-amanecer-en-la-cosecha",
    "titulo": "Los juegos del hambre: Amanecer en la cosecha",
-   "duracion": 160
+   "duracion": 150,
+   "generos": [
+    "Ciencia ficción",
+    "Acción",
+    "Aventura"
+   ]
   },
   {
    "id": "los-que-se-quedan",
@@ -1010,16 +1132,37 @@
   {
    "id": "meditar",
    "titulo": "Meditar",
-   "duracion": 83
+   "duracion": 83,
+   "generos": [
+    "Documental"
+   ]
+  },
+  {
+   "id": "mi-vecino-totoro",
+   "titulo": "Mi vecino Totoro",
+   "duracion": 86,
+   "generos": [
+    "Fantasía",
+    "Animación",
+    "Familia"
+   ]
   },
   {
    "id": "momonsters-la-pelicula-de-navidad",
    "titulo": "Momonsters. La película de Navidad",
-   "duracion": 70
+   "duracion": 70,
+   "generos": [
+    "Animación"
+   ]
   },
   {
    "id": "noche-de-paz-2",
-   "titulo": "Noche de paz 2"
+   "titulo": "Noche de paz 2",
+   "duracion": 110,
+   "generos": [
+    "Acción",
+    "Comedia"
+   ]
   },
   {
    "id": "orlando",
@@ -1053,13 +1196,27 @@
    ]
   },
   {
+   "id": "por-que-no-escribo-nada",
+   "titulo": "Por qué no escribo nada",
+   "duracion": 103,
+   "generos": [
+    "Documental",
+    "Historia"
+   ]
+  },
+  {
    "id": "presentacion-de-from-where-do-you-start-when-drawing-a-flower",
    "titulo": "Presentación de From Where Do You Start When Drawing a Flower?"
   },
   {
    "id": "primavera",
    "titulo": "Primavera",
-   "duracion": 110
+   "duracion": 111,
+   "generos": [
+    "Historia",
+    "Drama",
+    "Música"
+   ]
   },
   {
    "id": "primavera-en-un-pueblo-pequeno-xiaocheng-zhi-chun",
@@ -1069,11 +1226,6 @@
     "Drama",
     "Romance"
    ]
-  },
-  {
-   "id": "puedes-verlo-todo",
-   "titulo": "Puedes verlo todo",
-   "duracion": 174
   },
   {
    "id": "querido-diario-caro-diario",
@@ -1087,8 +1239,13 @@
   },
   {
    "id": "ratones-al-ataque-operacion-navidad",
-   "titulo": "Ratones al ataque Operación navidad",
-   "duracion": 80
+   "titulo": "Ratones al ataque: Operación Navidad",
+   "duracion": 80,
+   "generos": [
+    "Familia",
+    "Animación",
+    "Comedia"
+   ]
   },
   {
    "id": "ray-gunn",
@@ -1120,12 +1277,19 @@
   },
   {
    "id": "ruega-por-nosotras",
-   "titulo": "Ruega por nosotras"
+   "titulo": "Ruega por nosotras",
+   "duracion": 136,
+   "generos": [
+    "Drama"
+   ]
   },
   {
    "id": "salen-las-lobas",
    "titulo": "Salen las lobas",
-   "duracion": 94
+   "duracion": 94,
+   "generos": [
+    "Drama"
+   ]
   },
   {
    "id": "santa-claus-conquista-a-los-marcianos",
@@ -1140,11 +1304,20 @@
   {
    "id": "scrooge-y-los-fantasmas-de-la-navidad",
    "titulo": "Scrooge y los fantasmas de la navidad",
-   "duracion": 117
+   "duracion": 115,
+   "generos": [
+    "Fantasía",
+    "Comedia"
+   ]
   },
   {
    "id": "sentido-y-sensibilidad",
-   "titulo": "Sentido y sensibilidad"
+   "titulo": "Sentido y sensibilidad",
+   "duracion": 132,
+   "generos": [
+    "Drama",
+    "Romance"
+   ]
   },
   {
    "id": "sesion-de-cortometrajes-el-dia-mas-corto-2026",
@@ -1168,7 +1341,13 @@
   },
   {
    "id": "talento-para-matar",
-   "titulo": "Talento para matar"
+   "titulo": "Talento para matar",
+   "duracion": 106,
+   "generos": [
+    "Suspense",
+    "Drama",
+    "Crimen"
+   ]
   },
   {
    "id": "taller-de-analisis-filmico-22a-sesion-del-ciclo-clasicos-al-detalle-el-apartamento",
@@ -1185,11 +1364,6 @@
    ]
   },
   {
-   "id": "tirano-banderas",
-   "titulo": "Tirano Banderas",
-   "duracion": 91
-  },
-  {
    "id": "todos-mienten",
    "titulo": "Todos mienten",
    "duracion": 75,
@@ -1200,7 +1374,17 @@
   {
    "id": "vengadores-doomsday",
    "titulo": "Vengadores: Doomsday",
-   "duracion": 165
+   "duracion": 151,
+   "generos": [
+    "Ciencia ficción",
+    "Acción",
+    "Aventura"
+   ]
+  },
+  {
+   "id": "volver-a-sonar-flow-un-mundo-que-salvar",
+   "titulo": "Volver a soñar: Flow, un mundo que salvar",
+   "duracion": 83
   },
   {
    "id": "vuela-con-ellas",
@@ -1208,12 +1392,31 @@
   },
   {
    "id": "wild-horse-nine",
-   "titulo": "Wild Horse Nine",
-   "duracion": 118
+   "titulo": "Wild horse nine",
+   "duracion": 116,
+   "generos": [
+    "Comedia",
+    "Crimen",
+    "Suspense"
+   ]
   },
   {
    "id": "wildwood",
-   "titulo": "Wildwood"
+   "titulo": "Wildwood: El Bosque Salvaje",
+   "duracion": 132,
+   "generos": [
+    "Animación",
+    "Aventura",
+    "Fantasía"
+   ]
+  },
+  {
+   "id": "puedes-verlo-todo",
+   "titulo": "Puedes verlo todo",
+   "duracion": 174,
+   "generos": [
+    "Documental"
+   ]
   }
  ],
  "tarifas": {
@@ -1228,8 +1431,8 @@
    "verificado": "2026-12-07"
   },
   "MK2": {
-   "ok": null,
-   "error": "la página llegó sin ningún precio (¿bloqueo?)",
+   "ok": true,
+   "faltan": [],
    "verificado": "2026-12-17"
   },
   "Callao": {
@@ -1238,8 +1441,8 @@
    "verificado": "2026-12-07"
   },
   "Zoco": {
-   "ok": null,
-   "error": "la página llegó sin ningún precio (¿bloqueo?)",
+   "ok": true,
+   "faltan": [],
    "verificado": "2026-12-17"
   },
   "Conde Duque": {
