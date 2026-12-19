@@ -4232,7 +4232,7 @@
 "no": "2026-12-12"
 },
 "a-story-about-fire-ran-bi-wa": {
-"no": "2026-12-16",
+"no": "2026-12-19",
 "q": "A Story About Fire (燃比娃, Rán Bǐ Wá)"
 },
 "aeterna-horizonte-final": {
@@ -4240,7 +4240,7 @@
 "q": "Aeterna: Horizonte final"
 },
 "cartografias-de-lo-invisible-musica-de-angelica-castello": {
-"no": "2026-12-16",
+"no": "2026-12-19",
 "q": "Cartografías de lo invisible: Música de Angélica Castelló"
 },
 "el-libro-de-imagenes": {
@@ -4292,7 +4292,7 @@
 "url": "https://www.themoviedb.org/movie/15393"
 },
 "presentacion-de-from-where-do-you-start-when-drawing-a-flower": {
-"no": "2026-12-16",
+"no": "2026-12-19",
 "q": "Presentación de From Where Do You Start When Drawing a Flower?"
 },
 "santa-claus-conquista-a-los-marcianos": {
@@ -4321,7 +4321,7 @@
 "url": "https://www.themoviedb.org/movie/32307"
 },
 "silvia-criatura": {
-"no": "2026-12-16",
+"no": "2026-12-19",
 "q": "Silvia + Criatura"
 },
 "todos-mienten": {
@@ -4347,7 +4347,7 @@
 "url": "https://www.themoviedb.org/movie/128062"
 },
 "volver-a-sonar-flow-un-mundo-que-salvar": {
-"no": "2026-12-16",
+"no": "2026-12-19",
 "q": "Volver a soñar: Flow, un mundo que salvar"
 },
 "el-vuelo-de-la-paloma": {
@@ -4680,7 +4680,7 @@
 "url": "https://www.themoviedb.org/movie/539745"
 },
 "el-cascanueces-roh": {
-"no": "2026-12-16",
+"no": "2026-12-19",
 "q": "El cascanueces (ROH)"
 },
 "la-hora-de-los-valientes": {
@@ -4777,11 +4777,11 @@
 "url": "https://www.themoviedb.org/movie/51317"
 },
 "cortos-tai-4": {
-"no": "2026-12-16",
+"no": "2026-12-19",
 "q": "Cortos TAI 4"
 },
 "cortos-tai-5": {
-"no": "2026-12-16",
+"no": "2026-12-19",
 "q": "Cortos TAI 5"
 },
 "la-gran-familia": {
@@ -4804,7 +4804,7 @@
 "url": "https://www.themoviedb.org/movie/1668404"
 },
 "sesion-de-cortometrajes-el-dia-mas-corto-2026": {
-"no": "2026-12-16",
+"no": "2026-12-19",
 "q": "Sesión de cortometrajes: El día más corto 2026"
 },
 "chicho-o-mientras-el-cuerpo-aguante-una-comedia-didactica-version-remasterizada": {
@@ -4825,7 +4825,7 @@
 "url": "https://www.themoviedb.org/movie/336782"
 },
 "f-espectador-la-casa-de-mis-abuelos": {
-"no": "2026-12-16",
+"no": "2026-12-19",
 "q": "F. Espectador: La casa de mis abuelos"
 },
 "las-maestras-de-la-republica": {
@@ -5017,5 +5017,100 @@
 "duracion": 94,
 "nota": 8.3,
 "url": "https://www.themoviedb.org/movie/1187326"
+},
+"ano-cero-el-nacimiento-de-cristo": {
+"id": 1408207,
+"titulo": "Año Cero: El Nacimiento De Cristo",
+"original": "Zero A.D.: The Birth of Christ",
+"generos": [
+"Drama",
+"Suspense"
+],
+"director": [
+"Alejandro Monteverde"
+],
+"reparto": [
+"Deva Cassel",
+"Jamie Ward",
+"Jim Caviezel",
+"Sam Worthington",
+"Ben Mendelsohn",
+"Gael García Bernal"
+],
+"estreno": "2026-12-03",
+"duracion": 115,
+"url": "https://www.themoviedb.org/movie/1408207"
+},
+"jumanji-mundo-abierto": {
+"id": 1260649,
+"titulo": "Jumanji: Mundo abierto",
+"original": "Jumanji: Open World",
+"generos": [
+"Aventura",
+"Comedia",
+"Fantasía"
+],
+"director": [
+"Jake Kasdan"
+],
+"reparto": [
+"Dwayne Johnson",
+"Kevin Hart",
+"Jack Black",
+"Karen Gillan",
+"Alex Wolff",
+"Morgan Turner"
+],
+"estreno": "2026-12-23",
+"duracion": 121,
+"url": "https://www.themoviedb.org/movie/1260649"
+},
+"puedes-verlo-todo": {
+"id": 1765072,
+"titulo": "Puedes verlo todo",
+"original": "You Can See Everything",
+"generos": [
+"Documental"
+],
+"director": [
+"Nathan Fielder",
+"Lance Oppenheim"
+],
+"reparto": [
+"Elizabeth Holmes",
+"Nathan Fielder",
+"Billy Evans",
+"Amanda Seyfried",
+"Christopher Abbott",
+"Lance Oppenheim"
+],
+"estreno": "2026-10-16",
+"duracion": 175,
+"nota": 8.3,
+"url": "https://www.themoviedb.org/movie/1765072"
+},
+"you-can-see-everything-puedes-verlo-todo": {
+"id": 1765072,
+"titulo": "Puedes verlo todo",
+"original": "You Can See Everything",
+"generos": [
+"Documental"
+],
+"director": [
+"Nathan Fielder",
+"Lance Oppenheim"
+],
+"reparto": [
+"Elizabeth Holmes",
+"Nathan Fielder",
+"Billy Evans",
+"Amanda Seyfried",
+"Christopher Abbott",
+"Lance Oppenheim"
+],
+"estreno": "2026-10-16",
+"duracion": 175,
+"nota": 8.3,
+"url": "https://www.themoviedb.org/movie/1765072"
 }
 }

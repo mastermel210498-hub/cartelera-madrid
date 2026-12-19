@@ -263,7 +263,7 @@
 "club-kid": {
 "primera": "2026-11-18",
 "titulo": "Club kid",
-"ultima": "2026-12-24"
+"ultima": "2026-12-25"
 },
 "el-extranjero": {
 "primera": "2026-11-19",
@@ -415,8 +415,7 @@
 "puedes-verlo-todo": {
 "primera": "2026-11-26",
 "titulo": "Puedes verlo todo",
-"ultima": "2026-11-26",
-"poster": "https://media.pillalas.com/imagenes/360fcd28745c15acd0da3be60af401bcb0f8c6b706c63d0f9839e87b.jpg"
+"ultima": "2026-12-25"
 },
 "el-maquinista-de-la-general-con-musica-en-directo": {
 "primera": "2026-11-26",
@@ -1463,7 +1462,7 @@
 "dune-parte-tres": {
 "primera": "2026-12-15",
 "titulo": "Dune: Parte tres",
-"ultima": "2026-12-24"
+"ultima": "2026-12-25"
 },
 "sucedera-esta-noche": {
 "primera": "2026-12-15",
@@ -1722,7 +1721,7 @@
 "vengadores-doomsday": {
 "primera": "2026-12-17",
 "titulo": "Vengadores: Doomsday",
-"ultima": "2026-12-24"
+"ultima": "2026-12-25"
 },
 "la-noche-mas-larga": {
 "primera": "2026-12-17",
@@ -1979,7 +1978,7 @@
 "la-gran-familia": {
 "primera": "2026-12-22",
 "titulo": "La gran familia",
-"ultima": "2026-12-22"
+"ultima": "2026-12-25"
 },
 "sesion-de-cortometrajes-el-dia-mas-corto-2026": {
 "primera": "2026-12-22",
@@ -2030,5 +2029,15 @@
 "primera": "2026-12-21",
 "titulo": "Go! Funeral",
 "ultima": "2026-12-21"
+},
+"jumanji-mundo-abierto": {
+"primera": "2026-12-25",
+"titulo": "Jumanji: Mundo Abierto",
+"ultima": "2026-12-25"
+},
+"ano-cero-el-nacimiento-de-cristo": {
+"primera": "2026-12-25",
+"titulo": "Año cero: el nacimiento de Cristo",
+"ultima": "2026-12-25"
 }
 }
