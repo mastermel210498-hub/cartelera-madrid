@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-label="Cartel de Los Teleñecos conquistan Manhattan">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a1030"/><stop offset="1" stop-color="#c2416b"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c2416b" stop-opacity="0"/><stop offset=".55" stop-color="#c2416b" stop-opacity=".9"/><stop offset="1" stop-color="#c2416b"/></linearGradient>
+<clipPath id="c"><rect width="400" height="600"/></clipPath></defs>
+<g clip-path="url(#c)" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<rect width="400" height="600" fill="url(#g)"/>
+<circle cx="57" cy="29" r="68" fill="#ffd3e0" opacity="0.2"/><circle cx="130" cy="260" r="31" fill="#ffd3e0" opacity="0.12"/><circle cx="254" cy="81" r="31" fill="#ffd3e0" opacity="0.08"/><circle cx="279" cy="50" r="34" fill="#ffd3e0" opacity="0.2"/><circle cx="274" cy="305" r="56" fill="#ffd3e0" opacity="0.08"/><circle cx="14" cy="48" r="90" fill="#ffd3e0" opacity="0.08"/><circle cx="345" cy="302" r="86" fill="#ffd3e0" opacity="0.08"/><circle cx="342" cy="172" r="61" fill="#ffd3e0" opacity="0.2"/><circle cx="78" cy="249" r="86" fill="#ffd3e0" opacity="0.2"/><circle cx="287" cy="16" r="78" fill="#ffd3e0" opacity="0.08"/><circle cx="333" cy="210" r="42" fill="#ffd3e0" opacity="0.12"/><circle cx="321" cy="184" r="90" fill="#ffd3e0" opacity="0.2"/><circle cx="72" cy="0" r="62" fill="#ffd3e0" opacity="0.08"/><circle cx="358" cy="209" r="68" fill="#ffd3e0" opacity="0.08"/>
+<rect y="300" width="400" height="300" fill="url(#s)"/>
+<text x="30" y="44" font-size="13" font-weight="700" letter-spacing="3" fill="#e6e6e6" opacity=".85">CARTELERA MADRID</text>
+<rect x="30" y="250" width="44" height="5" fill="#ffd3e0"/>
+<text x="30" y="312" font-size="48" font-weight="800" fill="#ffffff" letter-spacing="-0.5">Los</text><text x="30" y="364" font-size="48" font-weight="800" fill="#ffffff" letter-spacing="-0.5">Teleñecos</text><text x="30" y="416" font-size="48" font-weight="800" fill="#ffffff" letter-spacing="-0.5">conquistan</text><text x="30" y="468" font-size="48" font-weight="800" fill="#ffffff" letter-spacing="-0.5">Manhattan</text>
+<text x="30" y="502" font-size="15" font-weight="700" letter-spacing="1.5" fill="#e6e6e6">1984 · ROMANCE · COMEDIA</text>
+<text x="30" y="526" font-size="15" fill="#e6e6e6">Dirección: Frank Oz</text>
+<text x="370" y="580" font-size="13" text-anchor="end" fill="#e6e6e6" opacity=".8">100 min</text>
+</g></svg>

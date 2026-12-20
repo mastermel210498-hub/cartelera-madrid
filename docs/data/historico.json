@@ -217,7 +217,7 @@
 "resident-evil": {
 "primera": "2026-11-16",
 "titulo": "Resident Evil",
-"ultima": "2026-12-19"
+"ultima": "2026-12-24"
 },
 "ramayana-el-nacimiento-de-una-leyenda": {
 "primera": "2026-11-16",
@@ -404,7 +404,7 @@
 "fatherland": {
 "primera": "2026-11-25",
 "titulo": "Fatherland",
-"ultima": "2026-12-24"
+"ultima": "2026-12-26"
 },
 "con-la-muerte-en-los-talones": {
 "primera": "2026-11-26",
@@ -415,7 +415,7 @@
 "puedes-verlo-todo": {
 "primera": "2026-11-26",
 "titulo": "Puedes verlo todo",
-"ultima": "2026-12-25"
+"ultima": "2026-12-26"
 },
 "el-maquinista-de-la-general-con-musica-en-directo": {
 "primera": "2026-11-26",
@@ -1462,12 +1462,12 @@
 "dune-parte-tres": {
 "primera": "2026-12-15",
 "titulo": "Dune: Parte tres",
-"ultima": "2026-12-25"
+"ultima": "2026-12-26"
 },
 "sucedera-esta-noche": {
 "primera": "2026-12-15",
 "titulo": "Sucederá esta noche",
-"ultima": "2026-12-22"
+"ultima": "2026-12-26"
 },
 "que-bello-es-vivir": {
 "primera": "2026-12-15",
@@ -1600,7 +1600,7 @@
 "memorias-del-subdesarrollo": {
 "primera": "2026-12-16",
 "titulo": "Memorias del subdesarrollo",
-"ultima": "2026-12-16"
+"ultima": "2026-12-26"
 },
 "ensayos-para-una-revolucion": {
 "primera": "2026-12-15",
@@ -1721,7 +1721,7 @@
 "vengadores-doomsday": {
 "primera": "2026-12-17",
 "titulo": "Vengadores: Doomsday",
-"ultima": "2026-12-25"
+"ultima": "2026-12-26"
 },
 "la-noche-mas-larga": {
 "primera": "2026-12-17",
@@ -2033,11 +2033,36 @@
 "jumanji-mundo-abierto": {
 "primera": "2026-12-25",
 "titulo": "Jumanji: Mundo Abierto",
-"ultima": "2026-12-25"
+"ultima": "2026-12-26"
 },
 "ano-cero-el-nacimiento-de-cristo": {
 "primera": "2026-12-25",
 "titulo": "Año cero: el nacimiento de Cristo",
-"ultima": "2026-12-25"
+"ultima": "2026-12-26"
+},
+"volver-a-sonar-la-historia-interminable": {
+"primera": "2026-12-26",
+"titulo": "Volver a soñar: La historia interminable",
+"ultima": "2026-12-26"
+},
+"rare-exports-un-cuento-gamberro-de-navidad": {
+"primera": "2026-12-26",
+"titulo": "Rare Exports: Un cuento gamberro de Navidad",
+"ultima": "2026-12-26"
+},
+"los-telenecos-conquistan-manhattan": {
+"primera": "2026-12-26",
+"titulo": "Los Teleñecos conquistan Manhattan",
+"ultima": "2026-12-26"
+},
+"el-amor-de-swann": {
+"primera": "2026-12-26",
+"titulo": "El amor de Swann",
+"ultima": "2026-12-26"
+},
+"el-seductor": {
+"primera": "2026-12-26",
+"titulo": "El seductor",
+"ultima": "2026-12-26"
 }
 }

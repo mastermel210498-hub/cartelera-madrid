@@ -4419,7 +4419,7 @@
 "url": "https://www.themoviedb.org/movie/54419"
 },
 "domingo-de-clasicos-bailar-en-la-oscuridad": {
-"no": "2026-12-17",
+"no": "2026-12-20",
 "q": "Domingo de clásicos: Bailar en la oscuridad"
 },
 "ejecucion-inminente": {
@@ -4449,7 +4449,7 @@
 "url": "https://www.themoviedb.org/movie/10354"
 },
 "mailin-the-spiral": {
-"no": "2026-12-17",
+"no": "2026-12-20",
 "q": "Mailin + The Spiral"
 },
 "primavera-en-un-pueblo-pequeno-xiaocheng-zhi-chun": {
@@ -4476,7 +4476,7 @@
 "url": "https://www.themoviedb.org/movie/21058"
 },
 "directores-en-el-zoco-gaizka-urresti-presenta-forque-el-oficio-de-hacer-cine": {
-"no": "2026-12-17",
+"no": "2026-12-20",
 "q": "DIRECTORES EN EL ZOCO. GAIZKA URRESTI presenta: «Forqué. El oficio de hacer cine»"
 },
 "taller-de-analisis-filmico-22a-sesion-del-ciclo-clasicos-al-detalle-el-apartamento": {
@@ -5112,5 +5112,107 @@
 "duracion": 175,
 "nota": 8.3,
 "url": "https://www.themoviedb.org/movie/1765072"
+},
+"el-amor-de-swann": {
+"id": 119623,
+"titulo": "El amor de Swann",
+"original": "Un amour de Swann",
+"generos": [
+"Drama",
+"Romance"
+],
+"director": [
+"Volker Schlöndorff"
+],
+"reparto": [
+"Jeremy Irons",
+"Ornella Muti",
+"Alain Delon",
+"Fanny Ardant",
+"Marie-Christine Barrault",
+"Anne Bennent"
+],
+"estreno": "1984-02-23",
+"duracion": 111,
+"nota": 5.6,
+"url": "https://www.themoviedb.org/movie/119623"
+},
+"el-seductor": {
+"id": 31906,
+"titulo": "El seductor",
+"original": "The Beguiled",
+"generos": [
+"Suspense",
+"Historia",
+"Drama"
+],
+"director": [
+"Don Siegel"
+],
+"reparto": [
+"Clint Eastwood",
+"Geraldine Page",
+"Elizabeth Hartman",
+"Jo Ann Harris",
+"Darleen Carr",
+"Mae Mercer"
+],
+"estreno": "1971-01-23",
+"duracion": 109,
+"nota": 7.0,
+"url": "https://www.themoviedb.org/movie/31906"
+},
+"los-telenecos-conquistan-manhattan": {
+"id": 11899,
+"titulo": "Los Teleñecos conquistan Manhattan",
+"original": "The Muppets Take Manhattan",
+"generos": [
+"Romance",
+"Comedia",
+"Familia"
+],
+"director": [
+"Frank Oz"
+],
+"reparto": [
+"Jim Henson",
+"Frank Oz",
+"Dave Goelz",
+"Steve Whitmire",
+"Richard Hunt",
+"Jerry Nelson"
+],
+"estreno": "1984-06-27",
+"duracion": 100,
+"nota": 6.6,
+"url": "https://www.themoviedb.org/movie/11899"
+},
+"rare-exports-un-cuento-gamberro-de-navidad": {
+"id": 48395,
+"titulo": "Rare Exports. Un cuento gamberro de Navidad",
+"original": "Rare Exports",
+"generos": [
+"Fantasía",
+"Terror"
+],
+"director": [
+"Jalmari Helander"
+],
+"reparto": [
+"Onni Tommila",
+"Jorma Tommila",
+"Tommi Korpela",
+"Rauno Juvonen",
+"Per Christian Ellefsen",
+"Ilmari Järvenpää"
+],
+"estreno": "2010-12-03",
+"duracion": 80,
+"nota": 6.2,
+"url": "https://www.themoviedb.org/movie/48395"
+},
+"volver-a-sonar-la-historia-interminable": {
+"no": "2026-12-20",
+"q": "Volver a soñar: La historia interminable"
 }
 }
