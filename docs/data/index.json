@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T10:27",
+ "generado": "2026-12-20T16:31",
  "dias": [
   "2026-12-20",
   "2026-12-21",
@@ -13,83 +13,90 @@
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 10,
-   "segundos": 0.9
+   "segundos": 1.1
   },
   "Callao": {
    "ok": true,
-   "sesiones": 22,
-   "segundos": 1.4
+   "sesiones": 21,
+   "segundos": 1.6
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 7,
-   "segundos": 1.6
-  },
-  "Renoir": {
-   "ok": true,
-   "sesiones": 333,
-   "segundos": 3.0
+   "segundos": 1.9
   },
   "Golem": {
    "ok": true,
    "sesiones": 65,
-   "segundos": 3.0
+   "segundos": 2.1
+  },
+  "Renoir": {
+   "ok": true,
+   "sesiones": 333,
+   "segundos": 3.3
   },
   "MK2": {
    "ok": true,
-   "sesiones": 192,
-   "segundos": 3.2
+   "sesiones": 252,
+   "segundos": 4.7
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 9,
-   "segundos": 3.2
+   "segundos": 7.8
   },
   "Conde Duque": {
    "ok": true,
-   "sesiones": 96,
-   "segundos": 8.6
+   "sesiones": 94,
+   "segundos": 9.4
   },
   "Palacio de la Prensa": {
    "ok": true,
-   "sesiones": 29,
-   "segundos": 9.7
+   "sesiones": 27,
+   "segundos": 10.7
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 100,
-   "segundos": 29.9
+   "segundos": 24.7
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 502,
-   "segundos": 112.2
+   "sesiones": 498,
+   "segundos": 102.8
   },
   "Capitol": {
    "ok": true,
    "sesiones": 24,
-   "segundos": 183.3
+   "segundos": 183.9
   },
   "Cinesa": {
    "ok": true,
    "sesiones": 2714,
    "segundos": 65.3,
    "no_ejecutada": true,
-   "reutilizadas": 2707
-  },
-  "Yelmo": {
-   "ok": true,
-   "sesiones": 1344,
-   "segundos": 122.6,
-   "no_ejecutada": true,
-   "reutilizadas": 1338
+   "reutilizadas": 2490
   },
   "Zoco": {
    "ok": true,
    "sesiones": 49,
    "segundos": 1.0,
    "no_ejecutada": true,
-   "reutilizadas": 46
+   "reutilizadas": 42
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 107,
+   "segundos": 1.4,
+   "no_ejecutada": true,
+   "reutilizadas": 97
+  },
+  "Yelmo": {
+   "ok": true,
+   "sesiones": 1344,
+   "segundos": 122.6,
+   "no_ejecutada": true,
+   "reutilizadas": 1204
   },
   "Berlanga": {
    "ok": true,
@@ -97,13 +104,6 @@
    "segundos": 0.7,
    "no_ejecutada": true,
    "reutilizadas": 4
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 107,
-   "segundos": 1.4,
-   "no_ejecutada": true,
-   "reutilizadas": 107
   }
  },
  "cines": [
@@ -146,6 +146,16 @@
    "web": "https://www.mk2palaciodehielo.es/es/cartelera",
    "zona": "este",
    "localidad": "Madrid (Hortaleza)"
+  },
+  {
+   "id": "mk2-cine-paz",
+   "nombre": "MK2 Cine Paz",
+   "cadena": "MK2",
+   "lat": 40.430995,
+   "lon": -3.702535,
+   "web": "https://www.cinepazmadrid.es/es/cartelera",
+   "zona": "centro",
+   "localidad": "Madrid (Chamberí)"
   },
   {
    "id": "verdi-madrid",
@@ -829,11 +839,6 @@
    ]
   },
   {
-   "id": "el-cascanueces-roh",
-   "titulo": "El cascanueces (ROH)",
-   "duracion": 140
-  },
-  {
    "id": "el-director",
    "titulo": "El director",
    "duracion": 115,
@@ -942,7 +947,7 @@
   {
    "id": "hechizo-bienvenidos-a-hexe",
    "titulo": "Hechizo: Bienvenidos a Hexe",
-   "duracion": 103,
+   "duracion": 109,
    "generos": [
     "Animación",
     "Aventura",
@@ -1016,6 +1021,16 @@
    "duracion": 117,
    "generos": [
     "Drama"
+   ]
+  },
+  {
+   "id": "la-invasion-de-los-barbaros",
+   "titulo": "La invasión de los bárbaros",
+   "duracion": 117,
+   "generos": [
+    "Aventura",
+    "Drama",
+    "Historia"
    ]
   },
   {
@@ -1124,14 +1139,6 @@
    "duracion": 99,
    "generos": [
     "Drama"
-   ]
-  },
-  {
-   "id": "momonsters-la-pelicula-de-navidad",
-   "titulo": "Momonsters. La película de Navidad",
-   "duracion": 70,
-   "generos": [
-    "Animación"
    ]
   },
   {
@@ -1389,8 +1396,8 @@
    "verificado": "2026-12-07"
   },
   "MK2": {
-   "ok": null,
-   "error": "la página llegó sin ningún precio (¿bloqueo?)",
+   "ok": true,
+   "faltan": [],
    "verificado": "2026-12-17"
   },
   "Callao": {
@@ -1399,8 +1406,8 @@
    "verificado": "2026-12-07"
   },
   "Zoco": {
-   "ok": null,
-   "error": "la página llegó sin ningún precio (¿bloqueo?)",
+   "ok": true,
+   "faltan": [],
    "verificado": "2026-12-17"
   },
   "Conde Duque": {
