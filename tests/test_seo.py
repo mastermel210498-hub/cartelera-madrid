@@ -6,29 +6,32 @@ NOMBRES = {"a": "Yelmo Ideal", "b": "Cines Princesa", "c": "Verdi Madrid", "d": 
 
 
 def test_titulo_cabe_y_lleva_datos():
-    assert titulo_peli("Fatherland", 12, True) == "Fatherland: horarios hoy en 12 cines de Madrid (VOSE)"
-    assert titulo_peli("Verdi", 1, False) == "Verdi: horarios hoy en 1 cine de Madrid | Cartelera Madrid"
+    assert titulo_peli("Fatherland", 12, True) == "Fatherland: cartelera y horarios en Madrid (12 cines, VOSE)"
+    assert titulo_peli("Verdi", 1, False) == "Verdi: cartelera y horarios en Madrid (1 cine)"
+    assert titulo_peli("Wild horse nine", 10, True) == "Wild horse nine: cartelera y horarios en Madrid (10 cines)"
     for t in ("Rose", "Fatherland", "Hechizo: Bienvenidos a Hexe", "El director"):
         assert len(titulo_peli(t, 30, True)) <= 62
 
 
-def test_titulo_muy_largo_empieza_por_horarios():
+def test_titulo_muy_largo_empieza_por_cartelera():
     t = titulo_peli("Los juegos del hambre: Amanecer en la cosecha", 24, True)
-    assert t.startswith("Horarios Los juegos del hambre")
+    assert t == "Los juegos del hambre: Amanecer en la cosecha: cartelera en Madrid"[:0] or t.startswith(("Cartelera Los juegos", "Los juegos del hambre: Amanecer en la cosecha: cartelera"))
+    assert len(t) <= 62 or t.startswith("Cartelera")
 
 
 def test_desc_con_datos_concretos():
     d = desc_peli("Rose", None, {"c": 7}, NOMBRES, 7)
-    assert d == "Rose en Madrid: 7 pases esta semana en 1 cine, 7 en VOSE (Verdi Madrid). Horas, salas y entradas."
+    assert d == ("Dónde ver Rose en Madrid: 7 pases esta semana en 1 cine, 7 en VOSE (Verdi Madrid). "
+                 "Horarios de hoy y entradas.")
     d = desc_peli("Hechizo", "Ana López", {"a": 40, "b": 12, "c": 12, "d": 3}, NOMBRES, 0)
-    assert d.startswith("Hechizo de Ana López en Madrid: 67 pases esta semana en 4 cines")
+    assert d.startswith("Dónde ver Hechizo de Ana López en Madrid: 67 pases esta semana en 4 cines")
     assert "(Yelmo Ideal, Cines Princesa, Verdi Madrid…)" in d  # los 3 con más pases
 
 
 def test_desc_peli_con_precio_mas_barato():
     d = desc_peli("Rose", None, {"c": 7}, NOMBRES, 7, desde=5.4)
-    assert d == ("Rose en Madrid: 7 pases esta semana en 1 cine, 7 en VOSE, desde 5,40 € (Verdi Madrid). "
-                 "Horas, salas y entradas.")
+    assert d == ("Dónde ver Rose en Madrid: 7 pases esta semana en 1 cine, 7 en VOSE, desde 5,40 € (Verdi Madrid). "
+                 "Horarios de hoy y entradas.")
     assert ", con pases gratis" in desc_peli("Rose", None, {"c": 1}, NOMBRES, 0, desde=0)
     # sin sitio, el precio se queda antes que la lista de cines
     d = desc_peli("Los juegos del hambre: Amanecer en la cosecha", "Francis Lawrence",

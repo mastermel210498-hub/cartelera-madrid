@@ -371,16 +371,16 @@ def es_floja(por_dia: dict, t: dict | None) -> bool:
 
 def titulo_peli(titulo: str, ncines: int, vose: bool, maximo: int = 62) -> str:
     """<title> de la ficha de película. Google corta hacia los 60 caracteres: se usa la variante
-    más completa que cabe (con el nº de cines y VOSE, que es lo que hace pinchar)."""
-    v = " (VOSE)" if vose else ""
+    más completa que cabe. Lleva «cartelera» porque es la búsqueda más común («wild horse nine
+    cartelera», Search Console dic-2026) y Google resalta las palabras de la consulta."""
     n = f"{ncines} cine{'s' if ncines != 1 else ''}"
-    for t in (f"{titulo}: horarios hoy en {n} de Madrid{v} | Cartelera Madrid",
-              f"{titulo}: horarios hoy en {n} de Madrid{v}",
-              f"{titulo}: horarios en {n} de Madrid",
-              f"{titulo}: horarios en Madrid"):
+    for t in (f"{titulo}: cartelera y horarios en Madrid ({n}{', VOSE' if vose else ''})",
+              f"{titulo}: cartelera y horarios en Madrid ({n})",
+              f"{titulo}: cartelera y horarios en Madrid",
+              f"{titulo}: cartelera en Madrid"):
         if len(t) <= maximo:
             return t
-    return f"Horarios {titulo} en Madrid"  # títulos muy largos: "Horarios" delante, que no se corte
+    return f"Cartelera {titulo} en Madrid"  # títulos muy largos: "Cartelera" delante, que no se corte
 
 
 def _desde(desde: float | None) -> str:
@@ -395,16 +395,20 @@ def desc_peli(titulo: str, director: str | None, pases_cine: dict[str, int], nom
     con más pases) en vez de una frase genérica. Se recorta quitando partes, de menos a más útil."""
     total, ncines = sum(pases_cine.values()), len(pases_cine)
     top = [nombres[c] for c, _ in sorted(pases_cine.items(), key=lambda kv: (-kv[1], nombres[kv[0]]))[:3]]
-    cab = (f"{titulo}{f' de {director}' if director else ''} en Madrid: {total} pase{'s' if total != 1 else ''} "
-           f"esta semana en {ncines} cine{'s' if ncines != 1 else ''}")
+    # «Dónde ver … en Madrid» es otra búsqueda muy repetida (CTR del 11 % en El director)
+    cab = (f"Dónde ver {titulo}{f' de {director}' if director else ''} en Madrid: {total} "
+           f"pase{'s' if total != 1 else ''} esta semana en {ncines} cine{'s' if ncines != 1 else ''}")
+    cab_corta = (f"Dónde ver {titulo} en Madrid: {total} pase{'s' if total != 1 else ''} esta semana en "
+                 f"{ncines} cine{'s' if ncines != 1 else ''}")
     vose = f", {nvose} en VOSE" if nvose else ""
     pr = _desde(desde)
     lista = f" ({', '.join(top)}{'…' if ncines > 3 else ''})" if top else ""
-    cola = ". Horas, salas y entradas."
-    for d in (cab + vose + pr + lista + cola, cab + vose + pr + cola, cab + pr + cola, cab + vose + cola, cab + cola):
+    cola = ". Horarios de hoy y entradas."
+    for d in (cab + vose + pr + lista + cola, cab + vose + pr + cola, cab_corta + vose + pr + cola,
+              cab_corta + vose + cola, cab_corta + pr + cola, cab_corta + cola):
         if len(d) <= maximo:
             return d
-    return (cab + vose + cola)[: maximo - 1].rsplit(" ", 1)[0] + "…"
+    return (cab_corta + vose + cola)[: maximo - 1].rsplit(" ", 1)[0] + "…"
 
 
 def titulo_cine(nombre: str, con_precio: bool, maximo: int = 62) -> str:
