@@ -1070,7 +1070,8 @@
 "url": "https://www.themoviedb.org/movie/1487159"
 },
 "teatro-infantil-la-mansion-encantada-de-conocerte": {
-"no": "2026-12-05"
+"no": "2026-12-21",
+"q": "TEATRO INFANTIL: La mansión encantada.... de conocerte"
 },
 "vikingos-turcos-tarkan-vs-the-vikings-1971": {
 "no": "2026-12-11"
@@ -2414,7 +2415,8 @@
 "url": "https://www.themoviedb.org/movie/1788686"
 },
 "teatro-infantil-la-principita": {
-"no": "2026-12-13"
+"no": "2026-12-21",
+"q": "Teatro infantil: La principita"
 },
 "the-rocky-horror-picture-show": {
 "id": 1422600,
@@ -5319,5 +5321,715 @@
 "turron-en-apuros": {
 "no": "2026-12-21",
 "q": "Turrón en apuros"
+},
+"adios-al-lenguaje": {
+"id": 114982,
+"titulo": "Adiós al lenguaje",
+"original": "Adieu au langage",
+"generos": [
+"Drama",
+"Romance"
+],
+"director": [
+"Jean-Luc Godard"
+],
+"reparto": [
+"Jessica Erickson",
+"Héloïse Godet",
+"Zoé Bruneau",
+"Kamel Abdeli",
+"Richard Chevallier",
+"Alexandre Païta"
+],
+"estreno": "2014-05-28",
+"duracion": 70,
+"nota": 6.0,
+"url": "https://www.themoviedb.org/movie/114982"
+},
+"aquel-ultimo-tiburon": {
+"id": 1443239,
+"titulo": "Aquel último tiburón",
+"original": "Aquel último tiburón",
+"generos": [
+"Documental"
+],
+"director": [
+"Víctor Matellano",
+"Ángel Sala"
+],
+"reparto": [
+"Enzo G. Castellari",
+"Gianni Garko",
+"Fabiola Toledo",
+"Luigi Cozzi"
+],
+"estreno": "2025-10-18",
+"duracion": 73,
+"url": "https://www.themoviedb.org/movie/1443239"
+},
+"ballet-le-corsaire": {
+"id": 603495,
+"titulo": "Bolshoi Ballet: Le Corsaire",
+"original": "Bolshoi Ballet: Le Corsaire",
+"generos": [
+"Música",
+"Romance"
+],
+"director": [
+"Vincent Bataillon"
+],
+"reparto": [
+"Svetlana Lunkina",
+"Ruslan Skvortsov",
+"Andrei Merkuriev",
+"Nina Kaptsova",
+"Anastasia Stashkevich",
+"Vyacheslav Lopatin"
+],
+"estreno": "2012-03-08",
+"duracion": 210,
+"url": "https://www.themoviedb.org/movie/603495"
+},
+"bts-world-tour-arirang-in-jakarta": {
+"id": 1820088,
+"titulo": "BTS WORLD TOUR [ARIRANG] in Jakarta",
+"original": "BTS WORLD TOUR [ARIRANG] in Jakarta",
+"generos": [
+"Música"
+],
+"director": [
+"Ha Jung-jae"
+],
+"reparto": [
+"알엠",
+"진",
+"슈가",
+"제이홉",
+"지민",
+"뷔"
+],
+"estreno": "2026-12-29",
+"duracion": 180,
+"url": "https://www.themoviedb.org/movie/1820088"
+},
+"capitulo-xxxvii-botanica-musical-sonidos-que-florecen": {
+"no": "2026-12-21",
+"q": "Capítulo XXXVII: Botánica musical (sonidos que florecen)"
+},
+"caravaggio-documental-de-arte": {
+"no": "2026-12-21",
+"q": "Caravaggio. (documental de arte)"
+},
+"cobarde": {
+"id": 1437981,
+"titulo": "Cobarde",
+"original": "Les Braves",
+"generos": [
+"Drama",
+"Romance",
+"Bélica"
+],
+"director": [
+"Lukas Dhont"
+],
+"reparto": [
+"Emmanuel Macchia",
+"Valentin Campagne",
+"Jef Jacobs",
+"Willem De Schryver",
+"Liam Jacqmin",
+"Mistral Guidotti"
+],
+"estreno": "2026-10-21",
+"duracion": 127,
+"nota": 7.5,
+"url": "https://www.themoviedb.org/movie/1437981"
+},
+"concierto-fin-de-ano-directo-desde-la-filarmonica-de": {
+"no": "2026-12-21",
+"q": "Concierto Fin de Año - Directo desde la Filarmónica de"
+},
+"concierto-fin-de-ano-directo-desde-la-filarmonica-de-berlin": {
+"no": "2026-12-21",
+"q": "Concierto Fin de Año - Directo desde la Filarmónica de Berlín"
+},
+"concierto-fin-de-ano-directo-filarmonica-de-berlin-2026": {
+"no": "2026-12-21",
+"q": "Concierto fin de año . Directo . Filarmonica de berlín 2026"
+},
+"cuba-y-la-noche": {
+"id": 1714180,
+"titulo": "Cuba y la Noche",
+"original": "Cuba y la Noche",
+"generos": [
+"Documental"
+],
+"director": [
+"Sergio Fernández Borrás"
+],
+"estreno": "2026-04-11",
+"duracion": 100,
+"url": "https://www.themoviedb.org/movie/1714180"
+},
+"cuento-de-invierno": {
+"id": 137321,
+"titulo": "Cuento de invierno",
+"original": "Winter's Tale",
+"generos": [
+"Drama",
+"Fantasía",
+"Misterio",
+"Romance"
+],
+"director": [
+"Akiva Goldsman"
+],
+"reparto": [
+"Colin Farrell",
+"Jessica Brown Findlay",
+"Russell Crowe",
+"William Hurt",
+"Jennifer Connelly",
+"Will Smith"
+],
+"estreno": "2014-02-13",
+"duracion": 118,
+"nota": 6.3,
+"url": "https://www.themoviedb.org/movie/137321"
+},
+"diarios-de-ozu": {
+"no": "2026-12-21",
+"q": "Diarios de Ozu"
+},
+"ebullicion": {
+"id": 1887354,
+"titulo": "Ebullición",
+"original": "Ebullición",
+"generos": [
+"Documental"
+],
+"director": [
+"Diego García-Vega",
+"Jaime Dezcallar"
+],
+"reparto": [
+"Lorenzo Milá"
+],
+"estreno": "2025-11-17",
+"duracion": 66,
+"url": "https://www.themoviedb.org/movie/1887354"
+},
+"el-cascanueces-ballet-diferido-sesion-especial-familias-2026": {
+"no": "2026-12-21",
+"q": "El cascanueces. Ballet diferido sesión especial familias 2026"
+},
+"el-tour-de-los-muppets": {
+"id": 145220,
+"titulo": "El tour de los Muppets",
+"original": "Muppets Most Wanted",
+"generos": [
+"Comedia",
+"Aventura",
+"Crimen",
+"Familia"
+],
+"director": [
+"James Bobin"
+],
+"reparto": [
+"Steve Whitmire",
+"Ricky Gervais",
+"Ty Burrell",
+"Tina Fey",
+"Eric Jacobson",
+"Dave Goelz"
+],
+"estreno": "2014-03-20",
+"duracion": 112,
+"nota": 6.3,
+"url": "https://www.themoviedb.org/movie/145220"
+},
+"el-ultimo-tiburon": {
+"id": 40383,
+"titulo": "El último tiburón",
+"original": "L'ultimo squalo",
+"generos": [
+"Terror"
+],
+"director": [
+"Enzo G. Castellari"
+],
+"reparto": [
+"James Franciscus",
+"Vic Morrow",
+"Micaela Pignatelli",
+"Joshua Sinclair",
+"Giancarlo Prete",
+"Stefania Girolami Goodwin"
+],
+"estreno": "1981-04-02",
+"duracion": 82,
+"nota": 5.4,
+"url": "https://www.themoviedb.org/movie/40383"
+},
+"fanny-y-alexander": {
+"id": 5961,
+"titulo": "Fanny y Alexander",
+"original": "Fanny och Alexander",
+"generos": [
+"Fantasía",
+"Drama",
+"Misterio"
+],
+"director": [
+"Ingmar Bergman"
+],
+"reparto": [
+"Pernilla Allwin",
+"Bertil Guve",
+"Jan Malmsjö",
+"Ewa Fröling",
+"Gunn Wållgren",
+"Börje Ahlstedt"
+],
+"estreno": "1982-12-17",
+"duracion": 189,
+"nota": 7.8,
+"url": "https://www.themoviedb.org/movie/5961"
+},
+"fjord": {
+"id": 1401459,
+"titulo": "Fjord",
+"original": "Fjord",
+"generos": [
+"Drama"
+],
+"director": [
+"Cristian Mungiu"
+],
+"reparto": [
+"Sebastian Stan",
+"Renate Reinsve",
+"Lisa Carlehed",
+"Ellen Dorrit Petersen",
+"Lisa Loven Kongsli",
+"Henrikke Lund Olsen"
+],
+"estreno": "2026-06-13",
+"duracion": 146,
+"nota": 7.3,
+"url": "https://www.themoviedb.org/movie/1401459"
+},
+"got-magic-david-roy": {
+"no": "2026-12-21",
+"q": "Got magic - David Roy"
+},
+"i-am-not-a-witch": {
+"id": 449757,
+"titulo": "I Am Not a Witch",
+"original": "I Am Not a Witch",
+"generos": [
+"Drama"
+],
+"director": [
+"Rungano Nyoni"
+],
+"reparto": [
+"Maggie Mulubwa",
+"Henry B.J. Phiri",
+"Gloria Huwiler",
+"Nellie Munamonga",
+"Dyna Mufuni",
+"Nancy Murilo"
+],
+"estreno": "2017-10-20",
+"duracion": 100,
+"nota": 6.7,
+"url": "https://www.themoviedb.org/movie/449757"
+},
+"infierno-azul": {
+"id": 332567,
+"titulo": "Infierno azul",
+"original": "The Shallows",
+"generos": [
+"Terror",
+"Drama",
+"Suspense"
+],
+"director": [
+"Jaume Collet Serra"
+],
+"reparto": [
+"Blake Lively",
+"Óscar Jaenada",
+"Brett Cullen",
+"Janelle Bailey",
+"Sedona Legge",
+"Pablo Calva"
+],
+"estreno": "2016-06-24",
+"duracion": 86,
+"nota": 6.3,
+"url": "https://www.themoviedb.org/movie/332567"
+},
+"la-chica-que-saltaba-a-traves-del-tiempo": {
+"id": 14069,
+"titulo": "La chica que saltaba a través del tiempo",
+"original": "時をかける少女",
+"generos": [
+"Fantasía",
+"Animación",
+"Drama",
+"Ciencia ficción"
+],
+"director": [
+"細田守"
+],
+"reparto": [
+"仲里依紗",
+"石田卓也",
+"板倉光隆",
+"垣内彩未",
+"谷村美月",
+"関戸優希"
+],
+"estreno": "2006-07-15",
+"duracion": 98,
+"nota": 7.8,
+"url": "https://www.themoviedb.org/movie/14069"
+},
+"la-voz-de-la-luna": {
+"id": 59050,
+"titulo": "La voz de la Luna",
+"original": "La voce della luna",
+"generos": [
+"Aventura",
+"Comedia",
+"Fantasía"
+],
+"director": [
+"Federico Fellini"
+],
+"reparto": [
+"Roberto Benigni",
+"Paolo Villaggio",
+"Angelo Orlando",
+"Nadia Ottaviani",
+"Marisa Tomasi",
+"Syusy Blady"
+],
+"estreno": "1990-03-05",
+"duracion": 120,
+"nota": 6.7,
+"url": "https://www.themoviedb.org/movie/59050"
+},
+"le-corsarie-ballet-diferido-2027": {
+"no": "2026-12-21",
+"q": "Le corsarie. Ballet diferido 2027"
+},
+"los-muppets": {
+"id": 64328,
+"titulo": "Los Muppets",
+"original": "The Muppets",
+"generos": [
+"Comedia",
+"Familia",
+"Aventura",
+"Música"
+],
+"director": [
+"James Bobin"
+],
+"reparto": [
+"Jason Segel",
+"Amy Adams",
+"Chris Cooper",
+"Rashida Jones",
+"Steve Whitmire",
+"Peter Linz"
+],
+"estreno": "2011-11-23",
+"duracion": 98,
+"nota": 6.7,
+"url": "https://www.themoviedb.org/movie/64328"
+},
+"los-ninos-lobo": {
+"id": 110420,
+"titulo": "Los niños lobo",
+"original": "おおかみこどもの雨と雪",
+"generos": [
+"Animación",
+"Familia",
+"Drama",
+"Fantasía"
+],
+"director": [
+"細田守"
+],
+"reparto": [
+"Aoi Miyazaki",
+"大沢たかお",
+"黒木華",
+"西井幸人",
+"大野百花",
+"加部亜門"
+],
+"estreno": "2012-07-21",
+"duracion": 117,
+"nota": 8.2,
+"url": "https://www.themoviedb.org/movie/110420"
+},
+"los-telenecos-en-cuento-de-navidad": {
+"id": 10437,
+"titulo": "Los Teleñecos en Cuento de Navidad",
+"original": "The Muppet Christmas Carol",
+"generos": [
+"Música",
+"Comedia",
+"Familia",
+"Fantasía",
+"Drama"
+],
+"director": [
+"Brian Henson"
+],
+"reparto": [
+"Michael Caine",
+"Dave Goelz",
+"Steve Whitmire",
+"Jerry Nelson",
+"Frank Oz",
+"David Rudman"
+],
+"estreno": "1992-12-11",
+"duracion": 86,
+"nota": 7.5,
+"url": "https://www.themoviedb.org/movie/10437"
+},
+"los-telenecos-en-la-isla-del-tesoro": {
+"id": 10874,
+"titulo": "Los teleñecos en la Isla del Tesoro",
+"original": "Muppet Treasure Island",
+"generos": [
+"Aventura",
+"Comedia",
+"Familia"
+],
+"director": [
+"Brian Henson"
+],
+"reparto": [
+"Tim Curry",
+"Kevin Bishop",
+"Billy Connolly",
+"Jennifer Saunders",
+"Dave Goelz",
+"Steve Whitmire"
+],
+"estreno": "1996-02-16",
+"duracion": 100,
+"nota": 6.7,
+"url": "https://www.themoviedb.org/movie/10874"
+},
+"mako-el-tiburon-de-la-muerte": {
+"id": 97559,
+"titulo": "Mako, el tiburón de la muerte",
+"original": "Mako: The Jaws of Death",
+"generos": [
+"Terror",
+"Suspense"
+],
+"director": [
+"William Grefé"
+],
+"reparto": [
+"Richard Jaeckel",
+"Jennifer Bishop",
+"Buffy Dee",
+"Harold Sakata",
+"John Davis Chandler",
+"Richard O'Barry"
+],
+"estreno": "1976-04-15",
+"duracion": 95,
+"nota": 4.4,
+"url": "https://www.themoviedb.org/movie/97559"
+},
+"nuevas-miradas-de-cine-asiatico-performing-kaoru-s-funeral": {
+"no": "2026-12-21",
+"q": "Nuevas miradas de cine asiático: PERFORMING KAORU´S FUNERAL"
+},
+"plaza-nueva-a-las-diez": {
+"id": 1580183,
+"titulo": "Plaza Nueva a las diez",
+"original": "Plaza Nueva a las diez",
+"generos": [
+"Documental"
+],
+"director": [
+"Carmen Tortosa"
+],
+"reparto": [
+"Francisco Lozano Vargas",
+"Victoria Fernández Rodriguez",
+"Pilar Fernández Rodríguez",
+"José Garrido García",
+"Rafael Luna Ruiz",
+"Carmen Fernández Hervías"
+],
+"estreno": "2025-11-09",
+"duracion": 61,
+"url": "https://www.themoviedb.org/movie/1580183"
+},
+"principiantes": {
+"id": 42017,
+"titulo": "Principiantes",
+"original": "Absolute Beginners",
+"generos": [
+"Drama",
+"Música",
+"Romance"
+],
+"director": [
+"Julien Temple"
+],
+"reparto": [
+"Eddie O'Connell",
+"Patsy Kensit",
+"James Fox",
+"David Bowie",
+"Ray Davies",
+"Mandy Rice-Davies"
+],
+"estreno": "1986-04-04",
+"duracion": 107,
+"nota": 5.5,
+"url": "https://www.themoviedb.org/movie/42017"
+},
+"principios-de-verano": {
+"id": 50247,
+"titulo": "El comienzo del verano",
+"original": "麦秋",
+"generos": [
+"Drama"
+],
+"director": [
+"Yasujirō Ozu"
+],
+"reparto": [
+"原節子",
+"笠智衆",
+"淡島千景",
+"三宅邦子",
+"菅井一郎",
+"東山千栄子"
+],
+"estreno": "1951-10-03",
+"duracion": 124,
+"nota": 7.9,
+"url": "https://www.themoviedb.org/movie/50247"
+},
+"taxi-driver": {
+"id": 103,
+"titulo": "Taxi Driver",
+"original": "Taxi Driver",
+"generos": [
+"Crimen",
+"Drama"
+],
+"director": [
+"Martin Scorsese"
+],
+"reparto": [
+"Robert De Niro",
+"Jodie Foster",
+"Cybill Shepherd",
+"Harvey Keitel",
+"Peter Boyle",
+"Leonard Harris"
+],
+"estreno": "1976-02-09",
+"duracion": 113,
+"nota": 8.1,
+"url": "https://www.themoviedb.org/movie/103"
+},
+"teatro-infantil-que-magia-yo-y-mis-circunstancias": {
+"no": "2026-12-21",
+"q": "Teatro infantil: ¡Qué Magia! Yo y mis circunstancias."
+},
+"testigo-de-cargo": {
+"id": 37257,
+"titulo": "Testigo de cargo",
+"original": "Witness for the Prosecution",
+"generos": [
+"Drama",
+"Misterio",
+"Crimen"
+],
+"director": [
+"Billy Wilder"
+],
+"reparto": [
+"Tyrone Power",
+"Marlene Dietrich",
+"Charles Laughton",
+"Elsa Lanchester",
+"John Williams",
+"Henry Daniell"
+],
+"estreno": "1957-12-17",
+"duracion": 116,
+"nota": 8.2,
+"url": "https://www.themoviedb.org/movie/37257"
+},
+"tiburon": {
+"id": 578,
+"titulo": "Tiburón",
+"original": "Jaws",
+"generos": [
+"Terror",
+"Suspense",
+"Aventura"
+],
+"director": [
+"Steven Spielberg"
+],
+"reparto": [
+"Roy Scheider",
+"Robert Shaw",
+"Richard Dreyfuss",
+"Lorraine Gary",
+"Murray Hamilton",
+"Carl Gottlieb"
+],
+"estreno": "1975-06-20",
+"duracion": 124,
+"nota": 7.7,
+"url": "https://www.themoviedb.org/movie/578"
+},
+"tintorera": {
+"id": 81471,
+"titulo": "¡Tintorera!",
+"original": "Tintorera",
+"generos": [
+"Drama",
+"Suspense",
+"Terror"
+],
+"director": [
+"René Cardona Jr."
+],
+"reparto": [
+"Susan George",
+"Hugo Stiglitz",
+"Andrés García",
+"Fiona Lewis",
+"Jennifer Ashley",
+"Eleazar García"
+],
+"estreno": "1977-04-07",
+"duracion": 126,
+"nota": 3.9,
+"url": "https://www.themoviedb.org/movie/81471"
 }
 }
