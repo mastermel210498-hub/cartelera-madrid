@@ -31,3 +31,15 @@ def test_tabla_pelis_navidad():
     t = tabla_pelis_navidad(por_peli, pelis)
     assert "Scrooge" in t and "Dune" not in t and "martes 22" in t
     assert tabla_pelis_navidad({"d": por_peli["d"]}, pelis) == ""
+
+
+def test_pie_enlaces_de_zona_descriptivos():
+    from cartelera.sitio import pie
+    p = pie("../")
+    assert '>Madrid este</a>' in p and '>Corredor del Henares</a>' in p and '>Este</a>' not in p
+
+
+def test_portada_scripts_diferidos():
+    from pathlib import Path
+    h = Path("docs/index.html").read_text("utf-8")
+    assert 'leaflet.js" crossorigin="" defer>' in h and 'app.js?v=' in h and '" defer></script>\n</body>' in h

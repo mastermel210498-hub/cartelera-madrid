@@ -223,7 +223,12 @@ def otras_cadenas(idx: dict) -> list[tuple[str, str]]:
 
 def zonas_links(raiz: str) -> str:
     from .cines import ZONAS
-    return " · ".join(f'<a href="{raiz}zona/{z}/">{e(corto)}</a>' for z, (corto, _f, _b) in ZONAS.items())
+    # «Madrid este» y no «Este»: Lighthouse marca «Este» como texto de enlace no descriptivo
+    return " · ".join(f'<a href="{raiz}zona/{z}/">{e(zona_corta(z, corto))}</a>' for z, (corto, _f, _b) in ZONAS.items())
+
+
+def zona_corta(z: str, corto: str) -> str:
+    return corto if z == "henares" else f"Madrid {corto.lower()}"
 
 
 def aprox_cine(cid: str) -> str:
