@@ -9,6 +9,8 @@ Este producto usa la API de TMDB pero no está respaldado ni certificado por TMD
 - Sin token, no hace nada: la web funciona igual, sólo sin reparto/géneros.
 - No se guarda la sinopsis (`overview`): es texto de la distribuidora con derechos de autor
   (AdSense lo marcó el 14-dic-2026). La descripción de la ficha se redacta con datos (textos.py).
+- Plan B sin TMDB: variable FICHAS=wikidata (ver wikidata.py). Antes de activarlo, lanzar a mano el
+  workflow «Probar Wikidata», que empareja la cartelera real sin tocar la web.
 """
 
 from __future__ import annotations
@@ -45,7 +47,7 @@ FORZADOS: dict[str, int] = {
 }
 
 _COLAS = re.compile(
-    r"\s*(?:[-–:·]\s*)?(?:\(\s*)?(?:re|re-?estreno|reposici[oó]n|v\.?o\.?s\.?e\.?|vose|v\.?o\.?|"
+    r"\s*(?:[-–:·]\s*)?(?:\(\s*)?\b(?:re|re-?estreno|reposici[oó]n|v\.?o\.?s\.?e\.?|vose|v\.?o\.?|"
     r"versi[oó]n original(?: subtitulada)?|\d{1,2}[ºª]?\s*aniversario|(?<=\()(?:19|20)\d\d)(?:\s*\))?\s*$",
     re.I)
 
@@ -115,10 +117,17 @@ def ficha(det: dict) -> dict:
     return {k: v for k, v in out.items() if v not in (None, [], "")}
 
 
-def enriquecer(data_dir: Path, token: str | None = None, cliente=None) -> dict:
+def fuente_fichas() -> str:
+    """De dónde salen las fichas: "tmdb" (por defecto) o "wikidata" (variable FICHAS, ver wikidata.py)."""
+    return "wikidata" if (os.getenv("FICHAS") or "").strip().lower() == "wikidata" else "tmdb"
+
+
+def enriquecer(data_dir: Path, token: str | None = None, cliente=None, fuente: str | None = None,
+               cliente_wd=None) -> dict:
     """Completa docs/data/tmdb.json para las películas de index.json y mete el póster de
     TMDB en index.json (la app lo usa). Devuelve un pequeño resumen."""
-    token = token or os.getenv("TMDB_TOKEN") or ""
+    fuente = fuente or fuente_fichas()
+    token = "" if fuente == "wikidata" else (token or os.getenv("TMDB_TOKEN") or "")
     cache_f = data_dir / "tmdb.json"
     cache = json.loads(cache_f.read_text("utf-8")) if cache_f.exists() else {}
     for v in cache.values():  # fichas antiguas: fuera la sinopsis copiada de TMDB
@@ -177,6 +186,14 @@ def enriquecer(data_dir: Path, token: str | None = None, cliente=None) -> dict:
                 if fallos > 10:
                     log.warning("Demasiados fallos de TMDB, lo dejo para el siguiente run")
                     break
+    wd = {}
+    if fuente == "wikidata":
+        from . import wikidata
+        if cliente_wd is None:
+            import httpx
+
+            cliente_wd = httpx.Client(timeout=20, headers={"User-Agent": wikidata.UA, "accept": "application/json"})
+        wd = wikidata.completar(cache, idx["peliculas"], cliente_wd, hoy)
     cache_f.write_text(json.dumps(cache, ensure_ascii=False, indent=0), "utf-8")
 
     # Duplicados: slugs con el mismo id de TMDB → uno canónico (alias.json) en índice y sesiones
@@ -207,4 +224,5 @@ def enriquecer(data_dir: Path, token: str | None = None, cliente=None) -> dict:
     idx_f.write_text(json.dumps(idx, ensure_ascii=False, indent=1), "utf-8")
     con = sum(1 for p in idx["peliculas"] if (cache.get(p["id"]) or {}).get("id"))
     return {"tmdb_nuevos": nuevos, "tmdb_con_ficha": con, "peliculas": len(idx["peliculas"]),
-            "fallos": fallos, "token": bool(token), "fusionadas": fusionadas, "alias": len(alias)}
+            "fallos": fallos, "token": bool(token), "fusionadas": fusionadas, "alias": len(alias),
+            "fuente": fuente, **wd}

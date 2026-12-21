@@ -71,6 +71,7 @@ jobs:
           SITIO_CONTACTO: ${{ vars.SITIO_CONTACTO }}
           GOATCOUNTER: ${{ vars.GOATCOUNTER }}
           TMDB_TOKEN: ${{ secrets.TMDB_TOKEN }}
+          FICHAS: ${{ vars.FICHAS }}  # "wikidata" = plan B sin TMDB (ver src/cartelera/wikidata.py)
         run: |
           set -o pipefail
           CADENAS="${{ github.event.inputs.cadenas }}"
