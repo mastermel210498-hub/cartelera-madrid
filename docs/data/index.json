@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T15:46",
+ "generado": "2026-12-21T15:54",
  "dias": [
   "2026-12-21",
   "2026-12-22",
@@ -13,12 +13,12 @@
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 10,
-   "segundos": 1.2
+   "segundos": 1.0
   },
   "Callao": {
    "ok": true,
-   "sesiones": 19,
-   "segundos": 1.8
+   "sesiones": 17,
+   "segundos": 1.7
   },
   "Cineteca": {
    "ok": true,
@@ -28,68 +28,47 @@
   "Golem": {
    "ok": true,
    "sesiones": 49,
-   "segundos": 2.5
+   "segundos": 2.3
   },
   "Renoir": {
    "ok": true,
    "sesiones": 259,
-   "segundos": 4.0
+   "segundos": 3.4
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 9,
-   "segundos": 5.1
+   "segundos": 4.9
   },
   "MK2": {
    "ok": true,
-   "sesiones": 204,
-   "segundos": 7.3
+   "sesiones": 144,
+   "segundos": 5.2
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 72,
-   "segundos": 10.2
+   "segundos": 8.6
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 29,
-   "segundos": 14.4
+   "segundos": 13.4
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 79,
-   "segundos": 22.1
+   "segundos": 26.0
   },
   "Ocine": {
    "ok": true,
    "sesiones": 425,
-   "segundos": 101.4
+   "segundos": 101.5
   },
   "Capitol": {
    "ok": true,
    "sesiones": 20,
-   "segundos": 182.9
-  },
-  "Yelmo": {
-   "ok": true,
-   "sesiones": 1444,
-   "segundos": 123.0,
-   "no_ejecutada": true,
-   "reutilizadas": 1375
-  },
-  "Zoco": {
-   "ok": true,
-   "sesiones": 28,
-   "segundos": 1.1,
-   "no_ejecutada": true,
-   "reutilizadas": 27
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 87,
-   "segundos": 1.4,
-   "no_ejecutada": true,
-   "reutilizadas": 85
+   "segundos": 182.1
   },
   "Berlanga": {
    "ok": true,
@@ -103,7 +82,28 @@
    "sesiones": 2314,
    "segundos": 63.2,
    "no_ejecutada": true,
-   "reutilizadas": 2267
+   "reutilizadas": 2258
+  },
+  "Yelmo": {
+   "ok": true,
+   "sesiones": 1444,
+   "segundos": 123.0,
+   "no_ejecutada": true,
+   "reutilizadas": 1368
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 87,
+   "segundos": 1.4,
+   "no_ejecutada": true,
+   "reutilizadas": 85
+  },
+  "Zoco": {
+   "ok": true,
+   "sesiones": 28,
+   "segundos": 1.1,
+   "no_ejecutada": true,
+   "reutilizadas": 27
   }
  },
  "cines": [
@@ -146,16 +146,6 @@
    "web": "https://www.mk2palaciodehielo.es/es/cartelera",
    "zona": "este",
    "localidad": "Madrid (Hortaleza)"
-  },
-  {
-   "id": "mk2-cine-paz",
-   "nombre": "MK2 Cine Paz",
-   "cadena": "MK2",
-   "lat": 40.430995,
-   "lon": -3.702535,
-   "web": "https://www.cinepazmadrid.es/es/cartelera",
-   "zona": "centro",
-   "localidad": "Madrid (Chamberí)"
   },
   {
    "id": "verdi-madrid",
@@ -999,16 +989,6 @@
    ]
   },
   {
-   "id": "la-invasion-de-los-barbaros",
-   "titulo": "La invasión de los bárbaros",
-   "duracion": 117,
-   "generos": [
-    "Aventura",
-    "Drama",
-    "Historia"
-   ]
-  },
-  {
    "id": "la-invitacion",
    "titulo": "La invitación",
    "duracion": 106,
@@ -1363,8 +1343,8 @@
    "verificado": "2026-12-07"
   },
   "MK2": {
-   "ok": true,
-   "faltan": [],
+   "ok": null,
+   "error": "la página llegó sin ningún precio (¿bloqueo?)",
    "verificado": "2026-12-17"
   },
   "Callao": {
@@ -1373,8 +1353,8 @@
    "verificado": "2026-12-07"
   },
   "Zoco": {
-   "ok": true,
-   "faltan": [],
+   "ok": null,
+   "error": "la página llegó sin ningún precio (¿bloqueo?)",
    "verificado": "2026-12-17"
   },
   "Conde Duque": {
