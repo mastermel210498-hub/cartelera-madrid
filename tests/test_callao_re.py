@@ -51,6 +51,14 @@ def test_fichas_re_href_relativo_o_sin_www():
     ]
 
 
+def test_fichas_re_href_con_puerto_y_prefijo():
+    # Así llega la lista a GitHub Actions desde el 16-dic-2026
+    html = '<a href="http://www.reservaentradas.com:443/reservaentradas/sesiones/madrid/callao/ruega-por-nosotras/568/">x</a>'
+    assert callao.fichas_re(html) == [
+        ("https://www.reservaentradas.com/sesiones/madrid/callao/ruega-por-nosotras/568/", "ruega-por-nosotras"),
+    ]
+
+
 def test_resumen_html():
     r = callao.resumen_html("<html><head><title>CINES CALLAO</title></head><body><script>x</script>"
                             "<p>Menú</p><p>Sesiones</p><p>No hay sesiones disponibles</p></body></html>")
