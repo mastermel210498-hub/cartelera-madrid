@@ -67,6 +67,9 @@ BUSQ = {
 }
 
 
+NUEVOS: dict = {}  # búsquedas con srsort=create_timestamp_desc
+
+
 class Resp:
     def __init__(self, d):
         self.d = d
@@ -85,7 +88,8 @@ class Cliente:
     def get(self, url, params):
         self.llamadas.append(params)
         if params["action"] == "query":
-            return Resp({"query": {"search": [{"title": q} for q in BUSQ[params["srsearch"]][:params["srlimit"]]]}})
+            fuente = NUEVOS if params.get("srsort") else BUSQ
+            return Resp({"query": {"search": [{"title": q} for q in fuente.get(params["srsearch"], [])[:params["srlimit"]]]}})
         ids = params["ids"].split("|")
         if params["props"] == "labels":
             return Resp({"entities": {q: {"labels": {"es": {"value": NOMBRES[q]}}} if q in NOMBRES else {"missing": ""}
@@ -173,3 +177,25 @@ def test_probar_no_escribe(tmp_path):
     md = wd.probar(tmp_path, Cliente())
     assert "1 de 1 películas con ficha (con TMDB: 1)" in md and "Q138661308" in md and "| Comedia |" in md
     assert json.loads((tmp_path / "tmdb.json").read_text()) == {"oca": {"id": 1300610}}
+
+
+def test_recientes_y_director():
+    # «Hermanas» de 2026 solo sale ordenando por recientes; «Los que se quedan» de Payne (2025 aquí,
+    # dentro de la ventana) no vale porque la ficha de TMDB dice otro director
+    ENTS["Q141005281"] = ent("Hermanas", fechas=[("+2026-00-00T00:00:00Z", 9)], gen=["Q1"])
+    ENTS["Q112114745"] = ent("Los que se quedan", "The Holdovers", fechas=["+2025-11-10T00:00:00Z"], dirs=["Q20"])
+    NOMBRES["Q20"] = "Alexander Payne"
+    NUEVOS[f"Hermanas haswbstatement:{FILTRO}"] = ["Q141005281"]
+    BUSQ[f"Los que se quedan haswbstatement:{FILTRO}"] = ["Q112114745"]
+    BUSQ["haswbstatement:P4947=1556887"] = []
+    BUSQ["haswbstatement:P4947=1719517"] = []
+    cache = {"hermanas": {"id": 1556887, "director": ["Ione Hernández"]},
+             "los-que-se-quedan": {"id": 1719517, "director": ["Aldo M. V. Gallardo"]}}
+    wd.completar(cache, [{"id": "hermanas", "titulo": "Hermanas"},
+                         {"id": "los-que-se-quedan", "titulo": "Los que se quedan"}], Cliente(), HOY)
+    assert cache["hermanas"]["id"] == "Q141005281"  # sin director en Wikidata: no se puede comprobar, vale
+    assert "id" not in cache["los-que-se-quedan"]
+
+
+def test_epico_no_es_historia():
+    assert wd.generos(["cine épico", "cine de ciencia ficción"]) == ["Ciencia ficción"]

@@ -31,7 +31,7 @@ UA = "CarteleraMadrid/1.0 (https://carteleramadrid.es/sobre/)"
 # película, largometraje, película de animación, documental, proyecto cinematográfico (estrenos)
 CLASES_PELI = ("Q11424", "Q24869", "Q202866", "Q93204", "Q18011172")
 MINUTO = "http://www.wikidata.org/entity/Q7727"
-ANIOS_MAX = 3
+ANIOS_MAX = 2
 
 # Emparejamientos a mano (slug de cartelera → elemento de Wikidata)
 FORZADOS: dict[str, str] = {}
@@ -50,7 +50,7 @@ _GENEROS = [
     (r"suspens|thriller|espionaje", "Suspense"),
     (r"misterio", "Misterio"),
     (r"rom[aá]ntic|romance", "Romance"),
-    (r"hist[oó]ric|biogr[aá]fic|[eé]pico|b[ií]blic", "Historia"),
+    (r"hist[oó]ric|biogr[aá]fic|b[ií]blic", "Historia"),  # «épico» no: Dune o La Odisea no son históricas
     (r"b[eé]lic|guerra", "Bélica"),
     (r"musical|m[uú]sica", "Música"),
     (r"infantil|familiar", "Familia"),
@@ -159,9 +159,18 @@ def por_tmdb(cliente, tmdb_id: int | str) -> str | None:
     return ids[0] if ids else None
 
 
+def buscar_nuevos(cliente, texto: str, limite: int = 7) -> list[str]:
+    """Como buscar(), pero los elementos creados más recientemente primero: los estrenos del año
+    salen ahí aunque por relevancia queden por debajo de homónimas antiguas («Hermanas»)."""
+    d = _get(cliente, action="query", list="search", srsearch=texto, srlimit=limite, srprop="",
+             srsort="create_timestamp_desc")
+    return [x["title"] for x in (d.get("query") or {}).get("search", [])]
+
+
 def candidatos(cliente, titulo: str) -> list[str]:
     filtro = "|".join(f"P31={c}" for c in CLASES_PELI)
-    return buscar(cliente, f"{titulo} haswbstatement:{filtro}")
+    q = f"{titulo} haswbstatement:{filtro}"
+    return list(dict.fromkeys(buscar(cliente, q) + buscar_nuevos(cliente, q)))
 
 
 def _sin_coletilla(t: str) -> str:
@@ -170,13 +179,20 @@ def _sin_coletilla(t: str) -> str:
 
 
 def elegir_wd(titulo_original: str, consulta: str, ents: dict[str, dict], hoy: date,
-              anio_titulo: int | None) -> str | None:
-    """El mejor candidato con elegir() de tmdb.py, descartando homónimos antiguos (ver docstring)."""
-    from .tmdb import elegir
+              anio_titulo: int | None, directores: dict[str, list[str]] | None = None) -> str | None:
+    """El mejor candidato con elegir() de tmdb.py, descartando homónimos antiguos (ver docstring).
+    `directores` = {qid: [nombres]} cuando ya sabemos quién la dirige (ficha vieja de TMDB): si el
+    candidato tiene director en Wikidata y no coincide, se descarta («Los que se quedan» de 2026 no es
+    la de Alexander Payne)."""
+    from .tmdb import _norm, elegir
     reestreno = consulta.strip().lower() != (titulo_original or "").strip().lower()
+    esperados = {_norm(d) for d in (directores or {}).get("_", [])}
     res = []
     for qid, ent in ents.items():
         if not es_pelicula(ent):
+            continue
+        suyos = {_norm(d) for d in (directores or {}).get(qid, [])}
+        if esperados and suyos and not (esperados & suyos):
             continue
         f = estreno(ent) or ""
         if anio_titulo and f[:4] and abs(int(f[:4]) - anio_titulo) > 1:
@@ -217,7 +233,15 @@ def completar(cache: dict, peliculas: list[dict], cliente, hoy: date | None = No
                 qid = por_tmdb(cliente, c["id"])
             if not qid:
                 ids = candidatos(cliente, q)
-                qid = elegir_wd(p["titulo"], q, entidades(cliente, ids), hoy, anio(p["titulo"])) if ids else None
+                if ids:
+                    ents = entidades(cliente, ids)
+                    dirs = None
+                    if c.get("director") and c.get("fuente") != "wikidata":  # lo sabemos por TMDB: a comprobar
+                        refs = [d for e in ents.values() for d in _ids(e, "P57")]
+                        noms = entidades(cliente, refs, "labels") if refs else {}
+                        dirs = {"_": c["director"], **{k: [_etiqueta(noms.get(d)) or "" for d in _ids(e, "P57")]
+                                                       for k, e in ents.items()}}
+                    qid = elegir_wd(p["titulo"], q, ents, hoy, anio(p["titulo"]), dirs)
             if qid:
                 pend[p["id"]] = qid
             else:
