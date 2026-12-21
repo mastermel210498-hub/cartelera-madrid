@@ -32,6 +32,7 @@ from .guias import cines_por_zona, es_familiar, estrenos_destacados, markdown as
 from .guias import es_navidena, tabla_dias_navidad, tabla_infantil, tabla_pelis_navidad, tabla_rebajas
 from .guias import cargar as cargar_guias
 from . import carteles
+from .textos import especiales_cine, tabla_semana_cine
 from .textos import bloque_cercanos, descripcion_peli, intro_portada, resumen_cine, resumen_peli, resumen_zona
 
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
@@ -609,6 +610,8 @@ La vimos en cartelera por última vez el {e(fecha_larga(h['ultima']))}.</p>
 
     # ---- cines
     con_datos = {cid for cid in cines if por_cine.get(cid)}
+    esp_f = data / "especiales.json"
+    hist_esp = json.loads(esp_f.read_text("utf-8")) if esp_f.exists() else []
     for cid, cine in cines.items():
         porDia = por_cine.get(cid, {})
         zona = ZONAS.get(cine.get("zona", ""), ("", "Madrid", ""))[1]
@@ -621,6 +624,7 @@ La vimos en cartelera por última vez el {e(fecha_larga(h['ultima']))}.</p>
 <p class="meta">{e(cine['cadena'])} · {e(loc)}</p>
 <p>Consulta la cartelera y los horarios de {e(cine['nombre'])} directamente en
 <a href="{e(web)}" rel="noopener" target="_blank">la web de {e(cine['cadena'])} ↗</a>.</p>{aprox_cine(cid)}{promos_html(promos_de(cid, cine['cadena']))}
+{especiales_cine(cid, cine["nombre"], hist_esp, hoy)}
 {bloque_cercanos(cid, cines, "../../", con_datos)}
 <p>Más cines: <a href="../../zona/{e(cine.get('zona', ''))}/">cines en {e(zona)}</a>.</p></div></article>"""
             desc = f"Cartelera y horarios de {cine['nombre']} ({cine['cadena']}) en {loc}."
@@ -645,8 +649,10 @@ La vimos en cartelera por última vez el {e(fecha_larga(h['ultima']))}.</p>
             cuerpo = f"""{nav}<article class="card ficha"><div><h2>Cartelera de {e(cine['nombre'])}</h2>
 <p class="meta">{e(cine['cadena'])} · {e(loc)} · {npel} películas · <a href="{e(web)}" rel="noopener" target="_blank">web del cine ↗</a></p>
 {promos_html(promos_de(cid, cine['cadena']))}
+{tabla_semana_cine(porDia)}
 {''.join(bloques)}
 {resumen_cine(cid, cine, porDia, por_peli, pelis, tmdb)}
+{especiales_cine(cid, cine["nombre"], hist_esp, hoy)}
 {bloque_cercanos(cid, cines, "../../", con_datos)}
 <p>Más cines: <a href="../../zona/{e(cine.get('zona', ''))}/">cines en {e(zona)}</a>.</p></div></article>"""
             evs = [(x, pelis[pid], cine) for d in porDia.values() for pid, ss in d.items() for x in ss]

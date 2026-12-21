@@ -407,3 +407,55 @@ def resumen_zona(nombre: str, de_zona: list[dict], por_cine: dict, por_peli: dic
                        f"esta semana ({e(varios([pelis[p]['titulo'] for p in fam], 4))}). Horarios y duración en "
                        f'<a href="{raiz}cine-infantil/">cine para niños</a>.</p>')
     return f'<section class="resumen"><h3>Esta semana en {zona}</h3>{"".join(out)}</section>'
+
+
+# --------------------------------------------------------------------------- ficha de cine: extras
+_DIAS_CORTO = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"]
+
+
+def tabla_semana_cine(por_dia: dict[str, dict[str, list]]) -> str:
+    """«La semana de un vistazo»: por día, pases, primera y última sesión y la entrada más barata
+    (precio oficial, con la rebaja que la explica si la hay)."""
+    filas = []
+    for d in sorted(por_dia):
+        ses = [s for ss in por_dia[d].values() for s in ss]
+        if not ses:
+            continue
+        horas = sorted(s["t"][11:16] for s in ses)
+        ofic = [s for s in ses if s.get("pr") is not None and not s.get("pa")]
+        if ofic:
+            m = min(ofic, key=lambda s: s["pr"])
+            desde = _eur(m["pr"]) + (f' <small>({e(m["r"])})</small>' if m.get("r") else "")
+        else:
+            desde = "—"
+        filas.append(f"<tr><td>{_DIAS_CORTO[_wd(d)]} {int(d[8:])}</td><td>{len(ses)}</td>"
+                     f"<td>{horas[0]} – {horas[-1]}</td><td>{desde}</td></tr>")
+    if len(filas) < 2:
+        return ""
+    return ('<table class="datos-semana"><caption>La semana de un vistazo (precio: entrada general oficial más '
+            'barata del día)</caption><thead><tr><th>Día</th><th>Pases</th><th>Horario</th><th>Desde</th></tr>'
+            f'</thead><tbody>{"".join(filas)}</tbody></table>')
+
+
+def especiales_cine(cid: str, nombre: str, hist: list[dict], hoy: str, raiz: str = "../../") -> str:
+    """Lo que dice nuestro histórico de sesiones especiales (especiales.json) sobre este cine."""
+    from .especiales import CATEGORIAS, categorias
+    xs = [x for x in hist if x["c"] == cid]
+    pasadas = [x for x in xs if x["t"][:10] < hoy]
+    if not pasadas:
+        return ""
+    cats = Counter(cat for x in xs for cat in categorias(x["e"]))
+    enlaces = lista([f'<a href="{raiz}especiales/{c}/">{e(CATEGORIAS[c][0].lower())}</a> ({n})'
+                     for c, n in cats.most_common()])
+    etiquetas = Counter(t for x in xs for t in x["e"])
+    recientes, vistos = [], set()
+    for x in sorted(pasadas, key=lambda x: x["t"], reverse=True):
+        if x["n"] not in vistos:
+            vistos.add(x["n"])
+            recientes.append(e(x["n"]))
+        if len(recientes) == 4:
+            break
+    return (f'<h3>Sesiones especiales en {e(nombre)}</h3><p>Desde el {_fecha(pasadas[0]["t"][:10])} hemos visto '
+            f'{plural(len(pasadas), "sesión especial", "sesiones especiales")} en {e(nombre)}: {enlaces}. '
+            f'Lo que más programa: {e(lista([t for t, _ in etiquetas.most_common(3)]))}. '
+            f'Lo último: {lista(recientes)}.</p>')

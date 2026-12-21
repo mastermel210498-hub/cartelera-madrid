@@ -41,3 +41,18 @@ def test_jsonld_eventos():
     assert ev["@type"] == "ScreeningEvent" and ev["startDate"] == "2027-07-01T20:00:00+02:00"  # verano
     assert ev["location"]["address"]["addressLocality"] == "Alcobendas"
     assert ev["offers"]["price"] == 15.0 and ev["name"] == "Rieu (Concierto)"
+
+
+def test_extras_ficha_cine():
+    from cartelera.textos import especiales_cine, tabla_semana_cine
+    por_dia = {"2026-12-21": {"a": [{"t": "2026-12-21T16:00", "pr": 5.4, "r": "Día del espectador"},
+                                    {"t": "2026-12-21T22:10", "pr": 8.9}]},
+               "2026-12-22": {"a": [{"t": "2026-12-22T18:00", "pr": 9.5, "pa": 1}]}}
+    t = tabla_semana_cine(por_dia)
+    assert "Lunes 21" in t and "16:00 – 22:10" in t and "5,40 € <small>(Día del espectador)</small>" in t
+    assert "<td>—</td>" in t  # precio aproximado: no cuenta como oficial
+    h = [{"t": "2026-12-06T16:00", "c": "m", "p": "x", "n": "Tosca", "e": ["Ópera y zarzuela"]},
+         {"t": "2026-12-13T18:00", "c": "m", "p": "y", "n": "Coloquio X", "e": ["Coloquio"]}]
+    s = especiales_cine("m", "MK2", h, "2026-12-21")
+    assert "2 sesiones especiales" in s and 'especiales/opera-ballet/' in s and "Coloquio X" in s
+    assert especiales_cine("otro", "Otro", h, "2026-12-21") == ""
