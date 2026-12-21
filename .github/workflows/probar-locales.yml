@@ -1,0 +1,49 @@
+name: Probar cadenas locales
+# Prueba en seco: ¿funcionan desde GitHub Actions las cadenas que hoy se scrapean en local (SOLO_LOCAL)?
+# Escribe en una carpeta temporal y no publica ni guarda nada en el repo.
+on:
+  workflow_dispatch:
+    inputs:
+      cadenas:
+        description: "Cadenas a probar (coma)"
+        required: false
+        default: "cinesa,yelmo,verdi,berlanga,zoco"
+
+permissions:
+  contents: read
+
+jobs:
+  probar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12", cache: pip }
+      - name: Instalar
+        run: |
+          pip install -e ".[browser]"
+          python -m playwright install --with-deps chromium
+      - name: Desde dónde sale el runner
+        run: curl -s --max-time 10 https://ipinfo.io/json | python -c "import json,sys;d=json.load(sys.stdin);print(d.get('country'),d.get('region'),d.get('org'))" || true
+      - name: Scrapear en seco
+        env: { TZ: Europe/Madrid, PYTHONUNBUFFERED: "1" }
+        run: |
+          mkdir -p /tmp/prueba && cp -r docs/data/. /tmp/prueba/
+          python -m cartelera -c "${{ github.event.inputs.cadenas }}" -o /tmp/prueba --solo-datos 2>&1 | tee prueba.log || true
+      - name: Resumen
+        if: always()
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, collections
+          idx = json.load(open("/tmp/prueba/index.json"))
+          antes = json.load(open("docs/data/index.json"))["estado"]
+          print("## Cadenas locales desde GitHub Actions\n")
+          print("| Cadena | ¿OK? | Sesiones desde Actions | Sesiones hoy (desde XOBAC) | Nota |\n|---|---|---|---|---|")
+          for cad, e in sorted(idx["estado"].items()):
+              if e.get("no_ejecutada"):
+                  continue
+              print(f"| {cad} | {'sí' if e.get('ok') and not e.get('reutilizadas') else 'NO'} | {e.get('sesiones', 0)} | "
+                    f"{antes.get(cad, {}).get('sesiones', '?')} | {(e.get('error') or e.get('aviso') or '')[:120]} |")
+          PY
+          echo '```' >> "$GITHUB_STEP_SUMMARY"; tail -n 40 prueba.log >> "$GITHUB_STEP_SUMMARY"; echo '```' >> "$GITHUB_STEP_SUMMARY"
