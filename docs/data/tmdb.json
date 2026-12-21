@@ -6031,5 +6031,115 @@
 "duracion": 126,
 "nota": 3.9,
 "url": "https://www.themoviedb.org/movie/81471"
+},
+"cita-a-ciegas-una-experiencia-de-cine-sin-saber-que-vas-a-ver": {
+"no": "2026-12-21",
+"q": "CITA A CIEGAS: una experiencia de cine sin saber qué vas a ver"
+},
+"club-cine-y-literatura-proyeccion-y-coloquio-lolita-1997": {
+"no": "2026-12-21",
+"q": "CLUB CINE Y LITERATURA (proyección y coloquio). «Lolita»"
+},
+"concierto-de-fin-de-ano-en-directo-la-filarmonica-de-berlin-con-kirill-petrenko": {
+"no": "2026-12-21",
+"q": "Concierto de fin de año (en directo). La filarmónica de berlín con kirill petrenko"
+},
+"directoras-en-el-zoco-meritxell-colell-presenta-lejos-de-los-arboles": {
+"no": "2026-12-21",
+"q": "DIRECTORAS EN EL ZOCO. MERITXELL COLELL presenta: «Lejos de los árboles»"
+},
+"directores-en-el-zoco-joan-porcel-presenta-la-carn": {
+"no": "2026-12-21",
+"q": "DIRECTORES EN EL ZOCO. JOAN PORCEL presenta: «La carn»"
+},
+"evento-especial-sobre-periodismo-david-jimenez-ex-dtor-de-el-mundo-presenta-el-director": {
+"no": "2026-12-21",
+"q": "EVENTO ESPECIAL SOBRE PERIODISMO. DAVID JIMÉNEZ (ex-Dtor de «El Mundo») presenta: «El director»"
+},
+"iron-maiden-burning-ambition": {
+"id": 1642859,
+"titulo": "50 años de Iron Maiden",
+"original": "Iron Maiden: Burning Ambition",
+"generos": [
+"Documental",
+"Música"
+],
+"director": [
+"Malcolm Venville"
+],
+"reparto": [
+"Steve Harris",
+"Bruce Dickinson",
+"Nicko McBrain",
+"Adrian Smith",
+"Dave Murray",
+"Janick Gers"
+],
+"estreno": "2026-05-07",
+"duracion": 105,
+"nota": 8.6,
+"url": "https://www.themoviedb.org/movie/1642859"
+},
+"millennium-actress": {
+"id": 33320,
+"titulo": "Millennium Actress",
+"original": "千年女優",
+"generos": [
+"Animación",
+"Drama",
+"Romance"
+],
+"director": [
+"今敏"
+],
+"reparto": [
+"荘司美代子",
+"Mami Koyama",
+"Fumiko Orikasa",
+"Shōzō Iizuka",
+"Showko Tsuda",
+"Hirotaka Suzuoki"
+],
+"estreno": "2002-09-14",
+"duracion": 87,
+"nota": 7.9,
+"url": "https://www.themoviedb.org/movie/33320"
+},
+"sin-perdon": {
+"id": 33,
+"titulo": "Sin perdón",
+"original": "Unforgiven",
+"generos": [
+"Western"
+],
+"director": [
+"Clint Eastwood"
+],
+"reparto": [
+"Clint Eastwood",
+"Gene Hackman",
+"Morgan Freeman",
+"Jaimz Woolvett",
+"Richard Harris",
+"Saul Rubinek"
+],
+"estreno": "1992-08-07",
+"duracion": 131,
+"nota": 7.9,
+"url": "https://www.themoviedb.org/movie/33"
+},
+"venecia-infinitamente-vanguardista": {
+"id": 875405,
+"titulo": "Venecia: Infinitamente vanguardista",
+"original": "Venezia - Infinita avanguardia",
+"generos": [
+"Documental"
+],
+"director": [
+"Michele Mally"
+],
+"estreno": "2021-10-11",
+"duracion": 90,
+"url": "https://www.themoviedb.org/movie/875405"
 }
 }

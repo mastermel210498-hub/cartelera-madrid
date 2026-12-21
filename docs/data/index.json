@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T17:34",
+ "generado": "2026-12-21T17:59",
  "dias": [
   "2026-12-21",
   "2026-12-22",
@@ -13,7 +13,12 @@
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 15,
-   "segundos": 1.2
+   "segundos": 1.5
+  },
+  "Zoco": {
+   "ok": true,
+   "sesiones": 50,
+   "segundos": 1.8
   },
   "Cineteca": {
    "ok": true,
@@ -25,85 +30,74 @@
    "sesiones": 17,
    "segundos": 2.2
   },
+  "Berlanga": {
+   "ok": true,
+   "sesiones": 8,
+   "segundos": 2.2
+  },
   "Golem": {
    "ok": true,
    "sesiones": 49,
-   "segundos": 2.2
+   "segundos": 2.5
   },
   "Renoir": {
    "ok": true,
    "sesiones": 259,
-   "segundos": 3.7
+   "segundos": 3.5
   },
-  "MK2": {
+  "Verdi": {
    "ok": true,
-   "sesiones": 209,
-   "segundos": 4.6
+   "sesiones": 88,
+   "segundos": 4.0
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 4.6
+   "segundos": 5.7
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 68,
-   "segundos": 9.0
+   "segundos": 8.7
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 208,
+   "segundos": 8.8
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 40,
-   "segundos": 14.8
+   "segundos": 14.5
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 79,
-   "segundos": 31.0
+   "segundos": 19.8
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 508,
-   "segundos": 108.0
+   "sesiones": 551,
+   "segundos": 107.4
   },
   "Capitol": {
    "ok": true,
    "sesiones": 31,
-   "segundos": 184.4
-  },
-  "Berlanga": {
-   "ok": true,
-   "sesiones": 4,
-   "segundos": 0.6,
-   "no_ejecutada": true,
-   "reutilizadas": 4
-  },
-  "Cinesa": {
-   "ok": true,
-   "sesiones": 2247,
-   "segundos": 63.1,
-   "no_ejecutada": true,
-   "reutilizadas": 2215
-  },
-  "Zoco": {
-   "ok": true,
-   "sesiones": 37,
-   "segundos": 5.0,
-   "no_ejecutada": true,
-   "reutilizadas": 32
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 81,
-   "segundos": 2.1,
-   "no_ejecutada": true,
-   "reutilizadas": 80
+   "segundos": 182.3
   },
   "Yelmo": {
    "ok": true,
    "sesiones": 1315,
    "segundos": 110.7,
    "no_ejecutada": true,
-   "reutilizadas": 1281
+   "reutilizadas": 1274
+  },
+  "Cinesa": {
+   "ok": true,
+   "sesiones": 2247,
+   "segundos": 63.1,
+   "no_ejecutada": true,
+   "reutilizadas": 2199
   }
  },
  "cines": [
@@ -705,7 +699,7 @@
   {
    "id": "cartas-de-estado",
    "titulo": "Cartas de estado",
-   "duracion": 128,
+   "duracion": 127,
    "generos": [
     "Drama"
    ]
@@ -784,7 +778,7 @@
   {
    "id": "desmadre-en-la-granja",
    "titulo": "Desmadre en la granja",
-   "duracion": 96,
+   "duracion": 95,
    "generos": [
     "Animación",
     "Comedia",
