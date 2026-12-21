@@ -138,6 +138,10 @@ def enriquecer(data_dir: Path, token: str | None = None, cliente=None, fuente: s
     idx = json.loads(idx_f.read_text("utf-8"))
     hoy = date.today()
     nuevos = fallos = 0
+    # Películas que solo tienen preventa (aún no en la semana): también se buscan, para su ficha
+    pre_f = data_dir / "preventa.json"
+    pre = json.loads(pre_f.read_text("utf-8")).get("peliculas", []) if pre_f.exists() else []
+    a_buscar = idx["peliculas"] + [p for p in pre if p["id"] not in {x["id"] for x in idx["peliculas"]}]
 
     if token:
         if cliente is None:
@@ -147,7 +151,7 @@ def enriquecer(data_dir: Path, token: str | None = None, cliente=None, fuente: s
                 base_url=API, timeout=20,
                 headers={"Authorization": f"Bearer {token}", "accept": "application/json"},
             )
-        for p in idx["peliculas"]:
+        for p in a_buscar:
             c = cache.get(p["id"])
             q = consulta(p["titulo"])
             forzado = FORZADOS.get(p["id"])
@@ -193,7 +197,7 @@ def enriquecer(data_dir: Path, token: str | None = None, cliente=None, fuente: s
             import httpx
 
             cliente_wd = httpx.Client(timeout=20, headers={"User-Agent": wikidata.UA, "accept": "application/json"})
-        wd = wikidata.completar(cache, idx["peliculas"], cliente_wd, hoy)
+        wd = wikidata.completar(cache, a_buscar, cliente_wd, hoy)
     cache_f.write_text(json.dumps(cache, ensure_ascii=False, indent=0), "utf-8")
 
     # Duplicados: slugs con el mismo id de TMDB → uno canónico (alias.json) en índice y sesiones

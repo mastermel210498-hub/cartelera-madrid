@@ -207,7 +207,7 @@ def pie(raiz: str) -> str:
 <nav><a href="{raiz}">Cartelera</a> · <a href="{raiz}vose/">Cine en VOSE</a> ·
 <a href="{raiz}especiales/">Sesiones especiales</a> · <a href="{raiz}cine-barato/">Cine barato</a> ·
 <a href="{raiz}estrenos/">Estrenos</a> · <a href="{raiz}cine-infantil/">Cine para niños</a> ·
-<a href="{raiz}festivos/">Cine en festivos</a> · <a href="{raiz}fin-de-semana/">Este fin de semana</a> · <a href="{raiz}ranking/">Ranking mensual</a> · <a href="{raiz}navidad/">Cine en Navidad</a> · <a href="{raiz}cines/">Todos los cines</a> ·
+<a href="{raiz}festivos/">Cine en festivos</a> · <a href="{raiz}fin-de-semana/">Este fin de semana</a> · <a href="{raiz}proximos-estrenos/">Próximos estrenos</a> · <a href="{raiz}ranking/">Ranking mensual</a> · <a href="{raiz}navidad/">Cine en Navidad</a> · <a href="{raiz}cines/">Todos los cines</a> ·
 <a href="{raiz}sobre/">Sobre el proyecto</a> ·
 <a href="{raiz}aviso-legal/">Aviso legal</a> · <a href="{raiz}privacidad/">Privacidad</a> ·
 <a href="{raiz}cookies/">Cookies</a></nav>
@@ -275,6 +275,81 @@ def promos_html(promos, h: str = "h3") -> str:
 
 def precio_txt(x: float) -> str:
     return "Gratis" if x == 0 else f"{x:.2f}".replace(".", ",").replace(",00", "") + " €"
+
+
+def proximos_paginas(c, docs, data, cines, tmdb, por_peli, hoy, noindex: set) -> list[str]:
+    """Con preventa.json (sesiones a la venta más allá de la semana): la página /proximos-estrenos/ y una
+    ficha para cada película que aún no tiene pases esta semana. Devuelve las URL indexables."""
+    f = data / "preventa.json"
+    if not f.exists():
+        return []
+    pre = json.loads(f.read_text("utf-8"))
+    titulos = {p["id"]: p["titulo"] for p in pre.get("peliculas", [])}
+    ses = [s for s in pre.get("sesiones", []) if s["p"] in titulos and s["p"] not in por_peli
+           and s["c"] in cines and s["t"][:10] > hoy]
+    if not ses:
+        return []
+    por_p: dict[str, list[dict]] = defaultdict(list)
+    for s in ses:
+        por_p[s["p"]].append(s)
+    urls = []
+    filas = []
+    for pid, ss in sorted(por_p.items(), key=lambda kv: (min(x["t"] for x in kv[1]), titulos[kv[0]].lower())):
+        ss.sort(key=lambda x: x["t"])
+        primero = ss[0]["t"][:10]
+        cines_p = sorted({x["c"] for x in ss}, key=lambda cid: cines[cid]["nombre"])
+        t = tmdb.get(pid) or {}
+        indexar = bool(t.get("id")) and len(ss) >= 3
+        nav, bc = migas(c, [("Próximos estrenos", "proximos-estrenos/"), (titulos[pid], f"pelicula/{pid}/")], "../../")
+        grupos = []
+        for cid in cines_p:
+            de_c = [x for x in ss if x["c"] == cid]
+            dias_c = sorted({x["t"][:10] for x in de_c})[:2]
+            grupos.append(f'<div class="grupo"><div class="quien"><a href="../../cine/{e(cid)}/">{e(cines[cid]["nombre"])}</a>'
+                          f'<small>{e(", ".join(fecha_larga(d) for d in dias_c))}</small></div>'
+                          f'<div class="pases">{pases_html([x for x in de_c if x["t"][:10] in dias_c])}</div></div>')
+        datos = " · ".join(x for x in [", ".join(t.get("director", [])[:1]) and f"De {', '.join(t['director'][:2])}",
+                                       ", ".join(t.get("generos", [])[:2]),
+                                       f"{t['duracion']} min" if t.get("duracion") else ""] if x)
+        cuerpo = f"""{nav}<article class="card ficha"><div>
+<h2>{e(titulos[pid])}: estreno y preventa en Madrid</h2>
+<p class="meta">{e(datos)}</p>
+<p>Todavía no se proyecta esta semana, pero ya hay entradas a la venta: el primer pase que hemos encontrado es el
+<strong>{e(fecha_larga(primero))}</strong>, y {len(cines_p)} cine{"s" if len(cines_p) != 1 else ""} de Madrid
+{"tienen" if len(cines_p) != 1 else "tiene"} sesiones en preventa ({len(ss)} pases publicados hasta ahora). Abajo, los
+primeros pases de cada cine; cada hora enlaza a la compra.</p>
+{"".join(grupos)}
+<p>Cuando empiece a proyectarse, aquí tendrás todos los horarios de la semana. Más películas a punto de llegar en
+<a href="../../proximos-estrenos/">próximos estrenos</a>.</p></div></article>"""
+        out = docs / "pelicula" / pid
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "index.html").write_text(
+            pagina(c, f"{titulos[pid]}: estreno y entradas en preventa en Madrid | Cartelera Madrid",
+                   f"{titulos[pid]} en Madrid: estreno el {fecha_larga(primero)}, entradas ya a la venta en "
+                   f"{len(cines_p)} cine{'s' if len(cines_p) != 1 else ''}. Primeros pases y enlace de compra.",
+                   cuerpo, f"pelicula/{pid}/", [bc], anuncios=indexar, indexar=indexar), "utf-8")
+        if indexar:
+            urls.append(f"pelicula/{pid}/")
+            noindex.discard(f"pelicula/{pid}/")
+        else:
+            noindex.add(f"pelicula/{pid}/")
+        nombres = ", ".join(cines[x]["nombre"] for x in cines_p[:3]) + ("…" if len(cines_p) > 3 else "")
+        filas.append(f'<tr><td><a href="../pelicula/{e(pid)}/">{e(titulos[pid])}</a><br><small>{e(nombres)}</small></td>'
+                     f'<td>{e(fecha_larga(primero))}</td><td>{len(cines_p)}</td></tr>')
+    cuerpo = f"""<article class="card ficha"><div><h2>Próximos estrenos de cine en Madrid</h2>
+<p>Películas que todavía no se proyectan esta semana, pero cuyas entradas ya están a la venta en algún cine de
+Madrid. La fecha es la del primer pase que hemos encontrado en la venta de los cines que seguimos: puede que
+otros cines la estrenen antes o después. Se actualiza varias veces al día.</p>
+<table class="datos-semana"><caption>Películas en preventa ({len(filas)})</caption><thead><tr><th>Película</th>
+<th>Primer pase</th><th>Cines</th></tr></thead><tbody>{"".join(filas)}</tbody></table>
+<p>Lo que ya se proyecta esta semana está en <a href="../estrenos/">estrenos de la semana</a>.</p></div></article>"""
+    out = docs / "proximos-estrenos"
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "index.html").write_text(
+        pagina(c, "Próximos estrenos de cine en Madrid: entradas ya a la venta | Cartelera Madrid",
+               f"{len(filas)} películas con entradas en preventa en cines de Madrid: fecha del primer pase, cines "
+               f"y enlace de compra.", cuerpo, "proximos-estrenos/", raiz="../"), "utf-8")
+    return ["proximos-estrenos/", *urls]
 
 
 def ranking_paginas(c, docs, data, por_peli, pelis, hoy, existentes) -> list[str]:
@@ -641,6 +716,9 @@ La vimos en cartelera por última vez el {e(fecha_larga(h['ultima']))}.</p>
                    f"{fecha_larga(h['ultima'])}.", cuerpo, f"pelicula/{pid}/", [bc], anuncios=False,
                    indexar=False), "utf-8")
         noindex.add(f"pelicula/{pid}/")
+
+    # ---- preventa: /proximos-estrenos/ y fichas de películas que aún no están en la semana
+    urls += proximos_paginas(c, docs, data, cines, tmdb, por_peli, hoy, noindex)
 
     # ---- cines
     con_datos = {cid for cid in cines if por_cine.get(cid)}

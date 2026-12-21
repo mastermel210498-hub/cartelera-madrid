@@ -150,9 +150,10 @@ class Ocine(Scraper):
                     fechas = await page.eval_on_selector_all(
                         "option.date-option", "els => els.map(e => e.value)"
                     )
+                    validas = set(ctx.con_preventa([date.fromisoformat(f[:10]) for f in fechas]))
                     for f in fechas:
                         d = date.fromisoformat(f[:10])
-                        if not ctx.en_rango(d):
+                        if d not in validas:
                             continue
                         await page.select_option("select:has(option.date-option)", f)
                         await page.wait_for_timeout(700)

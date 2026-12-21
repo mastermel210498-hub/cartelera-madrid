@@ -170,9 +170,10 @@ class Yelmo(Scraper):
                 ".mf-schedules-date-item", "els => els.map(e => [e.id, e.innerText])"
             )
             primero = True
+            validas = set(ctx.con_preventa([d for _, t in chips if (d := fecha_chip(t, ctx.hoy))]))
             for chip_id, texto in chips:
                 d = fecha_chip(texto, ctx.hoy)
-                if not d or not ctx.en_rango(d):
+                if not d or d not in validas:
                     continue
                 try:
                     if not (primero and chip_id == "date-item-0"):  # "Hoy" ya viene marcado
