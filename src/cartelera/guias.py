@@ -243,3 +243,79 @@ def proximos_festivos(desde: str, dias_cartelera: list[str], n: int = 10, raiz: 
     return ('<table class="datos-semana"><caption>Próximos festivos en Madrid</caption>'
             '<thead><tr><th>Día</th><th>Ámbito</th><th>Horarios</th></tr></thead>'
             f'<tbody>{"".join(tr)}</tbody></table>')
+
+
+# --------------------------------------------------------------------------- Navidad y Reyes
+# Películas «de Navidad» = las que lo dicen en el título (o clásicos navideños conocidos). No hay género
+# «Navidad» en TMDB ni en las cadenas, así que se decide solo por el título, sin adivinar.
+NAVIDAD_RE = re.compile(
+    r"navidad|navideñ|christmas|nochebuena|nochevieja|pap[aá] noel|santa claus|reyes magos|\bbel[eé]n\b|"
+    r"scrooge|grinch|turr[oó]n|qu[eé] bello es vivir|noche de paz|cascanueces|polar express|love actually|"
+    r"\bthe holiday\b|solo en casa|nacimiento de cristo|\belfo\b", re.I)
+_MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
+          "octubre", "noviembre", "diciembre"]
+
+
+def es_navidena(titulo: str) -> bool:
+    return bool(NAVIDAD_RE.search(titulo or ""))
+
+
+def fechas_navidad(hoy: str) -> list[tuple[date, str]]:
+    """Días clave de la temporada en curso (la de diciembre de este año, o la que empezó el año pasado)."""
+    h = date.fromisoformat(hoy)
+    y = h.year if h.month >= 7 else h.year - 1
+    return [(date(y, 12, 24), "Nochebuena"), (date(y, 12, 25), "Navidad"), (date(y, 12, 31), "Nochevieja"),
+            (date(y + 1, 1, 1), "Año Nuevo"), (date(y + 1, 1, 5), "Noche de Reyes"), (date(y + 1, 1, 6), "Reyes")]
+
+
+def tabla_dias_navidad(hoy: str, por_peli: dict, raiz: str = "../") -> str:
+    """Para cada día clave: cines con sesiones, pases, primer y último pase (con lo publicado hasta ahora)."""
+    from .festivos import es_festivo, es_vispera
+    por_dia: dict[str, list[tuple[str, str]]] = defaultdict(list)
+    for pd in por_peli.values():
+        for d, por_c in pd.items():
+            for cid, ss in por_c.items():
+                por_dia[d] += [(cid, s["t"]) for s in ss]
+    filas = []
+    for d, nombre in fechas_navidad(hoy):
+        iso = d.isoformat()
+        if iso < hoy:
+            continue
+        tipo = "festivo" if es_festivo(d) else "víspera de festivo" if es_vispera(d) else "laborable"
+        fecha = f"{nombre}<br><small>{DIAS_SING[d.weekday()]} {d.day} de {_MESES[d.month - 1]} · {tipo}</small>"
+        ses = por_dia.get(iso)
+        if ses:
+            ts = sorted(t[11:16] for _, t in ses)
+            dia = f'<a href="{raiz}#dia={iso}">{fecha}</a>'
+            celdas = f"<td>{len({c for c, _ in ses})}</td><td>{len(ses)}</td><td>{ts[0]} – {ts[-1]}</td>"
+        else:
+            dia = fecha
+            celdas = '<td colspan="3">aún no publicados</td>'
+        filas.append(f"<tr><td>{dia}</td>{celdas}</tr>")
+    if not filas:
+        return ""
+    return ('<table class="datos-semana"><caption>Días clave de Navidad y Reyes en los cines de Madrid '
+            '(con los horarios publicados hasta hoy)</caption><thead><tr><th>Día</th><th>Cines</th>'
+            '<th>Pases</th><th>Primer – último pase</th></tr></thead>'
+            f'<tbody>{"".join(filas)}</tbody></table>')
+
+
+def tabla_pelis_navidad(por_peli: dict, pelis: dict, raiz: str = "../") -> str:
+    """Películas navideñas (por el título) en cartelera esta semana."""
+    filas = []
+    for pid, pd in por_peli.items():
+        if not es_navidena(pelis[pid]["titulo"]):
+            continue
+        ses = [(cid, s) for d in pd.values() for cid, ss in d.items() for s in ss]
+        vose = sum(1 for _, s in ses if s.get("v") in ("VOSE", "VO"))
+        dias = sorted(pd)
+        filas.append((-len(ses), pelis[pid]["titulo"], pid, len({c for c, _ in ses}), len(ses), vose,
+                      f"{DIAS_SING[_wd(dias[0])]} {int(dias[0][8:])}" if dias else "—"))
+    if not filas:
+        return ""
+    filas.sort()
+    tr = "".join(f'<tr><td><a href="{raiz}pelicula/{e(pid)}/">{e(tit)}</a></td><td>{nc}</td><td>{ns}</td>'
+                 f'<td>{nv or "—"}</td><td>{e(pd)}</td></tr>' for _, tit, pid, nc, ns, nv, pd in filas)
+    return ('<table class="datos-semana"><caption>Películas navideñas en cartelera esta semana</caption>'
+            '<thead><tr><th>Película</th><th>Cines</th><th>Pases</th><th>En VOSE/VO</th><th>Primer día</th></tr></thead>'
+            f"<tbody>{tr}</tbody></table>")
