@@ -4171,7 +4171,7 @@
 "url": "https://www.themoviedb.org/movie/8348"
 },
 "vuela-con-ellas": {
-"no": "2026-12-18",
+"no": "2026-12-21",
 "q": "Vuela con ellas"
 },
 "que-es-el-cine-3-capitulos": {
@@ -4488,15 +4488,15 @@
 "q": "Vengadores: Doomsday +Debatazo"
 },
 "cortos-tai-1": {
-"no": "2026-12-18",
+"no": "2026-12-21",
 "q": "Cortos TAI 1"
 },
 "cortos-tai-2": {
-"no": "2026-12-18",
+"no": "2026-12-21",
 "q": "Cortos TAI 2"
 },
 "cortos-tai-3": {
-"no": "2026-12-18",
+"no": "2026-12-21",
 "q": "Cortos TAI 3"
 },
 "los-que-se-quedan": {
@@ -4522,7 +4522,7 @@
 "url": "https://www.themoviedb.org/movie/1719517"
 },
 "palestina-en-pantalla-no-other-land": {
-"no": "2026-12-18",
+"no": "2026-12-21",
 "q": "Palestina en pantalla: No Other Land"
 },
 "talento-para-matar": {
@@ -4551,7 +4551,7 @@
 "url": "https://www.themoviedb.org/movie/1084409"
 },
 "ciclo-de-arte-ester-arconada-presenta-tiziano-el-imperio-del-color": {
-"no": "2026-12-18",
+"no": "2026-12-21",
 "q": "CICLO DE ARTE. ESTER ARCONADA presenta: «Tiziano, el imperio del color»"
 },
 "dune-parte-3": {
@@ -4991,7 +4991,7 @@
 "q": "Divinas palabras con coloquio"
 },
 "go-funeral": {
-"no": "2026-12-18",
+"no": "2026-12-21",
 "q": "Go! Funeral"
 },
 "tadeo-jones-y-la-lampara-maravillosa": {
@@ -5214,5 +5214,110 @@
 "volver-a-sonar-la-historia-interminable": {
 "no": "2026-12-20",
 "q": "Volver a soñar: La historia interminable"
+},
+"dentro-del-laberinto": {
+"id": 13597,
+"titulo": "Dentro del laberinto",
+"original": "Labyrinth",
+"generos": [
+"Aventura",
+"Familia",
+"Fantasía"
+],
+"director": [
+"Jim Henson"
+],
+"reparto": [
+"David Bowie",
+"Jennifer Connelly",
+"Toby Froud",
+"Shelley Thompson",
+"Christopher Malcolm",
+"Brian Henson"
+],
+"estreno": "1986-06-27",
+"duracion": 101,
+"nota": 7.3,
+"url": "https://www.themoviedb.org/movie/13597"
+},
+"domingo-de-clasicos-que-bello-es-vivir": {
+"no": "2026-12-21",
+"q": "Domingo de clásicos: ¡Qué bello es vivir!"
+},
+"la-lectora": {
+"id": 364733,
+"titulo": "La lectora",
+"original": "Blind",
+"generos": [
+"Drama",
+"Romance"
+],
+"director": [
+"Michael Mailer"
+],
+"reparto": [
+"Alec Baldwin",
+"Demi Moore",
+"Steven Prescod",
+"Eden Epstein",
+"Dylan McDermott",
+"James McCaffrey"
+],
+"estreno": "2017-07-14",
+"duracion": 105,
+"nota": 6.1,
+"url": "https://www.themoviedb.org/movie/364733"
+},
+"libertarias": {
+"id": 58097,
+"titulo": "Libertarias",
+"original": "Libertarias",
+"generos": [
+"Bélica",
+"Drama",
+"Historia"
+],
+"director": [
+"Vicente Aranda"
+],
+"reparto": [
+"Ana Belén",
+"Victoria Abril",
+"Ariadna Gil",
+"Blanca Apilánez",
+"Laura Mañá",
+"Loles León"
+],
+"estreno": "1996-04-19",
+"duracion": 124,
+"nota": 6.5,
+"url": "https://www.themoviedb.org/movie/58097"
+},
+"oca": {
+"id": 1300610,
+"titulo": "Oca",
+"original": "Oca",
+"generos": [
+"Comedia",
+"Drama"
+],
+"director": [
+"Karla Badillo"
+],
+"reparto": [
+"Natalia Solián",
+"Cecilia Suárez",
+"Cristel Guadalupe",
+"Leonardo Ortizgris",
+"Gerardo Trejoluna",
+"Raúl Briones"
+],
+"estreno": "2026-12-25",
+"duracion": 109,
+"url": "https://www.themoviedb.org/movie/1300610"
+},
+"turron-en-apuros": {
+"no": "2026-12-21",
+"q": "Turrón en apuros"
 }
 }

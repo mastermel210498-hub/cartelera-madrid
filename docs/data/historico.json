@@ -36,7 +36,7 @@
 "sentido-y-sensibilidad": {
 "primera": "2026-11-16",
 "titulo": "Sentido y sensibilidad",
-"ultima": "2026-12-22"
+"ultima": "2026-12-21"
 },
 "el-precio-de-la-red": {
 "primera": "2026-11-16",
@@ -263,7 +263,7 @@
 "club-kid": {
 "primera": "2026-11-18",
 "titulo": "Club kid",
-"ultima": "2026-12-25"
+"ultima": "2026-12-27"
 },
 "el-extranjero": {
 "primera": "2026-11-19",
@@ -404,7 +404,7 @@
 "fatherland": {
 "primera": "2026-11-25",
 "titulo": "Fatherland",
-"ultima": "2026-12-26"
+"ultima": "2026-12-27"
 },
 "con-la-muerte-en-los-talones": {
 "primera": "2026-11-26",
@@ -415,7 +415,7 @@
 "puedes-verlo-todo": {
 "primera": "2026-11-26",
 "titulo": "Puedes verlo todo",
-"ultima": "2026-12-26"
+"ultima": "2026-12-27"
 },
 "el-maquinista-de-la-general-con-musica-en-directo": {
 "primera": "2026-11-26",
@@ -1462,12 +1462,12 @@
 "dune-parte-tres": {
 "primera": "2026-12-15",
 "titulo": "Dune: Parte tres",
-"ultima": "2026-12-26"
+"ultima": "2026-12-27"
 },
 "sucedera-esta-noche": {
 "primera": "2026-12-15",
 "titulo": "Sucederá esta noche",
-"ultima": "2026-12-26"
+"ultima": "2026-12-27"
 },
 "que-bello-es-vivir": {
 "primera": "2026-12-15",
@@ -1721,7 +1721,7 @@
 "vengadores-doomsday": {
 "primera": "2026-12-17",
 "titulo": "Vengadores: Doomsday",
-"ultima": "2026-12-26"
+"ultima": "2026-12-27"
 },
 "la-noche-mas-larga": {
 "primera": "2026-12-17",
@@ -1746,7 +1746,7 @@
 "un-botin-de-500-000-dolares": {
 "primera": "2026-12-18",
 "titulo": "Un botín de 500.000 dólares",
-"ultima": "2026-12-18"
+"ultima": "2026-12-27"
 },
 "aurora-de-esperanza": {
 "primera": "2026-12-18",
@@ -1978,7 +1978,7 @@
 "la-gran-familia": {
 "primera": "2026-12-22",
 "titulo": "La gran familia",
-"ultima": "2026-12-25"
+"ultima": "2026-12-27"
 },
 "sesion-de-cortometrajes-el-dia-mas-corto-2026": {
 "primera": "2026-12-22",
@@ -2032,13 +2032,13 @@
 },
 "jumanji-mundo-abierto": {
 "primera": "2026-12-25",
-"titulo": "Jumanji: Mundo Abierto",
-"ultima": "2026-12-26"
+"titulo": "Jumanji: Mundo abierto",
+"ultima": "2026-12-27"
 },
 "ano-cero-el-nacimiento-de-cristo": {
 "primera": "2026-12-25",
 "titulo": "Año cero: el nacimiento de Cristo",
-"ultima": "2026-12-26"
+"ultima": "2026-12-27"
 },
 "volver-a-sonar-la-historia-interminable": {
 "primera": "2026-12-26",
@@ -2064,5 +2064,35 @@
 "primera": "2026-12-26",
 "titulo": "El seductor",
 "ultima": "2026-12-26"
+},
+"domingo-de-clasicos-que-bello-es-vivir": {
+"primera": "2026-12-27",
+"titulo": "Domingo de clásicos: ¡Qué bello es vivir!",
+"ultima": "2026-12-27"
+},
+"turron-en-apuros": {
+"primera": "2026-12-27",
+"titulo": "Turrón en apuros",
+"ultima": "2026-12-27"
+},
+"libertarias": {
+"primera": "2026-12-27",
+"titulo": "Libertarias",
+"ultima": "2026-12-27"
+},
+"dentro-del-laberinto": {
+"primera": "2026-12-27",
+"titulo": "Dentro del laberinto",
+"ultima": "2026-12-27"
+},
+"la-lectora": {
+"primera": "2026-12-27",
+"titulo": "La lectora",
+"ultima": "2026-12-27"
+},
+"oca": {
+"primera": "2026-12-27",
+"titulo": "Oca",
+"ultima": "2026-12-27"
 }
 }
