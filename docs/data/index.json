@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T15:20",
+ "generado": "2026-12-21T15:46",
  "dias": [
   "2026-12-21",
   "2026-12-22",
@@ -13,7 +13,7 @@
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 10,
-   "segundos": 1.4
+   "segundos": 1.2
   },
   "Callao": {
    "ok": true,
@@ -23,66 +23,59 @@
   "Cineteca": {
    "ok": true,
    "sesiones": 7,
-   "segundos": 2.3
+   "segundos": 2.1
   },
   "Golem": {
    "ok": true,
    "sesiones": 49,
-   "segundos": 3.8
+   "segundos": 2.5
   },
   "Renoir": {
    "ok": true,
    "sesiones": 259,
-   "segundos": 3.8
+   "segundos": 4.0
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 9,
-   "segundos": 4.9
+   "segundos": 5.1
   },
   "MK2": {
    "ok": true,
    "sesiones": 204,
-   "segundos": 5.3
+   "segundos": 7.3
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 72,
-   "segundos": 10.5
+   "segundos": 10.2
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 29,
-   "segundos": 14.9
+   "segundos": 14.4
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 79,
-   "segundos": 33.4
+   "segundos": 22.1
+  },
+  "Ocine": {
+   "ok": true,
+   "sesiones": 425,
+   "segundos": 101.4
   },
   "Capitol": {
    "ok": true,
    "sesiones": 20,
-   "segundos": 183.0
-  },
-  "Ocine": {
-   "ok": true,
-   "sesiones": 247,
-   "segundos": 508.2
+   "segundos": 182.9
   },
   "Yelmo": {
    "ok": true,
    "sesiones": 1444,
    "segundos": 123.0,
    "no_ejecutada": true,
-   "reutilizadas": 1397
-  },
-  "Cinesa": {
-   "ok": true,
-   "sesiones": 2314,
-   "segundos": 63.2,
-   "no_ejecutada": true,
-   "reutilizadas": 2302
+   "reutilizadas": 1375
   },
   "Zoco": {
    "ok": true,
@@ -104,6 +97,13 @@
    "segundos": 1.2,
    "no_ejecutada": true,
    "reutilizadas": 4
+  },
+  "Cinesa": {
+   "ok": true,
+   "sesiones": 2314,
+   "segundos": 63.2,
+   "no_ejecutada": true,
+   "reutilizadas": 2267
   }
  },
  "cines": [
@@ -1192,6 +1192,16 @@
    ]
   },
   {
+   "id": "resident-evil",
+   "titulo": "Resident Evil",
+   "duracion": 94,
+   "generos": [
+    "Terror",
+    "Ciencia ficción",
+    "Aventura"
+   ]
+  },
+  {
    "id": "romancero-marroqui",
    "titulo": "Romancero marroquí",
    "duracion": 103,
@@ -1227,7 +1237,7 @@
   },
   {
    "id": "scrooge-y-los-fantasmas-de-la-navidad",
-   "titulo": "Scrooge y los fantasmas de la Navidad",
+   "titulo": "Scrooge y los fantasmas de la navidad",
    "duracion": 115,
    "generos": [
     "Fantasía",

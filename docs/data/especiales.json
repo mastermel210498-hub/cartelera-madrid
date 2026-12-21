@@ -904,7 +904,7 @@
 {
 "t": "2026-12-18T19:30",
 "c": "sala-berlanga",
-"p": "divinas-palabras-con-coloquio",
+"p": "divinas-palabras",
 "e": [
 "Coloquio"
 ],
@@ -913,7 +913,7 @@
 {
 "t": "2026-12-18T19:30",
 "c": "sala-berlanga",
-"p": "divinas-palabras",
+"p": "divinas-palabras-con-coloquio",
 "e": [
 "Coloquio"
 ],
@@ -931,20 +931,20 @@
 {
 "t": "2026-12-18T20:45",
 "c": "cinesa-proyecciones",
-"p": "vengadores-doomsday-debatazo",
-"e": [
-"Coloquio"
-],
-"n": "Vengadores: Doomsday +Debatazo"
-},
-{
-"t": "2026-12-18T20:45",
-"c": "cinesa-proyecciones",
 "p": "vengadores-doomsday",
 "e": [
 "Coloquio"
 ],
 "n": "Vengadores: Doomsday"
+},
+{
+"t": "2026-12-18T20:45",
+"c": "cinesa-proyecciones",
+"p": "vengadores-doomsday-debatazo",
+"e": [
+"Coloquio"
+],
+"n": "Vengadores: Doomsday +Debatazo"
 },
 {
 "t": "2026-12-19T18:00",
@@ -1019,102 +1019,174 @@
 "n": "DIRECTORES EN EL ZOCO. GAIZKA URRESTI presenta: «Forqué. El oficio de hacer cine»"
 },
 {
+"t": "2026-12-21T12:00",
+"c": "embajadores",
+"p": "cortos-tai-1",
+"n": "Cortos TAI 1",
+"e": [
+"Cortometrajes"
+]
+},
+{
+"t": "2026-12-21T16:00",
+"c": "embajadores",
+"p": "cortos-tai-2",
+"n": "Cortos TAI 2",
+"e": [
+"Cortometrajes"
+]
+},
+{
+"t": "2026-12-21T18:00",
+"c": "embajadores",
+"p": "cortos-tai-3",
+"n": "Cortos TAI 3",
+"e": [
+"Cortometrajes"
+]
+},
+{
+"t": "2026-12-21T20:00",
+"c": "embajadores",
+"p": "palestina-en-pantalla-no-other-land",
+"n": "Palestina en pantalla: No Other Land",
+"e": [
+"Ciclo"
+]
+},
+{
 "t": "2026-12-21T20:00",
 "c": "zoco-majadahonda",
 "p": "ciclo-de-arte-ester-arconada-presenta-tiziano-el-imperio-del-color",
+"n": "CICLO DE ARTE. ESTER ARCONADA presenta: «Tiziano, el imperio del color»",
 "e": [
 "Presentación"
-],
-"n": "CICLO DE ARTE. ESTER ARCONADA presenta: «Tiziano, el imperio del color»"
+]
+},
+{
+"t": "2026-12-22T12:00",
+"c": "embajadores",
+"p": "cortos-tai-4",
+"n": "Cortos TAI 4",
+"e": [
+"Cortometrajes"
+]
+},
+{
+"t": "2026-12-22T16:00",
+"c": "embajadores",
+"p": "cortos-tai-5",
+"n": "Cortos TAI 5",
+"e": [
+"Cortometrajes"
+]
 },
 {
 "t": "2026-12-22T18:00",
 "c": "cineteca-madrid",
 "p": "cristal-oscuro",
+"n": "Cristal oscuro",
 "e": [
 "Cineteca en familia"
-],
-"n": "Cristal oscuro"
+]
 },
 {
 "t": "2026-12-22T20:00",
 "c": "cines-princesa",
 "p": "placido",
+"n": "Plácido",
 "e": [
 "Ciclo Wilder Cinema"
-],
-"n": "Plácido"
+]
 },
 {
 "t": "2026-12-22T20:00",
 "c": "cineteca-madrid",
 "p": "orlando",
+"n": "Orlando",
 "e": [
 "Siempre clásicos"
-],
-"n": "Orlando"
+]
 },
 {
 "t": "2026-12-22T20:15",
 "c": "embajadores-rio",
 "p": "sesion-de-cortometrajes-el-dia-mas-corto-2026",
+"n": "Sesión de cortometrajes: El día más corto 2026",
 "e": [
 "Cortometrajes"
-],
-"n": "Sesión de cortometrajes: El día más corto 2026"
+]
 },
 {
 "t": "2026-12-23T18:00",
 "c": "cineteca-madrid",
 "p": "pesadilla-antes-de-navidad-de-tim-burton",
+"n": "Pesadilla antes de Navidad",
 "e": [
 "Cineteca en familia"
-],
-"n": "Pesadilla antes de Navidad"
+]
 },
 {
 "t": "2026-12-26T18:00",
 "c": "cineteca-madrid",
 "p": "los-telenecos-conquistan-manhattan",
+"n": "Los Teleñecos conquistan Manhattan",
 "e": [
 "Cineteca en familia"
-],
-"n": "Los Teleñecos conquistan Manhattan"
+]
 },
 {
 "t": "2026-12-26T20:00",
 "c": "cineteca-madrid",
 "p": "el-amor-de-swann",
+"n": "El amor de Swann",
 "e": [
 "Siempre clásicos"
-],
-"n": "El amor de Swann"
+]
 },
 {
 "t": "2026-12-27T11:30",
 "c": "verdi-madrid",
 "p": "fatherland",
+"n": "Fatherland",
 "e": [
 "Sesión TETA (con bebés)"
-],
-"n": "Fatherland"
+]
+},
+{
+"t": "2026-12-27T11:45",
+"c": "embajadores",
+"p": "domingo-de-clasicos-que-bello-es-vivir",
+"n": "Domingo de clásicos: ¡Qué bello es vivir!",
+"e": [
+"Clásicos"
+]
+},
+{
+"t": "2026-12-27T12:00",
+"c": "embajadores",
+"p": "domingo-de-clasicos-que-bello-es-vivir",
+"n": "Domingo de clásicos: ¡Qué bello es vivir!",
+"e": [
+"Clásicos"
+]
 },
 {
 "t": "2026-12-27T18:00",
 "c": "cineteca-madrid",
 "p": "dentro-del-laberinto",
+"n": "Dentro del laberinto",
 "e": [
 "Cineteca en familia"
-],
-"n": "Dentro del laberinto"
+]
 },
 {
 "t": "2026-12-27T20:00",
 "c": "cineteca-madrid",
 "p": "la-lectora",
+"n": "La lectora",
 "e": [
 "Siempre clásicos"
-],
-"n": "La lectora"
+]
 }
 ]
