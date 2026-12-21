@@ -276,6 +276,66 @@ def precio_txt(x: float) -> str:
     return "Gratis" if x == 0 else f"{x:.2f}".replace(".", ",").replace(",00", "") + " €"
 
 
+def especiales_paginas(c, docs, data, dias, por_peli, pelis, cines, hoy, listado_tematico, guia,
+                       esp_html, n_esp, tipos) -> list[str]:
+    """/especiales/ (todas las de la semana + enlaces por tipo) y /especiales/<tipo>/ con el histórico
+    propio de sesiones especiales (ver especiales.py). Devuelve las URL indexables para el sitemap."""
+    from . import especiales as esp
+    semana = [s for pd in por_peli.values() for d in pd.values() for ss in d.values() for s in ss]
+    hist = esp.actualizar(data, semana, {pid: p["titulo"] for pid, p in pelis.items()}, hoy)
+    urls, enlaces = [], []
+    base = docs / "especiales"
+    shutil.rmtree(base, ignore_errors=True)
+    for cat, (corto, titulo, desc) in esp.CATEGORIAS.items():
+        h = esp.de_categoria(hist, cat)
+        prox = [s for s in semana if cat in esp.categorias(s.get("e"))]
+        lista, n, _ = listado_tematico(lambda s, cat=cat: cat in esp.categorias(s.get("e")), "../../")
+        indexar = esp.indexable(h, prox)
+        if not h and not prox:
+            continue
+        nav, bc = migas(c, [("Sesiones especiales", "especiales/"), (corto, f"especiales/{cat}/")], "../../")
+        cuerpo = f"""{nav}<article class="card ficha"><div><h2>{e(titulo.split(":")[0])}</h2>
+<p>{f"Esta semana hay <strong>{n} sesi{'ones' if n != 1 else 'ón'}</strong> de este tipo en cines de Madrid." if n else
+    "Esta semana no hemos encontrado sesiones de este tipo; abajo tienes qué cines las suelen programar."}</p>
+{esp.resumen(h, hoy)}
+{guia(f"especiales-{cat}", raiz="../../", saltar=False)}
+<h3 id="horarios">Próximas sesiones</h3>
+{lista or "<p>No hay sesiones publicadas para los próximos días.</p>"}
+<h3>Qué cines lo programan</h3>
+{esp.tabla_cines(h, cines)}
+{f'<h3>Lo último que se ha programado</h3>{esp.titulos_recientes(h, hoy)}' if esp.titulos_recientes(h, hoy) else ""}
+<p><a href="../">Todas las sesiones especiales de la semana</a></p></div></article>"""
+        out = base / cat
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "index.html").write_text(
+            pagina(c, f"{titulo} | Cartelera Madrid", desc, cuerpo, f"especiales/{cat}/",
+                   [bc, *esp.jsonld_eventos(prox, cines, pelis, c["dominio"])], raiz="../../",
+                   anuncios=indexar, indexar=indexar), "utf-8")
+        if indexar:
+            urls.append(f"especiales/{cat}/")
+        enlaces.append(f'<li><a href="{cat}/"><strong>{e(corto)}</strong></a>: {n} esta semana · '
+                       f'{(nv := len([x for x in h if x["t"][:10] < hoy]))} vista{"s" if nv != 1 else ""} desde que llevamos la cuenta</li>')
+    semana_esp = [s for s in semana if s.get("e")]
+    cuerpo = f"""<article class="card ficha"><div><h2>Sesiones especiales de cine en Madrid</h2>
+<p>No todo es cartelera: esta semana hay <strong>{n_esp} sesiones especiales</strong> en cines de Madrid. Aquí las
+reunimos todas: {e(", ".join(tipos)) or "—"}.</p>
+<h3>Por tipo</h3><ul class="lista-cines">{"".join(enlaces)}</ul>
+{guia("especiales", saltar=False)}
+<ul class="glosario">
+<li><strong>Sesión TETA (con bebés):</strong> pases pensados para ir con bebés, con luz tenue y volumen más bajo.</li>
+<li><strong>Coloquio / Encuentro / Presentación:</strong> el equipo de la película o invitados hablan con el público antes o después del pase.</li>
+<li><strong>Ciclo:</strong> programación temática del cine (retrospectivas, clásicos, cine de autor).</li>
+<li><strong>Ópera, zarzuela y ballet:</strong> retransmisiones o grabaciones de grandes teatros en pantalla grande.</li>
+</ul><h3 id="horarios">Todas las de esta semana</h3>{esp_html or "<p>No hay sesiones especiales estos días.</p>"}</div></article>"""
+    base.mkdir(parents=True, exist_ok=True)
+    (base / "index.html").write_text(
+        pagina(c, "Sesiones especiales de cine en Madrid: coloquios, sesiones con bebés, ciclos, ópera y ballet",
+               f"{n_esp} sesiones especiales esta semana en cines de Madrid: coloquios, sesiones TETA con bebés, "
+               f"ciclos, ópera, ballet y más.", cuerpo, "especiales/",
+               esp.jsonld_eventos(semana_esp, cines, pelis, c["dominio"]), raiz="../", anuncios=n_esp > 0), "utf-8")
+    return ["especiales/", *urls]
+
+
 def pases_html(ses: list[dict]) -> str:
     out = []
     for s in sorted(ses, key=lambda x: x["t"]):
@@ -688,7 +748,7 @@ Entra en cada una para ver dónde y a qué hora se proyecta.</p>
     urls.append("estrenos/")
 
     # ---- páginas temáticas (contenido propio: agregación que ninguna cadena ofrece)
-    def listado_tematico(filtro) -> tuple[str, int, int]:
+    def listado_tematico(filtro, raiz: str = "../") -> tuple[str, int, int]:
         bloques, n_ses, pel_set = [], 0, set()
         for d in dias:
             filas = []
@@ -700,10 +760,10 @@ Entra en cada una para ver dónde y a qué hora se proyecta.</p>
                 pel_set.add(pid)
                 n_ses += sum(len(v) for v in por_c.values())
                 cines_txt = "".join(
-                    f'<div class="grupo"><div class="quien"><a href="../cine/{e(cid)}/">{e(cines[cid]["nombre"])}</a></div>'
+                    f'<div class="grupo"><div class="quien"><a href="{raiz}cine/{e(cid)}/">{e(cines[cid]["nombre"])}</a></div>'
                     f'<div class="pases">{pases_html(ss)}</div></div>'
                     for cid, ss in sorted(por_c.items(), key=lambda kv: cines[kv[0]]["nombre"]))
-                filas.append(f'<h4><a href="../pelicula/{e(pid)}/">{e(pelis[pid]["titulo"])}</a></h4>{cines_txt}')
+                filas.append(f'<h4><a href="{raiz}pelicula/{e(pid)}/">{e(pelis[pid]["titulo"])}</a></h4>{cines_txt}')
             if filas:
                 bloques.append(f"<section><h3>{e(fecha_larga(d)).capitalize()}</h3>{''.join(filas)}</section>")
         return "".join(bloques), n_ses, len(pel_set)
@@ -727,20 +787,6 @@ película con su audio original sin tener que mirar cine por cine.</p>
 <p>¿Prefieres filtrar por hora, por cine o por cercanía? Usa la <a href="../#vose=1">cartelera interactiva con el
 filtro «Sólo VOSE/VO»</a>.</p>{guia("vose")}{vose_html or "<p>No hay sesiones en VOSE estos días.</p>"}""",
             n_vose > 0,
-        ),
-        "especiales": (
-            "Sesiones especiales de cine en Madrid: coloquios, sesiones con bebés, ciclos, ópera y ballet",
-            f"{n_esp} sesiones especiales esta semana en cines de Madrid: coloquios, sesiones TETA con bebés, ciclos, ópera, ballet y más.",
-            f"""<h2>Sesiones especiales de cine en Madrid</h2>
-<p>No todo es cartelera: esta semana hay <strong>{n_esp} sesiones especiales</strong> en cines de Madrid. Aquí las
-reunimos todas: {e(", ".join(tipos)) or "—"}.</p>
-<ul class="glosario">
-<li><strong>Sesión TETA (con bebés):</strong> pases pensados para ir con bebés, con luz tenue y volumen más bajo.</li>
-<li><strong>Coloquio / Encuentro / Presentación:</strong> el equipo de la película o invitados hablan con el público antes o después del pase.</li>
-<li><strong>Ciclo:</strong> programación temática del cine (retrospectivas, clásicos, cine de autor).</li>
-<li><strong>Ópera, zarzuela y ballet:</strong> retransmisiones o grabaciones de grandes teatros en pantalla grande.</li>
-</ul>{esp_html or "<p>No hay sesiones especiales estos días.</p>"}""",
-            n_esp > 0,
         ),
     }
     promos_cadenas = "".join(
@@ -808,6 +854,8 @@ agrupados por zona. Entra en cada uno para ver su cartelera, precios y cines cer
 {guia("cines", saltar=False) or f'<section class="guia">{bloques_guia["cines_por_zona"]}</section>'}""",
         True,
     )
+    urls += especiales_paginas(c, docs, data, dias, por_peli, pelis, cines, hoy, listado_tematico, guia,
+                               esp_html, n_esp, tipos)
     for ruta, (titulo, desc, cuerpo, con_ads) in tematicas.items():
         out = docs / ruta
         out.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,4 @@
+<!-- Texto de /especiales/. Los datos (sesiones, cines, tablas) se calculan solos. -->
+Llevamos la cuenta de todas las sesiones especiales que aparecen en los horarios de los cines de Madrid: retransmisiones de ópera y ballet, conciertos, ciclos, festivales, coloquios con el equipo de la película, preestrenos, sesiones para ir con bebés y sesiones accesibles. Los horarios de los cines solo llegan a una semana vista, pero nosotros guardamos lo que vamos viendo. Por eso, en la página de cada tipo puedes ver también qué cines lo programan más, qué día de la semana suele ser y a qué hora.
+
+Las sesiones especiales suelen tener aforo limitado y a veces un precio distinto del de la entrada normal. Si te interesa una, cómprala con tiempo en la web del cine: cada horario enlaza a su página de compra.
