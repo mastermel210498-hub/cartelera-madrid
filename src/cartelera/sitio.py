@@ -212,9 +212,25 @@ def pie(raiz: str) -> str:
 <a href="{raiz}cookies/">Cookies</a></nav>
 <nav class="zonas">Cines por zona: {zonas_links(raiz)}</nav>
 <p>Horarios obtenidos de las webs públicas de cada cine. Pueden cambiar: confirma siempre en la web del cine.</p>
-<p class="tmdb">Datos de las fichas: <a href="https://www.themoviedb.org/" rel="noopener" target="_blank">TMDB</a>.
-Este producto usa la API de TMDB pero no está respaldado ni certificado por TMDB.</p>
+{atribucion_fichas()}
 </footer>"""
+
+
+def fuente_sobre() -> str:
+    from .tmdb import fuente_fichas
+    if fuente_fichas() == "wikidata":
+        return '<a href="https://www.wikidata.org/" rel="noopener">Wikidata</a>'
+    return '<a href="https://www.themoviedb.org/" rel="noopener">TMDB</a>'
+
+
+def atribucion_fichas() -> str:
+    """Pie: de dónde salen los datos de las fichas (TMDB o Wikidata, según FICHAS)."""
+    from .tmdb import fuente_fichas
+    if fuente_fichas() == "wikidata":
+        return ('<p class="tmdb">Datos de las fichas: <a href="https://www.wikidata.org/" rel="noopener" '
+                'target="_blank">Wikidata</a> (CC0).</p>')
+    return ('<p class="tmdb">Datos de las fichas: <a href="https://www.themoviedb.org/" rel="noopener" target="_blank">TMDB</a>.\n'
+            'Este producto usa la API de TMDB pero no está respaldado ni certificado por TMDB.</p>')
 
 
 def otras_cadenas(idx: dict) -> list[tuple[str, str]]:
@@ -456,12 +472,12 @@ def generar(docs: Path) -> dict:
                 datos.append(f"<dt>Estreno</dt><dd>{e(t['estreno'][:4])}</dd>")
             if t.get("original") and t["original"].lower() != p["titulo"].lower():
                 datos.append(f"<dt>Título original</dt><dd>{e(t['original'])}</dd>")
-            if t.get("nota"):
+            if t.get("nota") and t.get("fuente") != "wikidata":
                 datos.append(f'<dt>Nota TMDB</dt><dd>{t["nota"]}/10</dd>')
             texto = descripcion_peli(p["titulo"], t)
             sobre = f'<p class="sinopsis">{e(texto)}</p>' if texto else ""
             info = (f'{sobre}<dl class="datos">{"".join(datos)}</dl>'
-                    f'<p class="fuente">Datos de la ficha: <a href="{e(t.get("url", ""))}" rel="noopener" target="_blank">TMDB</a></p>')
+                    f'<p class="fuente">Datos de la ficha: <a href="{e(t.get("url", ""))}" rel="noopener" target="_blank">{"Wikidata" if t.get("fuente") == "wikidata" else "TMDB"}</a></p>')
             if not meta_txt.startswith(str(t.get("duracion", "x"))) and t.get("duracion") and not p.get("duracion"):
                 meta_txt = f"{t['duracion']} min · " + meta_txt
         cuerpo = f"""{nav}<article class="card ficha">{poster}<div>
@@ -952,7 +968,7 @@ cambiar sin aviso: confirma siempre en la web del cine antes de ir.</li>
 y las rebajas (día del espectador, matinales, primeras sesiones…). Cuando no la publica, damos un precio
 aproximado y lo marcamos con «≈ aprox.» para que se vea que no es oficial.</li>
 <li><strong>Fichas de las películas:</strong> el género, el reparto, la dirección y la duración vienen de
-<a href="https://www.themoviedb.org/" rel="noopener">TMDB</a>. Los textos de cada ficha («esta semana en
+{fuente_sobre()}. Los textos de cada ficha («esta semana en
 Madrid», dónde verla en VOSE, el pase más barato…) se escriben a partir de esos datos y de los horarios.</li>
 <li><strong>Carteles:</strong> los diseña esta web para cada película (título, año, género y dirección).
 No reproducimos carteles ni sinopsis de las distribuidoras.</li>
