@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T11:37",
+ "generado": "2026-12-21T13:24",
  "dias": [
   "2026-12-21",
   "2026-12-22",
@@ -15,69 +15,60 @@
    "sesiones": 10,
    "segundos": 1.1
   },
-  "Golem": {
+  "Callao": {
    "ok": true,
-   "sesiones": 49,
-   "segundos": 2.2
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 209,
-   "segundos": 2.5
-  },
-  "Renoir": {
-   "ok": true,
-   "sesiones": 259,
-   "segundos": 3.0
+   "sesiones": 19,
+   "segundos": 1.7
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 7,
+   "segundos": 3.0
+  },
+  "Renoir": {
+   "ok": true,
+   "sesiones": 259,
    "segundos": 3.1
+  },
+  "Golem": {
+   "ok": true,
+   "sesiones": 49,
+   "segundos": 3.2
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 9,
-   "segundos": 3.9
+   "segundos": 4.8
   },
-  "Callao": {
-   "ok": false,
-   "sesiones": 0,
-   "error": "RuntimeError('ReservaEntradas sin películas para Callao (98720 bytes, «CINES CALLAO - ReservaEntradas»: Sesiones Toca en el título o \"Ver más\" para ver todas las sesiones. Visualización Sesiones con guardería Sesiones de madrugada RUEGA POR NOSOTRAS Trailer Sinops)')",
-   "segundos": 4.3,
-   "reutilizadas": 19
+  "MK2": {
+   "ok": true,
+   "sesiones": 204,
+   "segundos": 5.1
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 72,
-   "segundos": 8.0
+   "segundos": 8.8
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 29,
-   "segundos": 10.5
+   "segundos": 11.6
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 79,
-   "segundos": 28.2
+   "segundos": 30.5
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 424,
-   "segundos": 100.2
+   "sesiones": 425,
+   "segundos": 100.5
   },
   "Capitol": {
    "ok": true,
    "sesiones": 20,
-   "segundos": 184.1
-  },
-  "Cinesa": {
-   "ok": true,
-   "sesiones": 2314,
-   "segundos": 63.2,
-   "no_ejecutada": true,
-   "reutilizadas": 2311
+   "segundos": 184.2
   },
   "Zoco": {
    "ok": true,
@@ -93,19 +84,26 @@
    "no_ejecutada": true,
    "reutilizadas": 4
   },
-  "Verdi": {
+  "Cinesa": {
    "ok": true,
-   "sesiones": 87,
-   "segundos": 1.4,
+   "sesiones": 2314,
+   "segundos": 63.2,
    "no_ejecutada": true,
-   "reutilizadas": 85
+   "reutilizadas": 2303
   },
   "Yelmo": {
    "ok": true,
    "sesiones": 1444,
    "segundos": 123.0,
    "no_ejecutada": true,
-   "reutilizadas": 1439
+   "reutilizadas": 1413
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 87,
+   "segundos": 1.4,
+   "no_ejecutada": true,
+   "reutilizadas": 85
   }
  },
  "cines": [
