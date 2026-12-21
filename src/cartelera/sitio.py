@@ -206,7 +206,7 @@ def pie(raiz: str) -> str:
 <nav><a href="{raiz}">Cartelera</a> · <a href="{raiz}vose/">Cine en VOSE</a> ·
 <a href="{raiz}especiales/">Sesiones especiales</a> · <a href="{raiz}cine-barato/">Cine barato</a> ·
 <a href="{raiz}estrenos/">Estrenos</a> · <a href="{raiz}cine-infantil/">Cine para niños</a> ·
-<a href="{raiz}festivos/">Cine en festivos</a> · <a href="{raiz}navidad/">Cine en Navidad</a> · <a href="{raiz}cines/">Todos los cines</a> ·
+<a href="{raiz}festivos/">Cine en festivos</a> · <a href="{raiz}fin-de-semana/">Este fin de semana</a> · <a href="{raiz}navidad/">Cine en Navidad</a> · <a href="{raiz}cines/">Todos los cines</a> ·
 <a href="{raiz}sobre/">Sobre el proyecto</a> ·
 <a href="{raiz}aviso-legal/">Aviso legal</a> · <a href="{raiz}privacidad/">Privacidad</a> ·
 <a href="{raiz}cookies/">Cookies</a></nav>
@@ -825,6 +825,32 @@ por día.</p>
 {infantil_html or "<p>Esta semana no hay películas familiares en cartelera.</p>"}""",
         n_inf > 0,
     )
+    from . import finde
+    fb = finde.bloques(hoy, dias, por_peli, pelis, cines, tmdb, nuevos, lambda pid: es_familiar(pid, tmdb))
+    if fb:
+        r = finde.rango(fb["dias"])
+        fest = (f' El {", ".join(fecha_larga(d) for d in fb["festivos"])} es festivo: mira en la '
+                f'<a href="../festivos/">guía de festivos</a> cómo cambia el precio.' if fb["festivos"] else "")
+        sec = lambda t, html_: f"<h3>{t}</h3>{html_}" if html_ else ""  # noqa: E731
+        tematicas["fin-de-semana"] = (
+            f"Qué ver en el cine este fin de semana en Madrid ({r}) | Cartelera Madrid",
+            f"Cine en Madrid del {r}: {fb['n_pelis']} películas y {fb['n_pases']} pases en {fb['n_cines']} cines. "
+            f"Lo más programado, estrenos, VOSE, planes con niños, sesiones especiales y lo más barato.",
+            f"""<h2>Qué ver en el cine este fin de semana en Madrid</h2>
+<p>Del <strong>{e(r)}</strong> hay <strong>{fb["n_pelis"]} películas</strong> y {fb["n_pases"]} pases en
+{fb["n_cines"]} cines de Madrid{f", con {fb['n_estrenos']} estrenos" if fb["n_estrenos"] else ""}
+{f" y {fb['n_especiales']} sesiones especiales" if fb["n_especiales"] else ""}.{fest}</p>
+{guia("fin-de-semana", saltar=False)}
+{sec("Lo más programado", fb["finde_top"])}
+{sec("Estrenos que puedes ver este fin de semana", fb["finde_estrenos"])}
+{sec("En versión original", fb["finde_vose"])}
+{sec("Con niños", fb["finde_ninos"])}
+{sec("Sesiones especiales", fb["finde_especiales"])}
+{sec("Lo más barato", fb["finde_baratos"])}
+<p>Para ver todos los horarios de un día, filtrarlos por hora o por cercanía, usa la
+<a href="../#dia={fb["dias"][0]}">cartelera interactiva</a>.</p>""",
+            True,
+        )
     tematicas["festivos"] = (
         "Ir al cine en festivos en Madrid: horarios y precios | Cartelera Madrid",
         "Próximos festivos en Madrid y qué pasa con el precio del cine: qué cines cobran tarifa de fin de semana, "
@@ -1026,7 +1052,7 @@ aniversarios, «VOSE» en el título…), se juntan en una sola ficha.</li>
 <h3>Guías</h3>
 <p><a href="../vose/">Cine en versión original</a> · <a href="../cine-barato/">Cine barato en Madrid</a> ·
 <a href="../estrenos/">Estrenos de la semana</a> · <a href="../especiales/">Sesiones especiales</a> ·
-<a href="../cine-infantil/">Cine para niños</a> · <a href="../festivos/">Cine en festivos</a> · <a href="../navidad/">Cine en Navidad</a> ·
+<a href="../cine-infantil/">Cine para niños</a> · <a href="../festivos/">Cine en festivos</a> · <a href="../fin-de-semana/">Este fin de semana</a> · <a href="../navidad/">Cine en Navidad</a> ·
 <a href="../cines/">Todos los cines</a></p>
 <h3>Errores y contacto</h3>
 <p>Si ves un horario o un precio que no cuadra con la web del cine, o echas en falta una sala, escribe a
