@@ -66,7 +66,9 @@ ACTIVAS: dict[str, type[Scraper]] = {
 # desde una IP española (bloqueo por huella de bot, no por IP): siguen en SOLO_ENLACE.
 # Zoco: desde el 13-dic el runner recibe un 200 sin cartelera ni eventos (hosting LiteSpeed); con
 # navegador y desde España la web sale entera (14-dic).
-SOLO_LOCAL: set[str] = {"yelmo", "berlanga", "verdi", "cinesa", "zoco"}
+# 21-dic-2026 («Probar cadenas locales»): Berlanga, Verdi y Zoco ya funcionan desde Actions; Cinesa y Yelmo
+# siguen bloqueando las IP de centros de datos (0 sesiones).
+SOLO_LOCAL: set[str] = {"yelmo", "cinesa"}
 CADENAS_LOCALES: set[str] = {TODAS[k].cadena for k in SOLO_LOCAL}
 
 # Lo que ejecuta `cartelera` sin -c (es decir, Actions)
