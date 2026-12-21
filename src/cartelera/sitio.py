@@ -29,7 +29,7 @@ from pathlib import Path
 from .alias import cargar as cargar_alias, resolver
 from .precios import APROX, BARATO, PROMOS, promos_de
 from .guias import cines_por_zona, es_familiar, estrenos_destacados, markdown as md, proximos_festivos, tabla_cines_vose
-from .guias import tabla_infantil, tabla_rebajas
+from .guias import es_navidena, tabla_dias_navidad, tabla_infantil, tabla_pelis_navidad, tabla_rebajas
 from .guias import cargar as cargar_guias
 from . import carteles
 from .textos import bloque_cercanos, descripcion_peli, intro_portada, resumen_cine, resumen_peli, resumen_zona
@@ -206,7 +206,7 @@ def pie(raiz: str) -> str:
 <nav><a href="{raiz}">Cartelera</a> · <a href="{raiz}vose/">Cine en VOSE</a> ·
 <a href="{raiz}especiales/">Sesiones especiales</a> · <a href="{raiz}cine-barato/">Cine barato</a> ·
 <a href="{raiz}estrenos/">Estrenos</a> · <a href="{raiz}cine-infantil/">Cine para niños</a> ·
-<a href="{raiz}festivos/">Cine en festivos</a> · <a href="{raiz}cines/">Todos los cines</a> ·
+<a href="{raiz}festivos/">Cine en festivos</a> · <a href="{raiz}navidad/">Cine en Navidad</a> · <a href="{raiz}cines/">Todos los cines</a> ·
 <a href="{raiz}sobre/">Sobre el proyecto</a> ·
 <a href="{raiz}aviso-legal/">Aviso legal</a> · <a href="{raiz}privacidad/">Privacidad</a> ·
 <a href="{raiz}cookies/">Cookies</a></nav>
@@ -637,6 +637,8 @@ esta semana, o usa la <a href="../../">cartelera interactiva</a> para ordenarlos
         "cines_por_zona": cines_por_zona(cines, por_cine, ZONAS),
         "tabla_infantil": tabla_infantil(por_peli, pelis, tmdb),
         "proximos_festivos": proximos_festivos(hoy, dias),
+        "dias_navidad": tabla_dias_navidad(hoy, por_peli),
+        "pelis_navidad": tabla_pelis_navidad(por_peli, pelis),
     }
 
     def guia(ruta: str, raiz: str = "../", saltar: bool = True) -> str:
@@ -762,6 +764,16 @@ por día.</p>
         "dónde no vale el día del espectador y cómo ver los horarios de ese día.",
         f"""<h2>Ir al cine en festivos en Madrid</h2>
 {guia("festivos", saltar=False) or bloques_guia["proximos_festivos"]}""",
+        True,
+    )
+    navidad_html, n_nav, p_nav = listado_tematico(lambda s: es_navidena(pelis[s["p"]]["titulo"]))
+    tematicas["navidad"] = (
+        "Cine en Navidad y Reyes en Madrid: horarios y películas navideñas | Cartelera Madrid",
+        "Qué cines abren en Nochebuena, Navidad, Nochevieja, Año Nuevo y Reyes en Madrid, a qué hora es el último "
+        f"pase, cuánto cuesta la entrada esos días y {p_nav or 'las'} películas navideñas en cartelera.",
+        f"""<h2>Cine en Navidad y Reyes en Madrid</h2>
+{guia("navidad")}
+{navidad_html or "<p>Esta semana no hay películas navideñas en cartelera.</p>"}""",
         True,
     )
     n_cines_datos = sum(1 for x in cines.values() if por_cine.get(x["id"]))
@@ -945,7 +957,7 @@ aniversarios, «VOSE» en el título…), se juntan en una sola ficha.</li>
 <h3>Guías</h3>
 <p><a href="../vose/">Cine en versión original</a> · <a href="../cine-barato/">Cine barato en Madrid</a> ·
 <a href="../estrenos/">Estrenos de la semana</a> · <a href="../especiales/">Sesiones especiales</a> ·
-<a href="../cine-infantil/">Cine para niños</a> · <a href="../festivos/">Cine en festivos</a> ·
+<a href="../cine-infantil/">Cine para niños</a> · <a href="../festivos/">Cine en festivos</a> · <a href="../navidad/">Cine en Navidad</a> ·
 <a href="../cines/">Todos los cines</a></p>
 <h3>Errores y contacto</h3>
 <p>Si ves un horario o un precio que no cuadra con la web del cine, o echas en falta una sala, escribe a
