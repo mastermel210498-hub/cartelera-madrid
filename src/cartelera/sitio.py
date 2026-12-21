@@ -207,7 +207,7 @@ def pie(raiz: str) -> str:
 <nav><a href="{raiz}">Cartelera</a> · <a href="{raiz}vose/">Cine en VOSE</a> ·
 <a href="{raiz}especiales/">Sesiones especiales</a> · <a href="{raiz}cine-barato/">Cine barato</a> ·
 <a href="{raiz}estrenos/">Estrenos</a> · <a href="{raiz}cine-infantil/">Cine para niños</a> ·
-<a href="{raiz}festivos/">Cine en festivos</a> · <a href="{raiz}fin-de-semana/">Este fin de semana</a> · <a href="{raiz}navidad/">Cine en Navidad</a> · <a href="{raiz}cines/">Todos los cines</a> ·
+<a href="{raiz}festivos/">Cine en festivos</a> · <a href="{raiz}fin-de-semana/">Este fin de semana</a> · <a href="{raiz}ranking/">Ranking mensual</a> · <a href="{raiz}navidad/">Cine en Navidad</a> · <a href="{raiz}cines/">Todos los cines</a> ·
 <a href="{raiz}sobre/">Sobre el proyecto</a> ·
 <a href="{raiz}aviso-legal/">Aviso legal</a> · <a href="{raiz}privacidad/">Privacidad</a> ·
 <a href="{raiz}cookies/">Cookies</a></nav>
@@ -275,6 +275,36 @@ def promos_html(promos, h: str = "h3") -> str:
 
 def precio_txt(x: float) -> str:
     return "Gratis" if x == 0 else f"{x:.2f}".replace(".", ",").replace(",00", "") + " €"
+
+
+def ranking_paginas(c, docs, data, por_peli, pelis, hoy, existentes) -> list[str]:
+    """/ranking/ y /ranking/AAAA-MM/ (ver ranking.py). Devuelve las URL para el sitemap."""
+    from . import ranking
+    r = ranking.actualizar(data, por_peli, {pid: p["titulo"] for pid, p in pelis.items()}, hoy)
+    base = docs / "ranking"
+    shutil.rmtree(base, ignore_errors=True)
+    urls = []
+    for mes in ranking.meses(r):
+        res = ranking.pagina_mes(r, mes, hoy, existentes)
+        if not res:
+            continue
+        titulo, desc, cuerpo = res
+        nav, bc = migas(c, [("Ranking mensual", "ranking/"), (ranking.nombre_mes(mes).capitalize(), f"ranking/{mes}/")],
+                        "../../")
+        out = base / mes
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "index.html").write_text(
+            pagina(c, titulo, desc, f'{nav}<article class="card ficha"><div>{cuerpo}</div></article>',
+                   f"ranking/{mes}/", [bc], raiz="../../"), "utf-8")
+        urls.append(f"ranking/{mes}/")
+    if urls:
+        (base / "index.html").write_text(
+            pagina(c, "Ranking mensual de películas en los cines de Madrid | Cartelera Madrid",
+                   "Las películas más programadas cada mes en los cines de Madrid: pases, cines, días en cartelera y "
+                   "versión original.", f'<article class="card ficha"><div>{ranking.pagina_indice(r)}</div></article>',
+                   "ranking/", raiz="../"), "utf-8")
+        urls.insert(0, "ranking/")
+    return urls
 
 
 def especiales_paginas(c, docs, data, dias, por_peli, pelis, cines, hoy, listado_tematico, guia,
@@ -890,6 +920,7 @@ agrupados por zona. Entra en cada uno para ver su cartelera, precios y cines cer
 {guia("cines", saltar=False) or f'<section class="guia">{bloques_guia["cines_por_zona"]}</section>'}""",
         True,
     )
+    urls += ranking_paginas(c, docs, data, por_peli, pelis, hoy, set(hist) | set(por_peli))
     urls += especiales_paginas(c, docs, data, dias, por_peli, pelis, cines, hoy, listado_tematico, guia,
                                esp_html, n_esp, tipos)
     for ruta, (titulo, desc, cuerpo, con_ads) in tematicas.items():
@@ -1062,7 +1093,7 @@ aniversarios, «VOSE» en el título…), se juntan en una sola ficha.</li>
 <h3>Guías</h3>
 <p><a href="../vose/">Cine en versión original</a> · <a href="../cine-barato/">Cine barato en Madrid</a> ·
 <a href="../estrenos/">Estrenos de la semana</a> · <a href="../especiales/">Sesiones especiales</a> ·
-<a href="../cine-infantil/">Cine para niños</a> · <a href="../festivos/">Cine en festivos</a> · <a href="../fin-de-semana/">Este fin de semana</a> · <a href="../navidad/">Cine en Navidad</a> ·
+<a href="../cine-infantil/">Cine para niños</a> · <a href="../festivos/">Cine en festivos</a> · <a href="../fin-de-semana/">Este fin de semana</a> · <a href="../ranking/">Ranking mensual</a> · <a href="../navidad/">Cine en Navidad</a> ·
 <a href="../cines/">Todos los cines</a></p>
 <h3>Errores y contacto</h3>
 <p>Si ves un horario o un precio que no cuadra con la web del cine, o echas en falta una sala, escribe a
