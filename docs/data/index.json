@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T17:59",
+ "generado": "2026-12-21T20:36",
  "dias": [
   "2026-12-21",
   "2026-12-22",
@@ -10,94 +10,94 @@
   "2026-12-27"
  ],
  "estado": {
-  "Filmoteca Española": {
-   "ok": true,
-   "sesiones": 15,
-   "segundos": 1.5
-  },
   "Zoco": {
    "ok": true,
    "sesiones": 50,
-   "segundos": 1.8
-  },
-  "Cineteca": {
-   "ok": true,
-   "sesiones": 35,
-   "segundos": 1.9
-  },
-  "Callao": {
-   "ok": true,
-   "sesiones": 17,
-   "segundos": 2.2
+   "segundos": 0.5
   },
   "Berlanga": {
    "ok": true,
    "sesiones": 8,
+   "segundos": 1.4
+  },
+  "Filmoteca Española": {
+   "ok": true,
+   "sesiones": 15,
+   "segundos": 1.7
+  },
+  "Callao": {
+   "ok": true,
+   "sesiones": 15,
    "segundos": 2.2
   },
   "Golem": {
    "ok": true,
    "sesiones": 49,
-   "segundos": 2.5
+   "segundos": 3.1
+  },
+  "Cineteca": {
+   "ok": true,
+   "sesiones": 35,
+   "segundos": 3.1
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 84,
+   "segundos": 4.2
   },
   "Renoir": {
    "ok": true,
    "sesiones": 259,
-   "segundos": 3.5
+   "segundos": 4.3
   },
-  "Verdi": {
+  "MK2": {
    "ok": true,
-   "sesiones": 88,
-   "segundos": 4.0
+   "sesiones": 188,
+   "segundos": 4.6
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 5.7
+   "segundos": 6.7
   },
   "Conde Duque": {
    "ok": true,
-   "sesiones": 68,
-   "segundos": 8.7
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 208,
-   "segundos": 8.8
+   "sesiones": 59,
+   "segundos": 9.1
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 40,
-   "segundos": 14.5
+   "segundos": 13.8
   },
   "Embajadores": {
    "ok": true,
-   "sesiones": 79,
-   "segundos": 19.8
+   "sesiones": 77,
+   "segundos": 27.7
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 551,
-   "segundos": 107.4
+   "sesiones": 600,
+   "segundos": 108.1
   },
   "Capitol": {
    "ok": true,
-   "sesiones": 31,
-   "segundos": 182.3
-  },
-  "Yelmo": {
-   "ok": true,
-   "sesiones": 1315,
-   "segundos": 110.7,
-   "no_ejecutada": true,
-   "reutilizadas": 1274
+   "sesiones": 46,
+   "segundos": 244.8
   },
   "Cinesa": {
    "ok": true,
    "sesiones": 2247,
    "segundos": 63.1,
    "no_ejecutada": true,
-   "reutilizadas": 2199
+   "reutilizadas": 2062
+  },
+  "Yelmo": {
+   "ok": true,
+   "sesiones": 1315,
+   "segundos": 110.7,
+   "no_ejecutada": true,
+   "reutilizadas": 1173
   }
  },
  "cines": [
@@ -959,7 +959,7 @@
   {
    "id": "jumanji-mundo-abierto",
    "titulo": "Jumanji: Mundo abierto",
-   "duracion": 121,
+   "duracion": 126,
    "generos": [
     "Aventura",
     "Comedia",
