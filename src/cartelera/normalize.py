@@ -82,6 +82,9 @@ _ETIQUETAS: list[tuple[re.Pattern, str]] = [
     (re.compile(r"\bcortometrajes?\b", re.I), "Cortometrajes"),
     (re.compile(r"\b(?:concierto|live (?:from|in)|world tour|in cinemas)\b", re.I), "Concierto"),
     (re.compile(r"\btaller\b", re.I), "Taller"),
+    (re.compile(r"^cortos\b|\bsesi[oó]n de cortos\b", re.I), "Cortometrajes"),
+    (re.compile(r"^domingos? de cl[aá]sicos\b|^cl[aá]sicos?\s*[:\-–]|\bcine cl[aá]sico\s*[:\-–]", re.I), "Clásicos"),
+    (re.compile(r"^ciclo\b|^[^:]{3,30}\ben pantalla\s*:", re.I), "Ciclo"),
 ]
 # Sesiones especiales en CUALQUIER texto propio de la sesión (título crudo, etiquetas de la cadena,
 # notas de taquilla). Nunca en la sinopsis: una película sobre un taller no es un taller.
