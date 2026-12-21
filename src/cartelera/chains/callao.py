@@ -32,7 +32,9 @@ from .base import Ctx, Scraper
 URL = "https://cinescallao.es/cartelera-de-cine/"
 RE_BASE = "https://www.reservaentradas.com"
 RE_CINE = RE_BASE + "/cine/madrid/callao"
-_FICHA_RE = re.compile(r"""href=["']((?:https?://(?:www\.)?reservaentradas\.com)?/sesiones/madrid/callao/([\w-]+)/(\d+))""")
+# Desde Actions (dic-2026) los enlaces llegan como http://www.reservaentradas.com:443/reservaentradas/sesiones/…
+_FICHA_RE = re.compile(r"""href=["']((?:https?://(?:www\.)?reservaentradas\.com(?::\d+)?(?:/reservaentradas)?)?"""
+                       r"""/sesiones/madrid/callao/([\w-]+)/(\d+))""")
 _SESIONES_JS = re.compile(r"Sesiones\s*=\s*\{")
 _DIAS = r"(?:Lunes|Martes|Mi[eé]rcoles|Jueves|Viernes|S[aá]bado|Domingo)"
 _LINEA = re.compile(_DIAS + r"\s+(\d{1,2})/(\d{1,2})\s+([0-9:.,\sy]+)", re.I)
