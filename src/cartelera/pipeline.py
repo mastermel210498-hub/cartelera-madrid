@@ -17,7 +17,7 @@ import logging
 import time
 from collections import Counter, defaultdict
 from dataclasses import dataclass, field
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 from .chains import ACTIVAS, CADENAS_LOCALES, SOLO_ENLACE, TODAS, Ctx
@@ -36,12 +36,13 @@ log = logging.getLogger("cartelera")
 class Resultado:
     sesiones: list[Sesion] = field(default_factory=list)
     estado: dict[str, dict] = field(default_factory=dict)
+    dias: int = 7  # lo que pase de aquí es preventa (preventa.json)
 
 
 async def ejecutar(
     cadenas: list[str], dias: int = 7, debug_dir: Path | None = None, hoy: date | None = None
 ) -> Resultado:
-    res = Resultado()
+    res = Resultado(dias=dias)
     async with Fetcher(debug_dir=debug_dir) as fetch:
         ctx = Ctx(fetch=fetch, dias=dias, **({"hoy": hoy} if hoy else {}))
 
@@ -189,6 +190,28 @@ def escribir(res: Resultado, out_dir: Path) -> dict:
     # Películas duplicadas (mismo id de TMDB): slug canónico (ver alias.py)
     from .alias import aplicar, cargar
     peliculas, sesiones = aplicar(peliculas, sesiones, cargar(out_dir))
+
+    # Preventa: lo que cae después de la semana va aparte (preventa.json), no a dias/ ni al índice
+    corte = (ahora.date() + timedelta(days=res.dias)).isoformat()
+    preventa = [s for s in sesiones if s["t"][:10] >= corte]
+    sesiones = [s for s in sesiones if s["t"][:10] < corte]
+    pre_f = out_dir / "preventa.json"
+    if pre_f.exists() and cines_caidos:  # cadenas caídas o no ejecutadas: se conserva su preventa
+        try:
+            viejas = json.loads(pre_f.read_text("utf-8"))
+            preventa += [s for s in viejas.get("sesiones", []) if s["c"] in cines_caidos and s["t"][:10] >= corte]
+            ids_ = {p["id"] for p in peliculas}
+            peliculas += [p for p in viejas.get("peliculas", []) if p["id"] not in ids_]
+        except Exception:
+            log.warning("preventa.json ilegible: se rehace")
+    en_semana = {s["p"] for s in sesiones}
+    solo_preventa = {s["p"] for s in preventa} - en_semana
+    pelis_preventa = [p for p in peliculas if p["id"] in solo_preventa]
+    peliculas = [p for p in peliculas if p["id"] in en_semana or p["id"] not in solo_preventa]
+    preventa.sort(key=lambda s: (s["t"], s["c"], s["p"]))
+    pre_f.write_text(json.dumps({"generado": ahora.isoformat(timespec="minutes"), "desde": corte,
+                                 "sesiones": preventa, "peliculas": pelis_preventa},
+                                ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
     por_dia: dict[str, list[dict]] = defaultdict(list)
     for s in sesiones:

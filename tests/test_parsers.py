@@ -524,3 +524,33 @@ def test_cli_check_ignora_no_ejecutadas_y_git_pull(tmp_path, monkeypatch):
     assert llamadas == [1]
     estado = _j.loads((out / "index.json").read_text("utf-8"))["estado"]
     assert estado["Berlanga"]["no_ejecutada"] and not estado["Berlanga"]["ok"]
+
+
+def test_preventa_va_aparte_y_se_conserva_si_la_cadena_cae(tmp_path):
+    import json as _j
+    from datetime import timedelta
+
+    from cartelera.chains.base import Ctx
+    from cartelera.models import Sesion
+    from cartelera.pipeline import Resultado, escribir
+
+    hoy = date.today()
+    m, lejos = hoy + timedelta(days=1), hoy + timedelta(days=12)
+    out = tmp_path / "data"
+    idx = escribir(Resultado(sesiones=[
+        Sesion(cine_id="verdi-madrid", titulo="Hamnet", inicio=datetime(m.year, m.month, m.day, 20, 0)),
+        Sesion(cine_id="verdi-madrid", titulo="Avatar 4", inicio=datetime(lejos.year, lejos.month, lejos.day, 18, 0)),
+    ], estado={"Verdi": {"ok": True, "sesiones": 2}}), out)
+    assert {p["titulo"] for p in idx["peliculas"]} == {"Hamnet"}  # la de preventa no está en el índice
+    assert not (out / "dias" / f"{lejos.isoformat()}.json").exists()
+    pre = _j.loads((out / "preventa.json").read_text())
+    assert [s["p"] for s in pre["sesiones"]] == ["avatar-4"] and pre["peliculas"][0]["titulo"] == "Avatar 4"
+
+    # Verdi cae en el siguiente run: su preventa se conserva
+    escribir(Resultado(sesiones=[], estado={"Verdi": {"ok": False, "sesiones": 0}}), out)
+    assert [s["p"] for s in _j.loads((out / "preventa.json").read_text())["sesiones"]] == ["avatar-4"]
+
+    ctx = Ctx(fetch=None, hoy=hoy)
+    fechas = [hoy + timedelta(days=i) for i in range(0, 20)]
+    assert ctx.con_preventa(fechas) == fechas[:7] + fechas[7:11]
+    assert ctx.en_rango(hoy + timedelta(days=29)) and not ctx.en_rango(hoy + timedelta(days=30))
