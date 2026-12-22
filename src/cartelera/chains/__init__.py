@@ -70,6 +70,11 @@ ACTIVAS: dict[str, type[Scraper]] = {
 # siguen bloqueando las IP de centros de datos (0 sesiones).
 SOLO_LOCAL: set[str] = {"yelmo", "cinesa"}
 CADENAS_LOCALES: set[str] = {TODAS[k].cadena for k in SOLO_LOCAL}
+# Las que desde Actions funcionan solo a ratos (21-dic: bien por la tarde, 0 sesiones y página «Un
+# momento…» por la noche): se intentan en Actions y además el run local las vuelve a sacar de respaldo.
+# Si fallan en Actions no marcan el run como fallido (se reutilizan los datos del run local).
+RESPALDO_LOCAL: set[str] = {"berlanga", "verdi", "zoco"}
+CADENAS_RESPALDO: set[str] = {TODAS[k].cadena for k in RESPALDO_LOCAL}
 
 # Lo que ejecuta `cartelera` sin -c (es decir, Actions)
 EN_ACTIONS: dict[str, type[Scraper]] = {

@@ -28,7 +28,8 @@ PY="$REPO/.venv/bin/python"
 # Partir de lo último publicado (el clon es solo para esto)
 git pull --rebase --autostash -X theirs
 
-CADENAS="$("$PY" -c 'from cartelera.chains import SOLO_LOCAL; print(",".join(sorted(SOLO_LOCAL)))')"
+# Las solo-locales y, de respaldo, las que desde Actions fallan a ratos (chains.RESPALDO_LOCAL)
+CADENAS="$("$PY" -c 'from cartelera.chains import SOLO_LOCAL, RESPALDO_LOCAL; print(",".join(sorted(SOLO_LOCAL | RESPALDO_LOCAL)))')"
 echo "Cadenas locales: $CADENAS"
 "$PY" -m cartelera -c "$CADENAS" -o docs/data --solo-datos --git-pull
 
