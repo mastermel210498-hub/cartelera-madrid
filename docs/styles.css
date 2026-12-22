@@ -231,6 +231,10 @@ footer { padding: 1.5rem 1.25rem 2rem; font-size: .8rem; text-align: center; }
   #btnFiltros .n { background: var(--accent); color: #1a1300; border-radius: 999px; padding: 0 .4rem; font-size: .75rem; font-weight: 700; }
   .horas { flex-wrap: wrap; }
   .vista button { padding: .4rem .7rem; }
+  /* objetivos táctiles más grandes en la portada (≥ 34 px) */
+  .card.peli .pase, .mas-pases { min-height: 34px; padding: .25rem .55rem; }
+  .card.peli .pases { gap: .35rem; }
+  .mas-cines > summary { padding: .65rem 0 .4rem; }
 }
 
 /* ---------- vista «Carteles»: rejilla para explorar ---------- */

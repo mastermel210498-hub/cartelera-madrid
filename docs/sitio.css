@@ -45,3 +45,40 @@
 @media (max-width: 700px) { .datos-semana { font-size: .78rem; } .datos-semana th, .datos-semana td { padding: .3rem .3rem; } }
 .estrenos-destacados { padding-left: 1.1rem; }
 .estrenos-destacados li { margin: .6rem 0; }
+
+/* ---------- navegación (menú de cabecera y saltos por día) ---------- */
+.estatica .top { flex-wrap: wrap; gap: .6rem 1.5rem; }
+.menu { display: flex; gap: .4rem; flex-wrap: wrap; align-items: center; }
+.menu a { padding: .35rem .7rem; border: 1px solid var(--line); border-radius: 999px; color: var(--txt);
+  text-decoration: none; font-size: .85rem; white-space: nowrap; }
+.menu a:hover { border-color: var(--accent); }
+.ficha > div { min-width: 0; }
+.dias-nav { display: flex; gap: .35rem; overflow-x: auto; scrollbar-width: none; padding: .45rem 0;
+  margin: .3rem 0 .6rem; position: sticky; top: 0; z-index: 5; background: var(--panel); }
+.dias-nav::-webkit-scrollbar { display: none; }
+.dias-nav a { flex: 0 0 auto; padding: .4rem .75rem; border: 1px solid var(--line); border-radius: 8px;
+  color: var(--txt); text-decoration: none; font-size: .88rem; font-variant-numeric: tabular-nums; }
+.dias-nav a:hover { border-color: var(--accent); }
+.ficha section[id^="d-"] { scroll-margin-top: 3.4rem; }
+
+@media (max-width: 700px) {
+  /* menú: una sola fila que se desliza, sin barra de scroll */
+  .estatica .top { padding-bottom: .6rem; }
+  .menu { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -1.25rem;
+    padding: 0 1.25rem; width: calc(100% + 2.5rem); }
+  .menu::-webkit-scrollbar { display: none; }
+  .menu a { flex: 0 0 auto; padding: .5rem .85rem; }
+  .estatica .top p.muted { display: none; }
+  /* ficha: el cartel (propio, solo texto) pequeño a la derecha; lo primero que se ve son los horarios */
+  .ficha:has(> .poster.grande) { position: relative; }
+  .ficha > .poster.grande { position: absolute; top: .9rem; right: .9rem; width: 70px; }
+  .ficha:has(> .poster.grande) > div > h2, .ficha:has(> .poster.grande) > div > .meta { padding-right: 82px; }
+  .ficha:has(> .poster.grande) > div > .dias-nav { margin-top: .9rem; }
+  /* objetivos táctiles más grandes (≥ 36 px) */
+  .ficha .pase, .ficha .mas-pases { min-height: 36px; padding: .3rem .6rem; }
+  .ficha .pases { gap: .4rem; }
+  .grupo { grid-template-columns: 1fr; gap: .35rem; padding: .55rem 0; }
+  .grupo .quien { font-size: .95rem; }
+  .migas { font-size: .85rem; }
+  .migas a { display: inline-block; padding: .3rem 0; }
+}
