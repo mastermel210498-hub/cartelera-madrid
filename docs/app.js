@@ -338,8 +338,9 @@ function pintarMapa(lista) {
   if (!window.L) return;
   if (!mapa) {
     mapa = L.map("map", { zoomControl: true, attributionControl: true }).setView([40.42, -3.70], 10);
-    L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
-      maxZoom: 18, attribution: "© OpenStreetMap · © CARTO",
+    // CARTO pide API key desde dic-2026: teselas de OpenStreetMap, oscurecidas por CSS (.leaflet-tile-pane)
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
     }).addTo(mapa);
     capaMarcadores = L.layerGroup().addTo(mapa);
     mapa.on("click", (e) => ponPunto(e.latlng.lat, e.latlng.lng));
