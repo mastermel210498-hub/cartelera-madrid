@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T17:10",
+ "generado": "2026-12-22T18:21",
  "dias": [
   "2026-12-22",
   "2026-12-23",
@@ -10,122 +10,95 @@
   "2026-12-28"
  ],
  "estado": {
+  "Zoco": {
+   "ok": true,
+   "sesiones": 50,
+   "segundos": 0.5
+  },
+  "Filmoteca Española": {
+   "ok": true,
+   "sesiones": 15,
+   "segundos": 1.4
+  },
+  "Berlanga": {
+   "ok": true,
+   "sesiones": 8,
+   "segundos": 1.7
+  },
+  "Callao": {
+   "ok": true,
+   "sesiones": 11,
+   "segundos": 1.7
+  },
+  "Golem": {
+   "ok": true,
+   "sesiones": 32,
+   "segundos": 2.3
+  },
+  "Cineteca": {
+   "ok": true,
+   "sesiones": 44,
+   "segundos": 2.7
+  },
+  "Renoir": {
+   "ok": true,
+   "sesiones": 432,
+   "segundos": 4.0
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 569,
+   "segundos": 5.1
+  },
+  "Círculo de Bellas Artes": {
+   "ok": true,
+   "sesiones": 18,
+   "segundos": 5.3
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 203,
+   "segundos": 5.5
+  },
+  "Conde Duque": {
+   "ok": true,
+   "sesiones": 72,
+   "segundos": 9.3
+  },
+  "Palacio de la Prensa": {
+   "ok": true,
+   "sesiones": 40,
+   "segundos": 12.7
+  },
+  "Embajadores": {
+   "ok": true,
+   "sesiones": 150,
+   "segundos": 31.0
+  },
+  "Ocine": {
+   "ok": true,
+   "sesiones": 865,
+   "segundos": 148.2
+  },
+  "Capitol": {
+   "ok": true,
+   "sesiones": 40,
+   "segundos": 245.1
+  },
   "Cinesa": {
    "ok": true,
    "sesiones": 1976,
-   "segundos": 62.7
+   "segundos": 62.7,
+   "no_ejecutada": true,
+   "reutilizadas": 1898
   },
   "Yelmo": {
    "ok": false,
    "sesiones": 0,
    "error": "0 sesiones",
    "segundos": 198.7,
-   "reutilizadas": 965
-  },
-  "Filmoteca Española": {
-   "ok": true,
-   "sesiones": 15,
-   "segundos": 1.5,
-   "no_ejecutada": true,
-   "reutilizadas": 10
-  },
-  "Berlanga": {
-   "ok": true,
-   "sesiones": 8,
-   "segundos": 1.7,
-   "no_ejecutada": true,
-   "reutilizadas": 4
-  },
-  "Ocine": {
-   "ok": true,
-   "sesiones": 842,
-   "segundos": 147.2,
-   "no_ejecutada": true,
-   "reutilizadas": 603
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 510,
-   "segundos": 6.6,
-   "no_ejecutada": true,
-   "reutilizadas": 335
-  },
-  "Embajadores": {
-   "ok": true,
-   "sesiones": 62,
-   "segundos": 18.4,
-   "no_ejecutada": true,
-   "reutilizadas": 55
-  },
-  "Cineteca": {
-   "ok": true,
-   "sesiones": 44,
-   "segundos": 2.1,
-   "no_ejecutada": true,
-   "reutilizadas": 7
-  },
-  "Renoir": {
-   "ok": true,
-   "sesiones": 232,
-   "segundos": 3.4,
-   "no_ejecutada": true,
-   "reutilizadas": 212
-  },
-  "Zoco": {
-   "ok": true,
-   "sesiones": 50,
-   "segundos": 0.6,
-   "no_ejecutada": true,
-   "reutilizadas": 33
-  },
-  "Callao": {
-   "ok": true,
-   "sesiones": 13,
-   "segundos": 1.7,
-   "no_ejecutada": true,
-   "reutilizadas": 11
-  },
-  "Círculo de Bellas Artes": {
-   "ok": true,
-   "sesiones": 18,
-   "segundos": 4.5,
-   "no_ejecutada": true,
-   "reutilizadas": 9
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 74,
-   "segundos": 3.3,
-   "no_ejecutada": true,
-   "reutilizadas": 60
-  },
-  "Palacio de la Prensa": {
-   "ok": true,
-   "sesiones": 40,
-   "segundos": 12.2,
-   "no_ejecutada": true,
-   "reutilizadas": 29
-  },
-  "Conde Duque": {
-   "ok": true,
-   "sesiones": 52,
-   "segundos": 8.3,
-   "no_ejecutada": true,
-   "reutilizadas": 43
-  },
-  "Capitol": {
-   "ok": true,
-   "sesiones": 42,
-   "segundos": 243.4,
-   "no_ejecutada": true,
-   "reutilizadas": 26
-  },
-  "Golem": {
-   "ok": true,
-   "sesiones": 32,
-   "segundos": 2.0,
-   "no_ejecutada": true,
-   "reutilizadas": 27
+   "reutilizadas": 930,
+   "no_ejecutada": true
   }
  },
  "cines": [
@@ -680,6 +653,16 @@
  ],
  "peliculas": [
   {
+   "id": "2046",
+   "titulo": "2046",
+   "duracion": 128,
+   "generos": [
+    "Drama",
+    "Ciencia ficción",
+    "Romance"
+   ]
+  },
+  {
    "id": "adolescencia-sexo-y-muerte-en-campamento-miasma",
    "titulo": "Adolescencia sexo y muerte en campamento miasma",
    "duracion": 111,
@@ -691,7 +674,12 @@
   },
   {
    "id": "ahora-los-suegros-son-ellos",
-   "titulo": "Ahora los suegros son ellos"
+   "titulo": "Ahora los suegros son ellos",
+   "duracion": 105,
+   "generos": [
+    "Comedia",
+    "Romance"
+   ]
   },
   {
    "id": "allo-berlin-ici-paris",
@@ -714,7 +702,12 @@
   },
   {
    "id": "ano-cero-el-nacimiento-de-cristo",
-   "titulo": "Año cero: el nacimiento de Cristo"
+   "titulo": "Año cero: El nacimiento de Cristo",
+   "duracion": 115,
+   "generos": [
+    "Drama",
+    "Suspense"
+   ]
   },
   {
    "id": "carol",
@@ -727,7 +720,7 @@
   },
   {
    "id": "cartas-de-estado",
-   "titulo": "Cartas de estado (Yellow Letters)",
+   "titulo": "Cartas de estado",
    "duracion": 127,
    "generos": [
     "Drama"
@@ -735,7 +728,13 @@
   },
   {
    "id": "charlie-el-superperro",
-   "titulo": "Charlie el Superperro"
+   "titulo": "Charlie el superperro",
+   "duracion": 91,
+   "generos": [
+    "Animación",
+    "Acción",
+    "Aventura"
+   ]
   },
   {
    "id": "chicho-o-mientras-el-cuerpo-aguante-una-comedia-didactica-version-remasterizada",
@@ -746,8 +745,26 @@
    ]
   },
   {
+   "id": "christmas-in-versailles-sonya-yoncheva",
+   "titulo": "Christmas in Versailles. Sonya Yoncheva",
+   "duracion": 92
+  },
+  {
    "id": "club-kid",
-   "titulo": "Club Kid"
+   "titulo": "Club kid",
+   "duracion": 126,
+   "generos": [
+    "Comedia",
+    "Drama"
+   ]
+  },
+  {
+   "id": "cortos-tai-4",
+   "titulo": "Cortos TAI 4"
+  },
+  {
+   "id": "cortos-tai-5",
+   "titulo": "Cortos TAI 5"
   },
   {
    "id": "cristal-oscuro",
@@ -771,11 +788,20 @@
   },
   {
    "id": "desmadre-en-la-granja",
-   "titulo": "Desmadre en la granja"
+   "titulo": "Desmadre en la granja",
+   "duracion": 95,
+   "generos": [
+    "Animación",
+    "Comedia",
+    "Drama"
+   ]
   },
   {
    "id": "desposados",
-   "titulo": "Desposados"
+   "titulo": "Desposados",
+   "generos": [
+    "Comedia"
+   ]
   },
   {
    "id": "domingo-de-clasicos-que-bello-es-vivir",
@@ -784,7 +810,12 @@
   },
   {
    "id": "dune-parte-tres",
-   "titulo": "Dune: Parte Tres"
+   "titulo": "Dune: Parte tres",
+   "duracion": 150,
+   "generos": [
+    "Ciencia ficción",
+    "Aventura"
+   ]
   },
   {
    "id": "el-amor-de-swann",
@@ -801,7 +832,11 @@
   },
   {
    "id": "el-director",
-   "titulo": "El Director"
+   "titulo": "El director",
+   "duracion": 115,
+   "generos": [
+    "Drama"
+   ]
   },
   {
    "id": "el-dia-que-ella-volvio",
@@ -813,11 +848,22 @@
   },
   {
    "id": "el-gato-con-sombrero",
-   "titulo": "El gato con sombrero"
+   "titulo": "El gato con sombrero",
+   "duracion": 105,
+   "generos": [
+    "Animación",
+    "Fantasía",
+    "Aventura"
+   ]
   },
   {
    "id": "el-mal-padre",
-   "titulo": "El mal padre"
+   "titulo": "El mal padre",
+   "duracion": 120,
+   "generos": [
+    "Comedia",
+    "Drama"
+   ]
   },
   {
    "id": "el-seductor",
@@ -839,7 +885,12 @@
   },
   {
    "id": "en-el-corazon-de-la-bestia",
-   "titulo": "En el corazón de la bestia"
+   "titulo": "En el corazón de la bestia",
+   "duracion": 101,
+   "generos": [
+    "Aventura",
+    "Suspense"
+   ]
   },
   {
    "id": "escalofrio-en-la-noche",
@@ -857,15 +908,31 @@
   },
   {
    "id": "fatherland",
-   "titulo": "Fatherland"
+   "titulo": "Fatherland",
+   "duracion": 82,
+   "generos": [
+    "Drama",
+    "Historia"
+   ]
   },
   {
    "id": "guru",
-   "titulo": "Gurú"
+   "titulo": "Gurú",
+   "duracion": 124,
+   "generos": [
+    "Drama",
+    "Suspense"
+   ]
   },
   {
    "id": "hechizo-bienvenidos-a-hexe",
-   "titulo": "Hechizo: Bienvenidos a Hexe"
+   "titulo": "Hechizo: Bienvenidos a Hexe",
+   "duracion": 103,
+   "generos": [
+    "Animación",
+    "Aventura",
+    "Fantasía"
+   ]
   },
   {
    "id": "hermanas",
@@ -893,12 +960,38 @@
    ]
   },
   {
+   "id": "iron-boy",
+   "titulo": "Iron Boy",
+   "duracion": 90
+  },
+  {
    "id": "jumanji-mundo-abierto",
-   "titulo": "Jumanji: Mundo Abierto"
+   "titulo": "Jumanji: Mundo abierto",
+   "duracion": 120,
+   "generos": [
+    "Aventura",
+    "Comedia",
+    "Fantasía"
+   ]
   },
   {
    "id": "la-bola-negra",
-   "titulo": "La Bola Negra"
+   "titulo": "La bola negra",
+   "duracion": 155,
+   "generos": [
+    "Drama",
+    "Bélica"
+   ]
+  },
+  {
+   "id": "la-bruja",
+   "titulo": "La bruja",
+   "duracion": 92,
+   "generos": [
+    "Terror",
+    "Fantasía",
+    "Misterio"
+   ]
   },
   {
    "id": "la-gran-familia",
@@ -915,6 +1008,14 @@
    "generos": [
     "Comedia",
     "Acción"
+   ]
+  },
+  {
+   "id": "la-invasio-dels-barbars",
+   "titulo": "La invasió dels bàrbars",
+   "duracion": 117,
+   "generos": [
+    "Drama"
    ]
   },
   {
@@ -948,11 +1049,31 @@
   },
   {
    "id": "la-odisea",
-   "titulo": "La odisea"
+   "titulo": "La Odisea",
+   "duracion": 173,
+   "generos": [
+    "Aventura",
+    "Acción",
+    "Fantasía"
+   ]
   },
   {
    "id": "la-oveja-shaun-mision-calabaza",
-   "titulo": "La oveja Shaun: Misión calabaza"
+   "titulo": "La oveja Shaun: Misión calabaza",
+   "duracion": 81,
+   "generos": [
+    "Animación",
+    "Ciencia ficción",
+    "Comedia"
+   ]
+  },
+  {
+   "id": "las-maestras-de-la-republica",
+   "titulo": "Las maestras de la República",
+   "duracion": 63,
+   "generos": [
+    "Documental"
+   ]
   },
   {
    "id": "libertarias",
@@ -966,7 +1087,13 @@
   },
   {
    "id": "los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "titulo": "Los juegos del hambre: Amanecer en la cosecha"
+   "titulo": "Los juegos del hambre: Amanecer en la cosecha",
+   "duracion": 150,
+   "generos": [
+    "Ciencia ficción",
+    "Acción",
+    "Aventura"
+   ]
   },
   {
    "id": "los-telenecos-conquistan-manhattan",
@@ -996,7 +1123,12 @@
   },
   {
    "id": "noche-de-paz-2",
-   "titulo": "Noche de paz 2"
+   "titulo": "Noche de paz 2",
+   "duracion": 110,
+   "generos": [
+    "Acción",
+    "Comedia"
+   ]
   },
   {
    "id": "oca",
@@ -1034,6 +1166,16 @@
    ]
   },
   {
+   "id": "ponyo-en-el-acantilado",
+   "titulo": "Ponyo en el acantilado",
+   "duracion": 100,
+   "generos": [
+    "Animación",
+    "Fantasía",
+    "Familia"
+   ]
+  },
+  {
    "id": "primavera",
    "titulo": "Primavera",
    "duracion": 111,
@@ -1042,10 +1184,6 @@
     "Drama",
     "Música"
    ]
-  },
-  {
-   "id": "puedes-verlo-todo",
-   "titulo": "Puedes verlo todo"
   },
   {
    "id": "rare-exports-un-cuento-gamberro-de-navidad",
@@ -1058,7 +1196,13 @@
   },
   {
    "id": "ratones-al-ataque-operacion-navidad",
-   "titulo": "Ratones al ataque: Operación Navidad"
+   "titulo": "Ratones al ataque: Operación Navidad",
+   "duracion": 80,
+   "generos": [
+    "Familia",
+    "Animación",
+    "Comedia"
+   ]
   },
   {
    "id": "ray-gunn",
@@ -1100,7 +1244,11 @@
   },
   {
    "id": "ruega-por-nosotras",
-   "titulo": "Ruega por nosotras"
+   "titulo": "Ruega por nosotras",
+   "duracion": 136,
+   "generos": [
+    "Drama"
+   ]
   },
   {
    "id": "salen-las-lobas",
@@ -1112,7 +1260,12 @@
   },
   {
    "id": "scrooge-y-los-fantasmas-de-la-navidad",
-   "titulo": "Scrooge y los fantasmas de la navidad"
+   "titulo": "Scrooge y los fantasmas de la navidad",
+   "duracion": 115,
+   "generos": [
+    "Fantasía",
+    "Comedia"
+   ]
   },
   {
    "id": "sesion-de-cortometrajes-el-dia-mas-corto-2026",
@@ -1122,7 +1275,7 @@
   {
    "id": "sucedera-esta-noche",
    "titulo": "Sucederá esta noche",
-   "duracion": 90,
+   "duracion": 103,
    "generos": [
     "Drama",
     "Romance",
@@ -1131,7 +1284,13 @@
   },
   {
    "id": "talento-para-matar",
-   "titulo": "Talento para matar"
+   "titulo": "Talento para matar",
+   "duracion": 106,
+   "generos": [
+    "Suspense",
+    "Drama",
+    "Crimen"
+   ]
   },
   {
    "id": "the-doom-generation",
@@ -1160,7 +1319,13 @@
   },
   {
    "id": "vengadores-doomsday",
-   "titulo": "Vengadores: Doomsday"
+   "titulo": "Vengadores: Doomsday",
+   "duracion": 150,
+   "generos": [
+    "Ciencia ficción",
+    "Acción",
+    "Aventura"
+   ]
   },
   {
    "id": "volver-a-sonar-la-historia-interminable",
@@ -1173,11 +1338,31 @@
   },
   {
    "id": "wild-horse-nine",
-   "titulo": "Wild Horse Nine"
+   "titulo": "Wild horse nine",
+   "duracion": 116,
+   "generos": [
+    "Comedia",
+    "Crimen",
+    "Suspense"
+   ]
   },
   {
    "id": "wildwood",
-   "titulo": "Wildwood"
+   "titulo": "Wildwood: El Bosque Salvaje",
+   "duracion": 132,
+   "generos": [
+    "Animación",
+    "Aventura",
+    "Fantasía"
+   ]
+  },
+  {
+   "id": "puedes-verlo-todo",
+   "titulo": "Puedes verlo todo",
+   "duracion": 174,
+   "generos": [
+    "Documental"
+   ]
   }
  ],
  "tarifas": {

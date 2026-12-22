@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-label="Cartel de La bruja">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0b0e"/><stop offset="1" stop-color="#3d0d12"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d0d12" stop-opacity="0"/><stop offset=".55" stop-color="#3d0d12" stop-opacity=".9"/><stop offset="1" stop-color="#3d0d12"/></linearGradient>
+<clipPath id="c"><rect width="400" height="600"/></clipPath></defs>
+<g clip-path="url(#c)" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<rect width="400" height="600" fill="url(#g)"/>
+<circle cx="176" cy="121" r="88" fill="#e0303f" opacity=".85"/><circle cx="210" cy="103" r="80" fill="#1a0b0e"/><rect x="4" y="303" width="4" height="123" fill="#000" opacity=".5"/><rect x="9" y="314" width="8" height="113" fill="#000" opacity=".5"/><rect x="93" y="344" width="5" height="61" fill="#000" opacity=".5"/><rect x="196" y="328" width="7" height="127" fill="#000" opacity=".5"/><rect x="268" y="306" width="7" height="141" fill="#000" opacity=".5"/><rect x="49" y="379" width="6" height="74" fill="#000" opacity=".5"/><rect x="181" y="371" width="3" height="81" fill="#000" opacity=".5"/><rect x="259" y="313" width="7" height="110" fill="#000" opacity=".5"/><rect x="123" y="347" width="3" height="80" fill="#000" opacity=".5"/>
+<rect y="300" width="400" height="300" fill="url(#s)"/>
+<text x="30" y="44" font-size="13" font-weight="700" letter-spacing="3" fill="#e6e6e6" opacity=".85">CARTELERA MADRID</text>
+<rect x="30" y="390" width="44" height="5" fill="#e0303f"/>
+<text x="30" y="468" font-size="64" font-weight="800" fill="#ffffff" letter-spacing="-0.5">La bruja</text>
+<text x="30" y="502" font-size="15" font-weight="700" letter-spacing="1.5" fill="#e6e6e6">2016 · TERROR · FANTASÍA</text>
+<text x="30" y="526" font-size="15" fill="#e6e6e6">Dirección: Robert Eggers</text>
+<text x="370" y="580" font-size="13" text-anchor="end" fill="#e6e6e6" opacity=".8">92 min</text>
+</g></svg>

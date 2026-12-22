@@ -10,7 +10,7 @@
 "ruega-por-nosotras": {
 "primera": "2026-11-16",
 "titulo": "Ruega por nosotras",
-"ultima": "2026-12-27"
+"ultima": "2026-12-28"
 },
 "washington-el-origen-de-un-lider": {
 "primera": "2026-11-16",
@@ -58,7 +58,7 @@
 "la-invitacion": {
 "primera": "2026-11-16",
 "titulo": "La invitación",
-"ultima": "2026-12-23"
+"ultima": "2026-12-28"
 },
 "sacamantecas": {
 "primera": "2026-11-16",
@@ -234,7 +234,7 @@
 "el-mal-padre": {
 "primera": "2026-11-17",
 "titulo": "El mal padre",
-"ultima": "2026-12-25"
+"ultima": "2026-12-28"
 },
 "dersu-uzala-el-cazador": {
 "primera": "2026-11-17",
@@ -308,13 +308,12 @@
 "rose": {
 "primera": "2026-11-20",
 "titulo": "Rose",
-"ultima": "2026-12-24"
+"ultima": "2026-12-28"
 },
 "iron-boy": {
 "primera": "2026-11-20",
 "titulo": "Iron Boy",
-"ultima": "2026-12-13",
-"poster": "https://cinesembajadores.es/wp-content/uploads/2026/11/le_corset-464938699-large-280x400.jpg"
+"ultima": "2026-12-28"
 },
 "hechos-probados": {
 "primera": "2026-11-20",
@@ -536,7 +535,7 @@
 "primavera": {
 "primera": "2026-12-01",
 "titulo": "Primavera",
-"ultima": "2026-12-24"
+"ultima": "2026-12-28"
 },
 "fanny-y-alexander": {
 "primera": "2026-12-01",
@@ -680,7 +679,7 @@
 "meditar": {
 "primera": "2026-12-11",
 "titulo": "Meditar",
-"ultima": "2026-12-24"
+"ultima": "2026-12-28"
 },
 "ghost-in-the-shell-2-innocence": {
 "primera": "2026-12-11",
@@ -703,7 +702,7 @@
 "la-invasio-dels-barbars": {
 "primera": "2026-12-06",
 "titulo": "La invasió dels bàrbars",
-"ultima": "2026-12-20"
+"ultima": "2026-12-26"
 },
 "7th-jazz-canciones-de-oscar": {
 "primera": "2026-12-11",
@@ -882,8 +881,7 @@
 "2046": {
 "primera": "2026-12-10",
 "titulo": "2046",
-"ultima": "2026-12-10",
-"poster": "https://image.tmdb.org/t/p/w342/93i0MALIu2r1IxTOp4gLsWmgWrC.jpg"
+"ultima": "2026-12-28"
 },
 "the-holiday-vacaciones": {
 "primera": "2026-12-11",
@@ -1503,7 +1501,7 @@
 "cartas-de-estado": {
 "primera": "2026-12-11",
 "titulo": "Cartas de estado",
-"ultima": "2026-12-24"
+"ultima": "2026-12-28"
 },
 "the-holiday-vacaciones-reestreno": {
 "primera": "2026-12-11",
@@ -1928,7 +1926,7 @@
 "desmadre-en-la-granja": {
 "primera": "2026-12-18",
 "titulo": "Desmadre en la granja",
-"ultima": "2026-12-27"
+"ultima": "2026-12-28"
 },
 "deseando-amar": {
 "primera": "2026-12-18",
@@ -1988,7 +1986,7 @@
 "las-maestras-de-la-republica": {
 "primera": "2026-12-20",
 "titulo": "Las maestras de la República",
-"ultima": "2026-12-20"
+"ultima": "2026-12-28"
 },
 "querido-diario-caro-diario": {
 "primera": "2026-12-20",
@@ -2109,5 +2107,20 @@
 "primera": "2026-12-28",
 "titulo": "Carol",
 "ultima": "2026-12-28"
+},
+"christmas-in-versailles-sonya-yoncheva": {
+"primera": "2026-12-27",
+"titulo": "Christmas in Versailles. Sonya Yoncheva",
+"ultima": "2026-12-27"
+},
+"ponyo-en-el-acantilado": {
+"primera": "2026-12-27",
+"titulo": "Ponyo en el acantilado",
+"ultima": "2026-12-27"
+},
+"la-bruja": {
+"primera": "2026-12-27",
+"titulo": "La bruja",
+"ultima": "2026-12-27"
 }
 }

@@ -1416,7 +1416,8 @@
 "no": "2026-12-12"
 },
 "iron-boy": {
-"no": "2026-12-11"
+"no": "2026-12-22",
+"q": "Iron Boy"
 },
 "la-ciudad-de-las-estrellas-la-la-land": {
 "id": 313369,
@@ -6334,5 +6335,90 @@
 "estreno": "2021-09-11",
 "duracion": 11,
 "url": "https://www.themoviedb.org/movie/849961"
+},
+"christmas-in-versailles-sonya-yoncheva": {
+"no": "2026-12-22",
+"q": "Christmas in Versailles. Sonya Yoncheva"
+},
+"la-bruja": {
+"id": 310131,
+"titulo": "La bruja",
+"original": "The Witch",
+"generos": [
+"Terror",
+"Fantasía",
+"Misterio"
+],
+"director": [
+"Robert Eggers"
+],
+"reparto": [
+"Anya Taylor-Joy",
+"Ralph Ineson",
+"Kate Dickie",
+"Harvey Scrimshaw",
+"Ellie Grainger",
+"Lucas Dawson"
+],
+"estreno": "2016-02-19",
+"duracion": 92,
+"nota": 7.0,
+"url": "https://www.themoviedb.org/movie/310131"
+},
+"ponyo-en-el-acantilado": {
+"id": 12429,
+"titulo": "Ponyo en el acantilado",
+"original": "崖の上のポニョ",
+"generos": [
+"Animación",
+"Fantasía",
+"Familia"
+],
+"director": [
+"Hayao Miyazaki"
+],
+"reparto": [
+"神月柚莉愛",
+"土井洋輝",
+"所ジョージ",
+"山口智子",
+"天海祐希",
+"長嶋一茂"
+],
+"estreno": "2008-07-19",
+"duracion": 100,
+"nota": 7.8,
+"url": "https://www.themoviedb.org/movie/12429"
+},
+"puedes-verlo-todo-you-can-see-everything": {
+"id": 1765072,
+"titulo": "Puedes verlo todo",
+"original": "You Can See Everything",
+"generos": [
+"Documental"
+],
+"director": [
+"Nathan Fielder",
+"Lance Oppenheim"
+],
+"reparto": [
+"Elizabeth Holmes",
+"Nathan Fielder",
+"Billy Evans",
+"Amanda Seyfried",
+"Christopher Abbott",
+"Lance Oppenheim"
+],
+"estreno": "2026-10-16",
+"duracion": 175,
+"nota": 8.3,
+"url": "https://www.themoviedb.org/movie/1765072"
+},
+"le-corsaire-english-national-ballet": {
+"id": 804754,
+"titulo": "Le Corsaire (English National Ballet)",
+"original": "Le Corsaire (English National Ballet)",
+"estreno": "2015-01-02",
+"url": "https://www.themoviedb.org/movie/804754"
 }
 }
