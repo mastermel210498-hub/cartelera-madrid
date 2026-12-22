@@ -69,6 +69,34 @@ def fecha_larga(iso: str) -> str:
     return f"{DIAS[d.weekday()]} {d.day} de {MESES[d.month]}"
 
 
+def seccion_dia(d: str, html_: str) -> str:
+    """Bloque de horarios de un día, con ancla para saltar desde `dias_nav`."""
+    return f'<section id="d-{d}"><h3>{e(fecha_larga(d)).capitalize()}</h3>{html_}</section>'
+
+
+def dias_nav(dias_: list[str]) -> str:
+    """Chips «Mar 22 · Mié 23…» que saltan a cada día (se quedan fijos arriba al hacer scroll)."""
+    if len(dias_) < 2:
+        return ""
+    # Sin «Hoy/Mañana»: la página se genera unas horas antes de que se lea (y cruza medianoche)
+    corto = ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"]
+
+    def txt(d: str) -> str:
+        x = date.fromisoformat(d)
+        return f"{corto[x.weekday()]} {x.day}"
+    chips = "".join(f'<a href="#d-{d}">{txt(d)}</a>' for d in dias_)
+    return f'<nav class="dias-nav" aria-label="Ir a un día">{chips}</nav>'
+
+
+def menu(raiz: str) -> str:
+    """Menú corto en la cabecera de las páginas estáticas (en móvil se desliza en horizontal)."""
+    items = [("", "Cartelera hoy"), ("cines/", "Cines"), ("vose/", "VOSE"), ("estrenos/", "Estrenos"),
+             ("fin-de-semana/", "Este finde"), ("navidad/", "Navidad"), ("especiales/", "Especiales"),
+             ("cine-barato/", "Cine barato"), ("proximos-estrenos/", "Próximamente")]
+    return ('<nav class="menu" aria-label="Secciones">'
+            + "".join(f'<a href="{raiz}{u}">{t}</a>' for u, t in items) + "</nav>")
+
+
 # --------------------------------------------------------------------------- plantilla
 def migas(c: dict, items: list[tuple[str, str]], raiz: str) -> tuple[str, dict]:
     """[(nombre, ruta)] → (HTML visible, JSON-LD BreadcrumbList)."""
@@ -152,7 +180,7 @@ def pagina(c: dict, titulo: str, descripcion: str, cuerpo: str, ruta: str,
 </head>
 <body class="estatica">
 <header class="top"><div class="marca"><h1><a href="{raiz}">Cartelera Madrid</a></h1>
-<p class="muted">Horarios de cine en Madrid, en una sola página</p></div></header>
+<p class="muted">Horarios de cine en Madrid, en una sola página</p></div>{menu(raiz)}</header>
 <main class="contenido">
 {cuerpo}
 </main>
@@ -621,7 +649,7 @@ def generar(docs: Path) -> dict:
                 f'<div class="pases">{pases_html(ss)}</div></div>'
                 for cid, ss in sorted(porDia[d].items(), key=lambda kv: cines[kv[0]]["nombre"])
             )
-            bloques.append(f"<section><h3>{e(fecha_larga(d)).capitalize()}</h3>{filas}</section>")
+            bloques.append(seccion_dia(d, filas))
         poster = (f'<img class="poster grande" src="../../cartel/{e(pid)}.svg" '
                   f'alt="Cartel de {e(p["titulo"])}" loading="lazy" onerror="this.remove()">')
         meta_txt = " · ".join(x for x in [f"{p['duracion']} min" if p.get("duracion") else "",
@@ -652,6 +680,7 @@ def generar(docs: Path) -> dict:
                 meta_txt = f"{t['duracion']} min · " + meta_txt
         cuerpo = f"""{nav}<article class="card ficha">{poster}<div>
 <h2>{e(p['titulo'])}: horarios en cines de Madrid</h2><p class="meta">{e(meta_txt)}</p>
+{dias_nav([d for d in dias if d in porDia])}
 {info}
 {resumen_peli(pid, porDia, cines, pelis, tmdb, por_peli)}
 <h3 class="titulo-horarios">Dónde verla en Madrid</h3>
@@ -751,7 +780,7 @@ La vimos en cartelera por última vez el {e(fecha_larga(h['ultima']))}.</p>
                     f'<div class="pases">{pases_html(ss)}</div></div>'
                     for pid, ss in sorted(porDia[d].items(), key=lambda kv: pelis[kv[0]]["titulo"].lower())
                 )
-                bloques.append(f"<section><h3>{e(fecha_larga(d)).capitalize()}</h3>{filas}</section>")
+                bloques.append(seccion_dia(d, filas))
             npel = len({pid for d in porDia.values() for pid in d})
             todas = [x for d in porDia.values() for ss in d.values() for x in ss]
             exactos = [x["pr"] for x in todas if x.get("pr") is not None and not x.get("pa")]
@@ -760,6 +789,7 @@ La vimos en cartelera por última vez el {e(fecha_larga(h['ultima']))}.</p>
             desc = desc_cine(cine["nombre"], loc, npel, exactos, min(aproxs) if aproxs else None, rebajas)
             cuerpo = f"""{nav}<article class="card ficha"><div><h2>Cartelera de {e(cine['nombre'])}</h2>
 <p class="meta">{e(cine['cadena'])} · {e(loc)} · {npel} películas · <a href="{e(web)}" rel="noopener" target="_blank">web del cine ↗</a></p>
+{dias_nav([d for d in dias if d in porDia])}
 {promos_html(promos_de(cid, cine['cadena']))}
 {tabla_semana_cine(porDia)}
 {''.join(bloques)}
@@ -883,7 +913,7 @@ Entra en cada una para ver dónde y a qué hora se proyecta.</p>
                     for cid, ss in sorted(por_c.items(), key=lambda kv: cines[kv[0]]["nombre"]))
                 filas.append(f'<h4><a href="{raiz}pelicula/{e(pid)}/">{e(pelis[pid]["titulo"])}</a></h4>{cines_txt}')
             if filas:
-                bloques.append(f"<section><h3>{e(fecha_larga(d)).capitalize()}</h3>{''.join(filas)}</section>")
+                bloques.append(seccion_dia(d, "".join(filas)))
         return "".join(bloques), n_ses, len(pel_set)
 
     vose_html, n_vose, p_vose = listado_tematico(lambda s: s.get("v") in ("VOSE", "VO"))
