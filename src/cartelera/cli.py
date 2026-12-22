@@ -79,8 +79,11 @@ def main(argv: list[str] | None = None) -> int:
 
     # Las cadenas no ejecutadas (p. ej. las locales vistas desde Actions) arrastran su estado
     # anterior: no cuentan para --check, ya avisa el run que sí las ejecuta.
+    # Las de RESPALDO_LOCAL tampoco: si fallan aquí, siguen los datos del run local.
+    from .chains import CADENAS_RESPALDO
     if args.check and any(
-        not e.get("ok") and not e.get("no_ejecutada") for e in index["estado"].values()
+        not e.get("ok") and not e.get("no_ejecutada") and cad not in CADENAS_RESPALDO
+        for cad, e in index["estado"].items()
     ):
         return 1
     return 0

@@ -554,3 +554,9 @@ def test_preventa_va_aparte_y_se_conserva_si_la_cadena_cae(tmp_path):
     fechas = [hoy + timedelta(days=i) for i in range(0, 20)]
     assert ctx.con_preventa(fechas) == fechas[:7] + fechas[7:11]
     assert ctx.en_rango(hoy + timedelta(days=29)) and not ctx.en_rango(hoy + timedelta(days=30))
+
+
+def test_respaldo_local_no_falla_el_check():
+    from cartelera.chains import CADENAS_RESPALDO, EN_ACTIONS, RESPALDO_LOCAL, SOLO_LOCAL
+    assert RESPALDO_LOCAL <= set(EN_ACTIONS) and not RESPALDO_LOCAL & SOLO_LOCAL
+    assert {"Verdi", "Zoco", "Berlanga"} <= CADENAS_RESPALDO
