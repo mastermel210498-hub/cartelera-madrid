@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T18:21",
+ "generado": "2026-12-22T21:57",
  "dias": [
   "2026-12-22",
   "2026-12-23",
@@ -13,91 +13,91 @@
   "Zoco": {
    "ok": true,
    "sesiones": 50,
-   "segundos": 0.5
-  },
-  "Filmoteca Española": {
-   "ok": true,
-   "sesiones": 15,
-   "segundos": 1.4
+   "segundos": 0.4
   },
   "Berlanga": {
    "ok": true,
    "sesiones": 8,
-   "segundos": 1.7
+   "segundos": 1.2
+  },
+  "Filmoteca Española": {
+   "ok": true,
+   "sesiones": 15,
+   "segundos": 1.3
   },
   "Callao": {
    "ok": true,
-   "sesiones": 11,
-   "segundos": 1.7
+   "sesiones": 8,
+   "segundos": 1.3
   },
   "Golem": {
    "ok": true,
    "sesiones": 32,
-   "segundos": 2.3
+   "segundos": 2.2
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 44,
-   "segundos": 2.7
+   "segundos": 2.4
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 195,
+   "segundos": 3.3
   },
   "Renoir": {
    "ok": true,
-   "sesiones": 432,
-   "segundos": 4.0
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 569,
-   "segundos": 5.1
+   "sesiones": 443,
+   "segundos": 3.9
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 5.3
+   "segundos": 4.1
   },
-  "Verdi": {
+  "MK2": {
    "ok": true,
-   "sesiones": 203,
-   "segundos": 5.5
+   "sesiones": 547,
+   "segundos": 4.5
   },
   "Conde Duque": {
    "ok": true,
-   "sesiones": 72,
-   "segundos": 9.3
+   "sesiones": 59,
+   "segundos": 8.6
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 40,
-   "segundos": 12.7
+   "segundos": 11.2
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 150,
-   "segundos": 31.0
+   "segundos": 25.6
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 865,
-   "segundos": 148.2
+   "sesiones": 935,
+   "segundos": 146.8
   },
   "Capitol": {
    "ok": true,
-   "sesiones": 40,
-   "segundos": 245.1
+   "sesiones": 38,
+   "segundos": 244.9
   },
   "Cinesa": {
    "ok": true,
    "sesiones": 1976,
    "segundos": 62.7,
    "no_ejecutada": true,
-   "reutilizadas": 1898
+   "reutilizadas": 1709
   },
   "Yelmo": {
    "ok": false,
    "sesiones": 0,
    "error": "0 sesiones",
    "segundos": 198.7,
-   "reutilizadas": 930,
+   "reutilizadas": 813,
    "no_ejecutada": true
   }
  },
@@ -900,11 +900,6 @@
     "Drama",
     "Suspense"
    ]
-  },
-  {
-   "id": "f-espectador-la-casa-de-mis-abuelos",
-   "titulo": "F. Espectador: La casa de mis abuelos",
-   "duracion": 137
   },
   {
    "id": "fatherland",
