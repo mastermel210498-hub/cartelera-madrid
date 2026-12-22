@@ -4779,11 +4779,11 @@
 "url": "https://www.themoviedb.org/movie/51317"
 },
 "cortos-tai-4": {
-"no": "2026-12-19",
+"no": "2026-12-22",
 "q": "Cortos TAI 4"
 },
 "cortos-tai-5": {
-"no": "2026-12-19",
+"no": "2026-12-22",
 "q": "Cortos TAI 5"
 },
 "la-gran-familia": {
@@ -4806,7 +4806,7 @@
 "url": "https://www.themoviedb.org/movie/1668404"
 },
 "sesion-de-cortometrajes-el-dia-mas-corto-2026": {
-"no": "2026-12-19",
+"no": "2026-12-22",
 "q": "Sesión de cortometrajes: El día más corto 2026"
 },
 "chicho-o-mientras-el-cuerpo-aguante-una-comedia-didactica-version-remasterizada": {
@@ -4827,7 +4827,7 @@
 "url": "https://www.themoviedb.org/movie/336782"
 },
 "f-espectador-la-casa-de-mis-abuelos": {
-"no": "2026-12-19",
+"no": "2026-12-22",
 "q": "F. Espectador: La casa de mis abuelos"
 },
 "las-maestras-de-la-republica": {
@@ -6141,5 +6141,198 @@
 "estreno": "2021-10-11",
 "duracion": 90,
 "url": "https://www.themoviedb.org/movie/875405"
+},
+"angry-birds-3-la-pelicula": {
+"id": 1300926,
+"titulo": "Angry Birds 3: La Pelicula",
+"original": "The Angry Birds Movie 3",
+"generos": [
+"Aventura",
+"Animación",
+"Comedia",
+"Familia",
+"Ciencia ficción"
+],
+"director": [
+"John Rice"
+],
+"reparto": [
+"Jason Sudeikis",
+"Josh Gad",
+"Rachel Bloom",
+"Emma Myers",
+"Walker Scobell",
+"Danny McBride"
+],
+"estreno": "2026-12-23",
+"duracion": 96,
+"url": "https://www.themoviedb.org/movie/1300926"
+},
+"carol": {
+"id": 258480,
+"titulo": "Carol",
+"original": "Carol",
+"generos": [
+"Romance",
+"Drama"
+],
+"director": [
+"Todd Haynes"
+],
+"reparto": [
+"Cate Blanchett",
+"Rooney Mara",
+"Kyle Chandler",
+"Jake Lacy",
+"Sarah Paulson",
+"John Magaro"
+],
+"estreno": "2015-11-20",
+"duracion": 118,
+"nota": 7.5,
+"url": "https://www.themoviedb.org/movie/258480"
+},
+"and-then": {
+"id": 1766053,
+"titulo": "And Then...?",
+"original": "And Then...?",
+"generos": [
+"Misterio"
+],
+"director": [
+"Sophia Gigliotti"
+],
+"reparto": [
+"Tabitha Casey",
+"Elroy Thompson",
+"Oscar Bellamy",
+"Dennis Gigliotti"
+],
+"estreno": "2026-09-05",
+"duracion": 5,
+"url": "https://www.themoviedb.org/movie/1766053"
+},
+"future-memories-last-christmas": {
+"no": "2026-12-22",
+"q": "Future Memories: Last Christmas"
+},
+"haru": {
+"id": 261560,
+"titulo": "Haru",
+"original": "(ハル)",
+"generos": [
+"Drama",
+"Romance"
+],
+"director": [
+"Yoshimitsu Morita"
+],
+"reparto": [
+"深津絵里",
+"内野聖陽",
+"戸田菜穂",
+"宮沢和史",
+"Kotaro Takeshita",
+"鶴久政治"
+],
+"estreno": "1996-03-09",
+"duracion": 118,
+"nota": 7.9,
+"url": "https://www.themoviedb.org/movie/261560"
+},
+"he-nacido-pero": {
+"id": 28268,
+"titulo": "He nacido, pero...",
+"original": "大人の見る繪本 生れてはみたけれど",
+"generos": [
+"Comedia",
+"Drama"
+],
+"director": [
+"Yasujirō Ozu"
+],
+"reparto": [
+"斎藤達雄",
+"青木富夫",
+"吉川満子",
+"菅原秀雄",
+"坂本武",
+"Teruyo Hayami"
+],
+"estreno": "1932-06-03",
+"duracion": 91,
+"nota": 7.5,
+"url": "https://www.themoviedb.org/movie/28268"
+},
+"kitchen": {
+"id": 1551281,
+"titulo": "Kitchen",
+"original": "Kitchen",
+"generos": [
+"Terror",
+"Suspense",
+"Drama"
+],
+"director": [
+"Rosie Merat Brandwood"
+],
+"reparto": [
+"Florence Bell",
+"Mia Lenton"
+],
+"estreno": "2025-09-23",
+"duracion": 8,
+"url": "https://www.themoviedb.org/movie/1551281"
+},
+"love-action-in-osaka": {
+"no": "2026-12-22",
+"q": "Love & Action in Osaka"
+},
+"main-theme": {
+"no": "2026-12-22",
+"q": "Main Theme"
+},
+"mist": {
+"id": 1661931,
+"titulo": "Mist",
+"original": "Mist",
+"generos": [
+"Suspense",
+"Fantasía"
+],
+"director": [
+"Imre Korpadi"
+],
+"reparto": [
+"Kiki Mettler",
+"Stijn Schootstra",
+"Bennie Fokkink",
+"Ap Kleine Haar",
+"Jeroen Nieuwenhuis",
+"Mina Reurink"
+],
+"duracion": 23,
+"url": "https://www.themoviedb.org/movie/1661931"
+},
+"the-family-game": {
+"id": 849961,
+"titulo": "The Syed Family Xmas Eve Game Night",
+"original": "The Syed Family Xmas Eve Game Night",
+"generos": [
+"Comedia"
+],
+"director": [
+"Fawzia Mirza"
+],
+"reparto": [
+"Kausar Mohammed",
+"Vico Ortiz",
+"Pia Shah",
+"Meera Rohit Kumbhani",
+"D'Lo"
+],
+"estreno": "2021-09-11",
+"duracion": 11,
+"url": "https://www.themoviedb.org/movie/849961"
 }
 }
