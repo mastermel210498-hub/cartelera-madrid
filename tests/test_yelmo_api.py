@@ -33,6 +33,8 @@ def test_sesiones_api():
     assert dune[0].version == "VOSE" and dune[2].version is None and dune[1].formatos == ["IMAX"]
     assert dune[0].duracion_min == 120 and dune[0].poster == "https://img/x.jpg"
     assert any(s.titulo == "Sin ficha" for s in ss)
+    assert dune[0].url == ("https://cineyelmo.com/es/horarios?movie=dune-parte-tres&cinema=ideal-madrid"
+                           "&cinemas=ideal-madrid&selected=ideal-madrid&selectedCinema=ideal-madrid")
 
 
 def test_url_y_slug():

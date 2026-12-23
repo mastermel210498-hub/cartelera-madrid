@@ -139,6 +139,13 @@ def url_horarios(cine: Cine) -> str:
     return f"https://cineyelmo.com/es/horarios?cinemas={sl}&selectedCinema={sl}"
 
 
+def url_pelicula(cine: Cine, movie_id: str) -> str:
+    """Horarios de esa película en ese cine (la página que sí se pinta): a un clic de las butacas."""
+    sl = slug(cine)
+    return (f"https://cineyelmo.com/es/horarios?movie={movie_id}&cinema={sl}&cinemas={sl}"
+            f"&selected={sl}&selectedCinema={sl}")
+
+
 def titulo_de_slug(movie_id: str) -> str:
     """'dune-parte-tres' → 'Dune parte tres' (solo si la página no trajo el nombre)."""
     t = re.sub(r"[-_]+", " ", movie_id or "").strip()
@@ -192,7 +199,7 @@ def sesiones_api(data: dict, pelis: dict[str, dict], cine: Cine, ctx: Ctx) -> li
                     version, formatos = version_yelmo(f"{etq} {extra}")
                     out.append(Sesion(
                         cine_id=cine.id, titulo=titulo, inicio=inicio, version=version, formatos=formatos,
-                        url=url_horarios(cine), poster=info.get("poster"),
+                        url=url_pelicula(cine, mid) if mid else url_horarios(cine), poster=info.get("poster"),
                         duracion_min=info.get("dur") if isinstance(info.get("dur"), int) else None,
                     ))
     return out

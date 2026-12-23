@@ -1,0 +1,48 @@
+name: Publicar web
+
+# Regenera las páginas y publica la web sin scrapear. Lo dispara el run local (XOBAC), que solo
+# sube docs/data: así sus datos (Yelmo, Cinesa…) salen en las páginas al momento y no en el
+# siguiente run de Actions. También se puede lanzar a mano.
+on:
+  push:
+    branches: [main]
+    paths: ["docs/data/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: cartelera   # no a la vez que «Actualizar cartelera»
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -e .
+      - name: Generar páginas
+        env:
+          TZ: Europe/Madrid
+          SITIO_DOMINIO: ${{ vars.SITIO_DOMINIO || 'carteleramadrid.es' }}
+          ADSENSE_CLIENT: ${{ vars.ADSENSE_CLIENT }}
+          SITIO_TITULAR: ${{ vars.SITIO_TITULAR }}
+          SITIO_CONTACTO: ${{ vars.SITIO_CONTACTO }}
+          GOATCOUNTER: ${{ vars.GOATCOUNTER }}
+        run: python -c "from pathlib import Path; from cartelera.sitio import generar; print(generar(Path('docs')))"
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: docs
+      - name: Publicar la web
+        id: despliegue
+        uses: actions/deploy-pages@v4
