@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T12:09",
+ "generado": "2026-12-23T16:50",
  "dias": [
   "2026-12-23",
   "2026-12-24",
@@ -13,107 +13,107 @@
   "Zoco": {
    "ok": true,
    "sesiones": 50,
-   "segundos": 0.7,
-   "ultimo_ok": "2026-12-23T12:09"
+   "segundos": 0.9,
+   "ultimo_ok": "2026-12-23T16:50"
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 13,
-   "segundos": 1.4,
-   "ultimo_ok": "2026-12-23T12:09"
-  },
-  "Callao": {
-   "ok": true,
-   "sesiones": 7,
-   "segundos": 1.7,
-   "ultimo_ok": "2026-12-23T12:09"
+   "segundos": 1.5,
+   "ultimo_ok": "2026-12-23T16:50"
   },
   "Berlanga": {
    "ok": true,
    "sesiones": 6,
-   "segundos": 1.8,
-   "ultimo_ok": "2026-12-23T12:09"
+   "segundos": 1.7,
+   "ultimo_ok": "2026-12-23T16:50"
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 44,
-   "segundos": 2.8,
-   "ultimo_ok": "2026-12-23T12:09"
+   "segundos": 2.5,
+   "ultimo_ok": "2026-12-23T16:50"
   },
   "Golem": {
    "ok": true,
    "sesiones": 81,
-   "segundos": 3.2,
-   "ultimo_ok": "2026-12-23T12:09"
+   "segundos": 3.8,
+   "ultimo_ok": "2026-12-23T16:50"
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 521,
+   "segundos": 5.1,
+   "ultimo_ok": "2026-12-23T16:50"
   },
   "Renoir": {
    "ok": true,
    "sesiones": 438,
-   "segundos": 4.4,
-   "ultimo_ok": "2026-12-23T12:09"
+   "segundos": 5.1,
+   "ultimo_ok": "2026-12-23T16:50"
   },
   "Verdi": {
    "ok": true,
-   "sesiones": 190,
-   "segundos": 4.7,
-   "ultimo_ok": "2026-12-23T12:09"
+   "sesiones": 188,
+   "segundos": 6.4,
+   "ultimo_ok": "2026-12-23T16:50"
   },
-  "MK2": {
+  "Callao": {
    "ok": true,
-   "sesiones": 534,
-   "segundos": 5.5,
-   "ultimo_ok": "2026-12-23T12:09"
+   "sesiones": 5,
+   "segundos": 8.3,
+   "ultimo_ok": "2026-12-23T16:50"
+  },
+  "Conde Duque": {
+   "ok": true,
+   "sesiones": 52,
+   "segundos": 11.6,
+   "ultimo_ok": "2026-12-23T16:50"
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 5.5,
-   "ultimo_ok": "2026-12-23T12:09"
-  },
-  "Conde Duque": {
-   "ok": true,
-   "sesiones": 58,
-   "segundos": 10.8,
-   "ultimo_ok": "2026-12-23T12:09"
+   "segundos": 14.8,
+   "ultimo_ok": "2026-12-23T16:50"
   },
   "Palacio de la Prensa": {
    "ok": true,
-   "sesiones": 40,
-   "segundos": 15.4,
-   "ultimo_ok": "2026-12-23T12:09"
+   "sesiones": 37,
+   "segundos": 18.0,
+   "ultimo_ok": "2026-12-23T16:50"
   },
   "Embajadores": {
    "ok": true,
-   "sesiones": 131,
-   "segundos": 30.1,
-   "ultimo_ok": "2026-12-23T12:09"
+   "sesiones": 156,
+   "segundos": 25.3,
+   "ultimo_ok": "2026-12-23T16:50"
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 846,
-   "segundos": 143.0,
-   "ultimo_ok": "2026-12-23T12:09"
+   "sesiones": 848,
+   "segundos": 145.2,
+   "ultimo_ok": "2026-12-23T16:50"
   },
   "Capitol": {
    "ok": true,
    "sesiones": 36,
    "segundos": 246.5,
-   "ultimo_ok": "2026-12-23T12:09"
-  },
-  "Yelmo": {
-   "ok": false,
-   "sesiones": 0,
-   "error": "0 sesiones",
-   "segundos": 198.7,
-   "reutilizadas": 759,
-   "no_ejecutada": true
+   "ultimo_ok": "2026-12-23T16:50"
   },
   "Cinesa": {
    "ok": true,
    "sesiones": 3516,
    "segundos": 65.0,
    "no_ejecutada": true,
-   "reutilizadas": 3484
+   "reutilizadas": 3277
+  },
+  "Yelmo": {
+   "ok": false,
+   "sesiones": 0,
+   "error": "0 sesiones",
+   "segundos": 198.7,
+   "reutilizadas": 657,
+   "no_ejecutada": true
   }
  },
  "cines": [
@@ -741,6 +741,15 @@
    ]
   },
   {
+   "id": "carlos-saura-ese-nino-de-la-fotografia",
+   "titulo": "Carlos Saura. Ese niño de la fotografía",
+   "duracion": 80,
+   "generos": [
+    "Documental",
+    "Familia"
+   ]
+  },
+  {
    "id": "carol",
    "titulo": "Carol",
    "duracion": 118,
@@ -1004,6 +1013,16 @@
    ]
   },
   {
+   "id": "la-ciudad-de-las-estrellas-la-la-land",
+   "titulo": "La ciudad de las estrellas (La La Land)",
+   "duracion": 127,
+   "generos": [
+    "Comedia",
+    "Drama",
+    "Romance"
+   ]
+  },
+  {
    "id": "la-gran-familia",
    "titulo": "La gran familia",
    "duracion": 104,
@@ -1145,6 +1164,11 @@
     "Acción",
     "Comedia"
    ]
+  },
+  {
+   "id": "nuevas-miradas-de-cine-asiatico-river-s-edge",
+   "titulo": "Nuevas miradas de cine asiático: River's Edge",
+   "duracion": 117
   },
   {
    "id": "oca",

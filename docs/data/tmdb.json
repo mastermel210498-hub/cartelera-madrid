@@ -6565,5 +6565,48 @@
 "nuevas-miradas-de-cine-asiatico-river-s-edge": {
 "no": "2026-12-23",
 "q": "Nuevas miradas de cine asiático: River's Edge"
+},
+"carlos-saura-ese-nino-de-la-fotografia": {
+"id": 1650219,
+"titulo": "Carlos Saura. Ese niño de la fotografía",
+"original": "Carlos Saura. Ese niño de la fotografía",
+"generos": [
+"Documental",
+"Familia"
+],
+"director": [
+"Anna Saura Ramón"
+],
+"reparto": [
+"Anna Saura Ramón",
+"Carlos Saura",
+"Eulalia Ramon Estrach"
+],
+"estreno": "2026-03-09",
+"duracion": 80,
+"url": "https://www.themoviedb.org/movie/1650219"
+},
+"river": {
+"id": 1520592,
+"titulo": "River",
+"original": "River",
+"generos": [
+"Terror",
+"Suspense"
+],
+"director": [
+"Joshua Giuliano"
+],
+"reparto": [
+"Jane Levy",
+"Jessica Rothe",
+"Max Mattern",
+"Dane DiLiegro",
+"Mickey Dolan",
+"Addison Smith"
+],
+"estreno": "2027-01-14",
+"duracion": 93,
+"url": "https://www.themoviedb.org/movie/1520592"
 }
 }
