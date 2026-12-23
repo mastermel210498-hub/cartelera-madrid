@@ -78,6 +78,10 @@ def detectar(tmdb: dict, sesiones_por_peli: Counter, historico: dict, alias: dic
         if t.get("id") or pid in nuevo:
             continue
         base = next((c for c in con_id if "-" in c and pid.startswith(c + "-")), None)
+        # …y al revés, con el ciclo o el evento delante: "f-espectador-cartas-de-estado",
+        # "cine-para-perdedores-club-kid", "domingo-de-clasicos-que-bello-es-vivir" → la película.
+        # Aquí se pide algo más al sufijo (2+ palabras y 8+ letras) para no pegar "otra-la-casa".
+        base = base or next((c for c in con_id if "-" in c and len(c) >= 8 and pid.endswith("-" + c)), None)
         if base:
             nuevo[pid] = {"a": resolver(base, nuevo), "visto": alias.get(pid, {}).get("visto", hoy_s)}
     for p, v in alias.items():  # alias viejos sin ficha de TMDB ya: se quedan (redirección)
