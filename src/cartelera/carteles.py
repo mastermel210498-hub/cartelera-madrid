@@ -1,4 +1,4 @@
-"""Carteles propios: un SVG por película, generado con los datos de la ficha.
+"""Carteles propios: un SVG por película, generado con los datos de la ficha (cartel tipográfico).
 
 Los carteles de TMDB y de las cadenas son de las distribuidoras, y AdSense rechazó el sitio
 (14-dic-2026) por «material protegido por derechos de autor». Estos carteles se dibujan aquí:
@@ -139,43 +139,213 @@ def _lineas(titulo: str) -> tuple[list[str], int]:
     return [titulo[i:i + porlinea] for i in range(0, len(titulo), porlinea)][:8], size
 
 
+# ---------- cartel tipográfico (desde el 23-dic-2026) ----------
+# Inspirado en los carteles de imprenta de los cines (y de toros) de Madrid: el título en mayúsculas
+# a toda anchura, cada línea escalada hasta llenar la caja, en dos tintas sobre papel de color según
+# el género, con filetes y la ficha en pequeño. Las letras son trazos (Anton, OFL, en fuentes/):
+# el SVG no depende de ninguna fuente instalada y se ve igual en todas partes.
+
+# género → (papel, tinta 1, tinta 2)
+IMPRENTA = {
+    "terror": ("#141012", "#e23a3a", "#efe6d8"),
+    "suspense": ("#1d2a36", "#f2c14e", "#e9edf2"),
+    "misterio": ("#231b3d", "#c9b6ff", "#f3eefc"),
+    "crimen": ("#f1e8d2", "#151515", "#b3261e"),
+    "acción": ("#f05a28", "#141414", "#fff3e0"),
+    "bélica": ("#4a4d36", "#f1e3b8", "#1d1e15"),
+    "western": ("#e9c27a", "#5a2410", "#1f140b"),
+    "aventura": ("#0f5a52", "#ffd75e", "#f4f1e6"),
+    "ciencia ficción": ("#0d1640", "#63e6ff", "#f3f6ff"),
+    "fantasía": ("#4b1f6b", "#ffcff1", "#ffe9a8"),
+    "animación": ("#ffcf3f", "#1f3fbf", "#e8392c"),
+    "familia": ("#8fd6c9", "#16336b", "#e8392c"),
+    "comedia": ("#ffd84a", "#d7261e", "#1d2d6b"),
+    "romance": ("#f6d5d8", "#9c1636", "#2b1a20"),
+    "música": ("#1c0f35", "#ffd166", "#ff6fae"),
+    "documental": ("#e6e2d6", "#1e2b3a", "#b3261e"),
+    "historia": ("#ead9b0", "#5b1a12", "#2b2116"),
+    "drama": ("#efe7d6", "#7d1d24", "#1b1b1b"),
+}
+IMPRENTA_NEUTRO = ("#efe7d6", "#1b1b1b", "#b3261e")
+_FUENTE = Path(__file__).with_name("fuentes") / "Anton-Regular.ttf"
+_ANTON = None
+CAJA_X, CAJA_W = 30, 340          # ancho útil del título
+CAJA_Y0, CAJA_Y1 = 112, 468       # alto disponible para el título
+CAP_MAX = 150                     # altura máxima de una línea (palabras cortas no se disparan)
+
+
+def _anton():
+    global _ANTON
+    if _ANTON is None:
+        from fontTools.ttLib import TTFont
+        f = TTFont(str(_FUENTE))
+        cmap = f.getBestCmap()
+        gs = f.getGlyphSet()
+        hmtx = f["hmtx"]
+        cap = f["OS/2"].sCapHeight or 1434
+        _ANTON = (cmap, gs, hmtx, cap, f["head"].unitsPerEm)
+    return _ANTON
+
+
+def _ancho(texto: str) -> int:
+    cmap, gs, hmtx, cap, upm = _anton()
+    return sum(hmtx[cmap.get(ord(ch), cmap.get(ord("?")))][0] for ch in texto)
+
+
+def _trazo(texto: str, x: float, base_y: float, escala: float, tracking: float = 0) -> str:
+    """Texto → un solo <path d> (y hacia abajo). escala = px por unidad de la fuente."""
+    from fontTools.pens.svgPathPen import SVGPathPen
+    from fontTools.pens.transformPen import TransformPen
+    cmap, gs, hmtx, cap, upm = _anton()
+    pen = SVGPathPen(gs, ntos=lambda v: (f"{v:.1f}".rstrip("0").rstrip(".") or "0"))
+    cx = 0.0
+    for ch in texto:
+        g = cmap.get(ord(ch), cmap.get(ord("?")))
+        tp = TransformPen(pen, (escala, 0, 0, -escala, x + cx * escala, base_y))
+        gs[g].draw(tp)
+        cx += hmtx[g][0] + tracking
+    return pen.getCommands()
+
+
+def _cortes(palabras: list[str], k: int) -> list[list[str]]:
+    """Todas las formas de partir las palabras en k líneas (en orden). Pocas palabras: va rápido."""
+    if k == 1:
+        return [[" ".join(palabras)]]
+    out = []
+    for i in range(1, len(palabras) - k + 2):
+        for resto in _cortes(palabras[i:], k - 1):
+            out.append([" ".join(palabras[:i])] + resto)
+    return out
+
+
+# Palabras que no deben quedarse solas en una línea ni cerrarla («EL» enorme, «SCROOGE Y LOS / …»)
+_VACIAS = {"el", "la", "los", "las", "lo", "un", "una", "unos", "unas", "de", "del", "y", "e", "o", "a", "al",
+           "en", "con", "por", "para", "su", "sus", "the", "of", "and", "a", "an", "in", "on", "to", "le", "les",
+           "et", "di", "da", "il"}
+
+
+def _vacia(palabra: str) -> bool:
+    return palabra.strip(":,.¡!¿?").lower() in _VACIAS
+
+
+def _cabe(texto: str) -> bool:
+    """¿Se puede escribir con Anton? (nombres en otros alfabetos: mejor no ponerlos que «??»)."""
+    cmap = _anton()[0]
+    return all(ord(ch) in cmap or ch == " " for ch in texto)
+
+
+def _maqueta(titulo: str) -> list[tuple[str, float]]:
+    """Elige cómo partir el título: líneas (texto, escala) que llenan el ancho y caben en el alto."""
+    cmap, gs, hmtx, cap, upm = _anton()
+    palabras = titulo.upper().split()[:14] or ["?"]
+    mejor = None
+    for k in range(1, min(len(palabras), 6) + 1):
+        for lineas in _cortes(palabras, k)[:400]:
+            esc = [min(CAJA_W / max(_ancho(l), 1), CAP_MAX / cap) for l in lineas]
+            alto = sum(e * cap for e in esc) + 12 * (k - 1)
+            if alto > CAJA_Y1 - CAJA_Y0:
+                continue
+            if k > 1 and any(all(_vacia(w) for w in l.split()) for l in lineas):
+                continue  # una línea solo con «EL», «LA», «Y»…
+            menor = min(e * cap for e in esc)
+            # Que ninguna línea quede diminuta, y algo de contraste de tamaños (es la gracia del estilo)
+            nota = menor * 1.0 + (max(esc) - min(esc)) * cap * 0.15 - k * 4
+            nota -= 25 * sum(1 for l in lineas[:-1] if _vacia(l.split()[-1]))  # línea que acaba en «DE», «Y»…
+            nota += 18 * sum(1 for l in lineas[:-1] if l.endswith(":"))  # «LA OVEJA SHAUN: / MISIÓN CALABAZA»
+            if mejor is None or nota > mejor[0]:
+                mejor = (nota, list(zip(lineas, esc)))
+        if mejor and k >= 4:
+            break
+    if mejor is None:  # título larguísimo: una sola línea, lo que quepa
+        e = CAJA_W / max(_ancho(" ".join(palabras)), 1)
+        return [(" ".join(palabras), e)]
+    return mejor[1]
+
+
 def svg(titulo: str, t: dict | None = None, clave: str | None = None) -> str:
     t = t or {}
-    arriba, abajo, acento, tipo = estilo(t.get("generos", []))
+    papel, tinta1, tinta2 = next((IMPRENTA[g.lower()] for g in (t.get("generos") or []) if g.lower() in IMPRENTA),
+                                 IMPRENTA_NEUTRO)
     r = _rnd(clave or titulo)
-    texto = "#1a1a1a" if _claro(abajo) else "#ffffff"
-    suave = "#333333" if _claro(abajo) else "#e6e6e6"
-    lineas, size = _lineas(titulo.strip())
-    alto = size * 1.08
-    y0 = 560 - 92 - alto * (len(lineas) - 1)
-    tit = "".join(f'<text x="30" y="{y0 + i * alto:.0f}" font-size="{size}" font-weight="800" '
-                  f'fill="{texto}" letter-spacing="-0.5">{_x(l)}</text>' for i, l in enumerate(lineas))
+    cmap, gs, hmtx, cap, upm = _anton()
+    lineas = _maqueta(titulo.strip())
+    alto = sum(e * cap for _, e in lineas) + 12 * (len(lineas) - 1)
+    y = CAJA_Y0 + (CAJA_Y1 - CAJA_Y0 - alto) / 2
+    empieza = r.randint(0, 1)
+    tit = []
+    for i, (l, e) in enumerate(lineas):
+        w = _ancho(l) * e
+        x = CAJA_X + (CAJA_W - w) / 2
+        y += cap * e
+        color = tinta1 if (i + empieza) % 2 == 0 else tinta2
+        tit.append(f'<path fill="{color}" d="{_trazo(l, x, y, e)}"/>')
+        y += 12
+
+    def linea_peq(texto: str, yb: float, px: float, color: str) -> str:
+        texto = texto.upper()
+        e = px / cap
+        w = _ancho(texto) * e + 40 * e * max(len(texto) - 1, 0)
+        if w > CAJA_W:
+            e *= CAJA_W / w
+            w = CAJA_W
+        return f'<path fill="{color}" d="{_trazo(texto, 200 - w / 2, yb, e, tracking=40)}"/>'
+
+    dirs = [d for d in (t.get("director") or []) if _cabe(d)]
+    arriba = f"Un film de {' y '.join(dirs[:2])}" if dirs else "En los cines de Madrid"
     anio = (t.get("estreno") or "")[:4]
-    gens = " · ".join(g.upper() for g in (t.get("generos") or [])[:2])
-    sub = " · ".join(x for x in [anio if anio.isdigit() else "", gens] if x)
-    dirs = t.get("director") or []
-    linea_dir = f"Dirección: {', '.join(dirs[:2])}" if dirs else ""
-    dur = f"{t['duracion']} min" if t.get("duracion") else ""
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Cartel de {_x(titulo)}">
-<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{arriba}"/><stop offset="1" stop-color="{abajo}"/></linearGradient>
-<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{abajo}" stop-opacity="0"/><stop offset=".55" stop-color="{abajo}" stop-opacity=".9"/><stop offset="1" stop-color="{abajo}"/></linearGradient>
-<clipPath id="c"><rect width="{W}" height="{H}"/></clipPath></defs>
-<g clip-path="url(#c)" font-family="{FUENTE}">
-<rect width="{W}" height="{H}" fill="url(#g)"/>
-{_motivo(tipo, acento, r)}
-<rect y="300" width="{W}" height="300" fill="url(#s)"/>
-<text x="30" y="44" font-size="13" font-weight="700" letter-spacing="3" fill="{suave}" opacity=".85">CARTELERA MADRID</text>
-<rect x="30" y="{y0 - size - 14:.0f}" width="44" height="5" fill="{acento}"/>
-{tit}
-<text x="30" y="{y0 + alto * (len(lineas) - 1) + 34:.0f}" font-size="15" font-weight="700" letter-spacing="1.5" fill="{suave}">{_x(sub)}</text>
-<text x="30" y="{y0 + alto * (len(lineas) - 1) + 58:.0f}" font-size="15" fill="{suave}">{_x(linea_dir)}</text>
-<text x="370" y="580" font-size="13" text-anchor="end" fill="{suave}" opacity=".8">{_x(dur)}</text>
-</g></svg>
-"""
+    gens = [g for g in (t.get("generos") or [])[:2] if _cabe(g)]
+    abajo = " · ".join(x for x in [" y ".join(gens), anio if anio.isdigit() else "",
+                                   f"{t['duracion']} min" if t.get("duracion") else ""] if x)
+    adorno = r.choice(["doble", "puntos", "estrellas"])
+
+    def filete(yf: float) -> str:
+        if adorno == "doble":
+            return (f'<rect x="{CAJA_X}" y="{yf}" width="{CAJA_W}" height="5" fill="{tinta2}"/>'
+                    f'<rect x="{CAJA_X}" y="{yf + 9}" width="{CAJA_W}" height="1.5" fill="{tinta2}"/>')
+        if adorno == "puntos":
+            return "".join(f'<circle cx="{CAJA_X + 4 + i * 12.4:.1f}" cy="{yf + 4}" r="2.6" fill="{tinta2}"/>' for i in range(28))
+        return (f'<rect x="{CAJA_X}" y="{yf + 3}" width="140" height="2" fill="{tinta2}"/>'
+                f'<rect x="{CAJA_X + 200}" y="{yf + 3}" width="140" height="2" fill="{tinta2}"/>'
+                f'<path fill="{tinta1}" d="M200 {yf - 6}l3.5 7 7.5 1-5.5 5 1.5 7.5-7-3.8-7 3.8 1.5-7.5-5.5-5 7.5-1z"/>')
+
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" '
+            f'aria-label="Cartel de {_x(titulo)}">\n'
+            f'<rect width="{W}" height="{H}" fill="{papel}"/>'
+            f'<rect x="12" y="12" width="{W - 24}" height="{H - 24}" fill="none" stroke="{tinta2}" stroke-width="2"/>'
+            f'{linea_peq(arriba, 70, 20, tinta2)}{filete(86)}'
+            + "".join(tit) +
+            f'{filete(496)}{linea_peq(abajo, 540, 17, tinta2)}'
+            f'{linea_peq("carteleramadrid.es", 572, 11, tinta1)}'
+            "\n</svg>\n")
+
+
+def escribir_fuente(docs: Path) -> Path:
+    """docs/fuentes/anton.woff: Anton recortada a latín (logotipo y títulos de la web), servida desde
+    el propio dominio (sin Google Fonts: nada de terceros). Solo se reescribe si cambia."""
+    from io import BytesIO
+
+    from fontTools import subset
+    out = docs / "fuentes" / "anton.woff"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    opciones = subset.Options()
+    opciones.flavor = "woff"
+    opciones.layout_features = ["kern", "liga"]
+    f = subset.load_font(str(_FUENTE), opciones)
+    sub = subset.Subsetter(opciones)
+    sub.populate(unicodes=list(range(0x20, 0x7F)) + list(range(0xA0, 0x180)) + [0x2013, 0x2014, 0x2018, 0x2019,
+                                                                                  0x201C, 0x201D, 0x2026, 0x20AC])
+    sub.subset(f)
+    buf = BytesIO()
+    f.save(buf)
+    datos = buf.getvalue()
+    if not out.exists() or out.read_bytes() != datos:
+        out.write_bytes(datos)
+    return out
 
 
 def generar(docs: Path, pelis: dict[str, str], tmdb: dict) -> int:
     """pelis: id → título. Escribe docs/cartel/<id>.svg (y borra los de películas que ya no están)."""
+    escribir_fuente(docs)
     out = docs / "cartel"
     out.mkdir(exist_ok=True)
     vivos = set()

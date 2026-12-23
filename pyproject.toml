@@ -13,6 +13,7 @@ dependencies = [
   "lxml>=5",
   "pydantic>=2.6",
   "jinja2>=3.1",
+  "fonttools>=4.40",
   "tzdata; sys_platform == 'win32'",
 ]
 
@@ -24,7 +25,7 @@ dev = ["pytest>=8", "ruff>=0.5"]
 cartelera = "cartelera.cli:main"
 
 [tool.setuptools.package-data]
-cartelera = ["plantillas/*.html"]
+cartelera = ["plantillas/*.html", "fuentes/*"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

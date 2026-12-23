@@ -1204,6 +1204,15 @@ rápido dónde y cuándo ver una película: por película o por cine, en versió
 horaria, por precio, cerca de ti o a medio camino entre dos personas.</p>
 <p>Es un proyecto independiente de {t}. No pertenece a ningún cine, cadena ni distribuidora, no vende
 entradas y no cobra por aparecer: cada sesión enlaza a la compra en la web oficial del cine.</p>
+<h3>Por qué existe</h3>
+<p>Un día quedé con mi prima para ver una película concreta. Ella estaba en una punta de Madrid y yo en
+otra, y para saber qué cine nos venía bien a las dos tuvimos que ir cadena por cadena: ver si la ponían,
+a qué hora era cada sesión y cómo le quedaba a cada una ese cine. Media tarde de pestañas para una
+pregunta sencilla.</p>
+<p>Cartelera Madrid es la respuesta a esa tarde: todos los horarios juntos, el mapa para ver qué te pilla
+cerca y la opción de buscar un cine a medio camino entre dos personas. Si te sirve para quedar con alguien,
+ha cumplido su función.</p>
+<p class="firma">María Escobar</p>
 <h3>Qué cines incluye</h3>
 {cobertura}
 <h3>De dónde salen los datos</h3>

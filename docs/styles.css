@@ -1,3 +1,10 @@
+/* Anton (OFL), recortada a latín y servida desde el propio dominio (carteles.escribir_fuente).
+   Es la letra de los carteles: logotipo y títulos. El texto corrido sigue con la del sistema. */
+@font-face {
+  font-family: "Anton"; src: url("fuentes/anton.woff") format("woff");
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+
 :root {
   --bg: #0b1120;
   --panel: #111a2e;
@@ -9,6 +16,7 @@
   --accent-2: #5eead4;
   --vose: #a78bfa;
   --radius: 12px;
+  --cartel: "Anton", Impact, "Arial Narrow", sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -27,7 +35,12 @@ button { font: inherit; color: inherit; cursor: pointer; }
   display: flex; align-items: center; justify-content: space-between; gap: 1rem;
   padding: 1rem 1.25rem; border-bottom: 1px solid var(--line);
 }
-.top h1 { margin: 0; font-size: 1.45rem; letter-spacing: -.01em; }
+/* Logotipo: como la cabecera de un cartel de imprenta (Anton + doble filete) */
+.top h1 {
+  margin: 0; font-family: var(--cartel); font-weight: 400; font-size: 1.9rem; line-height: 1;
+  letter-spacing: .02em; text-transform: uppercase; padding-bottom: .4rem;
+  border-bottom: 4px double var(--accent); display: inline-block;
+}
 .top p { margin: .15rem 0 0; font-size: .85rem; }
 .vista { display: flex; background: var(--panel); border-radius: 999px; padding: 3px; }
 .vista button {
@@ -96,10 +109,11 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .poster {
   width: 92px; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 8px; background: var(--panel-2);
 }
-.card h2 { margin: 0 0 .15rem; font-size: 1.08rem; }
+.card h2 { margin: 0 0 .2rem; font-family: var(--cartel); font-weight: 400; font-size: 1.32rem;
+  letter-spacing: .01em; line-height: 1.15; }
 .pie a { color: var(--accent-2); }
-.card h2 a { color: inherit; text-decoration: none; border-bottom: 1px dotted var(--muted); }
-.card h2 a:hover { color: var(--accent); }
+.card h2 a { color: inherit; text-decoration: none; }
+.card h2 a:hover, .card h2 a:focus-visible { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 .card .meta { font-size: .82rem; color: var(--muted); margin-bottom: .5rem; }
 .grupo { display: grid; grid-template-columns: minmax(130px, 210px) minmax(0, 1fr); gap: .25rem .75rem;
   padding: .35rem 0; border-top: 1px dashed var(--line); }
