@@ -359,7 +359,33 @@ function pintarPorCine(lista) {
   }).join("");
 }
 
+// Leaflet (≈ 150 KB) solo cuando el mapa se va a ver: en móvil está muy abajo y casi nadie llega.
+const LEAFLET = "https://unpkg.com/leaflet@1.9.4/dist/leaflet";
+let cargaLeaflet = null, ultimaLista = null;
+function cargarLeaflet() {
+  if (window.L) return Promise.resolve();
+  if (cargaLeaflet) return cargaLeaflet;
+  cargaLeaflet = new Promise((ok, mal) => {
+    const css = document.createElement("link");
+    css.rel = "stylesheet"; css.href = LEAFLET + ".css";
+    document.head.appendChild(css);
+    const js = document.createElement("script");
+    js.src = LEAFLET + ".js"; js.onload = ok; js.onerror = mal;
+    document.head.appendChild(js);
+  });
+  return cargaLeaflet.then(() => { if (ultimaLista) pintarMapa(ultimaLista); }).catch(() => { cargaLeaflet = null; });
+}
+function vigilarMapa() {
+  const el = $("#map"); if (!el) return;
+  if (!("IntersectionObserver" in window)) { cargarLeaflet(); return; }
+  const io = new IntersectionObserver((ents) => {
+    if (ents.some((x) => x.isIntersecting)) { io.disconnect(); cargarLeaflet(); }
+  }, { rootMargin: "300px" });
+  io.observe(el);
+}
+
 function pintarMapa(lista) {
+  ultimaLista = lista;
   if (!window.L) return;
   if (!mapa) {
     mapa = L.map("map", { zoomControl: true, attributionControl: true }).setView([40.42, -3.70], 10);
@@ -442,6 +468,7 @@ function ponPunto(lat, lon) {
 }
 function montarQuedada() {
   $("#btnQuedada").onclick = () => {
+    cargarLeaflet();  // la quedada se marca en el mapa
     contar("quedada");
     st.quedada = { paso: "a", radio: +$("#qRadio").value };
     ayudaQuedada();
@@ -716,6 +743,7 @@ async function cargarAnuncios() {
     await cargarIndice();
     montarUI();
     await render();
+    vigilarMapa();
   } catch (e) {
     console.error(e);
     $("#resultados").innerHTML = `<p class="vacio">No se pudieron cargar los datos (${esc(e.message)}).</p>`;

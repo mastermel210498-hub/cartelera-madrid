@@ -1,0 +1,11 @@
+{{ nav }}<article class="card ficha">{{ poster }}<div>
+<h2>{{ p.titulo }}: horarios en cines de Madrid</h2><p class="meta">{{ meta_txt }}</p>
+{{ dias_nav }}
+{{ info }}
+{{ resumen }}
+<h3 class="titulo-horarios">Dónde verla en Madrid</h3>
+<p>Dónde ver <strong>{{ p.titulo }}</strong> en Madrid hoy y esta semana. Pulsa una hora para ir a la compra de
+entradas en la web del cine.</p>
+{% for d, filas in dias %}{{ seccion(d, filas) }}{% endfor %}
+<p class="volver"><a href="../../#q={{ p.titulo }}">Filtrar por hora, VOSE o cercanía en la cartelera interactiva →</a></p>
+</div></article>

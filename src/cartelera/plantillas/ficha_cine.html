@@ -1,0 +1,16 @@
+{% if enlace %}{{ nav }}<article class="card ficha"><div><h2>{{ cine.nombre }}</h2>
+<p class="meta">{{ cine.cadena }} · {{ loc }}</p>
+<p>Consulta la cartelera y los horarios de {{ cine.nombre }} directamente en
+<a href="{{ web }}" rel="noopener" target="_blank">la web de {{ cine.cadena }} ↗</a>.</p>{{ aprox }}{{ promos }}
+{{ especiales }}
+{{ cercanos }}
+<p>Más cines: <a href="../../zona/{{ cine.zona or "" }}/">cines en {{ zona }}</a>.</p></div></article>{% else %}{{ nav }}<article class="card ficha"><div><h2>Cartelera de {{ cine.nombre }}</h2>
+<p class="meta">{{ cine.cadena }} · {{ loc }} · {{ npel }} películas · <a href="{{ web }}" rel="noopener" target="_blank">web del cine ↗</a></p>
+{{ dias_nav }}
+{{ promos }}
+{{ tabla }}
+{% for d, filas in dias %}{{ seccion(d, filas) }}{% endfor %}
+{{ resumen }}
+{{ especiales }}
+{{ cercanos }}
+<p>Más cines: <a href="../../zona/{{ cine.zona or "" }}/">cines en {{ zona }}</a>.</p></div></article>{% endif %}

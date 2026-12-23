@@ -16,6 +16,12 @@ from math import asin, cos, radians, sin, sqrt
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 
 
+def comunes(cnt) -> list:
+    """Como Counter.most_common(), pero con los empates siempre en el mismo orden (por clave):
+    si no, el texto cambia de un run a otro sin que cambien los datos."""
+    return sorted(cnt.items(), key=lambda kv: (-kv[1], str(kv[0])))
+
+
 def e(s: object) -> str:
     return html.escape(str(s or ""), quote=True)
 
@@ -365,7 +371,7 @@ def resumen_zona(nombre: str, de_zona: list[dict], por_cine: dict, por_peli: dic
         rebajas = Counter((s["c"], s["r"]) for s in exactos if s.get("r"))
         if rebajas:
             por_c: dict[str, list[str]] = {}
-            for (c, r), _ in rebajas.most_common():
+            for (c, r), _ in comunes(rebajas):
                 por_c.setdefault(c, []).append(r.lower())
             p.append(" Descuentos: " + e("; ".join(f"{nombres[c]}, {lista(rs[:2])}"
                                                     for c, rs in list(por_c.items())[:3])) + ".")
@@ -376,7 +382,7 @@ def resumen_zona(nombre: str, de_zona: list[dict], por_cine: dict, por_peli: dic
     vo = Counter(s["c"] for s in ses if es_vo(s))
     if vo:
         out.append(f"<p><strong>Versión original:</strong> {plural(sum(vo.values()), 'pase', 'pases')} en VO o VOSE, en "
-                   + e(lista([f"{nombres[c]} ({n})" for c, n in vo.most_common()]) if len(vo) <= 5 else
+                   + e(lista([f"{nombres[c]} ({n})" for c, n in comunes(vo)]) if len(vo) <= 5 else
                        ", ".join(f"{nombres[c]} ({n})" for c, n in vo.most_common(5))
                        + f" y {plural(len(vo) - 5, 'cine', 'cines')} más") + ".</p>")
     else:
@@ -401,7 +407,7 @@ def resumen_zona(nombre: str, de_zona: list[dict], por_cine: dict, por_peli: dic
         out.append(f"<p><strong>Solo en esta zona</strong> (de los cines que seguimos): "
                    f"{e(varios(solo, 8))}.</p>")
     if familiar:
-        fam = [pid for pid, _ in pids.most_common() if familiar(pid)]
+        fam = [pid for pid, _ in comunes(pids) if familiar(pid)]
         if fam:
             out.append(f"<p><strong>Con niños:</strong> {plural(len(fam), 'película familiar', 'películas familiares')} "
                        f"esta semana ({e(varios([pelis[p]['titulo'] for p in fam], 4))}). Horarios y duración en "
@@ -446,7 +452,7 @@ def especiales_cine(cid: str, nombre: str, hist: list[dict], hoy: str, raiz: str
         return ""
     cats = Counter(cat for x in xs for cat in categorias(x["e"]))
     enlaces = lista([f'<a href="{raiz}especiales/{c}/">{e(CATEGORIAS[c][0].lower())}</a> ({n})'
-                     for c, n in cats.most_common()])
+                     for c, n in comunes(cats)])
     etiquetas = Counter(t for x in xs for t in x["e"])
     recientes, vistos = [], set()
     for x in sorted(pasadas, key=lambda x: x["t"], reverse=True):
