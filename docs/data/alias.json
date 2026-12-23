@@ -11,9 +11,37 @@
   "a": "cartas-de-estado",
   "visto": "2026-12-14"
  },
+ "cine-para-perdedores-club-kid": {
+  "a": "club-kid",
+  "visto": "2026-12-23"
+ },
+ "cineforum-portico-de-la-cultura-emilio-peral-vega-presenta-la-bola-negra": {
+  "a": "la-bola-negra",
+  "visto": "2026-12-23"
+ },
+ "directoras-en-el-zoco-meritxell-colell-presenta-lejos-de-los-arboles": {
+  "a": "lejos-de-los-arboles",
+  "visto": "2026-12-23"
+ },
+ "directores-en-el-zoco-david-varela-presenta-el-milagro": {
+  "a": "el-milagro",
+  "visto": "2026-12-23"
+ },
+ "directores-en-el-zoco-david-varela-y-lola-martinez-rojo-presentan-el-milagro": {
+  "a": "el-milagro",
+  "visto": "2026-12-23"
+ },
+ "directores-en-el-zoco-gaizka-urresti-presenta-forque-el-oficio-de-hacer-cine": {
+  "a": "forque-el-oficio-de-hacer-cine",
+  "visto": "2026-12-23"
+ },
  "divinas-palabras-con-coloquio": {
   "a": "divinas-palabras",
   "visto": "2026-12-18"
+ },
+ "domingo-de-clasicos-que-bello-es-vivir": {
+  "a": "que-bello-es-vivir",
+  "visto": "2026-12-23"
  },
  "dune-parte-1": {
   "a": "dune",
@@ -27,9 +55,17 @@
   "a": "dune-parte-tres",
   "visto": "2026-12-15"
  },
+ "evento-especial-sobre-periodismo-david-jimenez-ex-dtor-de-el-mundo-presenta-el-director": {
+  "a": "el-director",
+  "visto": "2026-12-23"
+ },
  "la-odisea-reestreno": {
   "a": "la-odisea",
   "visto": "2026-12-14"
+ },
+ "laca-y-palomitas-the-doom-generation": {
+  "a": "the-doom-generation",
+  "visto": "2026-12-23"
  },
  "momonsters-pelicula-de-navidad": {
   "a": "momonsters-la-pelicula-de-navidad",
@@ -38,6 +74,10 @@
  "oro-sin-ley-el-peso-de-la-libertad": {
   "a": "oro-sin-ley",
   "visto": "2026-12-14"
+ },
+ "palestina-en-pantalla-todos-somos-gaza": {
+  "a": "todos-somos-gaza",
+  "visto": "2026-12-23"
  },
  "pesadilla-antes-de-navidad": {
   "a": "pesadilla-antes-de-navidad-de-tim-burton",

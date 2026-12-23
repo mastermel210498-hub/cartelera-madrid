@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T10:11",
+ "generado": "2026-12-23T10:22",
  "dias": [
   "2026-12-23",
   "2026-12-24",
@@ -13,84 +13,77 @@
   "Zoco": {
    "ok": true,
    "sesiones": 50,
-   "segundos": 0.5
+   "segundos": 0.8
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 13,
-   "segundos": 1.2
-  },
-  "Berlanga": {
-   "ok": true,
-   "sesiones": 6,
-   "segundos": 1.4
+   "segundos": 1.5
   },
   "Callao": {
    "ok": true,
    "sesiones": 7,
-   "segundos": 1.7
+   "segundos": 1.6
+  },
+  "Berlanga": {
+   "ok": true,
+   "sesiones": 6,
+   "segundos": 2.0
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 44,
-   "segundos": 2.6
+   "segundos": 2.5
   },
   "Golem": {
    "ok": true,
    "sesiones": 81,
-   "segundos": 3.3
+   "segundos": 4.2
   },
   "Renoir": {
    "ok": true,
    "sesiones": 438,
-   "segundos": 4.0
+   "segundos": 4.9
   },
   "Verdi": {
    "ok": true,
    "sesiones": 190,
-   "segundos": 4.3
+   "segundos": 4.9
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 4.6
+   "segundos": 6.2
   },
   "MK2": {
    "ok": true,
    "sesiones": 542,
-   "segundos": 6.3
+   "segundos": 6.9
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 58,
-   "segundos": 9.0
+   "segundos": 10.9
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 40,
-   "segundos": 14.2
+   "segundos": 17.9
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 131,
-   "segundos": 23.7
+   "segundos": 31.8
   },
   "Ocine": {
    "ok": true,
    "sesiones": 846,
-   "segundos": 143.9
+   "segundos": 145.5
   },
   "Capitol": {
    "ok": true,
    "sesiones": 36,
-   "segundos": 246.6
-  },
-  "Cinesa": {
-   "ok": true,
-   "sesiones": 3516,
-   "segundos": 65.0,
-   "no_ejecutada": true,
-   "reutilizadas": 3512
+   "segundos": 247.2
   },
   "Yelmo": {
    "ok": false,
@@ -99,6 +92,13 @@
    "segundos": 198.7,
    "reutilizadas": 769,
    "no_ejecutada": true
+  },
+  "Cinesa": {
+   "ok": true,
+   "sesiones": 3516,
+   "segundos": 65.0,
+   "no_ejecutada": true,
+   "reutilizadas": 3512
   }
  },
  "cines": [
@@ -759,7 +759,7 @@
   },
   {
    "id": "club-kid",
-   "titulo": "Club kid",
+   "titulo": "Club Kid",
    "duracion": 126,
    "generos": [
     "Comedia",
@@ -806,11 +806,6 @@
   {
    "id": "detective-conan-el-caso-especial-no-30",
    "titulo": "Detective Conan el caso especial nº 30"
-  },
-  {
-   "id": "domingo-de-clasicos-que-bello-es-vivir",
-   "titulo": "Domingo de clásicos: ¡Qué bello es vivir!",
-   "duracion": 130
   },
   {
    "id": "dune-parte-tres",
@@ -1296,7 +1291,7 @@
   },
   {
    "id": "the-doom-generation",
-   "titulo": "The Doom Generation",
+   "titulo": "Maldita generación",
    "duracion": 85,
    "generos": [
     "Comedia",
@@ -1364,6 +1359,16 @@
    "duracion": 174,
    "generos": [
     "Documental"
+   ]
+  },
+  {
+   "id": "que-bello-es-vivir",
+   "titulo": "¡Qué bello es vivir!",
+   "duracion": 130,
+   "generos": [
+    "Drama",
+    "Familia",
+    "Fantasía"
    ]
   }
  ],
