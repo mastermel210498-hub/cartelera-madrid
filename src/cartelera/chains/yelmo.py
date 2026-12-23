@@ -9,6 +9,12 @@ https://cineyelmo.com/es?cinema=<slug>       portada con ese cine seleccionado (
       label "17:25"                           pase
 
 No usa la API interna de Cinépolis: recorre la web como un usuario (un contexto limpio por cine).
+
+Desde el 22-dic-2026 `?cinema=` ya no elige el cine y la vista «Horarios» del cine se queda en
+esqueleto (la web no la pinta aunque recibe los datos). Ahora se abre la página pública
+`/es/horarios?cinemas=<slug>&selectedCinema=<slug>` y se lee la respuesta que la propia página recibe
+(`…/billboards/graphql?op=schedules`, toda la cartelera del cine); los títulos salen de la respuesta
+de películas que también pide la página. Si no llega, se intenta el recorrido antiguo por la web.
 """
 
 from __future__ import annotations
@@ -19,7 +25,7 @@ from datetime import date, timedelta
 from urllib.parse import parse_qs, urlparse
 
 from ..models import Cine, Sesion
-from ..timeutil import combine, parse_hhmm
+from ..timeutil import combine, parse_hhmm, parse_iso
 from .base import Ctx, Scraper
 
 _MESES = {"ene": 1, "feb": 2, "mar": 3, "abr": 4, "may": 5, "jun": 6,
@@ -128,9 +134,119 @@ def a_sesiones(filas: list[dict], dia: date, cine: Cine) -> list[Sesion]:
     return out
 
 
+def url_horarios(cine: Cine) -> str:
+    sl = slug(cine)
+    return f"https://cineyelmo.com/es/horarios?cinemas={sl}&selectedCinema={sl}"
+
+
+def titulo_de_slug(movie_id: str) -> str:
+    """'dune-parte-tres' → 'Dune parte tres' (solo si la página no trajo el nombre)."""
+    t = re.sub(r"[-_]+", " ", movie_id or "").strip()
+    return t[:1].upper() + t[1:]
+
+
+def peliculas_api(respuestas: list[dict]) -> dict[str, dict]:
+    """movieId → {titulo, dur, poster} de cualquier respuesta con `movies.edges` o `movie`."""
+    out: dict[str, dict] = {}
+
+    def nodo(n: dict) -> None:
+        if not isinstance(n, dict) or not n.get("id") or not n.get("name"):
+            return
+        poster = None
+        for m in n.get("media") or []:
+            r = (m or {}).get("resource") or ""
+            if r.startswith("http") and (poster is None or "poster" in str(m.get("type", "")).lower()):
+                poster = r
+        out[str(n["id"])] = {"titulo": n["name"].strip(), "dur": n.get("length"), "poster": poster}
+
+    for r in respuestas:
+        d = (r or {}).get("data") or {}
+        for e in ((d.get("movies") or {}).get("edges") or []):
+            nodo((e or {}).get("node"))
+        nodo(d.get("movie"))
+    return out
+
+
+def sesiones_api(data: dict, pelis: dict[str, dict], cine: Cine, ctx: Ctx) -> list[Sesion]:
+    """Respuesta de billboardByCinema → sesiones (solo las de este cine y dentro del horizonte)."""
+    bb = ((data or {}).get("data") or {}).get("billboardByCinema") or {}
+    out: list[Sesion] = []
+    for sch in bb.get("schedules") or []:
+        mid = str(sch.get("movieId") or "")
+        info = pelis.get(mid) or {}
+        titulo = info.get("titulo") or titulo_de_slug(mid)
+        if not titulo:
+            continue
+        for d in sch.get("dates") or []:
+            for lang in d.get("languages") or []:
+                etq = " ".join(filter(None, [lang.get("language"), lang.get("displayLanguage")]))
+                for st in lang.get("showtimes") or []:
+                    try:
+                        inicio = parse_iso(st["datetime"])
+                    except (KeyError, TypeError, ValueError):
+                        continue
+                    if not ctx.en_rango(inicio.date() if inicio.hour >= 5 else inicio.date() - timedelta(days=1)):
+                        continue
+                    extra = " ".join(filter(None, [((st.get("format") or {}).get("name")),
+                                                   ((st.get("experience") or {}).get("name"))]))
+                    version, formatos = version_yelmo(f"{etq} {extra}")
+                    out.append(Sesion(
+                        cine_id=cine.id, titulo=titulo, inicio=inicio, version=version, formatos=formatos,
+                        url=url_horarios(cine), poster=info.get("poster"),
+                        duracion_min=info.get("dur") if isinstance(info.get("dur"), int) else None,
+                    ))
+    return out
+
+
 class Yelmo(Scraper):
     cadena = "Yelmo"
     usa_navegador = True
+
+    async def _cine_api(self, ctx: Ctx, cine: Cine) -> list[Sesion] | None:
+        """Lee lo que la página de horarios del cine recibe de su API. None si no llega."""
+        respuestas: list[dict] = []
+        horarios: list[dict] = []
+        llegado = asyncio.Event()
+        con_pelis = asyncio.Event()
+        async with ctx.fetch.page() as page:
+            async def on_resp(resp) -> None:
+                if "api-g.cinepolis.com" not in resp.url or "graphql" not in resp.url:
+                    return
+                try:
+                    j = await resp.json()
+                except Exception:
+                    return
+                if "op=schedules" in resp.url and ((j or {}).get("data") or {}).get("billboardByCinema"):
+                    horarios.append(j)
+                    llegado.set()
+                else:
+                    respuestas.append(j)
+                    if peliculas_api([j]):
+                        con_pelis.set()
+
+            page.on("response", lambda r: asyncio.ensure_future(on_resp(r)))
+            await page.goto(url_horarios(cine), wait_until="domcontentloaded", timeout=60_000)
+            try:
+                await page.click(
+                    "#CybotCookiebotDialogBodyButtonDecline, #CybotCookiebotDialogBodyLevelButtonLevelOptinDeclineAll",
+                    timeout=10_000,
+                )
+            except Exception:
+                pass
+            try:
+                await asyncio.wait_for(llegado.wait(), timeout=40)
+            except asyncio.TimeoutError:
+                self.log.warning("%s: no llega la respuesta de horarios de la API", cine.nombre)
+                await ctx.fetch.dump_page(page, f"yelmo_{cine.id}_api")
+                return None
+            try:  # la de películas (títulos, carteles, duración) suele llegar justo después
+                await asyncio.wait_for(con_pelis.wait(), timeout=15)
+            except asyncio.TimeoutError:
+                pass
+        res = sesiones_api(horarios[-1], peliculas_api(respuestas), cine, ctx)
+        sin_titulo = len({s.titulo for s in res if s.poster is None})
+        self.log.info("%s: %d pases (API; %d títulos sin ficha de la web)", cine.nombre, len(res), sin_titulo)
+        return res
 
     async def _cine(self, ctx: Ctx, cine: Cine) -> list[Sesion]:
         res: list[Sesion] = []
@@ -199,7 +315,10 @@ class Yelmo(Scraper):
         async def uno(c: Cine) -> list[Sesion]:
             async with sem:
                 try:
-                    return await self._cine(ctx, c)
+                    res = await self._cine_api(ctx, c)
+                    if res is not None:
+                        return res
+                    return await self._cine(ctx, c)  # recorrido antiguo por la web
                 except Exception as e:
                     self.log.warning("%s: %s", c.nombre, e)
                     return []
