@@ -16,6 +16,7 @@ import json
 import logging
 import subprocess
 import sys
+from datetime import datetime
 from pathlib import Path
 
 from .chains import EN_ACTIONS, TODAS
@@ -77,16 +78,35 @@ def main(argv: list[str] | None = None) -> int:
     print(f"\n{total} sesiones · {len(index['peliculas'])} películas · "
           f"{len(index['cines'])} cines · días {index['dias'][:1]}…{index['dias'][-1:]}")
 
-    # Las cadenas no ejecutadas (p. ej. las locales vistas desde Actions) arrastran su estado
-    # anterior: no cuentan para --check, ya avisa el run que sí las ejecuta.
-    # Las de RESPALDO_LOCAL tampoco: si fallan aquí, siguen los datos del run local.
-    from .chains import CADENAS_RESPALDO
-    if args.check and any(
-        not e.get("ok") and not e.get("no_ejecutada") and cad not in CADENAS_RESPALDO
-        for cad, e in index["estado"].items()
-    ):
-        return 1
+    # --check solo falla (y GitHub manda el correo) si alguna cadena lleva caída más de
+    # HORAS_AVISO: un 403 suelto o un timeout se arreglan solos en el siguiente run (y mientras
+    # se reutilizan las sesiones previas). Cuenta también las que solo corren en local (Yelmo,
+    # Cinesa): su estado llega aquí arrastrado del último run de XOBAC.
+    if args.check:
+        largas = caidas_largas(index["estado"])
+        for cad, horas in largas:
+            print(f"::error::{cad} lleva {horas:.0f} h sin datos nuevos (se muestran sesiones guardadas)")
+        if largas:
+            return 1
     return 0
+
+
+HORAS_AVISO = 20
+
+
+def caidas_largas(estado: dict, ahora: datetime | None = None, horas: float = HORAS_AVISO) -> list[tuple[str, float]]:
+    """Cadenas que llevan más de `horas` fallando (según `fallo_desde`)."""
+    from .timeutil import MADRID
+    ahora = ahora or datetime.now(MADRID).replace(tzinfo=None)
+    out = []
+    for cad, e in estado.items():
+        desde = e.get("fallo_desde")
+        if e.get("ok") or not desde:
+            continue
+        h = (ahora - datetime.fromisoformat(desde)).total_seconds() / 3600
+        if h >= horas:
+            out.append((cad, h))
+    return out
 
 
 async def _verificar_tarifas() -> dict:

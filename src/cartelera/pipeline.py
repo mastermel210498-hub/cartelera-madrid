@@ -167,6 +167,15 @@ def escribir(res: Resultado, out_dir: Path) -> dict:
         if cad in old_estado:
             res.estado[cad] = {**old_estado[cad], "no_ejecutada": True}
 
+    # Desde cuándo falla cada cadena (para avisar solo de caídas que duran, no de tropiezos)
+    for cad, e in res.estado.items():
+        if e.get("no_ejecutada"):
+            continue  # arrastra el suyo
+        if e.get("ok"):
+            e.pop("fallo_desde", None)
+        else:
+            e["fallo_desde"] = (old_estado.get(cad) or {}).get("fallo_desde") or ahora.isoformat(timespec="minutes")
+
     # Reutilizar datos previos de cadenas caídas (y de las no ejecutadas)
     caidas = {cad for cad, e in res.estado.items() if not e.get("ok")} | no_ejecutadas
     cines_caidos = {c.id for c in CINES if c.cadena in caidas}

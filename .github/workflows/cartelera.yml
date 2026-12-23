@@ -133,5 +133,5 @@ jobs:
       - name: Avisar si alguna cadena falló
         if: env.ALGUNA_CADENA_FALLO == '1'
         run: |
-          echo "::error::Alguna cadena devolvió 0 sesiones. Mira el log y el artefacto debug-html."
+          echo "::error::Alguna cadena lleva más de 20 h sin datos nuevos (arriba, cuál). Mira el log y el artefacto debug-html."
           exit 1

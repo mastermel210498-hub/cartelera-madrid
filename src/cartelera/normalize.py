@@ -141,6 +141,16 @@ def _bonito(t: str) -> str:
     return t
 
 
+# Programas fijos de las salas que van delante del título: "F. Espectador: Cartas de estado",
+# "Domingo de clásicos: Ladrón de bicicletas". Se quitan del título (la ficha es la de la película)
+# y quedan como etiqueta de la sesión.
+_PROGRAMAS: list[tuple[re.Pattern, str]] = [
+    (re.compile(r"^domingos?\s+de\s+cl[aá]sicos\s*:\s*", re.I), "Clásicos"),
+    (re.compile(r"^cl[aá]sicos\s+al\s+detalle\s*:\s*", re.I), "Clásicos"),
+    (re.compile(r"^(?:f\.\s*espectador|cine\s+para\s+perdedores|palestina\s+en\s+pantalla"
+                r"|universo\s+vill?[ae]n[eu]+ve|laca\s+y\s+palomitas)\s*:\s*", re.I), "Ciclo"),
+]
+
 # Ruido que algunas webs pegan al título: "ESTRENO ...", "... de Fulano 112 minutos No recomendada..."
 _PREFIJOS = re.compile(r"^(?:estreno|preestreno|reestreno)\s+", re.I)
 _COLA_FICHA = re.compile(
@@ -154,6 +164,12 @@ def limpiar_titulo(raw: str) -> TituloLimpio:
     t = _COLA_FICHA.sub("", t)
     t = _PREFIJOS.sub("", t)
     eventos: list[str] = []
+    for rx, etiqueta in _PROGRAMAS:
+        m = rx.match(t)
+        if m and t[m.end():].strip():
+            t = t[m.end():].strip()
+            eventos.append(etiqueta)
+            break
     m = _CICLO.search(t)  # "El mal padre [PROYECTO VIRIDIANA]" → ciclo
     if m:
         nombre = m.group(1).strip()
