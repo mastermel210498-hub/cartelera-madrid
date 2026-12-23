@@ -6,7 +6,8 @@ https://entradasfilmoteca.sacatuentrada.es/es/busqueda?&pagina=N
   .titulo                            "El hombre robado (2007)" → se quita el año
   .descripcion                       "Miércoles 9 de diciembre a las 17:30h (Sala 1. CICLO…)"
                                      + avisos de taquilla ("*Aunque…") que no cuentan
-  a[href*='/es/entradas/']           compra
+  a[href*='/es/entradas/']           compra (solo cuando la venta está abierta)
+  a[href*='/productos/descripcion/']  ficha de la sesión (siempre): enlace si aún no hay venta
   img[data-src]                      cartel
 """
 
@@ -52,7 +53,8 @@ def parse_pagina(html: str, cine: Cine) -> list[Sesion]:
         if not titulo or not hhmm:
             continue
         sala = m.group(2).split(".")[0].strip() if m.group(2) else None
-        compra = card.select_one("a[href*='/entradas/']")
+        compra = (card.select_one("a[href*='/entradas/']")
+                  or card.select_one("a[href*='/productos/descripcion/']"))
         img = card.select_one("img[data-src]")
         out.append(Sesion(
             cine_id=cine.id,

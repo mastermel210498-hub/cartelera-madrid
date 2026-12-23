@@ -39,10 +39,10 @@ jobs:
           SITIO_CONTACTO: ${{ vars.SITIO_CONTACTO }}
           GOATCOUNTER: ${{ vars.GOATCOUNTER }}
         run: python -c "from pathlib import Path; from cartelera.sitio import generar; print(generar(Path('docs')))"
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: docs
       - name: Publicar la web
         id: despliegue
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

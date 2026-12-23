@@ -1,0 +1,35 @@
+<article class="card ficha"><div>
+<h2>Cine en Madrid en {{ d.nombre }}</h2>
+<p>{% if d.en_curso %}Este mes, con la cartelera ya publicada hasta el {{ fecha(d.hasta) }}, los cines de Madrid que seguimos programan{% elif d.parcial %}Del {{ fecha(d.desde) }} (cuando empezamos a guardar datos) a final de mes, los cines de Madrid que seguimos programaron{% else %}En {{ d.nombre }}, los cines de Madrid que seguimos programaron{% endif %}
+<strong>{{ d.n_pelis }} películas</strong> en <strong>{{ n(d.pases) }} sesiones</strong>.
+{% if d.vo %}De ellas, {{ n(d.vo) }} {{ "son" if d.en_curso else "fueron" }} en versión original ({{ d.pct_vo }} %).{% endif %}
+{% if d.especiales %}{{ "Hay" if d.en_curso else "Hubo" }} además {{ d.especiales }} sesiones especiales (alguna es de varios tipos): {% for t, k in d.tipos %}{{ k }} de {{ t }}{{ ", " if not loop.last else "." }}{% endfor %}{% endif %}
+Esta guía se actualiza sola con cada cartelera.</p>
+
+<h3>Lo más programado en {{ d.nombre }}</h3>
+<div class="datos-semana"><table><thead><tr><th>Película</th><th>Sesiones</th><th>Cines</th><th>En VO</th></tr></thead><tbody>
+{% for a in d.top %}<tr><td>{{ enlace(a) }}</td><td>{{ n(a.pases) }}</td><td>{{ a.cines_max }}</td><td>{{ n(a.vo) if a.vo else "—" }}</td></tr>
+{% endfor %}</tbody></table></div>
+<p>Pases de todos los días del mes que ya tenemos; «Cines» es el máximo de cines que la proyectaron el mismo día. El ranking completo está en <a href="{{ raiz }}ranking/{{ d.mes }}/">ranking de {{ d.nombre }}</a>.</p>
+
+{% if d.estrenos %}<h3>Estrenos de {{ d.nombre }}</h3>
+<p>Películas que llegaron a la cartelera de Madrid este mes, de más a menos sesiones:</p>
+<ul>{% for a in d.estrenos %}<li>{{ enlace(a) }} <small class="muted">desde el {{ fecha(a.primero) }} · {{ n(a.pases) }} sesiones</small></li>{% endfor %}</ul>{% endif %}
+
+{% if d.proximos %}<h3>Ya a la venta para {{ d.nombre.split(" de ")[0] }}</h3>
+<p>Películas y sesiones de este mes que ya venden entradas aunque todavía no estén en la cartelera de la semana:</p>
+<ul>{% for a in d.proximos %}<li>{{ enlace(a) }} <small class="muted">primera sesión el {{ fecha(a.primero) }}</small></li>{% endfor %}</ul>
+<p>Todas en <a href="{{ raiz }}proximos-estrenos/">próximos estrenos</a>.</p>{% endif %}
+
+{% if d.top_vo %}<h3>En versión original</h3>
+<p>Las películas con más pases en VO o VOSE este mes: {% for a in d.top_vo %}{{ enlace(a) }} ({{ n(a.vo) }}){{ ", " if not loop.last else "." }}{% endfor %}
+Dónde verlas y qué cines tienen más VOSE, en <a href="{{ raiz }}vose/">cine en VOSE en Madrid</a>.</p>{% endif %}
+
+{% if d.especiales %}<h3>Sesiones especiales y ciclos</h3>
+<p>{{ d.especiales }} sesiones especiales este mes{% if d.ciclos %}, con ciclos como {% for nombre, k in d.ciclos %}<em>{{ nombre }}</em> ({{ k }}){{ ", " if not loop.last else "." }}{% endfor %}{% else %}.{% endif %}
+Todas, por tipo, en <a href="{{ raiz }}especiales/">sesiones especiales</a>.</p>{% endif %}
+
+<h3>Para ir más barato</h3>
+<p>Los días del espectador y las primeras sesiones siguen siendo la forma más fácil de pagar menos: cines y descuentos de cada día en <a href="{{ raiz }}cine-barato/">cine barato en Madrid</a>, y los planes de la semana en <a href="{{ raiz }}fin-de-semana/">este fin de semana</a>.</p>
+{% if otros %}<p class="muted">Otras guías: {% for m, nom in otros %}<a href="{{ raiz }}guia/{{ m }}/">{{ nom }}</a>{{ " · " if not loop.last }}{% endfor %}</p>{% endif %}
+</div></article>

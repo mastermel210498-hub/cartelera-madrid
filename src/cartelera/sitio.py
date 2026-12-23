@@ -35,6 +35,18 @@ from . import carteles
 from .textos import especiales_cine, tabla_semana_cine
 from .textos import bloque_cercanos, descripcion_peli, intro_portada, resumen_cine, resumen_peli, resumen_zona
 
+from jinja2 import Environment, PackageLoader, select_autoescape
+from markupsafe import Markup
+
+# Plantillas HTML (src/cartelera/plantillas/). Autoescape: lo que no venga marcado como Markup
+# se escapa; los trozos de HTML que ya construye este módulo se pasan como Markup.
+_JINJA = Environment(loader=PackageLoader("cartelera", "plantillas"), autoescape=select_autoescape(["html"]),
+                     keep_trailing_newline=True, trim_blocks=False)
+
+
+def plantilla(nombre: str):
+    return _JINJA.get_template(nombre)
+
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 MESES = ["", "enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
          "septiembre", "octubre", "noviembre", "diciembre"]
@@ -141,53 +153,66 @@ def eventos_ld(ses: list[tuple[dict, dict, dict]], c: dict, limite: int = 60) ->
 def pagina(c: dict, titulo: str, descripcion: str, cuerpo: str, ruta: str,
            jsonld: dict | list | None = None, raiz: str = "../../", anuncios: bool = True,
            imagen: str | None = None, indexar: bool = True) -> str:
-    url = f"https://{c['dominio']}/{ruta}"
-    ads = (
-        f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
-        f'?client={e(c["adsense"])}" crossorigin="anonymous"></script>'
-        if c["adsense"] and anuncios else ""
-    )
+    """Página completa con la plantilla común (plantillas/base.html + pie.html)."""
     lds = jsonld if isinstance(jsonld, list) else ([jsonld] if jsonld else [])
-    ld = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>'
-                 for x in lds)
     # sin cartel propio → imagen genérica del sitio (docs/og.png, 1200×630)
     if not (imagen and imagen.startswith("http")):
         imagen = f"https://{c['dominio']}/og.png"
-    og_img = (f'<meta property="og:image" content="{e(imagen)}">\n'
-              f'<meta name="twitter:card" content="summary_large_image">')
-    return f"""<!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(titulo)}</title>
-<meta name="description" content="{e(descripcion)}">
-<link rel="canonical" href="{e(url)}">
-{'' if indexar else '<meta name="robots" content="noindex, follow">'}
-<meta property="og:title" content="{e(titulo)}">
-<meta property="og:description" content="{e(descripcion)}">
-<meta property="og:url" content="{e(url)}">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="es_ES">
-<meta property="og:site_name" content="Cartelera Madrid">
-{og_img}
-{iconos(raiz)}
-<link rel="stylesheet" href="{raiz}styles.css">
-<link rel="stylesheet" href="{raiz}sitio.css">
-{ads}
-{goatcounter_tag(c)}
-{ld}
-</head>
-<body class="estatica">
-<header class="top"><div class="marca"><h1><a href="{raiz}">Cartelera Madrid</a></h1>
-<p class="muted">Horarios de cine en Madrid, en una sola página</p></div>{menu(raiz)}</header>
-<main class="contenido">
-{cuerpo}
-</main>
-{pie(raiz)}
-</body>
-</html>
-"""
+    return plantilla("base.html").render(
+        titulo=titulo, descripcion=descripcion, url=f"https://{c['dominio']}/{ruta}", indexar=indexar,
+        imagen=imagen, raiz=raiz, adsense=c["adsense"] if anuncios else "",
+        jsonld=[Markup(json.dumps(x, ensure_ascii=False)) for x in lds],
+        iconos=Markup(iconos(raiz)), goatcounter=Markup(goatcounter_tag(c)), menu=Markup(menu(raiz)),
+        cuerpo=Markup(cuerpo), zonas=Markup(zonas_links(raiz)), atribucion=Markup(atribucion_fichas()),
+    )
+
+
+def _fecha_corta(iso: str | None) -> str | None:
+    if not iso:
+        return None
+    d = datetime.fromisoformat(iso)
+    return f"{d.day} {MESES[d.month][:3]} {d:%H:%M}"
+
+
+def filas_estado(idx: dict, sesiones_por_cadena: dict[str, int] | None = None) -> list[dict]:
+    """Una fila por cadena: ok / fallo (desde cuándo) / enlace (no publicamos sus horarios)."""
+    cines_cad: dict[str, list] = {}
+    for x in idx["cines"]:
+        cines_cad.setdefault(x["cadena"], []).append(x)
+    filas = []
+    for cad, lista in cines_cad.items():
+        e_ = idx["estado"].get(cad)
+        if e_ is None:
+            if all(x.get("enlace") for x in lista):
+                filas.append({"cadena": cad, "ncines": len(lista), "estado": "enlace", "sesiones": None, "datos": None})
+            continue
+        filas.append({
+            "cadena": cad, "ncines": len(lista), "estado": "ok" if e_.get("ok") else "fallo",
+            "desde": _fecha_corta(e_.get("fallo_desde")),
+            "sesiones": (sesiones_por_cadena or {}).get(cad, e_.get("sesiones")),
+            "datos": _fecha_corta(e_.get("ultimo_ok")) if e_.get("ok") is False else
+                     (_fecha_corta(e_.get("ultimo_ok")) or _fecha_corta(idx.get("generado"))),
+        })
+    orden = {"fallo": 0, "ok": 1, "enlace": 2}
+    return sorted(filas, key=lambda f: (orden[f["estado"]], f["cadena"].lower()))
+
+
+def pagina_estado(c: dict, docs: Path, idx: dict) -> None:
+    cad_de = {x["id"]: x["cadena"] for x in idx["cines"]}
+    por_cad: dict[str, int] = {}
+    for f in (docs / "data" / "dias").glob("*.json"):
+        for s_ in json.loads(f.read_text("utf-8")):
+            k = cad_de.get(s_["c"])
+            if k:
+                por_cad[k] = por_cad.get(k, 0) + 1
+    cuerpo = plantilla("estado.html").render(
+        filas=filas_estado(idx, por_cad), generado=_fecha_corta(idx.get("generado")) or "—", raiz="../")
+    out = docs / "estado"
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "index.html").write_text(
+        pagina(c, "Estado de los datos · Cartelera Madrid",
+               "Cuándo se actualizaron por última vez los horarios de cada cadena de cines de Madrid.",
+               cuerpo, "estado/", raiz="../", anuncios=False, indexar=False), "utf-8")
 
 
 def redirigir(out: Path, url: str, titulo: str) -> None:
@@ -231,18 +256,8 @@ document.getElementById("motivo").innerHTML='Esa película ya no está en cartel
 
 
 def pie(raiz: str) -> str:
-    return f"""<footer class="muted pie">
-<nav><a href="{raiz}">Cartelera</a> · <a href="{raiz}vose/">Cine en VOSE</a> ·
-<a href="{raiz}especiales/">Sesiones especiales</a> · <a href="{raiz}cine-barato/">Cine barato</a> ·
-<a href="{raiz}estrenos/">Estrenos</a> · <a href="{raiz}cine-infantil/">Cine para niños</a> ·
-<a href="{raiz}festivos/">Cine en festivos</a> · <a href="{raiz}fin-de-semana/">Este fin de semana</a> · <a href="{raiz}proximos-estrenos/">Próximos estrenos</a> · <a href="{raiz}ranking/">Ranking mensual</a> · <a href="{raiz}navidad/">Cine en Navidad</a> · <a href="{raiz}cines/">Todos los cines</a> ·
-<a href="{raiz}sobre/">Sobre el proyecto</a> ·
-<a href="{raiz}aviso-legal/">Aviso legal</a> · <a href="{raiz}privacidad/">Privacidad</a> ·
-<a href="{raiz}cookies/">Cookies</a></nav>
-<nav class="zonas">Cines por zona: {zonas_links(raiz)}</nav>
-<p>Horarios obtenidos de las webs públicas de cada cine. Pueden cambiar: confirma siempre en la web del cine.</p>
-{atribucion_fichas()}
-</footer>"""
+    return plantilla("pie.html").render(raiz=raiz, zonas=Markup(zonas_links(raiz)),
+                                        atribucion=Markup(atribucion_fichas())).rstrip("\n")
 
 
 def fuente_sobre() -> str:
@@ -407,6 +422,41 @@ def ranking_paginas(c, docs, data, por_peli, pelis, hoy, existentes) -> list[str
                    "versión original.", f'<article class="card ficha"><div>{ranking.pagina_indice(r)}</div></article>',
                    "ranking/", raiz="../"), "utf-8")
         urls.insert(0, "ranking/")
+    return urls
+
+
+def guia_paginas(c, docs, data, hist, hoy, existentes) -> list[str]:
+    """/guia/ y /guia/AAAA-MM/: guía mensual automática (ver guia.py). URL indexables para el sitemap."""
+    from . import guia, ranking
+    leer = lambda n, d: json.loads((data / n).read_text("utf-8")) if (data / n).exists() else d  # noqa: E731
+    r = leer("ranking.json", {"dias": {}, "titulos": {}})
+    pv, es = leer("preventa.json", {}), leer("especiales.json", [])
+    base = docs / "guia"
+    shutil.rmtree(base, ignore_errors=True)
+    meses = [m for m in ranking.meses(r) if m <= hoy[:7]]
+    datos = {m: guia.datos_mes(m, r, hist, pv, es, hoy) for m in meses}
+    buenos = [m for m in meses if guia.indexable(datos[m])]
+    urls = []
+
+    def enlace(a: dict) -> Markup:
+        t = e(a["titulo"])
+        return Markup(f'<a href="../../pelicula/{e(a["p"])}/">{t}</a>' if a["p"] in existentes else t)
+
+    for m in buenos:
+        d = datos[m]
+        cuerpo = plantilla("guia_mes.html").render(
+            d=d, n=guia.n, fecha=guia.fecha, enlace=enlace, raiz="../../",
+            otros=[(o, datos[o]["nombre"]) for o in buenos if o != m])
+        nav, bc = migas(c, [("Guía del mes", "guia/"), (d["nombre"].capitalize(), f"guia/{m}/")], "../../")
+        out = base / m
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "index.html").write_text(
+            pagina(c, guia.titulo(d), guia.descripcion(d), f"{nav}{cuerpo}", f"guia/{m}/", [bc], raiz="../../"),
+            "utf-8")
+        urls.append(f"guia/{m}/")
+    if buenos:  # /guia/ → la del mes en curso
+        actual = buenos[0]
+        redirigir(base, f"https://{c['dominio']}/guia/{actual}/", f"Cine en Madrid en {datos[actual]['nombre']}")
     return urls
 
 
@@ -1029,6 +1079,7 @@ agrupados por zona. Entra en cada uno para ver su cartelera, precios y cines cer
         True,
     )
     urls += ranking_paginas(c, docs, data, por_peli, pelis, hoy, set(hist) | set(por_peli))
+    urls += guia_paginas(c, docs, data, hist, hoy, set(hist) | set(por_peli))
     urls += especiales_paginas(c, docs, data, dias, por_peli, pelis, cines, hoy, listado_tematico, guia,
                                esp_html, n_esp, tipos)
     for ruta, (titulo, desc, cuerpo, con_ads) in tematicas.items():
@@ -1108,6 +1159,9 @@ agrupados por zona. Entra en cada uno para ver su cartelera, precios y cines cer
                    indexar=(ruta == "sobre")), "utf-8")
         if ruta == "sobre":
             urls.append(f"{ruta}/")
+
+    # ---- /estado/: cuándo se actualizó cada cadena (noindex, sin anuncios)
+    pagina_estado(c, docs, idx)
 
     # ---- 404 propia (GitHub Pages usa docs/404.html); fuera del sitemap y sin anuncios
     (docs / "404.html").write_text(pagina_404(c), "utf-8")
