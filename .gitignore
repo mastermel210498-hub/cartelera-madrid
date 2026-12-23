@@ -7,3 +7,17 @@ __pycache__/
 .ruff_cache/
 debug/
 scripts/locales.env
+
+# Web generada: la genera Actions en cada run y la publica como despliegue de Pages
+# (Settings → Pages → Source: GitHub Actions). En git solo van los datos y los ficheros fuente.
+docs/*
+!docs/data/
+!docs/index.html
+!docs/app.js
+!docs/styles.css
+!docs/sitio.css
+!docs/favicon.ico
+!docs/favicon.svg
+!docs/apple-touch-icon.png
+!docs/og.png
+!docs/CNAME
