@@ -135,6 +135,12 @@ jobs:
 
       # La web se publica desde aquí (Settings → Pages → Source: GitHub Actions): lo generado en
       # docs/ en este run, aunque el HTML no esté en el repo.
+      # Antes de publicar: la web generada se abre en móvil y escritorio (cartelera/revisar_web.py).
+      # Si algo se sale de la pantalla, falla el JS o la portada sale vacía, NO se publica
+      # (sigue la versión anterior) y el run se marca en rojo.
+      - name: Revisión visual
+        run: python -m cartelera.revisar_web docs
+
       - name: Preparar Pages
         uses: actions/configure-pages@v6
       - name: Subir la web

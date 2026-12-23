@@ -1,0 +1,8 @@
+{{ nav }}<article class="card ficha"><div>
+<h2>{{ h.titulo }}</h2>
+<p><strong>Ahora mismo no hay sesiones de {{ h.titulo }} en los cines de Madrid que seguimos.</strong>
+La vimos en cartelera por última vez el {{ ultima }}.</p>
+<p>Puede que siga en alguna sala que no aparece aquí: consulta también
+{% for n, u in otras %}<a href="{{ u }}" rel="noopener" target="_blank">{{ n }}</a>{{ " · " if not loop.last }}{% endfor %}.</p>
+<p>Mira <a href="../../">qué hay en cartelera hoy</a> o los <a href="../../estrenos/">estrenos de la semana</a>.</p>
+</div></article>

@@ -42,4 +42,7 @@ def test_pie_enlaces_de_zona_descriptivos():
 def test_portada_scripts_diferidos():
     from pathlib import Path
     h = Path("docs/index.html").read_text("utf-8")
-    assert 'leaflet.js" crossorigin="" defer>' in h and 'app.js?v=' in h and '" defer></script>\n</body>' in h
+    # Leaflet ya no va en la portada: app.js lo carga cuando el mapa entra en pantalla
+    assert "leaflet" not in h and 'app.js?v=' in h and '" defer></script>\n</body>' in h
+    js = Path("docs/app.js").read_text("utf-8")
+    assert "IntersectionObserver" in js and "leaflet@1.9.4" in js

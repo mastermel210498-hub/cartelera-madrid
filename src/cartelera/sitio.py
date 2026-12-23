@@ -689,17 +689,9 @@ def generar(docs: Path) -> dict:
                      if x.get("pr") is not None and not x.get("pa")), default=None)
         desc = desc_peli(p["titulo"], (_t.get("director") or [None])[0], pases_cine,
                          {cid: cines[cid]["nombre"] for cid in pases_cine}, nvose, desde)
-        bloques = []
-        for d in dias:
-            if d not in porDia:
-                continue
-            filas = "".join(
-                f'<div class="grupo"><div class="quien"><a href="../../cine/{e(cid)}/">{e(cines[cid]["nombre"])}</a>'
-                f'<small>{e(cines[cid].get("localidad") or cines[cid]["cadena"])}</small></div>'
-                f'<div class="pases">{pases_html(ss)}</div></div>'
-                for cid, ss in sorted(porDia[d].items(), key=lambda kv: cines[kv[0]]["nombre"])
-            )
-            bloques.append(seccion_dia(d, filas))
+        bloques = [(d, plantilla("fila_cine.html").render(
+            filas=[(cid, cines[cid], ss) for cid, ss in sorted(porDia[d].items(), key=lambda kv: cines[kv[0]]["nombre"])],
+            pases=lambda ss: Markup(pases_html(ss)))) for d in dias if d in porDia]
         poster = (f'<img class="poster grande" src="../../cartel/{e(pid)}.svg" '
                   f'alt="Cartel de {e(p["titulo"])}" loading="lazy" onerror="this.remove()">')
         meta_txt = " · ".join(x for x in [f"{p['duracion']} min" if p.get("duracion") else "",
@@ -728,17 +720,11 @@ def generar(docs: Path) -> dict:
                     f'<p class="fuente">Datos de la ficha: <a href="{e(t.get("url", ""))}" rel="noopener" target="_blank">{"Wikidata" if t.get("fuente") == "wikidata" else "TMDB"}</a></p>')
             if not meta_txt.startswith(str(t.get("duracion", "x"))) and t.get("duracion") and not p.get("duracion"):
                 meta_txt = f"{t['duracion']} min · " + meta_txt
-        cuerpo = f"""{nav}<article class="card ficha">{poster}<div>
-<h2>{e(p['titulo'])}: horarios en cines de Madrid</h2><p class="meta">{e(meta_txt)}</p>
-{dias_nav([d for d in dias if d in porDia])}
-{info}
-{resumen_peli(pid, porDia, cines, pelis, tmdb, por_peli)}
-<h3 class="titulo-horarios">Dónde verla en Madrid</h3>
-<p>Dónde ver <strong>{e(p['titulo'])}</strong> en Madrid hoy y esta semana. Pulsa una hora para ir a la compra de
-entradas en la web del cine.</p>
-{''.join(bloques)}
-<p class="volver"><a href="../../#q={e(p['titulo'])}">Filtrar por hora, VOSE o cercanía en la cartelera interactiva →</a></p>
-</div></article>"""
+        cuerpo = plantilla("ficha_pelicula.html").render(
+            nav=Markup(nav), poster=Markup(poster), p=p, meta_txt=meta_txt,
+            dias_nav=Markup(dias_nav([d for d in dias if d in porDia])), info=Markup(info),
+            resumen=Markup(resumen_peli(pid, porDia, cines, pelis, tmdb, por_peli)),
+            dias=bloques, seccion=lambda d, filas: Markup(seccion_dia(d, filas)))
         evs = [(x, p, cines[cid]) for d in porDia.values() for cid, ss in d.items() for x in ss]
         movie = {"@context": "https://schema.org", "@type": "Movie", "name": p["titulo"],
                  "url": f"https://{c['dominio']}/pelicula/{pid}/"}
@@ -779,14 +765,8 @@ entradas en la web del cine.</p>
             noindex.add(f"pelicula/{pid}/")
             continue
         nav, bc = migas(c, [("Películas", ""), (h["titulo"], f"pelicula/{pid}/")], "../../")
-        cuerpo = f"""{nav}<article class="card ficha"><div>
-<h2>{e(h['titulo'])}</h2>
-<p><strong>Ahora mismo no hay sesiones de {e(h['titulo'])} en los cines de Madrid que seguimos.</strong>
-La vimos en cartelera por última vez el {e(fecha_larga(h['ultima']))}.</p>
-<p>Puede que siga en alguna sala que no aparece aquí: consulta también
-{" · ".join(f'<a href="{e(u)}" rel="noopener" target="_blank">{e(n)}</a>' for n, u in otras_cadenas(idx))}.</p>
-<p>Mira <a href="../../">qué hay en cartelera hoy</a> o los <a href="../../estrenos/">estrenos de la semana</a>.</p>
-</div></article>"""
+        cuerpo = plantilla("pelicula_fuera.html").render(
+            nav=Markup(nav), h=h, ultima=fecha_larga(h["ultima"]), otras=otras_cadenas(idx))
         out = docs / "pelicula" / pid
         out.mkdir(parents=True, exist_ok=True)
         (out / "index.html").write_text(
@@ -811,42 +791,31 @@ La vimos en cartelera por última vez el {e(fecha_larga(h['ultima']))}.</p>
                             (cine["nombre"], f"cine/{cid}/")], "../../")
         web = cine.get("web", "")
         if cine.get("enlace") or not porDia:
-            cuerpo = f"""{nav}<article class="card ficha"><div><h2>{e(cine['nombre'])}</h2>
-<p class="meta">{e(cine['cadena'])} · {e(loc)}</p>
-<p>Consulta la cartelera y los horarios de {e(cine['nombre'])} directamente en
-<a href="{e(web)}" rel="noopener" target="_blank">la web de {e(cine['cadena'])} ↗</a>.</p>{aprox_cine(cid)}{promos_html(promos_de(cid, cine['cadena']))}
-{especiales_cine(cid, cine["nombre"], hist_esp, hoy)}
-{bloque_cercanos(cid, cines, "../../", con_datos)}
-<p>Más cines: <a href="../../zona/{e(cine.get('zona', ''))}/">cines en {e(zona)}</a>.</p></div></article>"""
+            cuerpo = plantilla("ficha_cine.html").render(
+                enlace=True, nav=Markup(nav), cine=cine, loc=loc, web=web, zona=zona,
+                aprox=Markup(aprox_cine(cid)), promos=Markup(promos_html(promos_de(cid, cine["cadena"]))),
+                especiales=Markup(especiales_cine(cid, cine["nombre"], hist_esp, hoy)),
+                cercanos=Markup(bloque_cercanos(cid, cines, "../../", con_datos)))
             desc = f"Cartelera y horarios de {cine['nombre']} ({cine['cadena']}) en {loc}."
             evs = []
         else:
-            bloques = []
-            for d in dias:
-                if d not in porDia:
-                    continue
-                filas = "".join(
-                    f'<div class="grupo"><div class="quien"><a href="../../pelicula/{e(pid)}/">{e(pelis[pid]["titulo"])}</a></div>'
-                    f'<div class="pases">{pases_html(ss)}</div></div>'
-                    for pid, ss in sorted(porDia[d].items(), key=lambda kv: pelis[kv[0]]["titulo"].lower())
-                )
-                bloques.append(seccion_dia(d, filas))
+            bloques = [(d, plantilla("fila_peli.html").render(
+                filas=[(pid, pelis[pid], ss) for pid, ss in sorted(porDia[d].items(), key=lambda kv: pelis[kv[0]]["titulo"].lower())],
+                pases=lambda ss: Markup(pases_html(ss)))) for d in dias if d in porDia]
             npel = len({pid for d in porDia.values() for pid in d})
             todas = [x for d in porDia.values() for ss in d.values() for x in ss]
             exactos = [x["pr"] for x in todas if x.get("pr") is not None and not x.get("pa")]
             aproxs = [x["pr"] for x in todas if x.get("pr") is not None and x.get("pa")]
             rebajas = [r for r, _ in Counter(x["r"] for x in todas if x.get("r")).most_common()]
             desc = desc_cine(cine["nombre"], loc, npel, exactos, min(aproxs) if aproxs else None, rebajas)
-            cuerpo = f"""{nav}<article class="card ficha"><div><h2>Cartelera de {e(cine['nombre'])}</h2>
-<p class="meta">{e(cine['cadena'])} · {e(loc)} · {npel} películas · <a href="{e(web)}" rel="noopener" target="_blank">web del cine ↗</a></p>
-{dias_nav([d for d in dias if d in porDia])}
-{promos_html(promos_de(cid, cine['cadena']))}
-{tabla_semana_cine(porDia)}
-{''.join(bloques)}
-{resumen_cine(cid, cine, porDia, por_peli, pelis, tmdb)}
-{especiales_cine(cid, cine["nombre"], hist_esp, hoy)}
-{bloque_cercanos(cid, cines, "../../", con_datos)}
-<p>Más cines: <a href="../../zona/{e(cine.get('zona', ''))}/">cines en {e(zona)}</a>.</p></div></article>"""
+            cuerpo = plantilla("ficha_cine.html").render(
+                enlace=False, nav=Markup(nav), cine=cine, loc=loc, web=web, zona=zona, npel=npel,
+                dias_nav=Markup(dias_nav([d for d in dias if d in porDia])),
+                promos=Markup(promos_html(promos_de(cid, cine["cadena"]))), tabla=Markup(tabla_semana_cine(porDia)),
+                dias=bloques, seccion=lambda d, filas: Markup(seccion_dia(d, filas)),
+                resumen=Markup(resumen_cine(cid, cine, porDia, por_peli, pelis, tmdb)),
+                especiales=Markup(especiales_cine(cid, cine["nombre"], hist_esp, hoy)),
+                cercanos=Markup(bloque_cercanos(cid, cines, "../../", con_datos)))
             evs = [(x, pelis[pid], cine) for d in porDia.values() for pid, ss in d.items() for x in ss]
         teatro = {"@context": "https://schema.org", "@type": "MovieTheater", "name": cine["nombre"],
                   "url": f"https://{c['dominio']}/cine/{cid}/",

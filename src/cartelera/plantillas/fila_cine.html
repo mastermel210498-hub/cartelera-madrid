@@ -1,0 +1,1 @@
+{% for cid, c, ss in filas %}<div class="grupo"><div class="quien"><a href="../../cine/{{ cid }}/">{{ c.nombre }}</a><small>{{ c.localidad or c.cadena }}</small></div><div class="pases">{{ pases(ss) }}</div></div>{% endfor %}
