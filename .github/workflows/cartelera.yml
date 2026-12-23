@@ -113,7 +113,7 @@ jobs:
       # página del run y úsalo como fixture para arreglar el parser.
       - name: Guardar HTML de depuración
         if: always()
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: debug-html
           path: debug/
@@ -136,14 +136,14 @@ jobs:
       # La web se publica desde aquí (Settings → Pages → Source: GitHub Actions): lo generado en
       # docs/ en este run, aunque el HTML no esté en el repo.
       - name: Preparar Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
       - name: Subir la web
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-pages-artifact@v5
         with:
           path: docs
       - name: Publicar la web
         id: despliegue
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
       # Marca el run en rojo (→ email de GitHub) si alguna cadena devolvió 0 sesiones,
       # pero DESPUÉS de publicar lo que sí funcionó.

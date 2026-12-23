@@ -1,0 +1,14 @@
+<article class="card ficha legal"><div>
+<h2>Estado de los datos</h2>
+<p>Cartelera Madrid lee los horarios de la web pública de cada cine varias veces al día. Aquí se ve cuándo se actualizó cada cadena por última vez. Si alguna falla, se siguen mostrando sus últimos horarios conocidos hasta que vuelva a funcionar.</p>
+<p class="muted">Última actualización de la web: {{ generado }}.</p>
+<div class="datos-semana"><table>
+<thead><tr><th>Cadena</th><th>Sesiones</th><th>Estado</th></tr></thead>
+<tbody>
+{% for f in filas %}<tr><td>{{ f.cadena }}<br><small class="muted">{{ f.ncines }} cine{{ "s" if f.ncines != 1 }}</small></td>
+
+<td>{{ f.sesiones if f.sesiones is not none else "—" }}</td>
+<td>{% if f.estado == "ok" %}✅ Al día{% if f.datos %}<br><small class="muted">{{ f.datos }}</small>{% endif %}{% elif f.estado == "fallo" %}⚠️ Sin actualizar{% if f.desde %} desde {{ f.desde }}{% endif %}<br><small class="muted">{% if f.datos %}se muestran sus horarios del {{ f.datos }}{% else %}se muestran sus últimos horarios guardados{% endif %}</small>{% else %}↗ Solo enlace a su web{% endif %}</td></tr>
+{% endfor %}</tbody></table></div>
+<p>Los horarios pueden cambiar a última hora: confirma siempre en la web del cine antes de ir. Si ves algún dato mal, <a href="{{ raiz }}sobre/">escríbenos</a>.</p>
+</div></article>

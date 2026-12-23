@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ titulo }}</title>
+<meta name="description" content="{{ descripcion }}">
+<link rel="canonical" href="{{ url }}">
+{% if not indexar %}<meta name="robots" content="noindex, follow">{% endif %}
+<meta property="og:title" content="{{ titulo }}">
+<meta property="og:description" content="{{ descripcion }}">
+<meta property="og:url" content="{{ url }}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Cartelera Madrid">
+<meta property="og:image" content="{{ imagen }}">
+<meta name="twitter:card" content="summary_large_image">
+{{ iconos }}
+<link rel="stylesheet" href="{{ raiz }}styles.css">
+<link rel="stylesheet" href="{{ raiz }}sitio.css">
+{% if adsense %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ adsense }}" crossorigin="anonymous"></script>{% endif %}
+{{ goatcounter }}
+{% for x in jsonld %}<script type="application/ld+json">{{ x }}</script>{% endfor %}
+</head>
+<body class="estatica">
+<header class="top"><div class="marca"><h1><a href="{{ raiz }}">Cartelera Madrid</a></h1>
+<p class="muted">Horarios de cine en Madrid, en una sola página</p></div>{{ menu }}</header>
+<main class="contenido">
+{{ cuerpo }}
+</main>
+{% include "pie.html" %}
+</body>
+</html>

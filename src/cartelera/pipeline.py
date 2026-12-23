@@ -173,8 +173,11 @@ def escribir(res: Resultado, out_dir: Path) -> dict:
             continue  # arrastra el suyo
         if e.get("ok"):
             e.pop("fallo_desde", None)
+            e["ultimo_ok"] = ahora.isoformat(timespec="minutes")
         else:
             e["fallo_desde"] = (old_estado.get(cad) or {}).get("fallo_desde") or ahora.isoformat(timespec="minutes")
+            if (old_estado.get(cad) or {}).get("ultimo_ok"):
+                e["ultimo_ok"] = old_estado[cad]["ultimo_ok"]
 
     # Reutilizar datos previos de cadenas caídas (y de las no ejecutadas)
     caidas = {cad for cad, e in res.estado.items() if not e.get("ok")} | no_ejecutadas

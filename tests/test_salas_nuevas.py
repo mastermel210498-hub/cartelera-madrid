@@ -119,7 +119,7 @@ _FILMO = """<div class="col s12" data-fecha="2000-01-01"><div class="titulo">Abo
 <h2 class="titulo font-bold">El hombre robado (2007)</h2><h3 class="subtitulo">Matías Piñeiro</h3>
 <div class="descripcion"><strong>Fecha y Hora:</strong> Miércoles 9 de diciembre a las 17:30h (Sala 1. EL PRESENTE EN ESCENA)
 <br><br>*Aunque las entradas aparezcan como agotadas… coloquio</div></div>
-<div class="col s12" data-fecha="2026-12-10"><h2 class="titulo">Tasio (1984)</h2>
+<div class="col s12" data-fecha="2026-12-10"><a href="https://entradasfilmoteca.sacatuentrada.es/es/productos/descripcion/tasio-10-dic">+ info</a><h2 class="titulo">Tasio (1984)</h2>
 <div class="descripcion">Jueves 10 de diciembre a las 20:00h (Sala 2. Presentación a cargo de Montxo Armendáriz)</div></div>"""
 
 
@@ -132,3 +132,4 @@ def test_filmoteca():
     assert ses[0].url.endswith("/el-hombre-robado-09-dic/2026-12-09") and ses[0].poster.endswith("0_1")
     assert ses[0].eventos == []  # el aviso de taquilla ("*Aunque…") no cuenta
     assert ses[1].eventos == ["Presentación"]
+    assert ses[1].url.endswith("/productos/descripcion/tasio-10-dic")  # sin venta abierta: su ficha
