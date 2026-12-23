@@ -1208,5 +1208,68 @@
 "Ballet",
 "Sesión especial"
 ]
+},
+{
+"t": "2026-12-29T12:45",
+"c": "cinesa-mendez-alvaro",
+"p": "bts-world-tour-arirang-in-jakarta",
+"n": "BTS WORLD TOUR [ARIRANG] in Jakarta",
+"e": [
+"Concierto"
+]
+},
+{
+"t": "2026-12-29T12:45",
+"c": "cinesa-nassica",
+"p": "bts-world-tour-arirang-in-jakarta",
+"n": "BTS WORLD TOUR [ARIRANG] in Jakarta",
+"e": [
+"Concierto"
+]
+},
+{
+"t": "2026-12-29T12:45",
+"c": "cinesa-principe-pio",
+"p": "bts-world-tour-arirang-in-jakarta",
+"n": "BTS WORLD TOUR [ARIRANG] in Jakarta",
+"e": [
+"Concierto"
+]
+},
+{
+"t": "2026-12-29T12:45",
+"c": "mk2-palacio-de-hielo",
+"p": "bts-world-tour-arirang-in-jakarta",
+"n": "BTS WORLD TOUR [ARIRANG] in Jakarta",
+"e": [
+"Concierto"
+]
+},
+{
+"t": "2026-12-29T18:00",
+"c": "cineteca-madrid",
+"p": "los-telenecos-en-cuento-de-navidad",
+"n": "Los Teleñecos en Cuento de Navidad",
+"e": [
+"Cineteca en familia"
+]
+},
+{
+"t": "2026-12-29T20:00",
+"c": "cines-princesa",
+"p": "intocable",
+"n": "Intocable",
+"e": [
+"Ciclo Wilder Cinema"
+]
+},
+{
+"t": "2026-12-29T20:00",
+"c": "cineteca-madrid",
+"p": "cuento-de-invierno",
+"n": "Cuento de invierno",
+"e": [
+"Siempre clásicos"
+]
 }
 ]

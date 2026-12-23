@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-label="Cartel de BTS WORLD TOUR [ARIRANG] in Jakarta">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0d33"/><stop offset="1" stop-color="#7b2cbf"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7b2cbf" stop-opacity="0"/><stop offset=".55" stop-color="#7b2cbf" stop-opacity=".9"/><stop offset="1" stop-color="#7b2cbf"/></linearGradient>
+<clipPath id="c"><rect width="400" height="600"/></clipPath></defs>
+<g clip-path="url(#c)" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<rect width="400" height="600" fill="url(#g)"/>
+<path d="M0 60 C 100 42, 300 78, 400 60" fill="none" stroke="#ffd166" stroke-width="5" opacity="0.5"/><path d="M0 96 C 100 70, 300 122, 400 96" fill="none" stroke="#ffd166" stroke-width="5" opacity="0.2"/><path d="M0 132 C 100 118, 300 146, 400 132" fill="none" stroke="#ffd166" stroke-width="3" opacity="0.2"/><path d="M0 168 C 100 134, 300 202, 400 168" fill="none" stroke="#ffd166" stroke-width="5" opacity="0.2"/><path d="M0 204 C 100 180, 300 228, 400 204" fill="none" stroke="#ffd166" stroke-width="1.5" opacity="0.35"/><path d="M0 240 C 100 223, 300 257, 400 240" fill="none" stroke="#ffd166" stroke-width="5" opacity="0.2"/><path d="M0 276 C 100 245, 300 307, 400 276" fill="none" stroke="#ffd166" stroke-width="5" opacity="0.5"/><path d="M0 312 C 100 281, 300 343, 400 312" fill="none" stroke="#ffd166" stroke-width="1.5" opacity="0.35"/><path d="M0 348 C 100 310, 300 386, 400 348" fill="none" stroke="#ffd166" stroke-width="5" opacity="0.5"/>
+<rect y="300" width="400" height="300" fill="url(#s)"/>
+<text x="30" y="44" font-size="13" font-weight="700" letter-spacing="3" fill="#e6e6e6" opacity=".85">CARTELERA MADRID</text>
+<rect x="30" y="250" width="44" height="5" fill="#ffd166"/>
+<text x="30" y="312" font-size="48" font-weight="800" fill="#ffffff" letter-spacing="-0.5">BTS WORLD</text><text x="30" y="364" font-size="48" font-weight="800" fill="#ffffff" letter-spacing="-0.5">TOUR</text><text x="30" y="416" font-size="48" font-weight="800" fill="#ffffff" letter-spacing="-0.5">[ARIRANG] in</text><text x="30" y="468" font-size="48" font-weight="800" fill="#ffffff" letter-spacing="-0.5">Jakarta</text>
+<text x="30" y="502" font-size="15" font-weight="700" letter-spacing="1.5" fill="#e6e6e6">2026 · MÚSICA</text>
+<text x="30" y="526" font-size="15" fill="#e6e6e6">Dirección: Ha Jung-jae</text>
+<text x="370" y="580" font-size="13" text-anchor="end" fill="#e6e6e6" opacity=".8">180 min</text>
+</g></svg>

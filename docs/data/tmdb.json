@@ -5215,7 +5215,7 @@
 "url": "https://www.themoviedb.org/movie/48395"
 },
 "volver-a-sonar-la-historia-interminable": {
-"no": "2026-12-20",
+"no": "2026-12-23",
 "q": "Volver a soñar: La historia interminable"
 },
 "dentro-del-laberinto": {
@@ -6420,5 +6420,146 @@
 "original": "Le Corsaire (English National Ballet)",
 "estreno": "2015-01-02",
 "url": "https://www.themoviedb.org/movie/804754"
+},
+"bts-world-tour-arirang-in-jakarta-live-viewi": {
+"no": "2026-12-23",
+"q": "Bts world tour 'arirang' in jakarta: Live viewi"
+},
+"carol-re": {
+"id": 258480,
+"titulo": "Carol",
+"original": "Carol",
+"generos": [
+"Romance",
+"Drama"
+],
+"director": [
+"Todd Haynes"
+],
+"reparto": [
+"Cate Blanchett",
+"Rooney Mara",
+"Kyle Chandler",
+"Jake Lacy",
+"Sarah Paulson",
+"John Magaro"
+],
+"estreno": "2015-11-20",
+"duracion": 118,
+"nota": 7.5,
+"url": "https://www.themoviedb.org/movie/258480"
+},
+"detective-conan-el-caso-especial-no-30": {
+"no": "2026-12-23",
+"q": "Detective Conan el caso especial nº 30"
+},
+"intocable": {
+"id": 77338,
+"titulo": "Intocable",
+"original": "Intouchables",
+"generos": [
+"Drama",
+"Comedia"
+],
+"director": [
+"Éric Toledano",
+"Olivier Nakache"
+],
+"reparto": [
+"François Cluzet",
+"Omar Sy",
+"Anne Le Ny",
+"Audrey Fleurot",
+"Joséphine de Meaux",
+"Clotilde Mollet"
+],
+"estreno": "2011-11-02",
+"duracion": 112,
+"nota": 8.3,
+"url": "https://www.themoviedb.org/movie/77338"
+},
+"musica-en-cine-vida-y-amigos": {
+"no": "2026-12-23",
+"q": "Música en cine: Vida y Amigos"
+},
+"historia-de-un-vecindario": {
+"id": 74126,
+"titulo": "Historia de un vecindario (Memorias de un inquilino)",
+"original": "長屋紳士録",
+"generos": [
+"Drama",
+"Comedia"
+],
+"director": [
+"Yasujirō Ozu"
+],
+"reparto": [
+"飯田蝶子",
+"青木放屁",
+"吉川満子",
+"笠智衆",
+"小沢栄太郎",
+"河村黎吉"
+],
+"estreno": "1947-05-20",
+"duracion": 72,
+"nota": 7.2,
+"url": "https://www.themoviedb.org/movie/74126"
+},
+"la-verbena-de-la-paloma-zarzuela-diferido": {
+"no": "2026-12-23",
+"q": "La verbena de la paloma. Zarzuela diferido"
+},
+"lost-paradise": {
+"id": 1592021,
+"titulo": "Lost in Paradise",
+"original": "Lost in Paradise",
+"generos": [
+"Romance",
+"Película de TV",
+"Comedia"
+],
+"director": [
+"Dustin Rikert"
+],
+"reparto": [
+"Lacey Chabert",
+"Ian Harding",
+"James Trevena",
+"Paul Hughes",
+"Sean Miguel Perez",
+"Lauren Gibson"
+],
+"estreno": "2026-01-03",
+"duracion": 84,
+"url": "https://www.themoviedb.org/movie/1592021"
+},
+"misterioso-asesinato-en-manhattan": {
+"id": 10440,
+"titulo": "Misterioso asesinato en Manhattan",
+"original": "Manhattan Murder Mystery",
+"generos": [
+"Comedia",
+"Misterio"
+],
+"director": [
+"Woody Allen"
+],
+"reparto": [
+"Woody Allen",
+"Diane Keaton",
+"Jerry Adler",
+"Alan Alda",
+"Anjelica Huston",
+"Lynn Cohen"
+],
+"estreno": "1993-05-02",
+"duracion": 104,
+"nota": 7.3,
+"url": "https://www.themoviedb.org/movie/10440"
+},
+"zarzuela-la-verbena-de-la-paloma": {
+"no": "2026-12-23",
+"q": "Zarzuela La Verbena de la Paloma"
 }
 }
