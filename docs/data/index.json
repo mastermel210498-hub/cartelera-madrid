@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T10:37",
+ "generado": "2026-12-23T11:03",
  "dias": [
   "2026-12-23",
   "2026-12-24",
@@ -13,77 +13,77 @@
   "Zoco": {
    "ok": true,
    "sesiones": 50,
-   "segundos": 0.4
+   "segundos": 0.5
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 13,
-   "segundos": 1.4
+   "segundos": 1.3
   },
   "Berlanga": {
    "ok": true,
    "sesiones": 6,
-   "segundos": 1.8
+   "segundos": 1.7
   },
   "Callao": {
    "ok": true,
    "sesiones": 7,
-   "segundos": 2.1
-  },
-  "Cineteca": {
-   "ok": true,
-   "sesiones": 44,
-   "segundos": 2.5
+   "segundos": 2.2
   },
   "Golem": {
    "ok": true,
    "sesiones": 81,
-   "segundos": 3.7
+   "segundos": 2.8
+  },
+  "Cineteca": {
+   "ok": true,
+   "sesiones": 44,
+   "segundos": 3.0
   },
   "Renoir": {
    "ok": true,
    "sesiones": 438,
-   "segundos": 5.0
-  },
-  "Círculo de Bellas Artes": {
-   "ok": true,
-   "sesiones": 18,
-   "segundos": 5.2
+   "segundos": 4.5
   },
   "MK2": {
    "ok": true,
    "sesiones": 542,
-   "segundos": 5.4
+   "segundos": 5.3
+  },
+  "Círculo de Bellas Artes": {
+   "ok": true,
+   "sesiones": 18,
+   "segundos": 5.5
   },
   "Verdi": {
    "ok": true,
    "sesiones": 190,
-   "segundos": 5.4
+   "segundos": 5.9
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 58,
-   "segundos": 9.2
+   "segundos": 8.7
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 40,
-   "segundos": 14.6
+   "segundos": 14.5
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 131,
-   "segundos": 18.1
+   "segundos": 22.3
   },
   "Ocine": {
    "ok": true,
    "sesiones": 846,
-   "segundos": 144.6
+   "segundos": 144.7
   },
   "Capitol": {
    "ok": true,
    "sesiones": 36,
-   "segundos": 242.7
+   "segundos": 242.8
   },
   "Cinesa": {
    "ok": true,
@@ -806,15 +806,6 @@
   {
    "id": "detective-conan-el-caso-especial-no-30",
    "titulo": "Detective Conan el caso especial nº 30"
-  },
-  {
-   "id": "lejos-de-los-arboles",
-   "titulo": "Lejos de los árboles",
-   "duracion": 117,
-   "generos": [
-    "Aventura",
-    "Drama"
-   ]
   },
   {
    "id": "dune-parte-tres",
