@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T16:50",
+ "generado": "2026-12-23T17:40",
  "dias": [
   "2026-12-23",
   "2026-12-24",
@@ -13,106 +13,106 @@
   "Zoco": {
    "ok": true,
    "sesiones": 50,
-   "segundos": 0.9,
-   "ultimo_ok": "2026-12-23T16:50"
+   "segundos": 0.4,
+   "ultimo_ok": "2026-12-23T17:40"
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 13,
-   "segundos": 1.5,
-   "ultimo_ok": "2026-12-23T16:50"
+   "segundos": 1.1,
+   "ultimo_ok": "2026-12-23T17:40"
   },
   "Berlanga": {
    "ok": true,
    "sesiones": 6,
-   "segundos": 1.7,
-   "ultimo_ok": "2026-12-23T16:50"
+   "segundos": 1.4,
+   "ultimo_ok": "2026-12-23T17:40"
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 44,
-   "segundos": 2.5,
-   "ultimo_ok": "2026-12-23T16:50"
+   "segundos": 2.7,
+   "ultimo_ok": "2026-12-23T17:40"
   },
   "Golem": {
    "ok": true,
    "sesiones": 81,
-   "segundos": 3.8,
-   "ultimo_ok": "2026-12-23T16:50"
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 521,
-   "segundos": 5.1,
-   "ultimo_ok": "2026-12-23T16:50"
+   "segundos": 2.9,
+   "ultimo_ok": "2026-12-23T17:40"
   },
   "Renoir": {
    "ok": true,
    "sesiones": 438,
-   "segundos": 5.1,
-   "ultimo_ok": "2026-12-23T16:50"
+   "segundos": 4.7,
+   "ultimo_ok": "2026-12-23T17:40"
   },
   "Verdi": {
    "ok": true,
-   "sesiones": 188,
-   "segundos": 6.4,
-   "ultimo_ok": "2026-12-23T16:50"
+   "sesiones": 183,
+   "segundos": 4.8,
+   "ultimo_ok": "2026-12-23T17:40"
+  },
+  "Círculo de Bellas Artes": {
+   "ok": true,
+   "sesiones": 21,
+   "segundos": 5.2,
+   "ultimo_ok": "2026-12-23T17:40"
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 514,
+   "segundos": 5.3,
+   "ultimo_ok": "2026-12-23T17:40"
   },
   "Callao": {
    "ok": true,
    "sesiones": 5,
-   "segundos": 8.3,
-   "ultimo_ok": "2026-12-23T16:50"
-  },
-  "Conde Duque": {
-   "ok": true,
-   "sesiones": 52,
-   "segundos": 11.6,
-   "ultimo_ok": "2026-12-23T16:50"
-  },
-  "Círculo de Bellas Artes": {
-   "ok": true,
-   "sesiones": 18,
-   "segundos": 14.8,
-   "ultimo_ok": "2026-12-23T16:50"
+   "segundos": 8.4,
+   "ultimo_ok": "2026-12-23T17:40"
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 37,
-   "segundos": 18.0,
-   "ultimo_ok": "2026-12-23T16:50"
+   "segundos": 15.6,
+   "ultimo_ok": "2026-12-23T17:40"
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 156,
-   "segundos": 25.3,
-   "ultimo_ok": "2026-12-23T16:50"
+   "segundos": 29.4,
+   "ultimo_ok": "2026-12-23T17:40"
+  },
+  "Conde Duque": {
+   "ok": true,
+   "sesiones": 47,
+   "segundos": 42.1,
+   "ultimo_ok": "2026-12-23T17:40"
   },
   "Ocine": {
    "ok": true,
    "sesiones": 848,
-   "segundos": 145.2,
-   "ultimo_ok": "2026-12-23T16:50"
+   "segundos": 145.4,
+   "ultimo_ok": "2026-12-23T17:40"
   },
   "Capitol": {
    "ok": true,
    "sesiones": 36,
-   "segundos": 246.5,
-   "ultimo_ok": "2026-12-23T16:50"
+   "segundos": 242.6,
+   "ultimo_ok": "2026-12-23T17:40"
   },
   "Cinesa": {
    "ok": true,
    "sesiones": 3516,
    "segundos": 65.0,
    "no_ejecutada": true,
-   "reutilizadas": 3277
+   "reutilizadas": 3234
   },
   "Yelmo": {
    "ok": false,
    "sesiones": 0,
    "error": "0 sesiones",
    "segundos": 198.7,
-   "reutilizadas": 657,
+   "reutilizadas": 626,
    "no_ejecutada": true
   }
  },
@@ -1164,11 +1164,6 @@
     "Acción",
     "Comedia"
    ]
-  },
-  {
-   "id": "nuevas-miradas-de-cine-asiatico-river-s-edge",
-   "titulo": "Nuevas miradas de cine asiático: River's Edge",
-   "duracion": 117
   },
   {
    "id": "oca",

@@ -6608,5 +6608,59 @@
 "estreno": "2027-01-14",
 "duracion": 93,
 "url": "https://www.themoviedb.org/movie/1520592"
+},
+"guerra": {
+"id": 55823,
+"titulo": "La gran guerra",
+"original": "La grande guerra",
+"generos": [
+"Comedia",
+"Bélica",
+"Drama"
+],
+"director": [
+"Mario Monicelli"
+],
+"reparto": [
+"Vittorio Gassman",
+"Alberto Sordi",
+"Silvana Mangano",
+"Folco Lulli",
+"Bernard Blier",
+"Romolo Valli"
+],
+"estreno": "1959-10-28",
+"duracion": 137,
+"nota": 8.1,
+"url": "https://www.themoviedb.org/movie/55823"
+},
+"genesis": {
+"id": 1492736,
+"titulo": "Génesis",
+"original": "Génesis",
+"generos": [
+"Drama"
+],
+"director": [
+"Nicolás Núñez"
+],
+"reparto": [
+"Francisca De La Fuente",
+"Sofía Lepeley"
+],
+"estreno": "2025-06-01",
+"duracion": 14,
+"url": "https://www.themoviedb.org/movie/1492736"
+},
+"walkabout": {
+"id": 1888715,
+"titulo": "Walkabout",
+"original": "Walkabout",
+"director": [
+"Francien van Everdingen"
+],
+"estreno": "2027-02-27",
+"duracion": 6,
+"url": "https://www.themoviedb.org/movie/1888715"
 }
 }
