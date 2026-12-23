@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T17:58",
+ "generado": "2026-12-23T18:04",
  "dias": [
   "2026-12-23",
   "2026-12-24",
@@ -14,106 +14,109 @@
    "ok": true,
    "sesiones": 50,
    "segundos": 0.6,
-   "ultimo_ok": "2026-12-23T17:58"
+   "ultimo_ok": "2026-12-23T18:04"
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 13,
-   "segundos": 1.2,
-   "ultimo_ok": "2026-12-23T17:58"
+   "segundos": 1.3,
+   "ultimo_ok": "2026-12-23T18:04"
   },
   "Berlanga": {
    "ok": true,
    "sesiones": 6,
-   "segundos": 1.7,
-   "ultimo_ok": "2026-12-23T17:58"
+   "segundos": 1.8,
+   "ultimo_ok": "2026-12-23T18:04"
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 44,
-   "segundos": 2.3,
-   "ultimo_ok": "2026-12-23T17:58"
+   "segundos": 2.2,
+   "ultimo_ok": "2026-12-23T18:04"
   },
   "Golem": {
    "ok": true,
    "sesiones": 81,
-   "segundos": 2.5,
-   "ultimo_ok": "2026-12-23T17:58"
+   "segundos": 3.0,
+   "ultimo_ok": "2026-12-23T18:04"
   },
   "Renoir": {
    "ok": true,
    "sesiones": 438,
-   "segundos": 3.7,
-   "ultimo_ok": "2026-12-23T17:58"
+   "segundos": 4.3,
+   "ultimo_ok": "2026-12-23T18:04"
   },
   "MK2": {
    "ok": true,
-   "sesiones": 513,
-   "segundos": 4.8,
-   "ultimo_ok": "2026-12-23T17:58"
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 181,
-   "segundos": 5.1,
-   "ultimo_ok": "2026-12-23T17:58"
+   "sesiones": 510,
+   "segundos": 5.3,
+   "ultimo_ok": "2026-12-23T18:04"
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 21,
-   "segundos": 5.1,
-   "ultimo_ok": "2026-12-23T17:58"
+   "segundos": 5.3,
+   "ultimo_ok": "2026-12-23T18:04"
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 182,
+   "segundos": 5.5,
+   "ultimo_ok": "2026-12-23T18:04"
   },
   "Callao": {
    "ok": true,
    "sesiones": 5,
-   "segundos": 5.3,
-   "ultimo_ok": "2026-12-23T17:58"
+   "segundos": 6.3,
+   "ultimo_ok": "2026-12-23T18:04"
+  },
+  "Conde Duque": {
+   "ok": false,
+   "sesiones": 0,
+   "error": "FetchError('No pude descargar https://www.condeduquemorasol.com/index?pag=cartelera: HTTP 503')",
+   "segundos": 11.6,
+   "fallo_desde": "2026-12-23T18:04",
+   "ultimo_ok": "2026-12-23T17:58",
+   "reutilizadas": 38
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 37,
-   "segundos": 11.9,
-   "ultimo_ok": "2026-12-23T17:58"
+   "segundos": 13.5,
+   "ultimo_ok": "2026-12-23T18:04"
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 156,
-   "segundos": 18.7,
-   "ultimo_ok": "2026-12-23T17:58"
-  },
-  "Conde Duque": {
-   "ok": true,
-   "sesiones": 42,
-   "segundos": 19.0,
-   "ultimo_ok": "2026-12-23T17:58"
+   "segundos": 20.1,
+   "ultimo_ok": "2026-12-23T18:04"
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 859,
-   "segundos": 142.5,
-   "ultimo_ok": "2026-12-23T17:58"
+   "sesiones": 863,
+   "segundos": 143.6,
+   "ultimo_ok": "2026-12-23T18:04"
   },
   "Capitol": {
    "ok": true,
    "sesiones": 36,
-   "segundos": 245.4,
-   "ultimo_ok": "2026-12-23T17:58"
-  },
-  "Yelmo": {
-   "ok": false,
-   "sesiones": 0,
-   "error": "0 sesiones",
-   "segundos": 198.7,
-   "reutilizadas": 619,
-   "no_ejecutada": true
+   "segundos": 243.6,
+   "ultimo_ok": "2026-12-23T18:04"
   },
   "Cinesa": {
    "ok": true,
    "sesiones": 3516,
    "segundos": 65.0,
    "no_ejecutada": true,
-   "reutilizadas": 3216
+   "reutilizadas": 3202
+  },
+  "Yelmo": {
+   "ok": false,
+   "sesiones": 0,
+   "error": "0 sesiones",
+   "segundos": 198.7,
+   "reutilizadas": 608,
+   "no_ejecutada": true
   }
  },
  "cines": [
