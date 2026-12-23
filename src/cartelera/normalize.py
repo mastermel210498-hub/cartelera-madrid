@@ -8,9 +8,8 @@ misma película (clave `slug`) con distintos atributos de sesión.
 from __future__ import annotations
 
 import re
-from dataclasses import dataclass, field
-
 import unicodedata
+from dataclasses import dataclass, field
 
 
 def unidecode(s: str) -> str:

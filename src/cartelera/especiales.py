@@ -19,6 +19,8 @@ from datetime import date, timedelta
 from pathlib import Path
 from statistics import median
 
+from .textos import comunes
+
 DIAS_HISTORIAL = 400
 MIN_INDEXAR = 8  # sesiones en el histórico (o 3 próximas) para que la página de un tipo se indexe
 
@@ -124,14 +126,14 @@ def tabla_cines(hist_cat: list[dict], cines: dict, raiz: str = "../../", maximo:
     filas = []
     for cid, xs in sorted(por_cine.items(), key=lambda kv: (-len(kv[1]), cines[kv[0]]["nombre"])):
         dias = Counter(date.fromisoformat(x["t"][:10]).weekday() for x in xs)
-        habituales = [DIAS_SEM[d] for d, n in dias.most_common(2) if n >= max(2, len(xs) // 4)]
+        habituales = [DIAS_SEM[d] for d, n in comunes(dias, 2) if n >= max(2, len(xs) // 4)]
         minutos = median(int(x["t"][11:13]) * 60 + int(x["t"][14:16]) for x in xs)
         hora = f"{int(minutos // 60):02d}:{int(minutos % 60) // 15 * 15:02d}"
         etiquetas = Counter(t for x in xs for t in x["e"])
         cuando = f'{", ".join(habituales) or "días variables"}, hacia las {hora}'
         filas.append(
             f'<tr><td><a href="{raiz}cine/{e(cid)}/">{e(cines[cid]["nombre"])}</a><br>'
-            f'<small>{e(", ".join(t for t, _ in etiquetas.most_common(2)))}</small></td><td>{len(xs)}</td>'
+            f'<small>{e(", ".join(t for t, _ in comunes(etiquetas, 2)))}</small></td><td>{len(xs)}</td>'
             f'<td>{e(cuando)}<br><small>Última o próxima: {e(_fecha(max(x["t"] for x in xs)))}</small></td></tr>')
     return ('<table class="datos-semana"><caption>Cines que programan este tipo de sesiones (según lo que hemos '
             'visto en sus horarios)</caption><thead><tr><th>Cine y qué programa</th><th>Sesiones</th>'

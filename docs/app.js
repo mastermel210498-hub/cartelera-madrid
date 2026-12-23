@@ -503,16 +503,81 @@ async function render() {
   rellenarEventos(ses);
   const lista = filtrar(ses);
   const cont = $("#resultados");
-  if (!ses.length) cont.innerHTML = `<p class="vacio">No hay datos para este día.</p>`;
+  if (!ses.length) cont.innerHTML = `<div class="vacio"><p><strong>Los cines aún no han publicado horarios para este día.</strong></p>
+    <p>Elige otro día arriba o mira los <a href="proximos-estrenos/">próximos estrenos</a>, que ya venden entradas.</p></div>`;
   else if (!lista.length) cont.innerHTML = quedadaLista()
-    ? `<p class="vacio">Ningún cine a menos de ${st.quedada.radio} km para los dos. Sube el máximo por persona.</p>`
-    : `<p class="vacio">Nada con estos filtros. Prueba a quitar alguno.</p>`;
-  else cont.innerHTML = st.vista === "cines" ? pintarPorCine(lista) + htmlCinesEnlace()
+    ? `<div class="vacio"><p><strong>Ningún cine a menos de ${st.quedada.radio} km para los dos.</strong></p><p>Sube el máximo por persona en el panel de la quedada.</p></div>`
+    : htmlSinResultados(ses);
+  else cont.innerHTML = htmlDatosAntiguos() + (st.vista === "cines" ? pintarPorCine(lista) + htmlCinesEnlace()
     : st.vista === "carteles" ? pintarCarteles(lista)
-    : htmlTambien() + pintarPorPelicula(lista);
+    : htmlTambien() + pintarPorPelicula(lista));
   marcarFiltros();
   limitarFilas(cont);
   pintarMapa(lista);
+}
+
+// Sin resultados: dice qué filtros están puestos y deja quitarlos uno a uno (o todos).
+function filtrosActivos() {
+  const hh = (h) => (h === 24 ? "24:00" : String(h).padStart(2, "0") + ":00");
+  const f = [];
+  if (st.q) f.push(["q", `Búsqueda «${st.q}»`]);
+  if (st.cine) f.push(["cine", CINES.get(st.cine)?.nombre || "Un cine"]);
+  st.cadenas.forEach((c) => f.push(["cadena:" + c, c]));
+  if (st.mis) f.push(["mis", "Solo mis cines"]);
+  if (st.vose) f.push(["vose", "Solo VOSE/VO"]);
+  if (st.barato) f.push(["barato", "Más baratas"]);
+  if (st.pronto) f.push(["pronto", "En las próximas 2 h"]);
+  if (st.evento) f.push(["evento", st.evento === "*" ? "Solo sesiones especiales" : st.evento]);
+  if (st.desde !== 10 || st.hasta !== 24) f.push(["franja", `De ${hh(st.desde)} a ${hh(st.hasta)}`]);
+  return f;
+}
+function htmlSinResultados(ses) {
+  const f = filtrosActivos();
+  // ¿La película buscada está otro día? (solo mirando el índice: no descarga nada)
+  let otro = "";
+  if (st.q) {
+    const qn = norm(st.q);
+    const p = [...PELIS.values()].find((x) => norm(x.titulo).includes(qn));
+    if (p && !ses.some((s) => s.p === p.id)) otro = `<p>«${esc(p.titulo)}» no tiene sesiones este día:
+      mira su <a href="pelicula/${esc(p.id)}/">ficha con todos los días</a>.</p>`;
+  }
+  const chips = f.map(([k, t]) => `<button type="button" class="chip quitar" data-quitar="${esc(k)}" aria-label="Quitar filtro: ${esc(t)}">${esc(t)} ✕</button>`).join("");
+  return `<div class="vacio"><p><strong>No hay sesiones con estos filtros.</strong></p>${otro}
+    ${f.length ? `<p class="filtros-activos">${chips}</p><p><button type="button" class="link" data-quitar="todo">Quitar todos los filtros</button></p>` : ""}</div>`;
+}
+document.addEventListener("click", (e) => {
+  const b = e.target.closest?.("[data-quitar]"); if (!b) return;
+  const k = b.dataset.quitar;
+  if (k === "todo") return $("#limpiar").click();
+  if (k === "q") { st.q = ""; $("#q").value = ""; }
+  else if (k === "cine") { st.cine = ""; $("#cine").value = ""; }
+  else if (k.startsWith("cadena:")) {
+    st.cadenas.delete(k.slice(7));
+    document.querySelectorAll(`.chip[data-cadena]`).forEach((x) => x.setAttribute("aria-pressed", st.cadenas.has(x.dataset.cadena)));
+  }
+  else if (k === "mis") { st.mis = false; $("#mis").checked = false; }
+  else if (k === "vose") { st.vose = false; $("#vose").checked = false; }
+  else if (k === "barato") { st.barato = false; $("#barato").checked = false; }
+  else if (k === "pronto") { st.pronto = false; $("#pronto").checked = false; }
+  else if (k === "evento") { st.evento = ""; $("#evento").value = ""; }
+  else if (k === "franja") { $("#desde").value = 10; $("#hasta").value = 24; $("#desde").dispatchEvent(new Event("input")); return; }
+  render();
+});
+
+// Si alguna cadena lleva más de 6 h sin actualizarse, se dice (y se muestran sus últimos horarios conocidos).
+function htmlDatosAntiguos() {
+  const ahora = Date.now(), viejas = [];
+  for (const [cad, e] of Object.entries(IDX?.estado || {})) {
+    if (e.ok !== false || !e.reutilizadas) continue;
+    const desde = e.fallo_desde ? Date.parse(e.fallo_desde) : null;
+    if (desde && ahora - desde < 6 * 3600e3) continue;
+    const ref = e.ultimo_ok || e.fallo_desde;
+    const cuando = ref ? new Date(ref).toLocaleDateString("es-ES", { day: "numeric", month: "short" }) : "";
+    viejas.push(`${esc(cad)}${cuando ? ` (datos del ${cuando})` : ""}`);
+  }
+  if (!viejas.length) return "";
+  return `<p class="aviso-datos" role="status">⚠️ No hemos podido actualizar ${viejas.join(", ")}:
+    se muestran sus últimos horarios conocidos. Confírmalos en la web del cine. <a href="estado/">Estado de los datos</a></p>`;
 }
 
 // Vista de películas: como mucho FILAS_PASES filas de horas por cine; lo que no cabe, tras un «+N».

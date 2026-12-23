@@ -17,8 +17,8 @@ from __future__ import annotations
 
 import json
 import logging
-import re
 import os
+import re
 import unicodedata
 from datetime import date, timedelta
 from difflib import SequenceMatcher

@@ -11,6 +11,8 @@ import html
 from collections import Counter
 from datetime import date, timedelta
 
+from .textos import comunes
+
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
          "octubre", "noviembre", "diciembre"]
@@ -70,21 +72,21 @@ def bloques(hoy: str, disponibles: list[str], por_peli: dict, pelis: dict, cines
 
     top = [f'<tr><td>{link(pid)}<br><small>{e(", ".join((tmdb.get(pid) or {}).get("generos", [])[:2]))}</small></td>'
            f'<td>{len(cines_de[pid])}</td><td>{n}</td><td>{vose[pid] or "—"}</td></tr>'
-           for pid, n in pases.most_common(10)]
+           for pid, n in comunes(pases, 10)]
     estrenos = [pid for pid in nuevos if pid in pases]
     est = [f'<li>{link(pid)} — {len(cines_de[pid])} cine{"s" if len(cines_de[pid]) != 1 else ""}, '
            f'{pases[pid]} pases este fin de semana</li>' for pid in sorted(estrenos, key=lambda p: -pases[p])]
     vo = [f'<tr><td>{link(pid)}</td><td>{n}</td>'
           f'<td>{e(", ".join(sorted({cines[c]["nombre"] for p, c, s in ses if p == pid and s.get("v") in ("VOSE", "VO")})[:3]))}</td></tr>'
-          for pid, n in vose.most_common(8)]
+          for pid, n in comunes(vose, 8)]
     fam = Counter(pid for pid, _, s in ses if es_familiar(pid) and s["t"][11:13] < "14")
-    ninos = [f'<tr><td>{link(pid)}</td><td>{n}</td><td>{len(cines_de[pid])}</td></tr>' for pid, n in fam.most_common(8)]
+    ninos = [f'<tr><td>{link(pid)}</td><td>{n}</td><td>{len(cines_de[pid])}</td></tr>' for pid, n in comunes(fam, 8)]
     especiales = sorted(((s["t"], pid, cid, s) for pid, cid, s in ses if s.get("e")), key=lambda x: x[0])
     esp = [f'<li><strong>{DIAS[date.fromisoformat(t[:10]).weekday()]} {t[11:16]}</strong> · {link(pid)} en '
            f'<a href="{raiz}cine/{e(cid)}/">{e(cines[cid]["nombre"])}</a> <small>({e(", ".join(s["e"]))})</small></li>'
            for t, pid, cid, s in especiales[:15]]
     baratos: dict[str, tuple[float, str]] = {}
-    for pid, cid, s in ses:
+    for _pid, cid, s in ses:
         if s.get("pr") is not None and not s.get("pa") and (cid not in baratos or s["pr"] < baratos[cid][0]):
             baratos[cid] = (s["pr"], s["t"])
     bar = [f'<tr><td><a href="{raiz}cine/{e(cid)}/">{e(cines[cid]["nombre"])}</a></td><td>{_precio(pr)}</td>'

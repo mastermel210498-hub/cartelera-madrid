@@ -11,7 +11,7 @@
   --panel-2: #16213a;
   --line: #24314d;
   --txt: #e6e9f0;
-  --muted: #8b97ad;
+  --muted: #9aa5ba;  /* ≥ 5:1 también sobre las cajas (#24314d) */
   --accent: #f5b942;
   --accent-2: #5eead4;
   --vose: #a78bfa;
@@ -20,6 +20,14 @@
 }
 
 * { box-sizing: border-box; }
+/* Foco del teclado siempre visible (ratón y dedo no lo muestran) */
+:where(a, button, input, select, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px;
+}
+/* Quien pide menos movimiento en su sistema, no lo tiene aquí */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
 html { color-scheme: dark; }
 body {
   margin: 0;
@@ -99,7 +107,12 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 /* ---------- tarjetas ---------- */
 .resultados { display: grid; gap: .9rem; }
-.vacio { padding: 2rem; text-align: center; color: var(--muted); }
+.vacio { padding: 2rem 1rem; text-align: center; color: var(--muted); }
+.vacio strong { color: var(--txt); }
+.vacio .filtros-activos { display: flex; flex-wrap: wrap; gap: .4rem; justify-content: center; }
+.aviso-datos { margin: 0 0 .8rem; padding: .55rem .8rem; border: 1px solid #6b4d14; border-radius: 8px;
+  background: #2a2110; color: #f3dfa8; font-size: .88rem; }
+.aviso-datos a { color: var(--accent); }
 .card {
   display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 1rem;
   background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);

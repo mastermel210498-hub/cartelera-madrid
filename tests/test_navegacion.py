@@ -15,6 +15,7 @@ def test_menu_relativo_a_la_raiz():
 
 def test_caidas_largas():
     from datetime import datetime
+
     from cartelera.cli import caidas_largas
     est = {"Yelmo": {"ok": False, "fallo_desde": "2026-12-22T09:10", "no_ejecutada": True},
            "Filmoteca": {"ok": False, "fallo_desde": "2026-12-23T11:00"},

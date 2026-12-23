@@ -17,26 +17,47 @@ from __future__ import annotations
 
 import hashlib
 import html
-import re
 import json
 import os
+import re
 import shutil
 from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta
-from zoneinfo import ZoneInfo
 from pathlib import Path
-
-from .alias import cargar as cargar_alias, resolver
-from .precios import APROX, BARATO, PROMOS, promos_de
-from .guias import cines_por_zona, es_familiar, estrenos_destacados, markdown as md, proximos_festivos, tabla_cines_vose
-from .guias import es_navidena, tabla_dias_navidad, tabla_infantil, tabla_pelis_navidad, tabla_rebajas
-from .guias import cargar as cargar_guias
-from . import carteles
-from .textos import especiales_cine, tabla_semana_cine
-from .textos import bloque_cercanos, descripcion_peli, intro_portada, resumen_cine, resumen_peli, resumen_zona
+from zoneinfo import ZoneInfo
 
 from jinja2 import Environment, PackageLoader, select_autoescape
 from markupsafe import Markup
+
+from . import carteles
+from .alias import cargar as cargar_alias
+from .alias import resolver
+from .guias import cargar as cargar_guias
+from .guias import (
+    cines_por_zona,
+    es_familiar,
+    es_navidena,
+    estrenos_destacados,
+    proximos_festivos,
+    tabla_cines_vose,
+    tabla_dias_navidad,
+    tabla_infantil,
+    tabla_pelis_navidad,
+    tabla_rebajas,
+)
+from .guias import markdown as md
+from .precios import APROX, BARATO, PROMOS, promos_de
+from .textos import (
+    bloque_cercanos,
+    comunes,
+    descripcion_peli,
+    especiales_cine,
+    intro_portada,
+    resumen_cine,
+    resumen_peli,
+    resumen_zona,
+    tabla_semana_cine,
+)
 
 # Plantillas HTML (src/cartelera/plantillas/). Autoescape: lo que no venga marcado como Markup
 # se escapa; los trozos de HTML que ya construye este módulo se pasan como Markup.
@@ -678,6 +699,7 @@ def generar(docs: Path) -> dict:
     hist_f.write_text(json.dumps({"_meta": meta, **hist}, ensure_ascii=False, indent=0), "utf-8")
 
     # ---- películas
+    shutil.rmtree(docs / "compartir", ignore_errors=True)  # se rehacen todas (solo las que están en cartel)
     for pid, porDia in por_peli.items():
         p = pelis[pid]
         floja = es_floja(porDia, tmdb.get(pid))
@@ -745,9 +767,13 @@ def generar(docs: Path) -> dict:
         lista = {"@context": "https://schema.org", "@graph": eventos_ld(evs, c)}
         out = docs / "pelicula" / pid
         out.mkdir(parents=True, exist_ok=True)
+        # Imagen al compartir (WhatsApp, redes): su cartel en apaisado, en PNG
+        img = carteles.escribir_compartir(
+            docs, pid, p["titulo"], t, f"Horarios en {ncines} cine{'s' if ncines != 1 else ''} de Madrid · {c['dominio']}")
         (out / "index.html").write_text(
             pagina(c, titulo_peli(p["titulo"], ncines, bool(nvose)), desc, cuerpo,
-                   f"pelicula/{pid}/", [movie, bc, lista], anuncios=not floja, indexar=not floja), "utf-8")
+                   f"pelicula/{pid}/", [movie, bc, lista], anuncios=not floja, indexar=not floja,
+                   imagen=f"https://{c['dominio']}/{img}"), "utf-8")
         if floja:  # pase suelto o sin ficha: la página sirve al usuario, pero ni Google ni anuncios
             noindex.add(f"pelicula/{pid}/")
         else:
@@ -806,7 +832,7 @@ def generar(docs: Path) -> dict:
             todas = [x for d in porDia.values() for ss in d.values() for x in ss]
             exactos = [x["pr"] for x in todas if x.get("pr") is not None and not x.get("pa")]
             aproxs = [x["pr"] for x in todas if x.get("pr") is not None and x.get("pa")]
-            rebajas = [r for r, _ in Counter(x["r"] for x in todas if x.get("r")).most_common()]
+            rebajas = [r for r, _ in comunes(Counter(x["r"] for x in todas if x.get("r")))]
             desc = desc_cine(cine["nombre"], loc, npel, exactos, min(aproxs) if aproxs else None, rebajas)
             cuerpo = plantilla("ficha_cine.html").render(
                 enlace=False, nav=Markup(nav), cine=cine, loc=loc, web=web, zona=zona, npel=npel,
@@ -838,24 +864,13 @@ def generar(docs: Path) -> dict:
         de_zona = sorted((x for x in cines.values() if x.get("zona") == z), key=lambda x: x["nombre"])
         if not de_zona:
             continue
-        filas = []
-        for x in de_zona:
-            pd_ = por_cine.get(x["id"], {})
-            hoy_d = dias[0] if dias else None
-            pel_hoy = sorted({pelis[pid]["titulo"] for pid in pd_.get(hoy_d, {})}) if hoy_d else []
-            if pel_hoy:
-                extra = f"{len(pel_hoy)} películas hoy: " + ", ".join(e(t) for t in pel_hoy[:8]) + ("…" if len(pel_hoy) > 8 else "")
-            else:
-                extra = f'horarios en <a href="{e(x.get("web", ""))}" rel="noopener" target="_blank">su web ↗</a>'
-            filas.append(f'<li><a href="../../cine/{e(x["id"])}/"><strong>{e(x["nombre"])}</strong></a> '
-                         f'<small>({e(x.get("localidad", ""))} · {e(x["cadena"])})</small><br>{extra}</li>')
+        hoy_d = dias[0] if dias else None
+        filas = [(x, sorted({pelis[pid]["titulo"] for pid in por_cine.get(x["id"], {}).get(hoy_d, {})}) if hoy_d else [])
+                 for x in de_zona]
         nav, bc = migas(c, [(f"Cines en {nombre}", f"zona/{z}/")], "../../")
-        cuerpo = f"""{nav}<article class="card ficha"><div>
-<h2>Cines en {e(nombre)}: cartelera y horarios</h2>
-<p>{len(de_zona)} cines en {e(nombre)}: {e(barrios)}. Entra en cada uno para ver sus horarios de hoy y de
-esta semana, o usa la <a href="../../">cartelera interactiva</a> para ordenarlos por cercanía.</p>
-<ul class="lista-cines">{''.join(filas)}</ul>
-{resumen_zona(nombre, de_zona, por_cine, por_peli, pelis, lambda pid: es_familiar(pid, tmdb))}</div></article>"""
+        cuerpo = plantilla("zona.html").render(
+            nav=Markup(nav), nombre=nombre, barrios=barrios, cines=filas,
+            resumen=Markup(resumen_zona(nombre, de_zona, por_cine, por_peli, pelis, lambda pid: es_familiar(pid, tmdb))))
         lista = {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [
             {"@type": "ListItem", "position": i + 1, "url": f"https://{c['dominio']}/cine/{x['id']}/",
              "name": x["nombre"]} for i, x in enumerate(de_zona)]}
@@ -1180,7 +1195,6 @@ def versionar_assets(docs: Path) -> int:
 
 
 def paginas_fijas(c: dict, cines: dict | None = None, por_cine: dict | None = None) -> dict[str, tuple[str, str]]:
-    t, m, dom = e(c["titular"]), e(c["contacto"]), e(c["dominio"])
     cines, por_cine = cines or {}, por_cine or {}
     gc = bool(goatcounter_tag(c))
     analitica_priv = ("<p><strong>Estadísticas de uso:</strong> contamos visitas y algunos clics (por ejemplo, "
@@ -1196,88 +1210,9 @@ def paginas_fijas(c: dict, cines: dict | None = None, por_cine: dict | None = No
                  + (f" De {e(' y '.join(solo_enlace) if len(solo_enlace) < 3 else ', '.join(solo_enlace))} solo enlazamos "
                     f"a su web, porque no permiten que se lean sus horarios automáticamente." if solo_enlace else "")
                  + "</p>") if con_datos else ""
-    return {
-        "sobre": ("Sobre Cartelera Madrid", f"""
-<h2>Sobre Cartelera Madrid</h2>
-<p>Cartelera Madrid reúne en una sola página los horarios de los cines de Madrid para que encuentres
-rápido dónde y cuándo ver una película: por película o por cine, en versión original (VOSE), por franja
-horaria, por precio, cerca de ti o a medio camino entre dos personas.</p>
-<p>Es un proyecto independiente de {t}. No pertenece a ningún cine, cadena ni distribuidora, no vende
-entradas y no cobra por aparecer: cada sesión enlaza a la compra en la web oficial del cine.</p>
-<h3>Por qué existe</h3>
-<p>Un día quedé con mi prima para ver una película concreta. Ella estaba en una punta de Madrid y yo en
-otra, y para saber qué cine nos venía bien a las dos tuvimos que ir cadena por cadena: ver si la ponían,
-a qué hora era cada sesión y cómo le quedaba a cada una ese cine. Media tarde de pestañas para una
-pregunta sencilla.</p>
-<p>Cartelera Madrid es la respuesta a esa tarde: todos los horarios juntos, el mapa para ver qué te pilla
-cerca y la opción de buscar un cine a medio camino entre dos personas. Si te sirve para quedar con alguien,
-ha cumplido su función.</p>
-<p class="firma">María Escobar</p>
-<h3>Qué cines incluye</h3>
-{cobertura}
-<h3>De dónde salen los datos</h3>
-<ul>
-<li><strong>Horarios:</strong> se leen de la información pública de cada cine varias veces al día. Pueden
-cambiar sin aviso: confirma siempre en la web del cine antes de ir.</li>
-<li><strong>Precios:</strong> cuando el cine publica la tarifa, mostramos el precio oficial de cada sesión
-y las rebajas (día del espectador, matinales, primeras sesiones…). Cuando no la publica, damos un precio
-aproximado y lo marcamos con «≈ aprox.» para que se vea que no es oficial.</li>
-<li><strong>Fichas de las películas:</strong> el género, el reparto, la dirección y la duración vienen de
-{fuente_sobre()}. Los textos de cada ficha («esta semana en
-Madrid», dónde verla en VOSE, el pase más barato…) se escriben a partir de esos datos y de los horarios.</li>
-<li><strong>Carteles:</strong> los diseña esta web para cada película (título, año, género y dirección).
-No reproducimos carteles ni sinopsis de las distribuidoras.</li>
-<li><strong>Duplicados:</strong> cuando dos cines llaman distinto a la misma película (reestrenos,
-aniversarios, «VOSE» en el título…), se juntan en una sola ficha.</li>
-</ul>
-<h3>Guías</h3>
-<p><a href="../vose/">Cine en versión original</a> · <a href="../cine-barato/">Cine barato en Madrid</a> ·
-<a href="../estrenos/">Estrenos de la semana</a> · <a href="../especiales/">Sesiones especiales</a> ·
-<a href="../cine-infantil/">Cine para niños</a> · <a href="../festivos/">Cine en festivos</a> · <a href="../fin-de-semana/">Este fin de semana</a> · <a href="../ranking/">Ranking mensual</a> · <a href="../navidad/">Cine en Navidad</a> ·
-<a href="../cines/">Todos los cines</a></p>
-<h3>Errores y contacto</h3>
-<p>Si ves un horario o un precio que no cuadra con la web del cine, o echas en falta una sala, escribe a
-<a href="mailto:{m}">{m}</a>.</p>"""),
-        "aviso-legal": ("Aviso legal", f"""
-<h2>Aviso legal</h2>
-<p>En cumplimiento de la Ley 34/2002 de Servicios de la Sociedad de la Información y de Comercio
-Electrónico (LSSI-CE) se informa:</p>
-<ul><li>Titular: {t}</li><li>Contacto: <a href="mailto:{m}">{m}</a></li><li>Sitio web: {dom}</li></ul>
-<p>Los horarios y títulos se muestran con fines informativos y pertenecen a sus respectivos titulares.
-Los carteles y los textos de las fichas son de elaboración propia. Los horarios pueden contener errores o cambiar sin previo aviso; el titular no se hace
-responsable de las decisiones tomadas en base a ellos. Los enlaces a webs de terceros no implican
-relación ni responsabilidad sobre sus contenidos.</p>
-<p>Si eres titular de algún contenido y deseas que se retire, escribe a <a href="mailto:{m}">{m}</a> y se
-atenderá a la mayor brevedad.</p>"""),
-        "privacidad": ("Política de privacidad", f"""
-<h2>Política de privacidad</h2>
-<p><strong>Responsable:</strong> {t} (<a href="mailto:{m}">{m}</a>).</p>
-<p><strong>Datos que tratamos:</strong> esta web no tiene registro de usuarios ni formularios. Si usas
-«cerca de mí» o «quedar a medio camino», tu ubicación se procesa sólo en tu navegador y no se envía a
-ningún servidor. Si usas «cerca de mí», tu navegador guarda tu ubicación aproximada (redondeada a
-~1 km) para ordenar los cines por cercanía en tu próxima visita; puedes borrarla en cualquier momento
-pulsando «olvidar ubicación».</p>
-<p><strong>Publicidad:</strong> esta web puede mostrar anuncios de Google AdSense. Google y sus socios
-pueden usar cookies e identificadores para mostrar anuncios, personalizados o no según tu consentimiento,
-y para medir su rendimiento. Más información en
-<a href="https://policies.google.com/technologies/partner-sites" rel="noopener">cómo usa Google los datos</a>.
-Puedes gestionar tu consentimiento en cualquier momento desde el enlace de preferencias de privacidad.</p>
-{analitica_priv}
-<p><strong>Alojamiento:</strong> la web se sirve desde GitHub Pages (GitHub, Inc.), que puede registrar la
-IP de las visitas por motivos de seguridad.</p>
-<p><strong>Derechos:</strong> puedes ejercer tus derechos de acceso, rectificación, supresión, oposición,
-limitación y portabilidad escribiendo a <a href="mailto:{m}">{m}</a>, y reclamar ante la Agencia Española
-de Protección de Datos (aepd.es).</p>"""),
-        "cookies": ("Política de cookies", f"""
-<h2>Política de cookies</h2>
-<p>Esta web no usa cookies propias. Sólo si pulsas «cerca de mí», guarda en el almacenamiento local de tu
-navegador tu ubicación aproximada para recordarla en la próxima visita (no se envía a ningún servidor y
-se borra con «olvidar ubicación»). Usa cookies de terceros sólo si das tu consentimiento:</p>
-<ul><li><strong>Google AdSense</strong> (publicidad): para mostrar y medir anuncios, personalizados o no.</li>
-<li><strong>Mapa</strong> (OpenStreetMap/CARTO): carga teselas del mapa; no instala cookies de seguimiento.</li></ul>
-{analitica_cookies}
-<p>Al entrar se muestra un aviso de consentimiento (CMP certificada por Google) donde puedes aceptar,
-rechazar o configurar las cookies. Puedes cambiar tu elección en cualquier momento desde el enlace de
-preferencias del aviso, o borrar las cookies desde la configuración de tu navegador.</p>
-<p>Contacto: <a href="mailto:{m}">{m}</a></p>"""),
-    }
+    vars_ = {"titular": c["titular"], "contacto": c["contacto"], "dominio": c["dominio"],
+             "fuente": Markup(fuente_sobre()), "cobertura": Markup(cobertura),
+             "analitica_priv": Markup(analitica_priv), "analitica_cookies": Markup(analitica_cookies)}
+    titulos = {"sobre": "Sobre Cartelera Madrid", "aviso-legal": "Aviso legal", "privacidad": "Política de privacidad", "cookies": "Política de cookies"}
+    # Textos en plantillas/fijas/<ruta>.html (se pueden editar sin tocar Python)
+    return {r: (tt, "\n" + plantilla(f"fijas/{r}.html").render(**vars_)) for r, tt in titulos.items()}

@@ -14,6 +14,7 @@ from datetime import date
 
 from . import especiales as esp
 from .ranking import del_mes, nombre_mes
+from .textos import comunes
 
 MIN_DIAS = 7  # un mes con menos días de datos no merece guía propia (indexable)
 _TIPOS = {"opera-ballet": "ópera, ballet y conciertos", "ciclos": "ciclos y festivales",
@@ -42,7 +43,7 @@ def datos_mes(mes: str, r: dict, hist: dict, preventa: dict, especiales: list[di
     pv = Counter(s["p"] for s in preventa.get("sesiones", []) if s["t"][:7] == mes and s["p"] not in en_cartel)
     proximos = [{"p": p, "titulo": pv_tit.get(p, p), "pases": k,
                  "primero": min(s["t"][:10] for s in preventa["sesiones"] if s["p"] == p and s["t"][:7] == mes)}
-                for p, k in pv.most_common(12)]
+                for p, k in comunes(pv, 12)]
     proximos.sort(key=lambda x: (x["primero"], x["titulo"].lower()))
     esp_mes = [s for s in especiales if s["t"][:7] == mes]
     tipos = Counter(c for s in esp_mes for c in esp.categorias(s.get("e", [])))
@@ -55,8 +56,8 @@ def datos_mes(mes: str, r: dict, hist: dict, preventa: dict, especiales: list[di
         "n_pelis": len(pelis), "pases": total, "vo": vo, "pct_vo": round(100 * vo / total) if total else 0,
         "top": pelis[:10], "top_vo": sorted((a for a in pelis if a["vo"]), key=lambda a: -a["vo"])[:5],
         "estrenos": sorted(estrenos, key=lambda a: -a["pases"])[:12], "proximos": proximos,
-        "especiales": len(esp_mes), "tipos": [(_TIPOS.get(k, k), v) for k, v in tipos.most_common()],
-        "ciclos": [(k[6:], v) for k, v in ciclos.most_common(8)],
+        "especiales": len(esp_mes), "tipos": [(_TIPOS.get(k, k), v) for k, v in comunes(tipos)],
+        "ciclos": [(k[6:], v) for k, v in comunes(ciclos, 8)],
     }
 
 

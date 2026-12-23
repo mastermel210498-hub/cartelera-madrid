@@ -2,6 +2,7 @@
 
 def test_ciclo_delante_se_funde_con_la_pelicula():
     from collections import Counter
+
     from cartelera.alias import detectar
     tmdb = {"cartas-de-estado": {"id": 1}, "f-espectador-cartas-de-estado": {},
             "club-kid": {"id": 2}, "cine-para-perdedores-club-kid": {},

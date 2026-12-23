@@ -21,7 +21,7 @@ def test_maqueta_llena_el_ancho_y_no_deja_articulos_solos():
             assert _ancho(texto) * escala <= CAJA_W + 0.5
             if len(lineas) > 1:
                 assert texto.split()[0].lower() not in {"el", "la"} or len(texto.split()) > 1
-    assert [l for l, _ in _maqueta("La oveja Shaun: Misión calabaza")][0].endswith(":")
+    assert [ln for ln, _ in _maqueta("La oveja Shaun: Misión calabaza")][0].endswith(":")
 
 
 def test_nombres_que_no_caben_en_la_fuente_se_omiten():
@@ -36,3 +36,15 @@ def test_generar_borra_los_viejos_y_escribe_la_fuente(tmp_path):
     generar(tmp_path, {"a": "Uno"}, {})
     assert not (tmp_path / "cartel" / "viejo.svg").exists() and not (tmp_path / "cartel" / "b.svg").exists()
     assert len(re.findall(r"<path", (tmp_path / "cartel" / "a.svg").read_text())) >= 3
+
+
+def test_png_compartir():
+    from io import BytesIO
+
+    from PIL import Image
+
+    from cartelera.carteles import png_compartir
+    b = png_compartir("Dune: Parte tres", {"generos": ["Ciencia ficción"], "director": ["Denis Villeneuve"]}, "dune")
+    assert b == png_compartir("Dune: Parte tres", {"generos": ["Ciencia ficción"], "director": ["Denis Villeneuve"]}, "dune")
+    im = Image.open(BytesIO(b))
+    assert im.size == (1200, 630) and im.getpixel((5, 5)) == (13, 22, 64)  # papel de ciencia ficción (#0d1640)

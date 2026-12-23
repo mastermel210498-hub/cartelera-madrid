@@ -242,13 +242,13 @@ class Yelmo(Scraper):
                 pass
             try:
                 await asyncio.wait_for(llegado.wait(), timeout=40)
-            except asyncio.TimeoutError:
+            except TimeoutError:
                 self.log.warning("%s: no llega la respuesta de horarios de la API", cine.nombre)
                 await ctx.fetch.dump_page(page, f"yelmo_{cine.id}_api")
                 return None
             try:  # la de películas (títulos, carteles, duración) suele llegar justo después
                 await asyncio.wait_for(con_pelis.wait(), timeout=15)
-            except asyncio.TimeoutError:
+            except TimeoutError:
                 pass
         res = sesiones_api(horarios[-1], peliculas_api(respuestas), cine, ctx)
         sin_titulo = len({s.titulo for s in res if s.poster is None})

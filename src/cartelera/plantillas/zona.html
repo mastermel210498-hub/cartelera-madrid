@@ -1,0 +1,6 @@
+{{ nav }}<article class="card ficha"><div>
+<h2>Cines en {{ nombre }}: cartelera y horarios</h2>
+<p>{{ cines|length }} cines en {{ nombre }}: {{ barrios }}. Entra en cada uno para ver sus horarios de hoy y de
+esta semana, o usa la <a href="../../">cartelera interactiva</a> para ordenarlos por cercanía.</p>
+<ul class="lista-cines">{% for x, pel_hoy in cines %}<li><a href="../../cine/{{ x.id }}/"><strong>{{ x.nombre }}</strong></a> <small>({{ x.localidad or "" }} · {{ x.cadena }})</small><br>{% if pel_hoy %}{{ pel_hoy|length }} películas hoy: {{ pel_hoy[:8]|join(", ") }}{{ "…" if pel_hoy|length > 8 }}{% else %}horarios en <a href="{{ x.web or "" }}" rel="noopener" target="_blank">su web ↗</a>{% endif %}</li>{% endfor %}</ul>
+{{ resumen }}</div></article>

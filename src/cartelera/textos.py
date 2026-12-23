@@ -16,10 +16,11 @@ from math import asin, cos, radians, sin, sqrt
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 
 
-def comunes(cnt) -> list:
-    """Como Counter.most_common(), pero con los empates siempre en el mismo orden (por clave):
+def comunes(cnt, n: int | None = None) -> list:
+    """Como Counter.most_common(n), pero con los empates siempre en el mismo orden (por clave):
     si no, el texto cambia de un run a otro sin que cambien los datos."""
-    return sorted(cnt.items(), key=lambda kv: (-kv[1], str(kv[0])))
+    out = sorted(cnt.items(), key=lambda kv: (-kv[1], str(kv[0])))
+    return out if n is None else out[:n]
 
 
 def e(s: object) -> str:
@@ -105,8 +106,8 @@ def resumen_cine(cid: str, cine: dict, por_dia: dict[str, dict[str, list]], por_
     horas = sorted(s["t"][11:16] for s in ses)
     primeras = Counter(min(s["t"][11:16] for ss in d.values() for s in ss) for d in por_dia.values())
     ultimas = Counter(max(s["t"][11:16] for ss in d.values() for s in ss) for d in por_dia.values())
-    p = [f"<p>La primera sesión suele ser a las {primeras.most_common(1)[0][0]} y la última a las "
-         f"{ultimas.most_common(1)[0][0]}"]
+    p = [f"<p>La primera sesión suele ser a las {comunes(primeras, 1)[0][0]} y la última a las "
+         f"{comunes(ultimas, 1)[0][0]}"]
     if horas[0] < "13:00":
         p.append(f" (hay matinales desde las {horas[0]})")
     finde = sum(1 for d in por_dia for ss in por_dia[d].values() for _ in ss if _es_finde(d))
@@ -119,12 +120,12 @@ def resumen_cine(cid: str, cine: dict, por_dia: dict[str, dict[str, list]], por_
     eventos = Counter(ev for s in ses for ev in s.get("e", []))
     if eventos:
         p.append(f" Además hay {plural(sum(eventos.values()), 'sesión especial', 'sesiones especiales')} "
-                 f"({e(lista([k.lower() for k, _ in eventos.most_common(3)]))}); las tienes todas en "
+                 f"({e(lista([k.lower() for k, _ in comunes(eventos, 3)]))}); las tienes todas en "
                  f'<a href="{raiz}especiales/">sesiones especiales</a>.')
     p.append("</p>")
     out += p
 
-    top = [pid for pid, _ in pids.most_common(5)]
+    top = [pid for pid, _ in comunes(pids, 5)]
     lis = "".join(f'<li><a href="{raiz}pelicula/{e(pid)}/">{e(pelis[pid]["titulo"])}</a> '
                   f'<small class="muted">{plural(pids[pid], "pase", "pases")}</small></li>' for pid in top)
     out.append(f"<h3>Lo más programado en {nom}</h3><ol class=\"mas-programadas\">{lis}</ol>")
@@ -136,7 +137,7 @@ def resumen_cine(cid: str, cine: dict, por_dia: dict[str, dict[str, list]], por_
                    f"{e(lista(solo[:8]))}{' y más' if len(solo) > 8 else ''}.</p>")
     gen = Counter(g for pid in pids for g in (tmdb.get(pid) or {}).get("generos", [])[:2])
     if len(gen) >= 2:
-        out.append(f"<p>Por géneros, predominan {e(lista([g.lower() for g, _ in gen.most_common(3)]))}.</p>")
+        out.append(f"<p>Por géneros, predominan {e(lista([g.lower() for g, _ in comunes(gen, 3)]))}.</p>")
     return f'<section class="resumen"><h3>Esta semana en {nom}</h3>{"".join(out)}</section>'
 
 
@@ -157,7 +158,7 @@ def resumen_peli(pid: str, por_dia: dict[str, dict[str, list]], cines: dict[str,
     out = [f"<p>Esta semana hay {plural(len(ses), 'sesión', 'sesiones')} de <strong>{tit}</strong> en "
            f"{plural(ncin, 'cine', 'cines')} de Madrid"]
     if ncin > 1:
-        top = [cines[c]["nombre"] for c, _ in por_cine.most_common(3)]
+        top = [cines[c]["nombre"] for c, _ in comunes(por_cine, 3)]
         out.append(f"; donde más se proyecta es en {e(lista(top))}")
     out.append(".")
     vo_cines = sorted({cines[c]["nombre"] for c, s in ses if es_vo(s)})
@@ -283,7 +284,7 @@ def intro_portada(por_peli: dict, pelis: dict, cines: dict, tmdb: dict, dias: li
     ncines = len({cid for _, cid, _ in ses})
     vo = [(cid, s) for _, cid, s in ses if es_vo(s)]
     pct = round(100 * len(vo) / len(ses))
-    out = [f"<h2>La cartelera de Madrid esta semana</h2>",
+    out = ["<h2>La cartelera de Madrid esta semana</h2>",
            f"<p>Del {_fecha(dias[0])} al {_fecha(dias[-1])} hay {plural(len(ses), 'sesión', 'sesiones')} de "
            f"{plural(len(por_peli), 'película', 'películas')} en {plural(ncines, 'cine', 'cines')} de Madrid y alrededores."]
     if vo:
@@ -291,7 +292,7 @@ def intro_portada(por_peli: dict, pelis: dict, cines: dict, tmdb: dict, dias: li
                    f"{plural(len({c for c, _ in vo}), 'cine', 'cines')}): las tienes todas en la "
                    f'<a href="vose/">guía de cine en VOSE</a>.')
     out.append("</p>")
-    top = Counter(pid for pid, _, _ in ses).most_common(3)
+    top = comunes(Counter(pid for pid, _, _ in ses), 3)
     if top:
         items = []
         for pid, n in top:
@@ -363,7 +364,7 @@ def resumen_zona(nombre: str, de_zona: list[dict], por_cine: dict, por_peli: dic
         if len(por_dia) >= 4:
             medio = {d: sorted(v)[len(v) // 2] for d, v in por_dia.items() if len(v) >= 3}
             if len(medio) >= 4:
-                barato, caro = min(medio, key=medio.get), max(medio, key=medio.get)
+                barato, caro = min(medio, key=lambda d: (medio[d], d)), max(medio, key=lambda d: (medio[d], -d if isinstance(d, int) else 0, str(d)))
                 if medio[caro] - medio[barato] >= 0.5:
                     p.append(f". Por día, el {DIAS[barato]} es el más barato (precio típico {_eur(medio[barato])}) "
                              f"y el {DIAS[caro]} el más caro ({_eur(medio[caro])})")
@@ -383,7 +384,7 @@ def resumen_zona(nombre: str, de_zona: list[dict], por_cine: dict, por_peli: dic
     if vo:
         out.append(f"<p><strong>Versión original:</strong> {plural(sum(vo.values()), 'pase', 'pases')} en VO o VOSE, en "
                    + e(lista([f"{nombres[c]} ({n})" for c, n in comunes(vo)]) if len(vo) <= 5 else
-                       ", ".join(f"{nombres[c]} ({n})" for c, n in vo.most_common(5))
+                       ", ".join(f"{nombres[c]} ({n})" for c, n in comunes(vo, 5))
                        + f" y {plural(len(vo) - 5, 'cine', 'cines')} más") + ".</p>")
     else:
         out.append(f'<p><strong>Versión original:</strong> esta semana ningún cine de {zona} tiene sesiones en VO; '
@@ -394,12 +395,12 @@ def resumen_zona(nombre: str, de_zona: list[dict], por_cine: dict, por_peli: dic
     h = [f"<p>La primera sesión de la semana empieza a las {horas[0]} y la última a las {horas[-1]}"]
     tarde = Counter(s["c"] for s in ses if s["t"][11:16] >= "22:00")
     if tarde:
-        h.append(f"; para ir de noche (a partir de las 22:00), {e(nombres[tarde.most_common(1)[0][0]])} es el que más pases tiene")
+        h.append(f"; para ir de noche (a partir de las 22:00), {e(nombres[comunes(tarde, 1)[0][0]])} es el que más pases tiene")
     out.append("".join(h) + ".</p>")
 
     # Lo más programado y lo que sólo se ve aquí
     lis = "".join(f'<li><a href="{raiz}pelicula/{e(pid)}/">{e(pelis[pid]["titulo"])}</a> '
-                  f'<small class="muted">{plural(n, "pase", "pases")}</small></li>' for pid, n in pids.most_common(5))
+                  f'<small class="muted">{plural(n, "pase", "pases")}</small></li>' for pid, n in comunes(pids, 5))
     out.append(f'<h3>Lo más programado en {zona}</h3><ol class="mas-programadas">{lis}</ol>')
     solo = sorted(pelis[pid]["titulo"] for pid in pids
                   if {c for dd in por_peli.get(pid, {}).values() for c in dd} <= ids)
@@ -463,5 +464,5 @@ def especiales_cine(cid: str, nombre: str, hist: list[dict], hoy: str, raiz: str
             break
     return (f'<h3>Sesiones especiales en {e(nombre)}</h3><p>Desde el {_fecha(pasadas[0]["t"][:10])} hemos visto '
             f'{plural(len(pasadas), "sesión especial", "sesiones especiales")} en {e(nombre)}: {enlaces}. '
-            f'Lo que más programa: {e(lista([t for t, _ in etiquetas.most_common(3)]))}. '
+            f'Lo que más programa: {e(lista([t for t, _ in comunes(etiquetas, 3)]))}. '
             f'Lo último: {lista(recientes)}.</p>')
