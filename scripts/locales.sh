@@ -27,6 +27,9 @@ PY="$REPO/.venv/bin/python"
 
 # Partir de lo último publicado (el clon es solo para esto)
 git pull --rebase --autostash -X theirs
+# Dependencias al día con pyproject.toml (si falla la red, sigue con lo instalado: --solo-datos no
+# necesita las de la web)
+"$REPO/.venv/bin/python" -m pip install -q -e . >/dev/null 2>&1 || echo "Aviso: no se pudieron actualizar las dependencias"
 
 # Las solo-locales y, de respaldo, las que desde Actions fallan a ratos (chains.RESPALDO_LOCAL)
 CADENAS="$("$PY" -c 'from cartelera.chains import SOLO_LOCAL, RESPALDO_LOCAL; print(",".join(sorted(SOLO_LOCAL | RESPALDO_LOCAL)))')"
