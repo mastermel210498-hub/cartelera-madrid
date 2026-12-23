@@ -1,5 +1,11 @@
 /* Páginas estáticas (fichas de película/cine y legales) */
 .estatica .top h1 a { color: inherit; text-decoration: none; }
+.ficha h2 { font-family: var(--cartel); font-weight: 400; font-size: 1.9rem; line-height: 1.08; letter-spacing: .01em; }
+.ficha h2 .sub { display: block; font: 600 1rem/1.3 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  letter-spacing: 0; color: var(--muted); margin-top: .3rem; }
+/* el «: » solo para el texto (buscadores y lectores de pantalla), no se ve */
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.ficha h3 { letter-spacing: -.005em; }
 .contenido { max-width: 960px; margin: 0 auto; padding: 1.25rem; }
 .ficha { grid-template-columns: 180px minmax(0, 1fr); }
 .ficha:not(:has(.poster)) { grid-template-columns: minmax(0, 1fr); }
@@ -82,3 +88,5 @@
   .migas { font-size: .85rem; }
   .migas a { display: inline-block; padding: .3rem 0; }
 }
+@media (max-width: 700px) { .ficha h2 { font-size: 1.55rem; } }
+.firma { font-family: var(--cartel); font-size: 1.1rem; letter-spacing: .02em; margin-top: -.2rem; }
