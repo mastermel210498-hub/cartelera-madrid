@@ -21,7 +21,9 @@ from pathlib import Path
 
 from .chains import EN_ACTIONS, TODAS
 from .pipeline import ejecutar, escribir
-from .sitio import generar
+
+# `sitio` (plantillas Jinja2, Pillow, fontTools) se importa solo al generar páginas: los runs con
+# --solo-datos (XOBAC) no lo necesitan y así no fallan si a su entorno le falta alguna dependencia.
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -71,6 +73,7 @@ def main(argv: list[str] | None = None) -> int:
         from .tmdb import enriquecer
 
         print("tmdb:", enriquecer(args.out))
+        from .sitio import generar
         print("páginas:", generar(args.out.parent))
 
     print(json.dumps(index["estado"], ensure_ascii=False, indent=1))
