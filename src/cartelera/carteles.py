@@ -220,7 +220,7 @@ def _cortes(palabras: list[str], k: int) -> list[list[str]]:
 
 # Palabras que no deben quedarse solas en una línea ni cerrarla («EL» enorme, «SCROOGE Y LOS / …»)
 _VACIAS = {"el", "la", "los", "las", "lo", "un", "una", "unos", "unas", "de", "del", "y", "e", "o", "a", "al",
-           "en", "con", "por", "para", "su", "sus", "the", "of", "and", "a", "an", "in", "on", "to", "le", "les",
+           "en", "con", "por", "para", "su", "sus", "the", "of", "and", "an", "in", "on", "to", "le", "les",
            "et", "di", "da", "il"}
 
 
@@ -234,30 +234,31 @@ def _cabe(texto: str) -> bool:
     return all(ord(ch) in cmap or ch == " " for ch in texto)
 
 
-def _maqueta(titulo: str) -> list[tuple[str, float]]:
+def _maqueta(titulo: str, ancho: float = CAJA_W, alto_caja: float = CAJA_Y1 - CAJA_Y0,
+             cap_max: float = CAP_MAX, max_lineas: int = 6) -> list[tuple[str, float]]:
     """Elige cómo partir el título: líneas (texto, escala) que llenan el ancho y caben en el alto."""
     cmap, gs, hmtx, cap, upm = _anton()
     palabras = titulo.upper().split()[:14] or ["?"]
     mejor = None
-    for k in range(1, min(len(palabras), 6) + 1):
+    for k in range(1, min(len(palabras), max_lineas) + 1):
         for lineas in _cortes(palabras, k)[:400]:
-            esc = [min(CAJA_W / max(_ancho(l), 1), CAP_MAX / cap) for l in lineas]
+            esc = [min(ancho / max(_ancho(ln), 1), cap_max / cap) for ln in lineas]
             alto = sum(e * cap for e in esc) + 12 * (k - 1)
-            if alto > CAJA_Y1 - CAJA_Y0:
+            if alto > alto_caja:
                 continue
-            if k > 1 and any(all(_vacia(w) for w in l.split()) for l in lineas):
+            if k > 1 and any(all(_vacia(w) for w in ln.split()) for ln in lineas):
                 continue  # una línea solo con «EL», «LA», «Y»…
             menor = min(e * cap for e in esc)
             # Que ninguna línea quede diminuta, y algo de contraste de tamaños (es la gracia del estilo)
             nota = menor * 1.0 + (max(esc) - min(esc)) * cap * 0.15 - k * 4
-            nota -= 25 * sum(1 for l in lineas[:-1] if _vacia(l.split()[-1]))  # línea que acaba en «DE», «Y»…
-            nota += 18 * sum(1 for l in lineas[:-1] if l.endswith(":"))  # «LA OVEJA SHAUN: / MISIÓN CALABAZA»
+            nota -= 25 * sum(1 for ln in lineas[:-1] if _vacia(ln.split()[-1]))  # línea que acaba en «DE», «Y»…
+            nota += 18 * sum(1 for ln in lineas[:-1] if ln.endswith(":"))  # «LA OVEJA SHAUN: / MISIÓN CALABAZA»
             if mejor is None or nota > mejor[0]:
                 mejor = (nota, list(zip(lineas, esc)))
         if mejor and k >= 4:
             break
     if mejor is None:  # título larguísimo: una sola línea, lo que quepa
-        e = CAJA_W / max(_ancho(" ".join(palabras)), 1)
+        e = ancho / max(_ancho(" ".join(palabras)), 1)
         return [(" ".join(palabras), e)]
     return mejor[1]
 
@@ -273,12 +274,12 @@ def svg(titulo: str, t: dict | None = None, clave: str | None = None) -> str:
     y = CAJA_Y0 + (CAJA_Y1 - CAJA_Y0 - alto) / 2
     empieza = r.randint(0, 1)
     tit = []
-    for i, (l, e) in enumerate(lineas):
-        w = _ancho(l) * e
+    for i, (ln, e) in enumerate(lineas):
+        w = _ancho(ln) * e
         x = CAJA_X + (CAJA_W - w) / 2
         y += cap * e
         color = tinta1 if (i + empieza) % 2 == 0 else tinta2
-        tit.append(f'<path fill="{color}" d="{_trazo(l, x, y, e)}"/>')
+        tit.append(f'<path fill="{color}" d="{_trazo(ln, x, y, e)}"/>')
         y += 12
 
     def linea_peq(texto: str, yb: float, px: float, color: str) -> str:
@@ -317,6 +318,112 @@ def svg(titulo: str, t: dict | None = None, clave: str | None = None) -> str:
             f'{filete(496)}{linea_peq(abajo, 540, 17, tinta2)}'
             f'{linea_peq("carteleramadrid.es", 572, 11, tinta1)}'
             "\n</svg>\n")
+
+
+def _estilo_imprenta(t: dict) -> tuple[str, str, str]:
+    return next((IMPRENTA[g.lower()] for g in (t.get("generos") or []) if g.lower() in IMPRENTA), IMPRENTA_NEUTRO)
+
+
+def png_compartir(titulo: str, t: dict | None = None, clave: str | None = None,
+                  arriba: str | None = None, abajo: str = "carteleramadrid.es") -> bytes:
+    """Imagen 1200×630 para compartir (og:image) con la misma composición que el cartel, en apaisado.
+    Se dibuja con Pillow (redes sociales y WhatsApp no aceptan SVG)."""
+    from io import BytesIO
+
+    from PIL import Image, ImageDraw, ImageFont
+    t = t or {}
+    Wc, Hc, M = 1200, 630, 70
+    papel, tinta1, tinta2 = _estilo_imprenta(t)
+    cmap, gs, hmtx, cap, upm = _anton()
+    img = Image.new("RGB", (Wc, Hc), papel)
+    d = ImageDraw.Draw(img)
+    d.rectangle([22, 22, Wc - 23, Hc - 23], outline=tinta2, width=4)
+    fuentes: dict[int, ImageFont.FreeTypeFont] = {}
+
+    def letra(px: float) -> ImageFont.FreeTypeFont:
+        k = max(8, round(px))
+        if k not in fuentes:
+            fuentes[k] = ImageFont.truetype(str(_FUENTE), k)
+        return fuentes[k]
+
+    def centrada(texto: str, y_base: float, cap_px: float, color: str, ancho_max: float = Wc - 2 * M) -> None:
+        texto = texto.upper()
+        e = cap_px / cap
+        if _ancho(texto) * e > ancho_max:
+            e = ancho_max / _ancho(texto)
+        f = letra(e * upm)
+        w = d.textlength(texto, font=f)
+        d.text(((Wc - w) / 2, y_base), texto, font=f, fill=color, anchor="ls")
+
+    def filete(y: int) -> None:
+        d.rectangle([M, y, Wc - M, y + 6], fill=tinta2)
+        d.rectangle([M, y + 12, Wc - M, y + 14], fill=tinta2)
+
+    dirs = [x for x in (t.get("director") or []) if _cabe(x)]
+    arriba = arriba or (f"Un film de {' y '.join(dirs[:2])}" if dirs else "En los cines de Madrid")
+    centrada(arriba, 92, 30, tinta2)
+    filete(112)
+    lineas = _maqueta(titulo.strip(), ancho=Wc - 2 * M, alto_caja=330, cap_max=190, max_lineas=4)
+    alto = sum(e * cap for _, e in lineas) + 16 * (len(lineas) - 1)
+    y = 140 + (330 - alto) / 2
+    r = _rnd(clave or titulo)
+    empieza = r.randint(0, 1)
+    for i, (ln, e) in enumerate(lineas):
+        f = letra(e * upm)
+        y += cap * e
+        w = d.textlength(ln, font=f)
+        d.text(((Wc - w) / 2, y), ln, font=f, fill=tinta1 if (i + empieza) % 2 == 0 else tinta2, anchor="ls")
+        y += 16
+    filete(492)
+    centrada(abajo, 575, 34, tinta1)
+    buf = BytesIO()
+    img.save(buf, "PNG", optimize=False)
+    return buf.getvalue()
+
+
+def escribir_compartir(docs: Path, pid: str, titulo: str, t: dict | None, abajo: str) -> str:
+    """docs/compartir/<pid>.png (solo se reescribe si cambia). Devuelve la ruta relativa."""
+    f = docs / "compartir" / f"{pid}.png"
+    f.parent.mkdir(parents=True, exist_ok=True)
+    datos = png_compartir(titulo, t, pid, abajo=abajo)
+    if not f.exists() or f.read_bytes() != datos:
+        f.write_bytes(datos)
+    return f"compartir/{pid}.png"
+
+
+def iconos_marca(docs: Path) -> None:
+    """favicon.svg / favicon.ico / apple-touch-icon.png / og.png con la identidad (Anton + doble filete).
+    Son ficheros fuente (están en git): se rehacen con `python -m cartelera.carteles docs`."""
+    from io import BytesIO
+
+    from PIL import Image, ImageDraw, ImageFont
+    fondo, tinta, papel = "#0b1120", "#f5b942", "#efe7d6"
+    cmap, gs, hmtx, cap, upm = _anton()
+    e = 34 / cap
+    w = _ancho("CM") * e
+    svg_ = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="{fondo}"/>'
+            f'<path fill="{papel}" d="{_trazo("CM", 32 - w / 2, 42, e)}"/>'
+            f'<rect x="10" y="48" width="44" height="3.5" fill="{tinta}"/><rect x="10" y="54" width="44" height="1.5" fill="{tinta}"/></svg>\n')
+    (docs / "favicon.svg").write_text(svg_, "utf-8")
+
+    def png(lado: int) -> Image.Image:
+        k = lado / 64
+        im = Image.new("RGBA", (lado, lado), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        d.rounded_rectangle([0, 0, lado - 1, lado - 1], radius=round(12 * k), fill=fondo)
+        f = ImageFont.truetype(str(_FUENTE), max(6, round(e * upm * k)))
+        d.text((lado / 2 - d.textlength("CM", font=f) / 2, 42 * k), "CM", font=f, fill=papel, anchor="ls")
+        d.rectangle([10 * k, 48 * k, 54 * k, 51.5 * k], fill=tinta)
+        d.rectangle([10 * k, 54 * k, 54 * k, 55.5 * k], fill=tinta)
+        return im
+
+    png(180).save(docs / "apple-touch-icon.png")
+    buf = BytesIO()
+    png(256).save(buf, "ICO", sizes=[(16, 16), (32, 32), (48, 48)])
+    (docs / "favicon.ico").write_bytes(buf.getvalue())
+    (docs / "og.png").write_bytes(png_compartir(
+        "Cartelera Madrid", {}, "sitio", arriba="Horarios de todos los cines",
+        abajo="Por película, por cine, en VOSE y cerca de ti · carteleramadrid.es"))
 
 
 def escribir_fuente(docs: Path) -> Path:
@@ -359,3 +466,8 @@ def generar(docs: Path, pelis: dict[str, str], tmdb: dict) -> int:
         if f.name not in vivos:
             f.unlink()
     return len(vivos)
+
+
+if __name__ == "__main__":
+    import sys
+    iconos_marca(Path(sys.argv[1] if len(sys.argv) > 1 else "docs"))

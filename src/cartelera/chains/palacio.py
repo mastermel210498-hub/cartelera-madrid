@@ -17,7 +17,7 @@ from __future__ import annotations
 
 import json
 import re
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 from ..models import Cine, Sesion
 from ..normalize import eventos_desde_texto
@@ -33,7 +33,7 @@ TIPOS_CINE = ("cine", "cine v.o.s.e.", "pases especiales")
 def _fecha(epoch: int | float | None) -> datetime | None:
     if not epoch:
         return None
-    return to_madrid(datetime.fromtimestamp(int(epoch), tz=timezone.utc))
+    return to_madrid(datetime.fromtimestamp(int(epoch), tz=UTC))
 
 
 def parse_eventos(texto: str) -> list[dict]:

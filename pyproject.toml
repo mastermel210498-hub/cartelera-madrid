@@ -14,12 +14,13 @@ dependencies = [
   "pydantic>=2.6",
   "jinja2>=3.1",
   "fonttools>=4.40",
+  "pillow>=10",
   "tzdata; sys_platform == 'win32'",
 ]
 
 [project.optional-dependencies]
 browser = ["playwright>=1.44"]
-dev = ["pytest>=8", "ruff>=0.5"]
+dev = ["pytest>=8", "ruff>=0.16,<0.17"]
 
 [project.scripts]
 cartelera = "cartelera.cli:main"
@@ -37,3 +38,8 @@ pythonpath = ["src"]
 [tool.ruff]
 line-length = 100
 target-version = "py311"
+
+[tool.ruff.lint]
+# Reglas explícitas (no las de cada versión de ruff): errores reales, imports, modernización y bugs típicos
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501", "E731", "B008", "B905"]

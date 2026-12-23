@@ -29,9 +29,9 @@ import html
 import logging
 import re
 from collections import defaultdict
+from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import date, datetime, timedelta
-from typing import Callable
 
 from .cines import POR_ID
 from .festivos import calendario_conocido, es_festivo, es_vispera
