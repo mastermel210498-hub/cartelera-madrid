@@ -6662,5 +6662,42 @@
 "estreno": "2027-02-27",
 "duracion": 6,
 "url": "https://www.themoviedb.org/movie/1888715"
+},
+"bts-world-tour-arirang-in-jakarta-live-viewing": {
+"no": "2026-12-23",
+"q": "Bts world tour arirang in jakarta: Live viewing"
+},
+"el-cuento-de-la-princesa-kaguya": {
+"id": 149871,
+"titulo": "El cuento de la princesa Kaguya",
+"original": "かぐや姫の物語",
+"generos": [
+"Animación",
+"Drama",
+"Fantasía"
+],
+"director": [
+"高畑勲"
+],
+"reparto": [
+"朝倉あき",
+"地井武男",
+"宮本信子",
+"高良健吾",
+"Atsuko Takahata",
+"Tomoko Tabata"
+],
+"estreno": "2013-11-23",
+"duracion": 137,
+"nota": 8.1,
+"url": "https://www.themoviedb.org/movie/149871"
+},
+"hamlet-national-theatre-26-27": {
+"no": "2026-12-23",
+"q": "Hamlet - National Theatre 26-27"
+},
+"simon-boccanegra-teatro-real-26-27": {
+"no": "2026-12-23",
+"q": "SIMON BOCCANEGRA - Teatro real 26-27"
 }
 }
