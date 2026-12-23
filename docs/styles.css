@@ -105,6 +105,11 @@ button { font: inherit; color: inherit; cursor: pointer; }
   padding: .35rem 0; border-top: 1px dashed var(--line); }
 .grupo:first-of-type { border-top: 0; }
 .grupo .quien { font-size: .88rem; }
+.fav { background: none; border: 0; padding: 0 .3rem 0 0; margin: 0; font-size: 1.05em; line-height: 1;
+  color: var(--muted); cursor: pointer; vertical-align: baseline; }
+.fav[aria-pressed="true"] { color: var(--accent); }
+@media (max-width: 700px) { .fav { padding: .35rem .45rem .35rem 0; font-size: 1.2em; } }
+.fav:hover, .fav:focus-visible { color: var(--accent); }
 .grupo .quien small { display: block; color: var(--muted); font-size: .75rem; }
 .pases { display: flex; flex-wrap: wrap; gap: .3rem; }
 .pase {

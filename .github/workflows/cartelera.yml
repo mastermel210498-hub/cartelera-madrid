@@ -25,6 +25,8 @@ on:
 
 permissions:
   contents: write
+  pages: write      # publicar la web como despliegue de Pages (no hace falta subir el HTML al repo)
+  id-token: write
 
 concurrency:
   group: cartelera
@@ -44,6 +46,9 @@ jobs:
     needs: tests
     runs-on: ubuntu-24.04
     timeout-minutes: 60
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
 
@@ -127,6 +132,18 @@ jobs:
             git pull --rebase --autostash -X theirs  # si otro run tocó los mismos JSON, ganan los de este run
             git push
           fi
+
+      # La web se publica desde aquí (Settings → Pages → Source: GitHub Actions): lo generado en
+      # docs/ en este run, aunque el HTML no esté en el repo.
+      - name: Preparar Pages
+        uses: actions/configure-pages@v5
+      - name: Subir la web
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: docs
+      - name: Publicar la web
+        id: despliegue
+        uses: actions/deploy-pages@v4
 
       # Marca el run en rojo (→ email de GitHub) si alguna cadena devolvió 0 sesiones,
       # pero DESPUÉS de publicar lo que sí funcionó.

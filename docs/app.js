@@ -14,9 +14,16 @@ const BARATO = 6; // € (igual que precios.BARATO)
 
 const st = {
   vista: "peliculas", dia: null, q: "", cine: "", cadenas: new Set(),
-  vose: false, barato: false, ocultarPasadas: true, desde: 10, hasta: 24, pos: null, evento: "", pronto: false,
+  vose: false, mis: false, barato: false, ocultarPasadas: true, desde: 10, hasta: 24, pos: null, evento: "", pronto: false,
   quedada: null, // {paso: "a"|"b"|"listo", a: {lat,lon}, b: {lat,lon}, radio: km}
 };
+// «Mis cines»: favoritos guardados solo en este navegador (sin cuentas ni cookies)
+const CLAVE_FAVS = "cm_mis_cines";
+const FAVS = new Set((() => { try { return JSON.parse(localStorage.getItem(CLAVE_FAVS) || "[]"); } catch { return []; } })());
+const guardarFavs = () => { try { localStorage.setItem(CLAVE_FAVS, JSON.stringify([...FAVS])); } catch { /* modo privado */ } };
+const btnFav = (cid) => `<button type="button" class="fav" data-fav="${esc(cid)}" aria-pressed="${FAVS.has(cid)}"
+  title="${FAVS.has(cid) ? "Quitar de mis cines" : "Añadir a mis cines"}" aria-label="${FAVS.has(cid) ? "Quitar de mis cines" : "Añadir a mis cines"}">${FAVS.has(cid) ? "★" : "☆"}</button>`;
+const favPrimero = (a, b) => (FAVS.has(b) ? 1 : 0) - (FAVS.has(a) ? 1 : 0);
 let IDX = null, PELIS = new Map(), CINES = new Map(), CADENAS = [], ENLACES = [], OTRAS = [];
 const cacheDias = new Map();
 let mapa = null, capaMarcadores = null;
@@ -113,6 +120,7 @@ function filtrar(sesiones) {
     const cine = CINES.get(s.c), peli = PELIS.get(s.p);
     if (!cine || !peli) return false;
     if (st.cine && s.c !== st.cine) return false;
+    if (st.mis && FAVS.size && !FAVS.has(s.c)) return false;
     if (st.cadenas.size && !st.cadenas.has(cine.cadena)) return false;
     if (st.vose && !(s.v === "VOSE" || s.v === "VO")) return false;
     if (st.barato && !(s.pr != null && !s.pa && s.pr <= BARATO)) return false;
@@ -202,6 +210,7 @@ const puntuacion = (c) => Math.max(km(st.quedada.a, c), km(st.quedada.b, c));
 function ordenCines(ids) {
   return ids.sort((a, b) => {
     const A = CINES.get(a), B = CINES.get(b);
+    if (favPrimero(a, b)) return favPrimero(a, b);
     if (quedadaLista() && A.lat && B.lat) return puntuacion(A) - puntuacion(B);
     if (st.pos && A.lat && B.lat) return km(st.pos, A) - km(st.pos, B);
     return A.nombre.localeCompare(B.nombre, "es");
@@ -237,7 +246,7 @@ function pintarPorPelicula(lista) {
   const fila = (cid, porCine) => {
     const c = CINES.get(cid), ses = porCine.get(cid);
     const pr = resumenPrecio(ses);
-    return `<div class="grupo"><div class="quien">${esc(c.nombre)}<small>${esc(c.cadena)}${distTxt(c)}${pr.txt}</small></div>
+    return `<div class="grupo"><div class="quien">${btnFav(cid)}${esc(c.nombre)}<small>${esc(c.cadena)}${distTxt(c)}${pr.txt}</small></div>
       <div class="pases">${htmlPases(ses, Infinity, { habitual: pr.habitual })}</div></div>`;
   };
   return ids.map((pid) => {
@@ -246,7 +255,7 @@ function pintarPorPelicula(lista) {
     // Con ubicación o quedada: los más cercanos. Si no: los más céntricos (cercanía a Sol).
     const dSol = (cid) => (CINES.get(cid).lat ? km(SOL, CINES.get(cid)) : 999);
     const orden = (st.pos || quedadaLista()) ? ordenCines([...porCine.keys()])
-      : [...porCine.keys()].sort((a, b) => dSol(a) - dSol(b)
+      : [...porCine.keys()].sort((a, b) => favPrimero(a, b) || dSol(a) - dSol(b)
         || CINES.get(a).nombre.localeCompare(CINES.get(b).nombre, "es"));
     const vis = orden.slice(0, CINES_VISIBLES).map((cid) => fila(cid, porCine)).join("");
     const resto = orden.slice(CINES_VISIBLES);
@@ -291,6 +300,22 @@ document.addEventListener("click", (e) => {
   render().then(() => $("#resultados").scrollIntoView({ block: "start" }));
 });
 
+document.addEventListener("click", (e) => {
+  const b = e.target.closest?.("button.fav");
+  if (!b) return;
+  const cid = b.dataset.fav;
+  FAVS.has(cid) ? FAVS.delete(cid) : (FAVS.add(cid), contar("mis-cines-anadir"));
+  guardarFavs();
+  if (!FAVS.size) st.mis = false;
+  marcarMis();
+  render();
+});
+function marcarMis() {
+  const l = $("#lblMis"); if (!l) return;
+  l.hidden = !FAVS.size;
+  $("#mis").checked = st.mis;
+}
+
 function htmlTambien() {
   if (!OTRAS.length) return "";
   const links = OTRAS.map((o) => {
@@ -328,7 +353,7 @@ function pintarPorCine(lista) {
         <div class="pases">${htmlPases(porPeli.get(pid))}</div></div>`).join("");
     const web = urlSegura(c.web);
     return `<article class="card sin-poster"><div>
-      <h2>${web ? `<a href="${esc(web)}" target="_blank" rel="noopener">${esc(c.nombre)}</a>` : esc(c.nombre)}</h2>
+      <h2>${btnFav(cid)}${web ? `<a href="${esc(web)}" target="_blank" rel="noopener">${esc(c.nombre)}</a>` : esc(c.nombre)}</h2>
       <div class="meta">${esc(c.cadena)}${distTxt(c)} · ${porPeli.size} películas · ${ses.length} pases</div>
       ${grupos}</div></article>`;
   }).join("");
@@ -560,6 +585,8 @@ function montarUI() {
   $("#cine").onchange = (e) => { st.cine = e.target.value; render(); };
   $("#evento").onchange = (e) => { st.evento = e.target.value; render(); };
   montarQuedada();
+  marcarMis();
+  $("#mis").onchange = (e) => { st.mis = e.target.checked; if (st.mis) contar("solo-mis-cines"); render(); };
   $("#vose").checked = st.vose;
   $("#vose").onchange = (e) => { st.vose = e.target.checked; render(); };
   $("#barato").checked = st.barato;
@@ -594,7 +621,8 @@ function montarUI() {
   $("#desde").oninput = $("#hasta").oninput = () => { franja(); clearTimeout(t); t = setTimeout(render, 120); };
   franja();
   $("#limpiar").onclick = () => {
-    Object.assign(st, { q: "", cine: "", vose: false, desde: 10, hasta: 24, evento: "", pronto: false });
+    Object.assign(st, { q: "", cine: "", vose: false, mis: false, desde: 10, hasta: 24, evento: "", pronto: false });
+    $("#mis").checked = false;
     $("#pronto").checked = false;
     st.cadenas.clear();
     $("#q").value = ""; $("#cine").value = ""; $("#vose").checked = false; $("#barato").checked = false; st.barato = false;
