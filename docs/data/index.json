@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T10:22",
+ "generado": "2026-12-23T10:37",
  "dias": [
   "2026-12-23",
   "2026-12-24",
@@ -13,22 +13,22 @@
   "Zoco": {
    "ok": true,
    "sesiones": 50,
-   "segundos": 0.8
+   "segundos": 0.4
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 13,
-   "segundos": 1.5
-  },
-  "Callao": {
-   "ok": true,
-   "sesiones": 7,
-   "segundos": 1.6
+   "segundos": 1.4
   },
   "Berlanga": {
    "ok": true,
    "sesiones": 6,
-   "segundos": 2.0
+   "segundos": 1.8
+  },
+  "Callao": {
+   "ok": true,
+   "sesiones": 7,
+   "segundos": 2.1
   },
   "Cineteca": {
    "ok": true,
@@ -38,52 +38,59 @@
   "Golem": {
    "ok": true,
    "sesiones": 81,
-   "segundos": 4.2
+   "segundos": 3.7
   },
   "Renoir": {
    "ok": true,
    "sesiones": 438,
-   "segundos": 4.9
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 190,
-   "segundos": 4.9
+   "segundos": 5.0
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 6.2
+   "segundos": 5.2
   },
   "MK2": {
    "ok": true,
    "sesiones": 542,
-   "segundos": 6.9
+   "segundos": 5.4
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 190,
+   "segundos": 5.4
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 58,
-   "segundos": 10.9
+   "segundos": 9.2
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 40,
-   "segundos": 17.9
+   "segundos": 14.6
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 131,
-   "segundos": 31.8
+   "segundos": 18.1
   },
   "Ocine": {
    "ok": true,
    "sesiones": 846,
-   "segundos": 145.5
+   "segundos": 144.6
   },
   "Capitol": {
    "ok": true,
    "sesiones": 36,
-   "segundos": 247.2
+   "segundos": 242.7
+  },
+  "Cinesa": {
+   "ok": true,
+   "sesiones": 3516,
+   "segundos": 65.0,
+   "no_ejecutada": true,
+   "reutilizadas": 3512
   },
   "Yelmo": {
    "ok": false,
@@ -92,13 +99,6 @@
    "segundos": 198.7,
    "reutilizadas": 769,
    "no_ejecutada": true
-  },
-  "Cinesa": {
-   "ok": true,
-   "sesiones": 3516,
-   "segundos": 65.0,
-   "no_ejecutada": true,
-   "reutilizadas": 3512
   }
  },
  "cines": [
@@ -808,6 +808,15 @@
    "titulo": "Detective Conan el caso especial nº 30"
   },
   {
+   "id": "lejos-de-los-arboles",
+   "titulo": "Lejos de los árboles",
+   "duracion": 117,
+   "generos": [
+    "Aventura",
+    "Drama"
+   ]
+  },
+  {
    "id": "dune-parte-tres",
    "titulo": "Dune: Parte tres",
    "duracion": 150,
@@ -838,14 +847,6 @@
   {
    "id": "el-cascanueces-ballet-diferido-sesion-especial-familias-2026",
    "titulo": "El cascanueces. Ballet diferido sesión especial familias 2026"
-  },
-  {
-   "id": "el-director",
-   "titulo": "El director",
-   "duracion": 115,
-   "generos": [
-    "Drama"
-   ]
   },
   {
    "id": "el-dia-que-ella-volvio",
@@ -899,6 +900,14 @@
    "generos": [
     "Aventura",
     "Suspense"
+   ]
+  },
+  {
+   "id": "el-director",
+   "titulo": "El director",
+   "duracion": 115,
+   "generos": [
+    "Drama"
    ]
   },
   {
