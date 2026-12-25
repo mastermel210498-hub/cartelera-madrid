@@ -12,6 +12,7 @@ const CINES_VISIBLES = 3;   // cines por película antes del desplegable
 const FILAS_PASES = 1;      // una sola fila de horas por cine en la vista de películas; lo que no cabe, tras «+N»
 const BARATO = 6; // € (igual que precios.BARATO)
 
+let diaElegido = false;  // el usuario ha elegido día (no saltar solo a mañana)
 const st = {
   vista: "peliculas", dia: null, q: "", cine: "", cadenas: new Set(),
   vose: false, mis: false, barato: false, ocultarPasadas: true, desde: 10, hasta: 24, pos: null, evento: "", pronto: false,
@@ -64,7 +65,7 @@ function etiquetaDia(iso) {
 function leerHash() {
   const h = new URLSearchParams(location.hash.slice(1));
   if (h.get("vista")) st.vista = h.get("vista");
-  if (h.get("dia")) st.dia = h.get("dia");
+  if (h.get("dia")) { st.dia = h.get("dia"); diaElegido = st.dia !== hoyISO(); }
   st.q = h.get("q") || "";
   st.cine = h.get("cine") || "";
   st.cadenas = new Set((h.get("cadenas") || "").split(",").filter(Boolean));
@@ -497,9 +498,22 @@ function rellenarEventos(ses) {
   sel.value = st.evento;
 }
 
+// Si hoy ya han empezado todas las sesiones (de noche, o en Nochebuena) y nadie ha elegido día,
+// la portada salta sola a mañana en vez de quedarse vacía.
+function marcarDia(d) {
+  st.dia = d;
+  document.querySelectorAll(".dia").forEach((x) => x.setAttribute("aria-pressed", x.dataset.dia === d));
+}
+function diaSiguiente(d) { return IDX.dias.find((x) => x > d); }
+const todoPasado = (ses) => ses.length > 0 && ses.every((s) => s.t < ahoraISO());
+
 async function render() {
+  let ses = await cargarDia(st.dia);
+  if (!diaElegido && !st.pronto && st.ocultarPasadas && st.dia === hoyISO() && todoPasado(ses) && diaSiguiente(st.dia)) {
+    marcarDia(diaSiguiente(st.dia));
+    ses = await cargarDia(st.dia);
+  }
   escribirHash();
-  const ses = await cargarDia(st.dia);
   rellenarEventos(ses);
   const lista = filtrar(ses);
   const cont = $("#resultados");
@@ -533,6 +547,11 @@ function filtrosActivos() {
 }
 function htmlSinResultados(ses) {
   const f = filtrosActivos();
+  if (st.dia === hoyISO() && todoPasado(ses)) {
+    const man = diaSiguiente(st.dia);
+    return `<div class="vacio"><p><strong>Ya han empezado todas las sesiones de hoy.</strong></p>
+      ${man ? `<p><button type="button" class="link" data-ir-dia="${man}">Ver las de mañana</button></p>` : ""}</div>`;
+  }
   // ¿La película buscada está otro día? (solo mirando el índice: no descarga nada)
   let otro = "";
   if (st.q) {
@@ -546,6 +565,8 @@ function htmlSinResultados(ses) {
     ${f.length ? `<p class="filtros-activos">${chips}</p><p><button type="button" class="link" data-quitar="todo">Quitar todos los filtros</button></p>` : ""}</div>`;
 }
 document.addEventListener("click", (e) => {
+  const d = e.target.closest?.("[data-ir-dia]");
+  if (d) { diaElegido = true; marcarDia(d.dataset.irDia); render(); return; }
   const b = e.target.closest?.("[data-quitar]"); if (!b) return;
   const k = b.dataset.quitar;
   if (k === "todo") return $("#limpiar").click();
@@ -638,8 +659,8 @@ function montarUI() {
   }).join("");
   $("#dias").onclick = (e) => {
     const b = e.target.closest(".dia"); if (!b) return;
-    st.dia = b.dataset.dia;
-    document.querySelectorAll(".dia").forEach((x) => x.setAttribute("aria-pressed", x === b));
+    diaElegido = true;
+    marcarDia(b.dataset.dia);
     if (st.pronto && st.dia !== hoyISO()) { st.pronto = false; $("#pronto").checked = false; }
     render();
   };
