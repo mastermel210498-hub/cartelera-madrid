@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T17:58",
+ "generado": "2026-12-25T21:43",
  "dias": [
   "2026-12-25",
   "2026-12-26",
@@ -13,100 +13,92 @@
   "Zoco": {
    "ok": true,
    "sesiones": 83,
-   "segundos": 0.7,
-   "ultimo_ok": "2026-12-25T17:58"
+   "segundos": 0.3,
+   "ultimo_ok": "2026-12-25T21:43"
   },
   "Callao": {
    "ok": true,
-   "sesiones": 18,
-   "segundos": 1.5,
-   "ultimo_ok": "2026-12-25T17:58"
-  },
-  "Filmoteca Española": {
-   "ok": true,
-   "sesiones": 10,
-   "segundos": 1.9,
-   "ultimo_ok": "2026-12-25T17:58"
+   "sesiones": 16,
+   "segundos": 1.1,
+   "ultimo_ok": "2026-12-25T21:43"
   },
   "Berlanga": {
    "ok": true,
    "sesiones": 4,
-   "segundos": 1.9,
-   "ultimo_ok": "2026-12-25T17:58"
+   "segundos": 1.4,
+   "ultimo_ok": "2026-12-25T21:43"
+  },
+  "Filmoteca Española": {
+   "ok": true,
+   "sesiones": 10,
+   "segundos": 1.5,
+   "ultimo_ok": "2026-12-25T21:43"
   },
   "Golem": {
    "ok": true,
    "sesiones": 79,
-   "segundos": 2.7,
-   "ultimo_ok": "2026-12-25T17:58"
+   "segundos": 2.8,
+   "ultimo_ok": "2026-12-25T21:43"
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 44,
-   "segundos": 2.8,
-   "ultimo_ok": "2026-12-25T17:58"
+   "segundos": 2.9,
+   "ultimo_ok": "2026-12-25T21:43"
   },
   "Renoir": {
    "ok": true,
    "sesiones": 433,
-   "segundos": 4.0,
-   "ultimo_ok": "2026-12-25T17:58"
+   "segundos": 4.2,
+   "ultimo_ok": "2026-12-25T21:43"
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 351,
+   "segundos": 4.9,
+   "ultimo_ok": "2026-12-25T21:43"
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 4.8,
-   "ultimo_ok": "2026-12-25T17:58"
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 437,
-   "segundos": 7.7,
-   "ultimo_ok": "2026-12-25T17:58"
+   "segundos": 5.0,
+   "ultimo_ok": "2026-12-25T21:43"
   },
   "Verdi": {
    "ok": true,
-   "sesiones": 154,
-   "segundos": 8.1,
-   "ultimo_ok": "2026-12-25T17:58"
+   "sesiones": 144,
+   "segundos": 6.0,
+   "ultimo_ok": "2026-12-25T21:43"
   },
   "Conde Duque": {
    "ok": true,
-   "sesiones": 22,
-   "segundos": 12.8,
-   "ultimo_ok": "2026-12-25T17:58"
+   "sesiones": 82,
+   "segundos": 11.3,
+   "ultimo_ok": "2026-12-25T21:43"
   },
   "Palacio de la Prensa": {
    "ok": true,
-   "sesiones": 25,
-   "segundos": 13.2,
-   "ultimo_ok": "2026-12-25T17:58"
+   "sesiones": 22,
+   "segundos": 13.0,
+   "ultimo_ok": "2026-12-25T21:43"
   },
   "Embajadores": {
    "ok": true,
-   "sesiones": 161,
-   "segundos": 32.3,
-   "ultimo_ok": "2026-12-25T17:58"
+   "sesiones": 154,
+   "segundos": 25.4,
+   "ultimo_ok": "2026-12-25T21:43"
   },
   "Ocine": {
    "ok": true,
    "sesiones": 737,
-   "segundos": 116.5,
-   "ultimo_ok": "2026-12-25T17:58"
+   "segundos": 118.2,
+   "ultimo_ok": "2026-12-25T21:43"
   },
   "Capitol": {
    "ok": true,
    "sesiones": 28,
-   "segundos": 245.9,
-   "ultimo_ok": "2026-12-25T17:58"
-  },
-  "Yelmo": {
-   "ok": true,
-   "sesiones": 2715,
-   "segundos": 108.9,
-   "ultimo_ok": "2026-12-25T17:08",
-   "no_ejecutada": true,
-   "reutilizadas": 1758
+   "segundos": 244.9,
+   "ultimo_ok": "2026-12-25T21:43"
   },
   "Cinesa": {
    "ok": true,
@@ -114,7 +106,15 @@
    "segundos": 64.5,
    "ultimo_ok": "2026-12-25T17:08",
    "no_ejecutada": true,
-   "reutilizadas": 3468
+   "reutilizadas": 3261
+  },
+  "Yelmo": {
+   "ok": true,
+   "sesiones": 2715,
+   "segundos": 108.9,
+   "ultimo_ok": "2026-12-25T17:08",
+   "no_ejecutada": true,
+   "reutilizadas": 1642
   }
  },
  "cines": [
@@ -1032,7 +1032,7 @@
   {
    "id": "jumanji-mundo-abierto",
    "titulo": "Jumanji: Mundo abierto",
-   "duracion": 120,
+   "duracion": 126,
    "generos": [
     "Aventura",
     "Comedia",
@@ -1232,7 +1232,7 @@
   {
    "id": "primavera",
    "titulo": "Primavera",
-   "duracion": 110,
+   "duracion": 111,
    "generos": [
     "Historia",
     "Drama",
@@ -1341,7 +1341,7 @@
   {
    "id": "vengadores-doomsday",
    "titulo": "Vengadores: Doomsday",
-   "duracion": 150,
+   "duracion": 151,
    "generos": [
     "Ciencia ficción",
     "Acción",
