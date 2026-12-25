@@ -1406,5 +1406,52 @@
 "e": [
 "Siempre clásicos"
 ]
+},
+{
+"t": "2026-12-31T17:30",
+"c": "conde-duque-morasol",
+"p": "concierto-fin-de-ano-directo-filarmonica-de-berlin-2026",
+"n": "Concierto fin de año . Directo . Filarmonica de berlín 2026",
+"e": [
+"Concierto",
+"Sesión especial"
+]
+},
+{
+"t": "2026-12-31T17:30",
+"c": "embajadores",
+"p": "concierto-de-fin-de-ano-en-directo-desde-la-filarmonica-de-berlin",
+"n": "Concierto de fin de año (En directo desde la Filarmónica de Berlín)",
+"e": [
+"Concierto"
+]
+},
+{
+"t": "2026-12-31T17:30",
+"c": "mk2-cine-paz",
+"p": "concierto-fin-de-ano-directo-desde-la-filarmonica-de-berlin",
+"n": "Concierto Fin de Año - Directo desde la Filarmónica de Berlín",
+"e": [
+"Concierto"
+]
+},
+{
+"t": "2026-12-31T17:30",
+"c": "mk2-palacio-de-hielo",
+"p": "concierto-fin-de-ano-directo-desde-la-filarmonica-de",
+"n": "Concierto Fin de Año - Directo desde la Filarmónica de",
+"e": [
+"Concierto"
+]
+},
+{
+"t": "2026-12-31T17:30",
+"c": "zoco-majadahonda",
+"p": "concierto-de-fin-de-ano-en-directo-la-filarmonica-de-berlin-con-kirill-petrenko",
+"n": "Concierto de fin de año (en directo). La filarmónica de berlín con kirill petrenko",
+"e": [
+"Concierto",
+"Sesión especial"
+]
 }
 ]

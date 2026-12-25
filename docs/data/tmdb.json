@@ -1416,7 +1416,7 @@
 "no": "2026-12-12"
 },
 "iron-boy": {
-"no": "2026-12-22",
+"no": "2026-12-25",
 "q": "Iron Boy"
 },
 "la-ciudad-de-las-estrellas-la-la-land": {
@@ -6214,7 +6214,7 @@
 "url": "https://www.themoviedb.org/movie/1766053"
 },
 "future-memories-last-christmas": {
-"no": "2026-12-22",
+"no": "2026-12-25",
 "q": "Future Memories: Last Christmas"
 },
 "haru": {
@@ -6286,11 +6286,11 @@
 "url": "https://www.themoviedb.org/movie/1551281"
 },
 "love-action-in-osaka": {
-"no": "2026-12-22",
+"no": "2026-12-25",
 "q": "Love & Action in Osaka"
 },
 "main-theme": {
-"no": "2026-12-22",
+"no": "2026-12-25",
 "q": "Main Theme"
 },
 "mist": {
@@ -6337,7 +6337,7 @@
 "url": "https://www.themoviedb.org/movie/849961"
 },
 "christmas-in-versailles-sonya-yoncheva": {
-"no": "2026-12-22",
+"no": "2026-12-25",
 "q": "Christmas in Versailles. Sonya Yoncheva"
 },
 "la-bruja": {
@@ -6819,5 +6819,21 @@
 "estreno": "2026-12-24",
 "duracion": 120,
 "url": "https://www.themoviedb.org/movie/1421903"
+},
+"concierto-de-fin-de-ano-en-directo-desde-la-filarmonica-de-berlin": {
+"no": "2026-12-25",
+"q": "Concierto de fin de año (En directo desde la Filarmónica de Berlín)"
+},
+"cine-clasico-ma-eugenia-guzman-y-javier-lopez-otaola-presentan-los-mejores-anos-de-nuestra-vida": {
+"no": "2026-12-25",
+"q": "CINE CLÁSICO. Mª EUGENIA GUZMÁN Y JAVIER LÓPEZ OTAOLA presentan: «Los mejores años de nuestra vida»"
+},
+"del-rodaje-al-libro-masterclass-con-carla-oset-foto-fija-de-la-bola-negra": {
+"no": "2026-12-25",
+"q": "Del rodaje al libro: masterclass con Carla Oset, foto fija de La bola negra"
+},
+"la-fanciulla-del-west-puccini-met-live-26-27": {
+"no": "2026-12-25",
+"q": "La fanciulla del west (puccini) - met live 26-27"
 }
 }
