@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T11:02",
+ "generado": "2026-12-26T17:01",
  "dias": [
   "2026-12-26",
   "2026-12-27",
@@ -11,94 +11,103 @@
  ],
  "estado": {
   "Zoco": {
-   "ok": true,
-   "sesiones": 76,
-   "segundos": 0.3,
-   "ultimo_ok": "2026-12-26T11:02"
+   "ok": false,
+   "sesiones": 0,
+   "error": "RuntimeError(\"/cartelera/ sin tabla de sesiones (11973 B, title='Un momento…'): ¿bloqueo por IP?\")",
+   "segundos": 0.4,
+   "fallo_desde": "2026-12-26T17:01",
+   "ultimo_ok": "2026-12-26T11:02",
+   "reutilizadas": 66
   },
   "Berlanga": {
+   "ok": false,
+   "sesiones": 0,
+   "error": "0 sesiones",
+   "segundos": 1.1,
+   "fallo_desde": "2026-12-26T17:01",
+   "ultimo_ok": "2026-12-26T11:02",
+   "reutilizadas": 4
+  },
+  "Callao": {
    "ok": true,
-   "sesiones": 4,
-   "segundos": 1.0,
-   "ultimo_ok": "2026-12-26T11:02"
+   "sesiones": 15,
+   "segundos": 1.3,
+   "ultimo_ok": "2026-12-26T17:01"
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 10,
-   "segundos": 1.4,
-   "ultimo_ok": "2026-12-26T11:02"
-  },
-  "Callao": {
-   "ok": true,
-   "sesiones": 16,
    "segundos": 1.5,
-   "ultimo_ok": "2026-12-26T11:02"
-  },
-  "Golem": {
-   "ok": true,
-   "sesiones": 70,
-   "segundos": 2.0,
-   "ultimo_ok": "2026-12-26T11:02"
+   "ultimo_ok": "2026-12-26T17:01"
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 47,
-   "segundos": 2.4,
-   "ultimo_ok": "2026-12-26T11:02"
+   "segundos": 2.1,
+   "ultimo_ok": "2026-12-26T17:01"
   },
   "Renoir": {
    "ok": true,
    "sesiones": 383,
-   "segundos": 3.7,
-   "ultimo_ok": "2026-12-26T11:02"
+   "segundos": 3.0,
+   "ultimo_ok": "2026-12-26T17:01"
+  },
+  "Golem": {
+   "ok": true,
+   "sesiones": 70,
+   "segundos": 3.2,
+   "ultimo_ok": "2026-12-26T17:01"
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 261,
+   "segundos": 4.0,
+   "ultimo_ok": "2026-12-26T17:01"
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 4.1,
-   "ultimo_ok": "2026-12-26T11:02"
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 380,
-   "segundos": 4.7,
-   "ultimo_ok": "2026-12-26T11:02"
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 139,
-   "segundos": 4.8,
-   "ultimo_ok": "2026-12-26T11:02"
+   "segundos": 10.5,
+   "ultimo_ok": "2026-12-26T17:01"
   },
   "Palacio de la Prensa": {
    "ok": true,
-   "sesiones": 20,
-   "segundos": 9.0,
-   "ultimo_ok": "2026-12-26T11:02"
+   "sesiones": 19,
+   "segundos": 11.1,
+   "ultimo_ok": "2026-12-26T17:01"
   },
   "Conde Duque": {
    "ok": true,
-   "sesiones": 78,
-   "segundos": 10.2,
-   "ultimo_ok": "2026-12-26T11:02"
+   "sesiones": 72,
+   "segundos": 14.0,
+   "ultimo_ok": "2026-12-26T17:01"
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 138,
-   "segundos": 25.1,
-   "ultimo_ok": "2026-12-26T11:02"
+   "segundos": 35.5,
+   "ultimo_ok": "2026-12-26T17:01"
+  },
+  "Verdi": {
+   "ok": false,
+   "sesiones": 0,
+   "error": "0 sesiones",
+   "segundos": 61.4,
+   "fallo_desde": "2026-12-26T17:01",
+   "ultimo_ok": "2026-12-26T11:02",
+   "reutilizadas": 124
   },
   "Ocine": {
    "ok": true,
    "sesiones": 652,
-   "segundos": 107.6,
-   "ultimo_ok": "2026-12-26T11:02"
+   "segundos": 108.8,
+   "ultimo_ok": "2026-12-26T17:01"
   },
   "Capitol": {
    "ok": true,
    "sesiones": 26,
-   "segundos": 245.1,
-   "ultimo_ok": "2026-12-26T11:02"
+   "segundos": 246.3,
+   "ultimo_ok": "2026-12-26T17:01"
   },
   "Cinesa": {
    "ok": true,
@@ -106,7 +115,7 @@
    "segundos": 64.5,
    "ultimo_ok": "2026-12-26T09:08",
    "no_ejecutada": true,
-   "reutilizadas": 3211
+   "reutilizadas": 2909
   },
   "Yelmo": {
    "ok": true,
@@ -114,7 +123,7 @@
    "segundos": 20.0,
    "ultimo_ok": "2026-12-26T09:08",
    "no_ejecutada": true,
-   "reutilizadas": 2050
+   "reutilizadas": 1883
   }
  },
  "cines": [
@@ -157,16 +166,6 @@
    "web": "https://www.mk2palaciodehielo.es/es/cartelera",
    "zona": "este",
    "localidad": "Madrid (Hortaleza)"
-  },
-  {
-   "id": "mk2-cine-paz",
-   "nombre": "MK2 Cine Paz",
-   "cadena": "MK2",
-   "lat": 40.430995,
-   "lon": -3.702535,
-   "web": "https://www.cinepazmadrid.es/es/cartelera",
-   "zona": "centro",
-   "localidad": "Madrid (Chamberí)"
   },
   {
    "id": "verdi-madrid",
@@ -752,7 +751,7 @@
   {
    "id": "cartas-de-estado",
    "titulo": "Cartas de estado",
-   "duracion": 127,
+   "duracion": 128,
    "generos": [
     "Drama"
    ]
@@ -812,11 +811,6 @@
    "duracion": 150
   },
   {
-   "id": "concierto-fin-de-ano-directo-desde-la-filarmonica-de-berlin",
-   "titulo": "Concierto Fin de Año - Directo desde la Filarmónica de Berlín",
-   "duracion": 150
-  },
-  {
    "id": "concierto-fin-de-ano-directo-filarmonica-de-berlin-2026",
    "titulo": "Concierto fin de año . Directo . Filarmonica de berlín 2026"
   },
@@ -828,15 +822,6 @@
     "Drama",
     "Fantasía",
     "Misterio"
-   ]
-  },
-  {
-   "id": "la-bola-negra",
-   "titulo": "La bola negra",
-   "duracion": 60,
-   "generos": [
-    "Drama",
-    "Bélica"
    ]
   },
   {
@@ -852,7 +837,7 @@
   {
    "id": "desmadre-en-la-granja",
    "titulo": "Desmadre en la granja",
-   "duracion": 95,
+   "duracion": 96,
    "generos": [
     "Animación",
     "Comedia",
@@ -869,15 +854,6 @@
   {
    "id": "detective-conan-el-caso-especial-no-30",
    "titulo": "Detective Conan el caso especial nº 30"
-  },
-  {
-   "id": "lejos-de-los-arboles",
-   "titulo": "Lejos de los árboles",
-   "duracion": 117,
-   "generos": [
-    "Aventura",
-    "Drama"
-   ]
   },
   {
    "id": "dune-parte-tres",
@@ -910,6 +886,14 @@
   {
    "id": "el-cascanueces-ballet-diferido-sesion-especial-familias-2026",
    "titulo": "El cascanueces. Ballet diferido sesión especial familias 2026"
+  },
+  {
+   "id": "el-director",
+   "titulo": "El director",
+   "duracion": 115,
+   "generos": [
+    "Drama"
+   ]
   },
   {
    "id": "el-gato-con-sombrero",
@@ -969,14 +953,6 @@
    ]
   },
   {
-   "id": "el-director",
-   "titulo": "El director",
-   "duracion": 115,
-   "generos": [
-    "Drama"
-   ]
-  },
-  {
    "id": "fatherland",
    "titulo": "Fatherland",
    "duracion": 82,
@@ -1033,6 +1009,15 @@
     "Aventura",
     "Comedia",
     "Fantasía"
+   ]
+  },
+  {
+   "id": "la-bola-negra",
+   "titulo": "La bola negra",
+   "duracion": 155,
+   "generos": [
+    "Drama",
+    "Bélica"
    ]
   },
   {
@@ -1116,6 +1101,15 @@
    "duracion": 63,
    "generos": [
     "Documental"
+   ]
+  },
+  {
+   "id": "lejos-de-los-arboles",
+   "titulo": "Lejos de los árboles",
+   "duracion": 117,
+   "generos": [
+    "Aventura",
+    "Drama"
    ]
   },
   {
@@ -1208,6 +1202,11 @@
    "duracion": 120
   },
   {
+   "id": "nuevas-miradas-de-cine-asiatico-performing-kaoru-s-funeral",
+   "titulo": "Nuevas miradas de cine asiático: PERFORMING KAORU´S FUNERAL",
+   "duracion": 100
+  },
+  {
    "id": "oca",
    "titulo": "Oca",
    "duracion": 109,
@@ -1272,6 +1271,15 @@
     "Familia",
     "Animación",
     "Comedia"
+   ]
+  },
+  {
+   "id": "river",
+   "titulo": "River",
+   "duracion": 92,
+   "generos": [
+    "Terror",
+    "Suspense"
    ]
   },
   {
@@ -1347,7 +1355,7 @@
   {
    "id": "vengadores-doomsday",
    "titulo": "Vengadores: Doomsday",
-   "duracion": 150,
+   "duracion": 151,
    "generos": [
     "Ciencia ficción",
     "Acción",
@@ -1410,8 +1418,8 @@
    "verificado": "2026-12-07"
   },
   "MK2": {
-   "ok": true,
-   "faltan": [],
+   "ok": null,
+   "error": "la página llegó sin ningún precio (¿bloqueo?)",
    "verificado": "2026-12-17"
   },
   "Callao": {
@@ -1420,8 +1428,8 @@
    "verificado": "2026-12-07"
   },
   "Zoco": {
-   "ok": true,
-   "faltan": [],
+   "ok": null,
+   "error": "la página llegó sin ningún precio (¿bloqueo?)",
    "verificado": "2026-12-17"
   },
   "Conde Duque": {
