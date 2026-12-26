@@ -5215,7 +5215,7 @@
 "url": "https://www.themoviedb.org/movie/48395"
 },
 "volver-a-sonar-la-historia-interminable": {
-"no": "2026-12-23",
+"no": "2026-12-26",
 "q": "Volver a soñar: La historia interminable"
 },
 "dentro-del-laberinto": {
@@ -6450,7 +6450,7 @@
 "url": "https://www.themoviedb.org/movie/258480"
 },
 "detective-conan-el-caso-especial-no-30": {
-"no": "2026-12-23",
+"no": "2026-12-26",
 "q": "Detective Conan el caso especial nº 30"
 },
 "intocable": {
@@ -6479,7 +6479,7 @@
 "url": "https://www.themoviedb.org/movie/77338"
 },
 "musica-en-cine-vida-y-amigos": {
-"no": "2026-12-23",
+"no": "2026-12-26",
 "q": "Música en cine: Vida y Amigos"
 },
 "historia-de-un-vecindario": {
@@ -6507,7 +6507,7 @@
 "url": "https://www.themoviedb.org/movie/74126"
 },
 "la-verbena-de-la-paloma-zarzuela-diferido": {
-"no": "2026-12-23",
+"no": "2026-12-26",
 "q": "La verbena de la paloma. Zarzuela diferido"
 },
 "lost-paradise": {
@@ -6559,7 +6559,7 @@
 "url": "https://www.themoviedb.org/movie/10440"
 },
 "zarzuela-la-verbena-de-la-paloma": {
-"no": "2026-12-23",
+"no": "2026-12-26",
 "q": "Zarzuela La Verbena de la Paloma"
 },
 "nuevas-miradas-de-cine-asiatico-river-s-edge": {
@@ -6693,11 +6693,11 @@
 "url": "https://www.themoviedb.org/movie/149871"
 },
 "hamlet-national-theatre-26-27": {
-"no": "2026-12-23",
+"no": "2026-12-26",
 "q": "Hamlet - National Theatre 26-27"
 },
 "simon-boccanegra-teatro-real-26-27": {
-"no": "2026-12-23",
+"no": "2026-12-26",
 "q": "SIMON BOCCANEGRA - Teatro real 26-27"
 },
 "close": {
@@ -6835,5 +6835,76 @@
 "la-fanciulla-del-west-puccini-met-live-26-27": {
 "no": "2026-12-25",
 "q": "La fanciulla del west (puccini) - met live 26-27"
+},
+"crepusculo-en-tokio": {
+"id": 55192,
+"titulo": "Crepúsculo en Tokio",
+"original": "東京暮色",
+"generos": [
+"Drama"
+],
+"director": [
+"Yasujirō Ozu"
+],
+"reparto": [
+"原節子",
+"有馬稲子",
+"笠智衆",
+"山田五十鈴",
+"高橋貞二",
+"田浦正巳"
+],
+"estreno": "1957-04-30",
+"duracion": 140,
+"nota": 7.7,
+"url": "https://www.themoviedb.org/movie/55192"
+},
+"like-asura": {
+"id": 110852,
+"titulo": "Like Asura",
+"original": "阿修羅のごとく",
+"generos": [
+"Comedia",
+"Drama"
+],
+"director": [
+"Yoshimitsu Morita"
+],
+"reparto": [
+"Shinobu Otake",
+"Hitomi Kuroki",
+"深津絵里",
+"深田恭子",
+"Tatsuya Nakadai",
+"八千草薫"
+],
+"estreno": "2003-11-08",
+"duracion": 135,
+"url": "https://www.themoviedb.org/movie/110852"
+},
+"shin-chan-los-adultos-contraatacan": {
+"id": 37280,
+"titulo": "Shin Chan: Los adultos contraatacan",
+"original": "クレヨンしんちゃん 嵐を呼ぶ モーレツ！オトナ帝国の逆襲",
+"generos": [
+"Animación",
+"Comedia",
+"Aventura"
+],
+"director": [
+"Keiichi Hara"
+],
+"reparto": [
+"Akiko Yajima",
+"Miki Narahashi",
+"Keiji Fujiwara",
+"三田ゆう子",
+"Satomi Koorogi",
+"Masane Tsukayama"
+],
+"estreno": "2001-04-21",
+"duracion": 90,
+"nota": 8.2,
+"url": "https://www.themoviedb.org/movie/37280"
 }
 }
