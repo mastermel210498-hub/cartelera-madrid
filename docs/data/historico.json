@@ -1457,7 +1457,7 @@
 "dune-parte-tres": {
 "primera": "2026-12-15",
 "titulo": "Dune: Parte tres",
-"ultima": "2026-12-31"
+"ultima": "2027-01-01"
 },
 "sucedera-esta-noche": {
 "primera": "2026-12-15",
@@ -2028,7 +2028,7 @@
 "jumanji-mundo-abierto": {
 "primera": "2026-12-25",
 "titulo": "Jumanji: Mundo abierto",
-"ultima": "2026-12-31"
+"ultima": "2027-01-01"
 },
 "ano-cero-el-nacimiento-de-cristo": {
 "primera": "2026-12-25",
@@ -2093,7 +2093,7 @@
 "angry-birds-3-la-pelicula": {
 "primera": "2026-12-26",
 "titulo": "Angry Birds 3: La película",
-"ultima": "2026-12-29"
+"ultima": "2027-01-01"
 },
 "el-cascanueces-ballet-diferido-sesion-especial-familias-2026": {
 "primera": "2026-12-28",
@@ -2199,5 +2199,10 @@
 "primera": "2026-12-31",
 "titulo": "Concierto de fin de año (en directo). La filarmónica de berlín con kirill petrenko",
 "ultima": "2026-12-31"
+},
+"millennium-actress": {
+"primera": "2027-01-01",
+"titulo": "Millennium Actress",
+"ultima": "2027-01-01"
 }
 }
