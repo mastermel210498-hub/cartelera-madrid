@@ -402,7 +402,7 @@
 "fatherland": {
 "primera": "2026-11-25",
 "titulo": "Fatherland",
-"ultima": "2026-12-31"
+"ultima": "2027-01-02"
 },
 "con-la-muerte-en-los-talones": {
 "primera": "2026-11-26",
@@ -413,7 +413,7 @@
 "puedes-verlo-todo": {
 "primera": "2026-11-26",
 "titulo": "Puedes verlo todo",
-"ultima": "2026-12-31"
+"ultima": "2027-01-02"
 },
 "el-maquinista-de-la-general-con-musica-en-directo": {
 "primera": "2026-11-26",
@@ -538,9 +538,8 @@
 },
 "fanny-y-alexander": {
 "primera": "2026-12-01",
-"titulo": "Fanny y alexander",
-"ultima": "2026-12-01",
-"poster": "https://media.pillalas.com/imagenes/266c4cdbaf7248302b3ed1929ee3357a5b2fbc9036245959351c5015.jpg"
+"titulo": "Fanny y Alexander",
+"ultima": "2027-01-02"
 },
 "ballet-el-cascanueces-desde-the-royal-ballet": {
 "primera": "2026-12-01",
@@ -1457,7 +1456,7 @@
 "dune-parte-tres": {
 "primera": "2026-12-15",
 "titulo": "Dune: Parte tres",
-"ultima": "2027-01-01"
+"ultima": "2027-01-02"
 },
 "sucedera-esta-noche": {
 "primera": "2026-12-15",
@@ -1716,7 +1715,7 @@
 "vengadores-doomsday": {
 "primera": "2026-12-17",
 "titulo": "Vengadores: Doomsday",
-"ultima": "2027-01-01"
+"ultima": "2027-01-02"
 },
 "la-noche-mas-larga": {
 "primera": "2026-12-17",
@@ -2028,7 +2027,7 @@
 "jumanji-mundo-abierto": {
 "primera": "2026-12-25",
 "titulo": "Jumanji: Mundo abierto",
-"ultima": "2027-01-01"
+"ultima": "2027-01-02"
 },
 "ano-cero-el-nacimiento-de-cristo": {
 "primera": "2026-12-25",
@@ -2093,7 +2092,7 @@
 "angry-birds-3-la-pelicula": {
 "primera": "2026-12-26",
 "titulo": "Angry Birds 3: La película",
-"ultima": "2027-01-01"
+"ultima": "2027-01-02"
 },
 "el-cascanueces-ballet-diferido-sesion-especial-familias-2026": {
 "primera": "2026-12-28",
@@ -2204,5 +2203,20 @@
 "primera": "2027-01-01",
 "titulo": "Millennium Actress",
 "ultima": "2027-01-01"
+},
+"volver-a-sonar-big-fish": {
+"primera": "2027-01-02",
+"titulo": "Volver a soñar: Big fish",
+"ultima": "2027-01-02"
+},
+"los-muppets": {
+"primera": "2027-01-02",
+"titulo": "Los Muppets",
+"ultima": "2027-01-02"
+},
+"cobarde": {
+"primera": "2027-01-02",
+"titulo": "Cobarde",
+"ultima": "2027-01-02"
 }
 }

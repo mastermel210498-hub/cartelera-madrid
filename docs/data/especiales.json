@@ -1453,5 +1453,23 @@
 "Concierto",
 "Sesión especial"
 ]
+},
+{
+"t": "2027-01-02T18:00",
+"c": "cineteca-madrid",
+"p": "los-muppets",
+"n": "Los Muppets",
+"e": [
+"Cineteca en familia"
+]
+},
+{
+"t": "2027-01-02T20:00",
+"c": "cineteca-madrid",
+"p": "fanny-y-alexander",
+"n": "Fanny y Alexander",
+"e": [
+"Siempre clásicos"
+]
 }
 ]
