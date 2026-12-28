@@ -1471,5 +1471,32 @@
 "e": [
 "Siempre clásicos"
 ]
+},
+{
+"t": "2027-01-03T12:00",
+"c": "embajadores",
+"p": "cuando-harry-encontro-a-sally",
+"n": "Cuando Harry encontró a Sally",
+"e": [
+"Clásicos"
+]
+},
+{
+"t": "2027-01-03T18:00",
+"c": "cineteca-madrid",
+"p": "el-tour-de-los-muppets",
+"n": "El tour de los Muppets",
+"e": [
+"Cineteca en familia"
+]
+},
+{
+"t": "2027-01-03T20:00",
+"c": "cineteca-madrid",
+"p": "la-voz-de-la-luna",
+"n": "La voz de la luna",
+"e": [
+"Siempre clásicos"
+]
 }
 ]

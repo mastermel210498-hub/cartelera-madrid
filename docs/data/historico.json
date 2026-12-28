@@ -263,7 +263,7 @@
 "club-kid": {
 "primera": "2026-11-18",
 "titulo": "Club Kid",
-"ultima": "2026-12-31"
+"ultima": "2027-01-03"
 },
 "el-extranjero": {
 "primera": "2026-11-19",
@@ -688,8 +688,7 @@
 "teatro-infantil-la-mansion-encantada-de-conocerte": {
 "primera": "2026-12-06",
 "titulo": "TEATRO INFANTIL: La mansión encantada.... de conocerte",
-"ultima": "2026-12-06",
-"poster": "https://www.mk2palaciodehielo.es/data/fotos/jpg00456.jpg"
+"ultima": "2027-01-03"
 },
 "fargo": {
 "primera": "2026-12-10",
@@ -1456,12 +1455,12 @@
 "dune-parte-tres": {
 "primera": "2026-12-15",
 "titulo": "Dune: Parte tres",
-"ultima": "2027-01-02"
+"ultima": "2027-01-03"
 },
 "sucedera-esta-noche": {
 "primera": "2026-12-15",
 "titulo": "Sucederá esta noche",
-"ultima": "2026-12-31"
+"ultima": "2027-01-03"
 },
 "que-bello-es-vivir": {
 "primera": "2026-12-15",
@@ -1715,7 +1714,7 @@
 "vengadores-doomsday": {
 "primera": "2026-12-17",
 "titulo": "Vengadores: Doomsday",
-"ultima": "2027-01-02"
+"ultima": "2027-01-03"
 },
 "la-noche-mas-larga": {
 "primera": "2026-12-17",
@@ -2027,7 +2026,7 @@
 "jumanji-mundo-abierto": {
 "primera": "2026-12-25",
 "titulo": "Jumanji: Mundo abierto",
-"ultima": "2027-01-02"
+"ultima": "2027-01-03"
 },
 "ano-cero-el-nacimiento-de-cristo": {
 "primera": "2026-12-25",
@@ -2091,8 +2090,8 @@
 },
 "angry-birds-3-la-pelicula": {
 "primera": "2026-12-26",
-"titulo": "Angry Birds 3: La película",
-"ultima": "2027-01-02"
+"titulo": "Angry birds 3: La película",
+"ultima": "2027-01-03"
 },
 "el-cascanueces-ballet-diferido-sesion-especial-familias-2026": {
 "primera": "2026-12-28",
@@ -2217,6 +2216,21 @@
 "cobarde": {
 "primera": "2027-01-02",
 "titulo": "Cobarde",
-"ultima": "2027-01-02"
+"ultima": "2027-01-03"
+},
+"cuando-harry-encontro-a-sally": {
+"primera": "2027-01-03",
+"titulo": "Cuando Harry encontró a Sally",
+"ultima": "2027-01-03"
+},
+"el-tour-de-los-muppets": {
+"primera": "2027-01-03",
+"titulo": "El tour de los Muppets",
+"ultima": "2027-01-03"
+},
+"la-voz-de-la-luna": {
+"primera": "2027-01-03",
+"titulo": "La voz de la luna",
+"ultima": "2027-01-03"
 }
 }
