@@ -6985,5 +6985,31 @@
 "duracion": 92,
 "nota": 7.1,
 "url": "https://www.themoviedb.org/movie/76406"
+},
+"perfectos-conocidos": {
+"id": 1548560,
+"titulo": "Perfectos conocidos",
+"original": "Perfectos conocidos",
+"generos": [
+"Comedia"
+],
+"director": [
+"Javier Fesser"
+],
+"reparto": [
+"Juana Acosta",
+"Ernesto Alterio",
+"Elena Irureta",
+"Miguel Rellán",
+"Manuel Morón",
+"Jorge Usón"
+],
+"estreno": "2027-01-01",
+"duracion": 112,
+"url": "https://www.themoviedb.org/movie/1548560"
+},
+"un-millon-de-gracias": {
+"no": "2026-12-28",
+"q": "Un millón de gracias"
 }
 }

@@ -5,12 +5,12 @@
 "la-bola-negra": {
 "primera": "2026-11-16",
 "titulo": "La bola negra",
-"ultima": "2026-12-31"
+"ultima": "2027-01-03"
 },
 "ruega-por-nosotras": {
 "primera": "2026-11-16",
 "titulo": "Ruega por nosotras",
-"ultima": "2026-12-31"
+"ultima": "2027-01-03"
 },
 "washington-el-origen-de-un-lider": {
 "primera": "2026-11-16",
@@ -21,7 +21,7 @@
 "wild-horse-nine": {
 "primera": "2026-11-16",
 "titulo": "Wild horse nine",
-"ultima": "2026-12-31"
+"ultima": "2027-01-03"
 },
 "el-gato-con-sombrero": {
 "primera": "2026-11-16",
@@ -69,7 +69,7 @@
 "wildwood": {
 "primera": "2026-11-16",
 "titulo": "Wildwood: El Bosque Salvaje",
-"ultima": "2026-12-31"
+"ultima": "2027-01-03"
 },
 "como-robar-un-banco": {
 "primera": "2026-11-16",
@@ -234,7 +234,7 @@
 "el-mal-padre": {
 "primera": "2026-11-17",
 "titulo": "El mal padre",
-"ultima": "2026-12-31"
+"ultima": "2027-01-03"
 },
 "dersu-uzala-el-cazador": {
 "primera": "2026-11-17",
@@ -286,7 +286,7 @@
 "los-juegos-del-hambre-amanecer-en-la-cosecha": {
 "primera": "2026-11-20",
 "titulo": "Los juegos del hambre: Amanecer en la cosecha",
-"ultima": "2026-12-31"
+"ultima": "2027-01-03"
 },
 "cecilia-una-luz-de-manana": {
 "primera": "2026-11-20",
@@ -297,7 +297,7 @@
 "el-director": {
 "primera": "2026-11-20",
 "titulo": "El director",
-"ultima": "2026-12-31"
+"ultima": "2027-01-03"
 },
 "diversion-navidena-con-peppa-la-experiencia-en-cines": {
 "primera": "2026-11-21",
@@ -402,7 +402,7 @@
 "fatherland": {
 "primera": "2026-11-25",
 "titulo": "Fatherland",
-"ultima": "2027-01-02"
+"ultima": "2027-01-03"
 },
 "con-la-muerte-en-los-talones": {
 "primera": "2026-11-26",
@@ -413,7 +413,7 @@
 "puedes-verlo-todo": {
 "primera": "2026-11-26",
 "titulo": "Puedes verlo todo",
-"ultima": "2027-01-02"
+"ultima": "2027-01-03"
 },
 "el-maquinista-de-la-general-con-musica-en-directo": {
 "primera": "2026-11-26",
@@ -1587,8 +1587,8 @@
 },
 "ink-el-escandalo-es-noticia": {
 "primera": "2026-12-16",
-"titulo": "Ink. El escándalo es noticia",
-"ultima": "2026-12-22"
+"titulo": "Ink el escándalo es noticia",
+"ultima": "2027-01-03"
 },
 "memorias-del-subdesarrollo": {
 "primera": "2026-12-16",
@@ -1881,7 +1881,7 @@
 "talento-para-matar": {
 "primera": "2026-12-17",
 "titulo": "Talento para matar",
-"ultima": "2026-12-31"
+"ultima": "2027-01-03"
 },
 "cortos-tai-1": {
 "primera": "2026-12-21",
@@ -2031,7 +2031,7 @@
 "ano-cero-el-nacimiento-de-cristo": {
 "primera": "2026-12-25",
 "titulo": "Año cero: El nacimiento de Cristo",
-"ultima": "2026-12-31"
+"ultima": "2027-01-03"
 },
 "volver-a-sonar-la-historia-interminable": {
 "primera": "2026-12-26",
@@ -2214,7 +2214,7 @@
 "ultima": "2027-01-02"
 },
 "cobarde": {
-"primera": "2027-01-02",
+"primera": "2027-01-01",
 "titulo": "Cobarde",
 "ultima": "2027-01-03"
 },
@@ -2231,6 +2231,11 @@
 "la-voz-de-la-luna": {
 "primera": "2027-01-03",
 "titulo": "La voz de la luna",
+"ultima": "2027-01-03"
+},
+"perfectos-conocidos": {
+"primera": "2027-01-01",
+"titulo": "Perfectos conocidos",
 "ultima": "2027-01-03"
 }
 }
