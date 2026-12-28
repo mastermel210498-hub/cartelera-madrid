@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T19:37",
+ "generado": "2026-12-28T21:28",
  "dias": [
   "2026-12-28",
   "2026-12-29",
@@ -13,92 +13,92 @@
   "Zoco": {
    "ok": true,
    "sesiones": 82,
-   "segundos": 0.8,
-   "ultimo_ok": "2026-12-28T19:37"
+   "segundos": 0.6,
+   "ultimo_ok": "2026-12-28T21:28"
+  },
+  "Filmoteca Española": {
+   "ok": true,
+   "sesiones": 5,
+   "segundos": 1.2,
+   "ultimo_ok": "2026-12-28T21:28"
   },
   "Callao": {
    "ok": true,
    "sesiones": 8,
    "segundos": 1.3,
-   "ultimo_ok": "2026-12-28T19:37"
-  },
-  "Filmoteca Española": {
-   "ok": true,
-   "sesiones": 5,
-   "segundos": 1.4,
-   "ultimo_ok": "2026-12-28T19:37"
+   "ultimo_ok": "2026-12-28T21:28"
   },
   "Berlanga": {
    "ok": true,
    "sesiones": 10,
-   "segundos": 1.7,
-   "ultimo_ok": "2026-12-28T19:37"
+   "segundos": 1.5,
+   "ultimo_ok": "2026-12-28T21:28"
+  },
+  "Golem": {
+   "ok": true,
+   "sesiones": 80,
+   "segundos": 2.2,
+   "ultimo_ok": "2026-12-28T21:28"
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 44,
-   "segundos": 2.6,
-   "ultimo_ok": "2026-12-28T19:37"
-  },
-  "Golem": {
-   "ok": true,
-   "sesiones": 42,
-   "segundos": 2.8,
-   "ultimo_ok": "2026-12-28T19:37"
+   "segundos": 2.3,
+   "ultimo_ok": "2026-12-28T21:28"
   },
   "Renoir": {
    "ok": true,
    "sesiones": 399,
-   "segundos": 4.2,
-   "ultimo_ok": "2026-12-28T19:37"
+   "segundos": 3.7,
+   "ultimo_ok": "2026-12-28T21:28"
   },
-  "MK2": {
+  "Verdi": {
    "ok": true,
-   "sesiones": 209,
-   "segundos": 5.5,
-   "ultimo_ok": "2026-12-28T19:37"
+   "sesiones": 76,
+   "segundos": 3.9,
+   "ultimo_ok": "2026-12-28T21:28"
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 12,
-   "segundos": 5.6,
-   "ultimo_ok": "2026-12-28T19:37"
+   "segundos": 5.2,
+   "ultimo_ok": "2026-12-28T21:28"
   },
-  "Verdi": {
+  "MK2": {
    "ok": true,
-   "sesiones": 81,
-   "segundos": 6.7,
-   "ultimo_ok": "2026-12-28T19:37"
+   "sesiones": 209,
+   "segundos": 7.4,
+   "ultimo_ok": "2026-12-28T21:28"
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 11,
-   "segundos": 13.5,
-   "ultimo_ok": "2026-12-28T19:37"
+   "segundos": 11.0,
+   "ultimo_ok": "2026-12-28T21:28"
   },
   "Conde Duque": {
    "ok": true,
-   "sesiones": 70,
-   "segundos": 14.8,
-   "ultimo_ok": "2026-12-28T19:37"
+   "sesiones": 67,
+   "segundos": 13.8,
+   "ultimo_ok": "2026-12-28T21:28"
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 83,
-   "segundos": 32.0,
-   "ultimo_ok": "2026-12-28T19:37"
+   "segundos": 28.7,
+   "ultimo_ok": "2026-12-28T21:28"
   },
   "Ocine": {
    "ok": true,
    "sesiones": 448,
-   "segundos": 99.9,
-   "ultimo_ok": "2026-12-28T19:37"
+   "segundos": 98.3,
+   "ultimo_ok": "2026-12-28T21:28"
   },
   "Capitol": {
    "ok": true,
-   "sesiones": 52,
-   "segundos": 246.9,
-   "ultimo_ok": "2026-12-28T19:37"
+   "sesiones": 50,
+   "segundos": 246.4,
+   "ultimo_ok": "2026-12-28T21:28"
   },
   "Cinesa": {
    "ok": true,
@@ -106,7 +106,7 @@
    "segundos": 62.7,
    "ultimo_ok": "2026-12-28T17:08",
    "no_ejecutada": true,
-   "reutilizadas": 1774
+   "reutilizadas": 1669
   },
   "Yelmo": {
    "ok": true,
@@ -114,7 +114,7 @@
    "segundos": 19.0,
    "ultimo_ok": "2026-12-28T17:08",
    "no_ejecutada": true,
-   "reutilizadas": 1302
+   "reutilizadas": 1236
   }
  },
  "cines": [
@@ -991,7 +991,7 @@
   {
    "id": "hechizo-bienvenidos-a-hexe",
    "titulo": "Hechizo: Bienvenidos a Hexe",
-   "duracion": 103,
+   "duracion": 109,
    "generos": [
     "Animación",
     "Aventura",

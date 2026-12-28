@@ -7011,5 +7011,26 @@
 "un-millon-de-gracias": {
 "no": "2026-12-28",
 "q": "Un millón de gracias"
+},
+"vaya-tropa": {
+"id": 1783068,
+"titulo": "Vaya tropa",
+"original": "Vaya tropa",
+"generos": [
+"Comedia"
+],
+"director": [
+"Curro Velázquez"
+],
+"reparto": [
+"Leo Harlem",
+"El Langui",
+"Alexandra Jiménez",
+"Carlos Santos",
+"María Adánez",
+"Luna Fulgencio"
+],
+"estreno": "2027-01-01",
+"url": "https://www.themoviedb.org/movie/1783068"
 }
 }
