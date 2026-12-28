@@ -97,6 +97,13 @@ def goatcounter_tag(c: dict) -> str:
             f'src="https://gc.zgo.at/count.js"></script>')
 
 
+VOSE_MIN_PASES, VOSE_MIN_CINES = 8, 2  # para tener página propia «<peli> en VOSE»
+
+
+def es_vo(s: dict) -> bool:
+    return s.get("v") in ("VOSE", "VO")
+
+
 def fecha_larga(iso: str) -> str:
     d = date.fromisoformat(iso)
     return f"{DIAS[d.weekday()]} {d.day} de {MESES[d.month]}"
@@ -647,6 +654,41 @@ def desc_cine(nombre: str, loc: str, npel: int, precios: list[float], aprox: flo
     return (cab + cola)[: maximo - 1].rsplit(" ", 1)[0] + "…"
 
 
+def pagina_vose_peli(c: dict, docs: Path, pid: str, p: dict, porDia: dict, dias: list[str], cines: dict,
+                     poster: str, nvose: int, cines_vo: set[str]) -> str:
+    """/pelicula/<id>/vose/: solo las sesiones en versión original (búsquedas «<peli> vose madrid»)."""
+    ruta = f"pelicula/{pid}/vose/"
+    vo = {d: {cid: [x for x in ss if es_vo(x)] for cid, ss in porDia[d].items()} for d in dias if d in porDia}
+    vo = {d: {cid: ss for cid, ss in por_c.items() if ss} for d, por_c in vo.items()}
+    vo = {d: por_c for d, por_c in vo.items() if por_c}
+    desde = min((x["pr"] for por_c in vo.values() for ss in por_c.values() for x in ss
+                 if x.get("pr") is not None and not x.get("pa")), default=None)
+    n = len(cines_vo)
+    titulo = f"{p['titulo']} en VOSE en Madrid: horarios en versión original ({n} cines)"
+    desc = (f"Dónde ver {p['titulo']} en versión original subtitulada en Madrid: {nvose} pases en VOSE esta semana "
+            f"en {n} cines" + (f", desde {precio_txt(desde)}" if desde is not None else "") + ". Horarios y entradas.")
+    bloques = "".join(seccion_dia(d, plantilla("fila_cine.html").render(
+        filas=[(cid, cines[cid], ss) for cid, ss in sorted(por_c.items(), key=lambda kv: cines[kv[0]]["nombre"])],
+        pases=lambda ss: Markup(pases_html(ss)))) for d, por_c in vo.items())
+    nav, bc = migas(c, [("Películas", ""), (p["titulo"], f"pelicula/{pid}/"), ("VOSE", ruta)], "../../../")
+    cines_txt = ", ".join(sorted(cines[cid]["nombre"] for cid in cines_vo)[:6])
+    cuerpo = (f'{nav}<article class="card ficha">{poster.replace("../../", "../../../")}<div>'
+              f'<h2>{e(p["titulo"])}<span class="sub"><span class="vh">: </span>en VOSE en Madrid</span></h2>'
+              f'<p class="meta">{nvose} sesiones en versión original · {n} cines</p>'
+              f'{dias_nav(list(vo))}'
+              f'<p>Dónde ver <strong>{e(p["titulo"])}</strong> en <strong>versión original subtitulada</strong> en '
+              f'Madrid esta semana: {nvose} pases en {n} cines ({e(cines_txt)}{"…" if n > 6 else ""}). Pulsa una '
+              f'hora para comprar la entrada en la web del cine.</p>{bloques}'
+              f'<p class="volver"><a href="../">Todas las sesiones de {e(p["titulo"])}, también dobladas</a> · '
+              f'<a href="../../../vose/">Todo el cine en VOSE de Madrid</a></p></div></article>')
+    out = docs / ruta
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "index.html").write_text(
+        pagina(c, titulo, desc, cuerpo, ruta, [bc], raiz="../../../",
+               imagen=f"https://{c['dominio']}/compartir/{pid}.png"), "utf-8")
+    return ruta
+
+
 # --------------------------------------------------------------------------- generar
 def generar(docs: Path) -> dict:
     c = cfg()
@@ -742,8 +784,12 @@ def generar(docs: Path) -> dict:
                     f'<p class="fuente">Datos de la ficha: <a href="{e(t.get("url", ""))}" rel="noopener" target="_blank">{"Wikidata" if t.get("fuente") == "wikidata" else "TMDB"}</a></p>')
             if not meta_txt.startswith(str(t.get("duracion", "x"))) and t.get("duracion") and not p.get("duracion"):
                 meta_txt = f"{t['duracion']} min · " + meta_txt
+        cines_vo = {cid for d in porDia.values() for cid, ss in d.items() if any(es_vo(x) for x in ss)}
+        con_vose = not floja and nvose >= VOSE_MIN_PASES and len(cines_vo) >= VOSE_MIN_CINES
+        enlace_vose = (f'<p class="enlace-vose"><a href="vose/">Ver solo las {nvose} sesiones en VOSE '
+                       f'(versión original subtitulada) →</a></p>' if con_vose else "")
         cuerpo = plantilla("ficha_pelicula.html").render(
-            nav=Markup(nav), poster=Markup(poster), p=p, meta_txt=meta_txt,
+            nav=Markup(nav), poster=Markup(poster), p=p, meta_txt=meta_txt, enlace_vose=Markup(enlace_vose),
             dias_nav=Markup(dias_nav([d for d in dias if d in porDia])), info=Markup(info),
             resumen=Markup(resumen_peli(pid, porDia, cines, pelis, tmdb, por_peli)),
             dias=bloques, seccion=lambda d, filas: Markup(seccion_dia(d, filas)))
@@ -778,6 +824,8 @@ def generar(docs: Path) -> dict:
             noindex.add(f"pelicula/{pid}/")
         else:
             urls.append(f"pelicula/{pid}/")
+        if con_vose:
+            urls.append(pagina_vose_peli(c, docs, pid, p, porDia, dias, cines, poster, nvose, cines_vo))
 
     # Películas que ya no están en cartelera: la URL sigue viva 60 días (no perder posicionamiento)
     alias = cargar_alias(data)
@@ -1048,6 +1096,8 @@ por día.</p>
         f"pase, cuánto cuesta la entrada esos días y {p_nav or 'las'} películas navideñas en cartelera.",
         f"""<h2>Cine en Navidad y Reyes en Madrid</h2>
 {guia("navidad")}
+<p>Horarios de los festivos de enero: <a href="../festivos/ano-nuevo/">¿abren los cines el 1 de enero?</a> y
+<a href="../festivos/reyes/">¿abren los cines el 6 de enero?</a></p>
 {navidad_html or "<p>Esta semana no hay películas navideñas en cartelera.</p>"}""",
         True,
     )
@@ -1073,6 +1123,23 @@ agrupados por zona. Entra en cada uno para ver su cartelera, precios y cines cer
             pagina(c, titulo, desc, f'<article class="card ficha"><div>{cuerpo}</div></article>',
                    f"{ruta}/", raiz="../", anuncios=con_ads), "utf-8")
         urls.append(f"{ruta}/")
+
+    # ---- una página por festivo («¿abren los cines el 6 de enero?»): URL fija, datos de la próxima vez
+    from . import festivos_paginas as fp
+    prox_fest = fp.proximos(date.fromisoformat(hoy))
+    otros_fest = [(s, n, prox_fest[s][1]) for s, n in fp.slugs() if s in prox_fest]
+    otros_fest.sort(key=lambda x: x[2][0])
+    for slug, nombre in fp.slugs():
+        titulo, desc, cuerpo, indexar = fp.pagina_festivo(slug, nombre, prox_fest.get(slug), por_peli, pelis,
+                                                          cines, otros_fest)
+        nav, bc = migas(c, [("Festivos", "festivos/"), (nombre[0].upper() + nombre[1:], f"festivos/{slug}/")],
+                        "../../")
+        out = docs / "festivos" / slug
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "index.html").write_text(
+            pagina(c, titulo, desc, f'{nav}<article class="card ficha"><div>{cuerpo}</div></article>',
+                   f"festivos/{slug}/", [bc], anuncios=indexar, indexar=indexar), "utf-8")
+        (urls.append if indexar else noindex.add)(f"festivos/{slug}/")
 
     # ---- portada prerenderizada: lo que ve Google (y quien no tenga JS) antes de que pinte la app
     hoy_d = dias[0] if dias else None

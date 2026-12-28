@@ -18,6 +18,7 @@ import http.server
 import json
 import sys
 import threading
+from datetime import date
 from pathlib import Path
 
 ANCHOS = {"móvil": 390, "escritorio": 1280}
@@ -44,6 +45,15 @@ def paginas(docs: Path) -> list[str]:
         rutas.append(f"/pelicula/{max(cuenta_p, key=cuenta_p.get)}/")
     if cuenta_c:
         rutas.append(f"/cine/{max(cuenta_c, key=cuenta_c.get)}/")
+    vose = sorted(docs.glob("pelicula/*/vose/index.html"))
+    if vose:
+        rutas.append("/" + vose[0].parent.relative_to(docs).as_posix() + "/")
+    # el festivo más cercano (la página con tabla de cines, si ya hay horarios)
+    from .festivos_paginas import proximos, slugs
+    con_pagina = {s for s, _ in slugs()}
+    prox = sorted((v[1][0], k) for k, v in proximos(date.today()).items() if k in con_pagina)
+    if prox:
+        rutas.append(f"/festivos/{prox[0][1]}/")
     guias = sorted(p.name for p in (docs / "guia").glob("20*") if p.is_dir())
     if guias:
         rutas.append(f"/guia/{guias[-1]}/")

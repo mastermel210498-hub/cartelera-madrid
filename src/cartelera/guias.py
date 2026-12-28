@@ -238,7 +238,12 @@ def proximos_festivos(desde: str, dias_cartelera: list[str], n: int = 10, raiz: 
         ambito = "Solo Madrid capital" if d in capital else "Toda la Comunidad"
         horarios = (f'<a href="{raiz}#dia={iso}">ver la cartelera de ese día</a>' if iso in dias_cartelera
                     else "aún no publicados")
-        tr.append(f"<tr><td>{DIAS_SING[d.weekday()]} {d.day} de {meses[d.month - 1]} de {d.year}</td>"
+        from .festivos_paginas import identificar, ruta
+        idf = identificar(d)
+        txt = f"{DIAS_SING[d.weekday()]} {d.day} de {meses[d.month - 1]} de {d.year}"
+        if idf:
+            txt = f'<a href="{raiz}{ruta(idf[0])}">{txt}</a><br><small>{idf[1][0].upper() + idf[1][1:]}</small>'
+        tr.append(f"<tr><td>{txt}</td>"
                   f"<td>{ambito}</td><td>{horarios}</td></tr>")
     return ('<table class="datos-semana"><caption>Próximos festivos en Madrid</caption>'
             '<thead><tr><th>Día</th><th>Ámbito</th><th>Horarios</th></tr></thead>'
