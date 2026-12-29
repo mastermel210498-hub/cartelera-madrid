@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T18:40",
+ "generado": "2026-12-29T22:56",
  "dias": [
   "2026-12-29",
   "2026-12-30",
@@ -13,101 +13,95 @@
   "Zoco": {
    "ok": false,
    "sesiones": 0,
-   "error": "RuntimeError(\"/cartelera/ sin tabla de sesiones (12043 B, title='Un momento…'): ¿bloqueo por IP?\")",
+   "error": "RuntimeError(\"/cartelera/ sin tabla de sesiones (12048 B, title='Un momento…'): ¿bloqueo por IP?\")",
    "segundos": 0.1,
    "fallo_desde": "2026-12-29T18:40",
    "ultimo_ok": "2026-12-29T17:08",
-   "reutilizadas": 36
-  },
-  "Berlanga": {
-   "ok": false,
-   "sesiones": 0,
-   "error": "0 sesiones",
-   "segundos": 0.8,
-   "fallo_desde": "2026-12-29T18:40",
-   "ultimo_ok": "2026-12-29T17:08",
-   "reutilizadas": 3
+   "reutilizadas": 32
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 5,
-   "segundos": 0.9,
-   "ultimo_ok": "2026-12-29T18:40"
+   "segundos": 1.0,
+   "ultimo_ok": "2026-12-29T22:56"
   },
   "Callao": {
    "ok": true,
-   "sesiones": 6,
-   "segundos": 1.1,
-   "ultimo_ok": "2026-12-29T18:40"
+   "sesiones": 4,
+   "segundos": 1.0,
+   "ultimo_ok": "2026-12-29T22:56"
+  },
+  "Berlanga": {
+   "ok": true,
+   "sesiones": 10,
+   "segundos": 1.3,
+   "ultimo_ok": "2026-12-29T22:56"
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 46,
-   "segundos": 1.4,
-   "ultimo_ok": "2026-12-29T18:40"
+   "segundos": 1.6,
+   "ultimo_ok": "2026-12-29T22:56"
   },
   "Golem": {
    "ok": true,
    "sesiones": 80,
-   "segundos": 2.0,
-   "ultimo_ok": "2026-12-29T18:40"
+   "segundos": 2.4,
+   "ultimo_ok": "2026-12-29T22:56"
+  },
+  "Verdi": {
+   "ok": true,
+   "sesiones": 202,
+   "segundos": 2.7,
+   "ultimo_ok": "2026-12-29T22:56"
   },
   "MK2": {
    "ok": true,
-   "sesiones": 492,
-   "segundos": 2.7,
-   "ultimo_ok": "2026-12-29T18:40"
+   "sesiones": 471,
+   "segundos": 2.9,
+   "ultimo_ok": "2026-12-29T22:56"
   },
   "Renoir": {
    "ok": true,
    "sesiones": 445,
-   "segundos": 3.4,
-   "ultimo_ok": "2026-12-29T18:40"
+   "segundos": 3.3,
+   "ultimo_ok": "2026-12-29T22:56"
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 12,
-   "segundos": 4.9,
-   "ultimo_ok": "2026-12-29T18:40"
+   "segundos": 4.0,
+   "ultimo_ok": "2026-12-29T22:56"
   },
   "Conde Duque": {
    "ok": true,
-   "sesiones": 51,
-   "segundos": 8.5,
-   "ultimo_ok": "2026-12-29T18:40"
+   "sesiones": 36,
+   "segundos": 8.1,
+   "ultimo_ok": "2026-12-29T22:56"
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 51,
    "segundos": 9.3,
-   "ultimo_ok": "2026-12-29T18:40"
+   "ultimo_ok": "2026-12-29T22:56"
   },
   "Embajadores": {
    "ok": true,
-   "sesiones": 155,
-   "segundos": 25.4,
-   "ultimo_ok": "2026-12-29T18:40"
-  },
-  "Verdi": {
-   "ok": false,
-   "sesiones": 0,
-   "error": "0 sesiones",
-   "segundos": 60.9,
-   "fallo_desde": "2026-12-29T18:40",
-   "ultimo_ok": "2026-12-29T17:08",
-   "reutilizadas": 134
+   "sesiones": 153,
+   "segundos": 25.1,
+   "ultimo_ok": "2026-12-29T22:56"
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 959,
-   "segundos": 139.4,
-   "ultimo_ok": "2026-12-29T18:40"
+   "sesiones": 958,
+   "segundos": 138.7,
+   "ultimo_ok": "2026-12-29T22:56"
   },
   "Capitol": {
    "ok": true,
-   "sesiones": 29,
+   "sesiones": 27,
    "segundos": 244.0,
-   "ultimo_ok": "2026-12-29T18:40"
+   "ultimo_ok": "2026-12-29T22:56"
   },
   "Yelmo": {
    "ok": true,
@@ -115,7 +109,7 @@
    "segundos": 19.0,
    "ultimo_ok": "2026-12-29T17:08",
    "no_ejecutada": true,
-   "reutilizadas": 1784
+   "reutilizadas": 1625
   },
   "Cinesa": {
    "ok": true,
@@ -123,7 +117,7 @@
    "segundos": 62.4,
    "ultimo_ok": "2026-12-29T17:08",
    "no_ejecutada": true,
-   "reutilizadas": 1351
+   "reutilizadas": 1107
   }
  },
  "cines": [
@@ -696,6 +690,14 @@
    ]
   },
   {
+   "id": "bailar-la-muerte",
+   "titulo": "Bailar la muerte",
+   "duracion": 80,
+   "generos": [
+    "Documental"
+   ]
+  },
+  {
    "id": "bajo-los-techos-de-paris",
    "titulo": "Bajo los techos de París",
    "duracion": 92,
@@ -725,7 +727,7 @@
   {
    "id": "cartas-de-estado",
    "titulo": "Cartas de estado",
-   "duracion": 128,
+   "duracion": 127,
    "generos": [
     "Drama"
    ]
@@ -816,7 +818,7 @@
   {
    "id": "desmadre-en-la-granja",
    "titulo": "Desmadre en la granja",
-   "duracion": 96,
+   "duracion": 95,
    "generos": [
     "Animación",
     "Comedia",
@@ -1144,16 +1146,6 @@
    ]
   },
   {
-   "id": "musica-en-cine-vida-y-amigos",
-   "titulo": "Música en cine: Vida y Amigos",
-   "duracion": 120
-  },
-  {
-   "id": "nuevas-miradas-de-cine-asiatico-performing-kaoru-s-funeral",
-   "titulo": "Nuevas miradas de cine asiático: PERFORMING KAORU´S FUNERAL",
-   "duracion": 100
-  },
-  {
    "id": "occidente-y-sabotaje",
    "titulo": "Occidente y sabotaje",
    "duracion": 110,
@@ -1173,7 +1165,7 @@
   {
    "id": "primavera",
    "titulo": "Primavera",
-   "duracion": 111,
+   "duracion": 110,
    "generos": [
     "Historia",
     "Drama",
@@ -1198,15 +1190,6 @@
     "Familia",
     "Animación",
     "Comedia"
-   ]
-  },
-  {
-   "id": "river",
-   "titulo": "River",
-   "duracion": 92,
-   "generos": [
-    "Terror",
-    "Suspense"
    ]
   },
   {
@@ -1268,11 +1251,6 @@
    "id": "teatro-infantil-la-mansion-encantada-de-conocerte",
    "titulo": "TEATRO INFANTIL: La mansión encantada.... de conocerte",
    "duracion": 60
-  },
-  {
-   "id": "un-millon-de-gracias",
-   "titulo": "Un millón de gracias",
-   "duracion": 87
   },
   {
    "id": "vengadores-doomsday",
