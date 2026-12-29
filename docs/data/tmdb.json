@@ -6450,7 +6450,7 @@
 "url": "https://www.themoviedb.org/movie/258480"
 },
 "detective-conan-el-caso-especial-no-30": {
-"no": "2026-12-26",
+"no": "2026-12-29",
 "q": "Detective Conan el caso especial nº 30"
 },
 "intocable": {
@@ -6479,7 +6479,7 @@
 "url": "https://www.themoviedb.org/movie/77338"
 },
 "musica-en-cine-vida-y-amigos": {
-"no": "2026-12-26",
+"no": "2026-12-29",
 "q": "Música en cine: Vida y Amigos"
 },
 "historia-de-un-vecindario": {
@@ -6507,7 +6507,7 @@
 "url": "https://www.themoviedb.org/movie/74126"
 },
 "la-verbena-de-la-paloma-zarzuela-diferido": {
-"no": "2026-12-26",
+"no": "2026-12-29",
 "q": "La verbena de la paloma. Zarzuela diferido"
 },
 "lost-paradise": {
@@ -6559,7 +6559,7 @@
 "url": "https://www.themoviedb.org/movie/10440"
 },
 "zarzuela-la-verbena-de-la-paloma": {
-"no": "2026-12-26",
+"no": "2026-12-29",
 "q": "Zarzuela La Verbena de la Paloma"
 },
 "nuevas-miradas-de-cine-asiatico-river-s-edge": {
@@ -6693,11 +6693,11 @@
 "url": "https://www.themoviedb.org/movie/149871"
 },
 "hamlet-national-theatre-26-27": {
-"no": "2026-12-26",
+"no": "2026-12-29",
 "q": "Hamlet - National Theatre 26-27"
 },
 "simon-boccanegra-teatro-real-26-27": {
-"no": "2026-12-26",
+"no": "2026-12-29",
 "q": "SIMON BOCCANEGRA - Teatro real 26-27"
 },
 "close": {
@@ -7032,5 +7032,47 @@
 ],
 "estreno": "2027-01-01",
 "url": "https://www.themoviedb.org/movie/1783068"
+},
+"el-faro": {
+"id": 1655199,
+"titulo": "El Faro",
+"original": "El Faro",
+"generos": [
+"Animación",
+"Suspense"
+],
+"director": [
+"Brais Pérez Fraga"
+],
+"estreno": "2026-03-18",
+"duracion": 2,
+"url": "https://www.themoviedb.org/movie/1655199"
+},
+"a-k-akira-kurosawa": {
+"id": 396485,
+"titulo": "A. K. (Akira Kurosawa)",
+"original": "A. K.",
+"generos": [
+"Documental"
+],
+"director": [
+"Chris Marker"
+],
+"reparto": [
+"Chris Marker",
+"Akira Kurosawa",
+"Tatsuya Nakadai",
+"Ishiro Honda",
+"中井朝一",
+"斎藤孝雄"
+],
+"estreno": "1985-05-20",
+"duracion": 75,
+"nota": 6.4,
+"url": "https://www.themoviedb.org/movie/396485"
+},
+"cima-proyecta-maria-y-los-demas-el-palacio-de-la-luna": {
+"no": "2026-12-29",
+"q": "CIMA Proyecta: María y los demás + El palacio de la luna"
 }
 }

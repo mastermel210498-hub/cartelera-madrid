@@ -1,112 +1,104 @@
 {
- "generado": "2026-12-28T21:28",
+ "generado": "2026-12-29T01:18",
  "dias": [
-  "2026-12-28",
   "2026-12-29",
   "2026-12-30",
   "2026-12-31",
   "2027-01-01",
   "2027-01-02",
-  "2027-01-03"
+  "2027-01-03",
+  "2027-01-04"
  ],
  "estado": {
   "Zoco": {
    "ok": true,
-   "sesiones": 82,
-   "segundos": 0.6,
-   "ultimo_ok": "2026-12-28T21:28"
+   "sesiones": 56,
+   "segundos": 0.5,
+   "ultimo_ok": "2026-12-29T01:18"
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 5,
-   "segundos": 1.2,
-   "ultimo_ok": "2026-12-28T21:28"
+   "segundos": 1.3,
+   "ultimo_ok": "2026-12-29T01:18"
   },
   "Callao": {
    "ok": true,
-   "sesiones": 8,
+   "sesiones": 7,
    "segundos": 1.3,
-   "ultimo_ok": "2026-12-28T21:28"
+   "ultimo_ok": "2026-12-29T01:18"
   },
   "Berlanga": {
    "ok": true,
    "sesiones": 10,
-   "segundos": 1.5,
-   "ultimo_ok": "2026-12-28T21:28"
+   "segundos": 1.4,
+   "ultimo_ok": "2026-12-29T01:18"
+  },
+  "Cineteca": {
+   "ok": true,
+   "sesiones": 46,
+   "segundos": 2.0,
+   "ultimo_ok": "2026-12-29T01:18"
   },
   "Golem": {
    "ok": true,
    "sesiones": 80,
-   "segundos": 2.2,
-   "ultimo_ok": "2026-12-28T21:28"
-  },
-  "Cineteca": {
-   "ok": true,
-   "sesiones": 44,
    "segundos": 2.3,
-   "ultimo_ok": "2026-12-28T21:28"
-  },
-  "Renoir": {
-   "ok": true,
-   "sesiones": 399,
-   "segundos": 3.7,
-   "ultimo_ok": "2026-12-28T21:28"
+   "ultimo_ok": "2026-12-29T01:18"
   },
   "Verdi": {
    "ok": true,
-   "sesiones": 76,
-   "segundos": 3.9,
-   "ultimo_ok": "2026-12-28T21:28"
+   "sesiones": 158,
+   "segundos": 3.1,
+   "ultimo_ok": "2026-12-29T01:18"
+  },
+  "Renoir": {
+   "ok": true,
+   "sesiones": 386,
+   "segundos": 3.8,
+   "ultimo_ok": "2026-12-29T01:18"
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 12,
-   "segundos": 5.2,
-   "ultimo_ok": "2026-12-28T21:28"
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 209,
-   "segundos": 7.4,
-   "ultimo_ok": "2026-12-28T21:28"
+   "segundos": 4.4,
+   "ultimo_ok": "2026-12-29T01:18"
   },
   "Palacio de la Prensa": {
    "ok": true,
    "sesiones": 11,
-   "segundos": 11.0,
-   "ultimo_ok": "2026-12-28T21:28"
+   "segundos": 8.9,
+   "ultimo_ok": "2026-12-29T01:18"
   },
   "Conde Duque": {
    "ok": true,
-   "sesiones": 67,
-   "segundos": 13.8,
-   "ultimo_ok": "2026-12-28T21:28"
+   "sesiones": 61,
+   "segundos": 10.7,
+   "ultimo_ok": "2026-12-29T01:18"
   },
   "Embajadores": {
    "ok": true,
-   "sesiones": 83,
-   "segundos": 28.7,
-   "ultimo_ok": "2026-12-28T21:28"
+   "sesiones": 62,
+   "segundos": 30.0,
+   "ultimo_ok": "2026-12-29T01:18"
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 187,
+   "segundos": 52.1,
+   "ultimo_ok": "2026-12-29T01:18"
   },
   "Ocine": {
    "ok": true,
-   "sesiones": 448,
-   "segundos": 98.3,
-   "ultimo_ok": "2026-12-28T21:28"
+   "sesiones": 375,
+   "segundos": 92.3,
+   "ultimo_ok": "2026-12-29T01:18"
   },
   "Capitol": {
    "ok": true,
-   "sesiones": 50,
-   "segundos": 246.4,
-   "ultimo_ok": "2026-12-28T21:28"
-  },
-  "Cinesa": {
-   "ok": true,
-   "sesiones": 1913,
-   "segundos": 62.7,
-   "ultimo_ok": "2026-12-28T17:08",
-   "no_ejecutada": true,
-   "reutilizadas": 1669
+   "sesiones": 48,
+   "segundos": 245.1,
+   "ultimo_ok": "2026-12-29T01:18"
   },
   "Yelmo": {
    "ok": true,
@@ -114,7 +106,15 @@
    "segundos": 19.0,
    "ultimo_ok": "2026-12-28T17:08",
    "no_ejecutada": true,
-   "reutilizadas": 1236
+   "reutilizadas": 1171
+  },
+  "Cinesa": {
+   "ok": true,
+   "sesiones": 1913,
+   "segundos": 62.7,
+   "ultimo_ok": "2026-12-28T17:08",
+   "no_ejecutada": true,
+   "reutilizadas": 1580
   }
  },
  "cines": [
@@ -669,16 +669,6 @@
  ],
  "peliculas": [
   {
-   "id": "2046",
-   "titulo": "2046",
-   "duracion": 128,
-   "generos": [
-    "Drama",
-    "Ciencia ficción",
-    "Romance"
-   ]
-  },
-  {
    "id": "ahora-los-suegros-son-ellos",
    "titulo": "Ahora los suegros son ellos",
    "duracion": 105,
@@ -897,6 +887,15 @@
    ]
   },
   {
+   "id": "el-faro",
+   "titulo": "El faro",
+   "duracion": 110,
+   "generos": [
+    "Animación",
+    "Suspense"
+   ]
+  },
+  {
    "id": "el-gato-con-sombrero",
    "titulo": "El gato con sombrero",
    "duracion": 105,
@@ -1008,7 +1007,7 @@
   },
   {
    "id": "ink-el-escandalo-es-noticia",
-   "titulo": "Ink el escándalo es noticia",
+   "titulo": "Ink. El escándalo es noticia",
    "duracion": 116,
    "generos": [
     "Drama",
@@ -1023,11 +1022,6 @@
     "Drama",
     "Comedia"
    ]
-  },
-  {
-   "id": "iron-boy",
-   "titulo": "Iron Boy",
-   "duracion": 90
   },
   {
    "id": "jumanji-mundo-abierto",
@@ -1206,7 +1200,7 @@
   {
    "id": "primavera",
    "titulo": "Primavera",
-   "duracion": 111,
+   "duracion": 110,
    "generos": [
     "Historia",
     "Drama",
@@ -1334,6 +1328,14 @@
    "duracion": 174,
    "generos": [
     "Documental"
+   ]
+  },
+  {
+   "id": "vaya-tropa",
+   "titulo": "¡vaya tropa!",
+   "duracion": 93,
+   "generos": [
+    "Comedia"
    ]
   }
  ],
