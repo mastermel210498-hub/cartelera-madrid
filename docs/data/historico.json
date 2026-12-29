@@ -31,7 +31,7 @@
 "scrooge-y-los-fantasmas-de-la-navidad": {
 "primera": "2026-11-16",
 "titulo": "Scrooge y los fantasmas de la navidad",
-"ultima": "2026-12-31"
+"ultima": "2027-01-04"
 },
 "sentido-y-sensibilidad": {
 "primera": "2026-11-16",
@@ -122,7 +122,7 @@
 "ratones-al-ataque-operacion-navidad": {
 "primera": "2026-11-16",
 "titulo": "Ratones al ataque: Operación Navidad",
-"ultima": "2026-12-31"
+"ultima": "2027-01-04"
 },
 "me-entiendes-o-te-lo-explico": {
 "primera": "2026-11-16",
@@ -442,7 +442,7 @@
 "hechizo-bienvenidos-a-hexe": {
 "primera": "2026-11-27",
 "titulo": "Hechizo: Bienvenidos a Hexe",
-"ultima": "2027-01-03"
+"ultima": "2027-01-04"
 },
 "porco-rosso": {
 "primera": "2026-11-27",
@@ -483,7 +483,7 @@
 "ahora-los-suegros-son-ellos": {
 "primera": "2026-11-27",
 "titulo": "Ahora los suegros son ellos",
-"ultima": "2026-12-31"
+"ultima": "2027-01-04"
 },
 "haz-que-pare": {
 "primera": "2026-11-28",
@@ -699,7 +699,7 @@
 "la-invasio-dels-barbars": {
 "primera": "2026-12-06",
 "titulo": "La invasió dels bàrbars",
-"ultima": "2026-12-27"
+"ultima": "2027-01-02"
 },
 "7th-jazz-canciones-de-oscar": {
 "primera": "2026-12-11",
@@ -1261,7 +1261,7 @@
 "charlie-el-superperro": {
 "primera": "2026-12-11",
 "titulo": "Charlie el superperro",
-"ultima": "2026-12-31"
+"ultima": "2027-01-04"
 },
 "las-nuevas-desventuras-de-cliff-booth": {
 "primera": "2026-12-07",
@@ -1981,7 +1981,7 @@
 "las-maestras-de-la-republica": {
 "primera": "2026-12-20",
 "titulo": "Las maestras de la República",
-"ultima": "2026-12-30"
+"ultima": "2027-01-04"
 },
 "querido-diario-caro-diario": {
 "primera": "2026-12-20",
@@ -2031,7 +2031,7 @@
 "ano-cero-el-nacimiento-de-cristo": {
 "primera": "2026-12-25",
 "titulo": "Año cero: El nacimiento de Cristo",
-"ultima": "2027-01-03"
+"ultima": "2027-01-04"
 },
 "volver-a-sonar-la-historia-interminable": {
 "primera": "2026-12-26",
@@ -2239,8 +2239,13 @@
 "ultima": "2027-01-04"
 },
 "el-faro": {
-"primera": "2027-01-04",
+"primera": "2027-01-03",
 "titulo": "El faro",
+"ultima": "2027-01-04"
+},
+"vaya-tropa": {
+"primera": "2027-01-01",
+"titulo": "Vaya tropa",
 "ultima": "2027-01-04"
 }
 }
