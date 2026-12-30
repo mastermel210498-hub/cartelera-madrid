@@ -5451,7 +5451,7 @@
 "q": "Concierto Fin de Año - Directo desde la Filarmónica de"
 },
 "concierto-fin-de-ano-directo-desde-la-filarmonica-de-berlin": {
-"no": "2026-12-27",
+"no": "2026-12-30",
 "q": "Concierto Fin de Año - Directo desde la Filarmónica de Berlín"
 },
 "concierto-fin-de-ano-directo-filarmonica-de-berlin-2026": {
@@ -5857,7 +5857,7 @@
 "url": "https://www.themoviedb.org/movie/97559"
 },
 "nuevas-miradas-de-cine-asiatico-performing-kaoru-s-funeral": {
-"no": "2026-12-27",
+"no": "2026-12-30",
 "q": "Nuevas miradas de cine asiático: PERFORMING KAORU´S FUNERAL"
 },
 "plaza-nueva-a-las-diez": {
@@ -7160,5 +7160,381 @@
 "directoras-en-el-zoco-georgina-cisquella-presenta-donde-vamos-a-vivir-mujeres-contra-el-desahucio": {
 "no": "2026-12-30",
 "q": "DIRECTORAS EN EL ZOCO. GEORGINA CISQUELLA presenta: «Dónde vamos a vivir. Mujeres contra el desahucio»"
+},
+"el-fuera-de-la-ley": {
+"id": 10747,
+"titulo": "El fuera de la ley",
+"original": "The Outlaw Josey Wales",
+"generos": [
+"Western"
+],
+"director": [
+"Clint Eastwood"
+],
+"reparto": [
+"Clint Eastwood",
+"Chief Dan George",
+"Sondra Locke",
+"Bill McKinney",
+"John Vernon",
+"Paula Trueman"
+],
+"estreno": "1976-06-30",
+"duracion": 135,
+"nota": 7.5,
+"url": "https://www.themoviedb.org/movie/10747"
+},
+"escuela-de-rock": {
+"id": 1584,
+"titulo": "Escuela de rock",
+"original": "The School of Rock",
+"generos": [
+"Comedia",
+"Familia",
+"Música"
+],
+"director": [
+"Richard Linklater"
+],
+"reparto": [
+"Jack Black",
+"Joan Cusack",
+"Mike White",
+"Sarah Silverman",
+"Miranda Cosgrove",
+"Joey Gaydos Jr."
+],
+"estreno": "2003-10-03",
+"duracion": 109,
+"nota": 7.1,
+"url": "https://www.themoviedb.org/movie/1584"
+},
+"infierno-de-cobardes": {
+"id": 11901,
+"titulo": "Infierno de cobardes",
+"original": "High Plains Drifter",
+"generos": [
+"Western",
+"Drama",
+"Misterio"
+],
+"director": [
+"Clint Eastwood"
+],
+"reparto": [
+"Clint Eastwood",
+"Verna Bloom",
+"Marianna Hill",
+"Mitchell Ryan",
+"Jack Ging",
+"Stefan Gierasch"
+],
+"estreno": "1973-04-19",
+"duracion": 105,
+"nota": 7.3,
+"url": "https://www.themoviedb.org/movie/11901"
+},
+"l-atalante": {
+"id": 43904,
+"titulo": "L'Atalante",
+"original": "L'Atalante",
+"generos": [
+"Comedia",
+"Drama",
+"Romance"
+],
+"director": [
+"Jean Vigo"
+],
+"reparto": [
+"Michel Simon",
+"Dita Parlo",
+"Jean Dasté",
+"Gilles Margaritis",
+"Louis Lefebvre",
+"Maurice Gilles"
+],
+"estreno": "1934-04-24",
+"duracion": 88,
+"nota": 7.5,
+"url": "https://www.themoviedb.org/movie/43904"
+},
+"primavera-en-otono": {
+"id": 40374,
+"titulo": "Primavera en otoño",
+"original": "Breezy",
+"generos": [
+"Drama",
+"Romance"
+],
+"director": [
+"Clint Eastwood"
+],
+"reparto": [
+"William Holden",
+"Kay Lenz",
+"Roger C. Carmel",
+"Marj Dusay",
+"Joan Hotchkis",
+"Jamie Smith-Jackson"
+],
+"estreno": "1973-11-18",
+"duracion": 106,
+"nota": 6.8,
+"url": "https://www.themoviedb.org/movie/40374"
+},
+"rojo-y-negro": {
+"id": 183237,
+"titulo": "Rojo y negro",
+"original": "Rojo y negro",
+"generos": [
+"Drama",
+"Bélica"
+],
+"director": [
+"Carlos Arévalo"
+],
+"reparto": [
+"Conchita Montenegro",
+"Ismael Merlo",
+"Quique Camoiras",
+"Luisa España",
+"Ana de Siria",
+"Emilio G. Ruiz"
+],
+"estreno": "1942-05-25",
+"duracion": 76,
+"url": "https://www.themoviedb.org/movie/183237"
+},
+"soldados-de-salamina": {
+"id": 38086,
+"titulo": "Soldados de Salamina",
+"original": "Soldados de Salamina",
+"generos": [
+"Drama",
+"Historia",
+"Bélica"
+],
+"director": [
+"David Trueba"
+],
+"reparto": [
+"Ariadna Gil",
+"Ramon Fontserè",
+"Diego Luna",
+"María Botto",
+"Joan Dalmau",
+"Luis Cuenca"
+],
+"estreno": "2003-03-21",
+"duracion": 120,
+"nota": 6.4,
+"url": "https://www.themoviedb.org/movie/38086"
+},
+"apuntes-para-una-ficcion-consentida": {
+"id": 1342463,
+"titulo": "Apuntes para una ficción consentida",
+"original": "Apuntes para una ficción consentida",
+"generos": [
+"Drama"
+],
+"director": [
+"Ana Serret Ituarte"
+],
+"reparto": [
+"Àlex Brendemühl",
+"Sigfrid Monleón",
+"Mona Petri",
+"Francesca Piñón",
+"Javier Porro",
+"Violeta Rodríguez"
+],
+"estreno": "2026-07-17",
+"duracion": 75,
+"url": "https://www.themoviedb.org/movie/1342463"
+},
+"bronco-billy": {
+"id": 21866,
+"titulo": "Bronco Billy",
+"original": "Bronco Billy",
+"generos": [
+"Drama",
+"Romance",
+"Comedia"
+],
+"director": [
+"Clint Eastwood"
+],
+"reparto": [
+"Clint Eastwood",
+"Sondra Locke",
+"Geoffrey Lewis",
+"Scatman Crothers",
+"Bill McKinney",
+"Sam Bottoms"
+],
+"estreno": "1980-06-11",
+"duracion": 119,
+"nota": 6.3,
+"url": "https://www.themoviedb.org/movie/21866"
+},
+"el-viaje-de-carol": {
+"id": 56746,
+"titulo": "El viaje de Carol",
+"original": "El viaje de Carol",
+"generos": [
+"Drama"
+],
+"director": [
+"Imanol Uribe"
+],
+"reparto": [
+"Clara Lago",
+"Juan José Ballesta",
+"Álvaro de Luna",
+"Rosa María Sardà",
+"María Barranco",
+"Carmelo Gómez"
+],
+"estreno": "2002-09-06",
+"duracion": 104,
+"nota": 6.2,
+"url": "https://www.themoviedb.org/movie/56746"
+},
+"frente-de-madrid": {
+"id": 282033,
+"titulo": "Frente de Madrid",
+"original": "Frente de Madrid",
+"generos": [
+"Drama",
+"Bélica"
+],
+"director": [
+"Edgar Neville"
+],
+"reparto": [
+"Rafael Rivelles",
+"Fosco Giachetti",
+"Conchita Montes",
+"Juan de Landa",
+"Manolo Morán",
+"Blanca de Silos"
+],
+"estreno": "1939-12-23",
+"duracion": 77,
+"url": "https://www.themoviedb.org/movie/282033"
+},
+"licencia-para-matar": {
+"id": 709,
+"titulo": "Licencia para matar",
+"original": "Licence to Kill",
+"generos": [
+"Aventura",
+"Acción",
+"Suspense"
+],
+"director": [
+"John Glen"
+],
+"reparto": [
+"Timothy Dalton",
+"Carey Lowell",
+"Robert Davi",
+"Talisa Soto",
+"Anthony Zerbe",
+"Frank McRae"
+],
+"estreno": "1989-06-16",
+"duracion": 132,
+"nota": 6.4,
+"url": "https://www.themoviedb.org/movie/709"
+},
+"lolita": {
+"id": 772459,
+"titulo": "Lolita",
+"original": "Lolita",
+"generos": [
+"Drama"
+],
+"director": [
+"Jorge Xolalpa Jr."
+],
+"reparto": [
+"Johnny Ortiz",
+"Jorlhey Novelo",
+"Eric Roberts",
+"Plutarco Haza",
+"Desiree Estrada",
+"Victoria Del Rosal"
+],
+"estreno": "2025-07-24",
+"url": "https://www.themoviedb.org/movie/772459"
+},
+"shadows": {
+"id": 1318335,
+"titulo": "Rays and Shadows",
+"original": "Les rayons et les ombres",
+"generos": [
+"Drama",
+"Historia"
+],
+"director": [
+"Xavier Giannoli"
+],
+"reparto": [
+"Jean Dujardin",
+"Nastya Golubeva Carax",
+"August Diehl",
+"Olivier Chantreau",
+"Anna Próchniak",
+"Lucile Vignolles"
+],
+"estreno": "2026-03-18",
+"duracion": 199,
+"nota": 7.3,
+"url": "https://www.themoviedb.org/movie/1318335"
+},
+"sing-street": {
+"id": 369557,
+"titulo": "Sing Street",
+"original": "Sing Street",
+"generos": [
+"Romance",
+"Drama",
+"Música",
+"Comedia"
+],
+"director": [
+"John Carney"
+],
+"reparto": [
+"Ferdia Walsh-Peelo",
+"Lucy Boynton",
+"Jack Reynor",
+"Ben Carolan",
+"Mark McKenna",
+"Kelly Thornton"
+],
+"estreno": "2016-03-11",
+"duracion": 106,
+"nota": 7.9,
+"url": "https://www.themoviedb.org/movie/369557"
+},
+"avia-el-jardin-de-la-memoria": {
+"id": 1541982,
+"titulo": "Àvia el jardín de la memoria",
+"original": "Àvia el jardín de la memoria",
+"generos": [
+"Documental"
+],
+"director": [
+"Rodrigo Imaz"
+],
+"reparto": [
+"Montserrat Gispert"
+],
+"estreno": "2026-12-10",
+"duracion": 86,
+"url": "https://www.themoviedb.org/movie/1541982"
 }
 }

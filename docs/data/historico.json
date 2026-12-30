@@ -2116,7 +2116,7 @@
 "la-bruja": {
 "primera": "2026-12-27",
 "titulo": "La bruja",
-"ultima": "2026-12-30"
+"ultima": "2027-01-02"
 },
 "detective-conan-el-caso-especial-no-30": {
 "primera": "2026-12-25",
@@ -2257,5 +2257,40 @@
 "primera": "2027-01-02",
 "titulo": "King",
 "ultima": "2027-01-04"
+},
+"escuela-de-rock": {
+"primera": "2027-01-02",
+"titulo": "Escuela de rock",
+"ultima": "2027-01-02"
+},
+"l-atalante": {
+"primera": "2027-01-02",
+"titulo": "L'Atalante",
+"ultima": "2027-01-02"
+},
+"infierno-de-cobardes": {
+"primera": "2027-01-02",
+"titulo": "Infierno de cobardes",
+"ultima": "2027-01-02"
+},
+"rojo-y-negro": {
+"primera": "2027-01-03",
+"titulo": "Rojo y negro",
+"ultima": "2027-01-03"
+},
+"el-fuera-de-la-ley": {
+"primera": "2027-01-03",
+"titulo": "El fuera de la ley",
+"ultima": "2027-01-03"
+},
+"soldados-de-salamina": {
+"primera": "2027-01-05",
+"titulo": "Soldados de Salamina",
+"ultima": "2027-01-05"
+},
+"primavera-en-otono": {
+"primera": "2027-01-05",
+"titulo": "Primavera en otoño",
+"ultima": "2027-01-05"
 }
 }
