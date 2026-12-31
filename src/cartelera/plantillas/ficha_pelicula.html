@@ -4,9 +4,9 @@
 {{ info }}
 {{ resumen }}
 {{ enlace_vose }}
-<h3 class="titulo-horarios">Dónde verla en Madrid</h3>
-<p>Dónde ver <strong>{{ p.titulo }}</strong> en Madrid hoy y esta semana. Pulsa una hora para ir a la compra de
-entradas en la web del cine.</p>
+<h3 class="titulo-horarios">Cines y horarios en Madrid</h3>
+<p>En qué cines de Madrid ponen <strong>{{ p.titulo }}</strong> hoy y esta semana. Pulsa una hora para ir a la compra de
+entradas en la web del cine. {{ solo_cines }}</p>
 {% for d, filas in dias %}{{ seccion(d, filas) }}{% endfor %}
 <p class="volver"><a href="../../#q={{ p.titulo }}">Filtrar por hora, VOSE o cercanía en la cartelera interactiva →</a></p>
 </div></article>

@@ -4,7 +4,8 @@ La página de Navidad ganó la búsqueda «cines abiertos el 25 de diciembre» (
 repite la idea para cada festivo con una URL fija que no cambia de un año a otro
 (/festivos/reyes/, /festivos/semana-santa/…). Cuando el festivo está dentro de los días con horarios
 publicados, la página dice qué cines abren, cuántos pases hay, a qué horas y desde qué precio; si no,
-explica que aún no están publicados. Navidad (25-dic) no tiene página aquí: ya la tiene /navidad/.
+explica que aún no están publicados y va con noindex, fuera del sitemap y sin anuncios: vacías son casi
+iguales entre sí (AdSense, «contenido de poco valor», 31-dic-2026). Navidad (25-dic) no tiene página aquí: ya la tiene /navidad/.
 """
 
 from __future__ import annotations
@@ -137,7 +138,7 @@ def _eur(x: float) -> str:
 def pagina_festivo(slug: str, nombre: str, prox: tuple[str, list[date], bool] | None, por_peli: dict,
                    pelis: dict, cines: dict, otros: list[tuple[str, str, list[date]]],
                    raiz: str = "../../") -> tuple[str, str, str, bool]:
-    """→ (título, descripción, cuerpo HTML, indexar). Sin fecha próxima conocida: página sin indexar."""
+    """→ (título, descripción, cuerpo HTML, indexar). Solo se indexa si ya hay horarios de ese día."""
     if not prox:
         titulo = f"Cines abiertos en {nombre} en Madrid | Cartelera Madrid"
         desc = f"Qué cines abren en {nombre} en Madrid y sus horarios, cuando se publiquen."
@@ -220,4 +221,4 @@ def pagina_festivo(slug: str, nombre: str, prox: tuple[str, list[date], bool] | 
         for s, n, fs in otros if s != slug)
     mas = f"<h3>Otros festivos</h3><ul>{enlaces}</ul>" if enlaces else ""
     cuerpo = f"<h2>{h2}</h2>{intro}{''.join(partes)}{precio}{mas}"
-    return titulo, desc, cuerpo, True
+    return titulo, desc, cuerpo, bool(publicados)
