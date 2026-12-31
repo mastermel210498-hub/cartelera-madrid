@@ -21,16 +21,16 @@ def test_titulo_muy_largo_empieza_por_cartelera():
 
 def test_desc_con_datos_concretos():
     d = desc_peli("Rose", None, {"c": 7}, NOMBRES, 7)
-    assert d == ("Dónde ver Rose en Madrid: 7 pases esta semana en 1 cine, 7 en VOSE (Verdi Madrid). "
+    assert d == ("En qué cines de Madrid ponen Rose: 7 pases esta semana en 1 cine, 7 en VOSE (Verdi Madrid). "
                  "Horarios de hoy y entradas.")
     d = desc_peli("Hechizo", "Ana López", {"a": 40, "b": 12, "c": 12, "d": 3}, NOMBRES, 0)
-    assert d.startswith("Dónde ver Hechizo de Ana López en Madrid: 67 pases esta semana en 4 cines")
+    assert d.startswith("En qué cines de Madrid ponen Hechizo de Ana López: 67 pases esta semana en 4 cines")
     assert "(Yelmo Ideal, Cines Princesa, Verdi Madrid…)" in d  # los 3 con más pases
 
 
 def test_desc_peli_con_precio_mas_barato():
     d = desc_peli("Rose", None, {"c": 7}, NOMBRES, 7, desde=5.4)
-    assert d == ("Dónde ver Rose en Madrid: 7 pases esta semana en 1 cine, 7 en VOSE, desde 5,40 € (Verdi Madrid). "
+    assert d == ("En qué cines de Madrid ponen Rose: 7 pases esta semana en 1 cine, 7 en VOSE, desde 5,40 € (Verdi Madrid). "
                  "Horarios de hoy y entradas.")
     assert ", con pases gratis" in desc_peli("Rose", None, {"c": 1}, NOMBRES, 0, desde=0)
     # sin sitio, el precio se queda antes que la lista de cines

@@ -388,7 +388,7 @@ def proximos_paginas(c, docs, data, cines, tmdb, por_peli, hoy, noindex: set) ->
 <p>Todavía no se proyecta esta semana, pero ya hay entradas a la venta: el primer pase que hemos encontrado es el
 <strong>{e(fecha_larga(primero))}</strong>, y {len(cines_p)} cine{"s" if len(cines_p) != 1 else ""} de Madrid
 {"tienen" if len(cines_p) != 1 else "tiene"} sesiones en preventa ({len(ss)} pases publicados hasta ahora). Abajo, los
-primeros pases de cada cine; cada hora enlaza a la compra.</p>
+primeros pases de cada cine; cada hora enlaza a la compra. {SOLO_CINES}</p>
 {"".join(grupos)}
 <p>Cuando empiece a proyectarse, aquí tendrás todos los horarios de la semana. Más películas a punto de llegar en
 <a href="../../proximos-estrenos/">próximos estrenos</a>.</p></div></article>"""
@@ -571,6 +571,11 @@ def pases_html(ses: list[dict]) -> str:
 PASES_MIN_INDEXAR = 3
 
 
+# Aclaración en cada ficha: la web no es de streaming (motivo «Unauthorized Filesharing» de AdSense)
+SOLO_CINES = ("Las películas se ven en el cine: esta web solo reúne los horarios y enlaza a la taquilla "
+              "oficial de cada sala.")
+
+
 def es_floja(por_dia: dict, t: dict | None) -> bool:
     """Ficha con poco contenido propio: menos de 3 pases en la semana (sesión suelta, evento,
     ciclo) o sin datos de TMDB (sin género, reparto ni descripción). AdSense las cuenta como
@@ -606,10 +611,10 @@ def desc_peli(titulo: str, director: str | None, pases_cine: dict[str, int], nom
     con más pases) en vez de una frase genérica. Se recorta quitando partes, de menos a más útil."""
     total, ncines = sum(pases_cine.values()), len(pases_cine)
     top = [nombres[c] for c, _ in sorted(pases_cine.items(), key=lambda kv: (-kv[1], nombres[kv[0]]))[:3]]
-    # «Dónde ver … en Madrid» es otra búsqueda muy repetida (CTR del 11 % en El director)
-    cab = (f"Dónde ver {titulo}{f' de {director}' if director else ''} en Madrid: {total} "
+    # Sin «Dónde ver <peli>»: suena a web de streaming (AdSense, «Unauthorized Filesharing», 31-dic-2026)
+    cab = (f"En qué cines de Madrid ponen {titulo}{f' de {director}' if director else ''}: {total} "
            f"pase{'s' if total != 1 else ''} esta semana en {ncines} cine{'s' if ncines != 1 else ''}")
-    cab_corta = (f"Dónde ver {titulo} en Madrid: {total} pase{'s' if total != 1 else ''} esta semana en "
+    cab_corta = (f"Cines de Madrid con {titulo}: {total} pase{'s' if total != 1 else ''} esta semana en "
                  f"{ncines} cine{'s' if ncines != 1 else ''}")
     vose = f", {nvose} en VOSE" if nvose else ""
     pr = _desde(desde)
@@ -665,7 +670,7 @@ def pagina_vose_peli(c: dict, docs: Path, pid: str, p: dict, porDia: dict, dias:
                  if x.get("pr") is not None and not x.get("pa")), default=None)
     n = len(cines_vo)
     titulo = f"{p['titulo']} en VOSE en Madrid: horarios en versión original ({n} cines)"
-    desc = (f"Dónde ver {p['titulo']} en versión original subtitulada en Madrid: {nvose} pases en VOSE esta semana "
+    desc = (f"En qué cines de Madrid ponen {p['titulo']} en versión original subtitulada: {nvose} pases en VOSE esta semana "
             f"en {n} cines" + (f", desde {precio_txt(desde)}" if desde is not None else "") + ". Horarios y entradas.")
     bloques = "".join(seccion_dia(d, plantilla("fila_cine.html").render(
         filas=[(cid, cines[cid], ss) for cid, ss in sorted(por_c.items(), key=lambda kv: cines[kv[0]]["nombre"])],
@@ -676,9 +681,9 @@ def pagina_vose_peli(c: dict, docs: Path, pid: str, p: dict, porDia: dict, dias:
               f'<h2>{e(p["titulo"])}<span class="sub"><span class="vh">: </span>en VOSE en Madrid</span></h2>'
               f'<p class="meta">{nvose} sesiones en versión original · {n} cines</p>'
               f'{dias_nav(list(vo))}'
-              f'<p>Dónde ver <strong>{e(p["titulo"])}</strong> en <strong>versión original subtitulada</strong> en '
-              f'Madrid esta semana: {nvose} pases en {n} cines ({e(cines_txt)}{"…" if n > 6 else ""}). Pulsa una '
-              f'hora para comprar la entrada en la web del cine.</p>{bloques}'
+              f'<p>Cines de Madrid que ponen <strong>{e(p["titulo"])}</strong> en <strong>versión original '
+              f'subtitulada</strong> esta semana: {nvose} pases en {n} cines ({e(cines_txt)}{"…" if n > 6 else ""}). Pulsa una '
+              f'hora para comprar la entrada en la web del cine. {SOLO_CINES}</p>{bloques}'
               f'<p class="volver"><a href="../">Todas las sesiones de {e(p["titulo"])}, también dobladas</a> · '
               f'<a href="../../../vose/">Todo el cine en VOSE de Madrid</a></p></div></article>')
     out = docs / ruta
@@ -792,7 +797,8 @@ def generar(docs: Path) -> dict:
             nav=Markup(nav), poster=Markup(poster), p=p, meta_txt=meta_txt, enlace_vose=Markup(enlace_vose),
             dias_nav=Markup(dias_nav([d for d in dias if d in porDia])), info=Markup(info),
             resumen=Markup(resumen_peli(pid, porDia, cines, pelis, tmdb, por_peli)),
-            dias=bloques, seccion=lambda d, filas: Markup(seccion_dia(d, filas)))
+            dias=bloques, seccion=lambda d, filas: Markup(seccion_dia(d, filas)),
+            solo_cines=SOLO_CINES)
         evs = [(x, p, cines[cid]) for d in porDia.values() for cid, ss in d.items() for x in ss]
         movie = {"@context": "https://schema.org", "@type": "Movie", "name": p["titulo"],
                  "url": f"https://{c['dominio']}/pelicula/{pid}/"}

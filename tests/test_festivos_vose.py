@@ -54,8 +54,9 @@ def test_pagina_festivo_con_y_sin_horarios():
     assert "2 cines" in desc and "3 pases" in desc
     assert "Sí: 2 cines" in cuerpo and "17:00 – 22:30" in cuerpo and "7,50\u00a0€" in cuerpo
     assert cuerpo.index("Verdi") < cuerpo.index("Golem")  # ordenado por nº de pases
-    _, _, vacio, _ = pagina_festivo("reyes", "Reyes", prox, {}, pelis, cines, [])
+    _, _, vacio, idx = pagina_festivo("reyes", "Reyes", prox, {}, pelis, cines, [])
     assert "aún no están publicados" in vacio
+    assert idx is False  # sin horarios: noindex, fuera del sitemap y sin anuncios
     _, _, _, idx = pagina_festivo("2-de-mayo", "el Dos de Mayo", None, {}, pelis, cines, [])
     assert idx is False
 
@@ -63,7 +64,7 @@ def test_pagina_festivo_con_y_sin_horarios():
 def test_genera_festivos_y_vose(tmp_path, monkeypatch):
     from cartelera.models import Sesion
     from cartelera.pipeline import Resultado, escribir
-    from cartelera.sitio import generar
+    from cartelera.sitio import SOLO_CINES, generar
 
     hoy = date.today()
     ses = []
@@ -84,9 +85,15 @@ def test_genera_festivos_y_vose(tmp_path, monkeypatch):
     assert vose.exists()
     html = vose.read_text()
     assert "en VOSE en Madrid" in html and "10 pases en VOSE" in html and "x/d0" not in html
+    assert "Dónde ver" not in html and SOLO_CINES in html
     assert 'href="vose/"' in (tmp_path / "pelicula" / "dune-parte-tres" / "index.html").read_text()
     sitemap = (tmp_path / "sitemap.xml").read_text()
     assert "/pelicula/dune-parte-tres/vose/" in sitemap
     con_pagina = {s for s, _ in slugs()}
-    assert all(f"/festivos/{s}/" in sitemap for s in proximos(hoy) if s in con_pagina)
+    con_horarios = {(hoy + timedelta(days=i)).isoformat() for i in range(3)}
+    for s, (_, fechas, _) in proximos(hoy).items():
+        if s in con_pagina:
+            hay = any(d.isoformat() in con_horarios for d in fechas)
+            assert (f"/festivos/{s}/" in sitemap) is hay
+            assert ("noindex" in (tmp_path / "festivos" / s / "index.html").read_text()) is not hay
     assert (tmp_path / "festivos" / "semana-santa" / "index.html").exists()
