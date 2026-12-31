@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T18:38",
+ "generado": "2026-12-31T22:32",
  "dias": [
   "2026-12-31",
   "2027-01-01",
@@ -11,94 +11,104 @@
  ],
  "estado": {
   "Zoco": {
-   "ok": true,
-   "sesiones": 56,
-   "segundos": 0.4,
-   "ultimo_ok": "2026-12-31T18:38"
+   "ok": false,
+   "sesiones": 0,
+   "error": "RuntimeError(\"/cartelera/ sin tabla de sesiones (12052 B, title='Un momento…'): ¿bloqueo por IP?\")",
+   "segundos": 0.1,
+   "fallo_desde": "2026-12-31T22:32",
+   "ultimo_ok": "2026-12-31T18:38",
+   "reutilizadas": 33
+  },
+  "Berlanga": {
+   "ok": false,
+   "sesiones": 0,
+   "error": "0 sesiones",
+   "segundos": 0.7,
+   "fallo_desde": "2026-12-31T22:32",
+   "ultimo_ok": "2026-12-31T18:38",
+   "reutilizadas": 0
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 1.6,
-   "ultimo_ok": "2026-12-31T18:38"
-  },
-  "Berlanga": {
-   "ok": true,
-   "sesiones": 6,
-   "segundos": 1.6,
-   "ultimo_ok": "2026-12-31T18:38"
-  },
-  "Callao": {
-   "ok": true,
-   "sesiones": 26,
-   "segundos": 2.4,
-   "ultimo_ok": "2026-12-31T18:38"
-  },
-  "Golem": {
-   "ok": true,
-   "sesiones": 80,
-   "segundos": 2.8,
-   "ultimo_ok": "2026-12-31T18:38"
+   "segundos": 0.9,
+   "ultimo_ok": "2026-12-31T22:32"
   },
   "Cineteca": {
    "ok": true,
    "sesiones": 44,
-   "segundos": 2.9,
-   "ultimo_ok": "2026-12-31T18:38"
+   "segundos": 1.7,
+   "ultimo_ok": "2026-12-31T22:32"
+  },
+  "Callao": {
+   "ok": true,
+   "sesiones": 26,
+   "segundos": 1.8,
+   "ultimo_ok": "2026-12-31T22:32"
+  },
+  "MK2": {
+   "ok": true,
+   "sesiones": 393,
+   "segundos": 2.1,
+   "ultimo_ok": "2026-12-31T22:32"
+  },
+  "Golem": {
+   "ok": true,
+   "sesiones": 80,
+   "segundos": 2.1,
+   "ultimo_ok": "2026-12-31T22:32"
+  },
+  "Palacio de la Prensa": {
+   "ok": true,
+   "sesiones": 0,
+   "aviso": "0 sesiones",
+   "segundos": 3.0,
+   "ultimo_ok": "2026-12-31T22:32"
   },
   "Renoir": {
    "ok": true,
    "sesiones": 453,
-   "segundos": 4.8,
-   "ultimo_ok": "2026-12-31T18:38"
-  },
-  "MK2": {
-   "ok": true,
-   "sesiones": 528,
-   "segundos": 5.4,
-   "ultimo_ok": "2026-12-31T18:38"
-  },
-  "Embajadores": {
-   "ok": true,
-   "sesiones": 151,
-   "segundos": 5.5,
-   "ultimo_ok": "2026-12-31T18:38"
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 161,
-   "segundos": 5.7,
-   "ultimo_ok": "2026-12-31T18:38"
+   "segundos": 3.3,
+   "ultimo_ok": "2026-12-31T22:32"
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 9,
-   "segundos": 6.5,
-   "ultimo_ok": "2026-12-31T18:38"
+   "segundos": 4.0,
+   "ultimo_ok": "2026-12-31T22:32"
   },
   "Conde Duque": {
    "ok": true,
    "sesiones": 24,
-   "segundos": 9.6,
-   "ultimo_ok": "2026-12-31T18:38"
+   "segundos": 7.5,
+   "ultimo_ok": "2026-12-31T22:32"
   },
-  "Palacio de la Prensa": {
+  "Embajadores": {
    "ok": true,
-   "sesiones": 40,
-   "segundos": 10.3,
-   "ultimo_ok": "2026-12-31T18:38"
+   "sesiones": 151,
+   "segundos": 11.5,
+   "ultimo_ok": "2026-12-31T22:32"
+  },
+  "Verdi": {
+   "ok": false,
+   "sesiones": 0,
+   "error": "0 sesiones",
+   "segundos": 60.9,
+   "fallo_desde": "2026-12-31T22:32",
+   "ultimo_ok": "2026-12-31T18:38",
+   "reutilizadas": 129
   },
   "Ocine": {
    "ok": true,
    "sesiones": 911,
-   "segundos": 124.9,
-   "ultimo_ok": "2026-12-31T18:38"
+   "segundos": 120.7,
+   "ultimo_ok": "2026-12-31T22:32"
   },
   "Capitol": {
    "ok": true,
    "sesiones": 34,
-   "segundos": 306.0,
-   "ultimo_ok": "2026-12-31T18:38"
+   "segundos": 304.7,
+   "ultimo_ok": "2026-12-31T22:32"
   },
   "Cinesa": {
    "ok": true,
@@ -157,16 +167,6 @@
    "web": "https://www.mk2palaciodehielo.es/es/cartelera",
    "zona": "este",
    "localidad": "Madrid (Hortaleza)"
-  },
-  {
-   "id": "mk2-cine-paz",
-   "nombre": "MK2 Cine Paz",
-   "cadena": "MK2",
-   "lat": 40.430995,
-   "lon": -3.702535,
-   "web": "https://www.cinepazmadrid.es/es/cartelera",
-   "zona": "centro",
-   "localidad": "Madrid (Chamberí)"
   },
   {
    "id": "verdi-madrid",
@@ -569,16 +569,6 @@
    "localidad": "Madrid (Centro)"
   },
   {
-   "id": "palacio-de-la-prensa",
-   "nombre": "Palacio de la Prensa",
-   "cadena": "Palacio de la Prensa",
-   "lat": 40.420696,
-   "lon": -3.705935,
-   "web": "https://palaciodelaprensa.com/",
-   "zona": "centro",
-   "localidad": "Madrid (Centro)"
-  },
-  {
    "id": "odeon-alcala-norte",
    "nombre": "Odeon Alcalá Norte",
    "cadena": "Odeon",
@@ -678,6 +668,14 @@
    ]
   },
   {
+   "id": "apuntes-para-una-ficcion-consentida",
+   "titulo": "Apuntes para una ficción consentida",
+   "duracion": 79,
+   "generos": [
+    "Drama"
+   ]
+  },
+  {
    "id": "ano-cero-el-nacimiento-de-cristo",
    "titulo": "Año cero: El nacimiento de Cristo",
    "duracion": 115,
@@ -729,10 +727,6 @@
    "duracion": 120
   },
   {
-   "id": "concierto-de-fin-de-ano-en-directo-la-filarmonica-de-berlin-con-kirill-petrenko",
-   "titulo": "Concierto de fin de año (en directo). La filarmónica de berlín con kirill petrenko"
-  },
-  {
    "id": "cuando-harry-encontro-a-sally",
    "titulo": "Cuando Harry encontró a Sally",
    "duracion": 96,
@@ -743,18 +737,9 @@
    ]
   },
   {
-   "id": "la-bola-negra",
-   "titulo": "La bola negra",
-   "duracion": 60,
-   "generos": [
-    "Drama",
-    "Bélica"
-   ]
-  },
-  {
    "id": "desmadre-en-la-granja",
    "titulo": "Desmadre en la granja",
-   "duracion": 95,
+   "duracion": 136,
    "generos": [
     "Animación",
     "Comedia",
@@ -779,6 +764,14 @@
    "generos": [
     "Ciencia ficción",
     "Aventura"
+   ]
+  },
+  {
+   "id": "el-director",
+   "titulo": "El director",
+   "duracion": 115,
+   "generos": [
+    "Drama"
    ]
   },
   {
@@ -853,14 +846,6 @@
     "Comedia",
     "Familia",
     "Música"
-   ]
-  },
-  {
-   "id": "el-director",
-   "titulo": "El director",
-   "duracion": 115,
-   "generos": [
-    "Drama"
    ]
   },
   {
@@ -942,6 +927,15 @@
    ]
   },
   {
+   "id": "la-bola-negra",
+   "titulo": "La bola negra",
+   "duracion": 155,
+   "generos": [
+    "Drama",
+    "Bélica"
+   ]
+  },
+  {
    "id": "la-bruja",
    "titulo": "La bruja",
    "duracion": 92,
@@ -1008,6 +1002,11 @@
    ]
   },
   {
+   "id": "los-otros-con-mesa-camilla-parker-bol-de-palomitas",
+   "titulo": "Los Otros con Mesa Camilla Parker Bol (de palomitas)",
+   "duracion": 104
+  },
+  {
    "id": "millennium-actress",
    "titulo": "Millennium Actress",
    "duracion": 87,
@@ -1027,6 +1026,11 @@
    ]
   },
   {
+   "id": "nuevas-miradas-de-cine-asiatico-performing-kaoru-s-funeral",
+   "titulo": "Nuevas miradas de cine asiático: PERFORMING KAORU´S FUNERAL",
+   "duracion": 100
+  },
+  {
    "id": "perfectos-conocidos",
    "titulo": "Perfectos conocidos",
    "duracion": 112,
@@ -1037,7 +1041,7 @@
   {
    "id": "primavera",
    "titulo": "Primavera",
-   "duracion": 110,
+   "duracion": 111,
    "generos": [
     "Historia",
     "Drama",
@@ -1061,6 +1065,15 @@
     "Familia",
     "Animación",
     "Comedia"
+   ]
+  },
+  {
+   "id": "river",
+   "titulo": "River",
+   "duracion": 92,
+   "generos": [
+    "Terror",
+    "Suspense"
    ]
   },
   {
@@ -1133,6 +1146,11 @@
    "id": "teatro-infantil-la-mansion-encantada-de-conocerte",
    "titulo": "TEATRO INFANTIL: La mansión encantada.... de conocerte",
    "duracion": 60
+  },
+  {
+   "id": "un-millon-de-gracias",
+   "titulo": "Un millón de gracias",
+   "duracion": 87
   },
   {
    "id": "vengadores-doomsday",
@@ -1208,8 +1226,8 @@
    "verificado": "2026-12-07"
   },
   "MK2": {
-   "ok": true,
-   "faltan": [],
+   "ok": null,
+   "error": "la página llegó sin ningún precio (¿bloqueo?)",
    "verificado": "2026-12-17"
   },
   "Callao": {
@@ -1218,8 +1236,8 @@
    "verificado": "2026-12-07"
   },
   "Zoco": {
-   "ok": true,
-   "faltan": [],
+   "ok": null,
+   "error": "la página llegó sin ningún precio (¿bloqueo?)",
    "verificado": "2026-12-17"
   },
   "Conde Duque": {
