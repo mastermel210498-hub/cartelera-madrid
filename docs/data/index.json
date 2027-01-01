@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T18:52",
+ "generado": "2027-01-01T22:49",
  "dias": [
   "2027-01-01",
   "2027-01-02",
@@ -13,103 +13,101 @@
   "Zoco": {
    "ok": true,
    "sesiones": 69,
-   "segundos": 0.8,
-   "ultimo_ok": "2027-01-01T18:52"
+   "segundos": 0.4,
+   "ultimo_ok": "2027-01-01T22:49"
+  },
+  "Berlanga": {
+   "ok": false,
+   "sesiones": 0,
+   "error": "0 sesiones",
+   "segundos": 0.9,
+   "fallo_desde": "2027-01-01T22:49",
+   "ultimo_ok": "2027-01-01T18:52",
+   "reutilizadas": 2
   },
   "Filmoteca Española": {
    "ok": true,
    "sesiones": 18,
-   "segundos": 1.7,
-   "ultimo_ok": "2027-01-01T18:52"
-  },
-  "Berlanga": {
-   "ok": true,
-   "sesiones": 6,
-   "segundos": 2.2,
-   "ultimo_ok": "2027-01-01T18:52"
+   "segundos": 1.1,
+   "ultimo_ok": "2027-01-01T22:49"
   },
   "Callao": {
    "ok": true,
-   "sesiones": 25,
-   "segundos": 2.5,
-   "ultimo_ok": "2027-01-01T18:52"
-  },
-  "Cineteca": {
-   "ok": true,
-   "sesiones": 46,
-   "segundos": 3.3,
-   "ultimo_ok": "2027-01-01T18:52"
+   "sesiones": 24,
+   "segundos": 1.9,
+   "ultimo_ok": "2027-01-01T22:49"
   },
   "Golem": {
    "ok": true,
    "sesiones": 94,
-   "segundos": 3.3,
-   "ultimo_ok": "2027-01-01T18:52"
+   "segundos": 2.5,
+   "ultimo_ok": "2027-01-01T22:49"
+  },
+  "Cineteca": {
+   "ok": true,
+   "sesiones": 46,
+   "segundos": 2.9,
+   "ultimo_ok": "2027-01-01T22:49"
   },
   "Renoir": {
    "ok": true,
    "sesiones": 492,
-   "segundos": 5.3,
-   "ultimo_ok": "2027-01-01T18:52"
+   "segundos": 4.1,
+   "ultimo_ok": "2027-01-01T22:49"
   },
   "MK2": {
    "ok": true,
-   "sesiones": 510,
-   "segundos": 5.5,
-   "ultimo_ok": "2027-01-01T18:52"
+   "sesiones": 476,
+   "segundos": 7.5,
+   "ultimo_ok": "2027-01-01T22:49"
   },
   "Círculo de Bellas Artes": {
    "ok": true,
    "sesiones": 9,
-   "segundos": 6.2,
-   "ultimo_ok": "2027-01-01T18:52"
+   "segundos": 8.3,
+   "ultimo_ok": "2027-01-01T22:49"
   },
   "Embajadores": {
    "ok": true,
    "sesiones": 162,
-   "segundos": 6.8,
-   "ultimo_ok": "2027-01-01T18:52"
-  },
-  "Verdi": {
-   "ok": true,
-   "sesiones": 154,
-   "segundos": 9.6,
-   "ultimo_ok": "2027-01-01T18:52"
+   "segundos": 8.8,
+   "ultimo_ok": "2027-01-01T22:49"
   },
   "Conde Duque": {
    "ok": true,
-   "sesiones": 18,
-   "segundos": 12.9,
-   "ultimo_ok": "2027-01-01T18:52"
+   "sesiones": 76,
+   "segundos": 10.3,
+   "ultimo_ok": "2027-01-01T22:49"
   },
   "Palacio de la Prensa": {
    "ok": false,
    "sesiones": 0,
    "error": "TimeoutError('Page.expect_response: Timeout 45000ms exceeded while waiting for event \"response\"')",
-   "segundos": 46.1,
+   "segundos": 45.6,
    "fallo_desde": "2027-01-01T18:52",
    "ultimo_ok": "2027-01-01T12:10",
    "reutilizadas": 0
   },
+  "Verdi": {
+   "ok": false,
+   "sesiones": 0,
+   "error": "0 sesiones",
+   "segundos": 61.5,
+   "fallo_desde": "2027-01-01T22:49",
+   "ultimo_ok": "2027-01-01T18:52",
+   "reutilizadas": 138
+  },
   "Ocine": {
    "ok": true,
    "sesiones": 862,
-   "segundos": 120.0,
-   "ultimo_ok": "2027-01-01T18:52"
+   "segundos": 116.5,
+   "ultimo_ok": "2027-01-01T22:49"
   },
   "Capitol": {
    "ok": true,
-   "sesiones": 34,
-   "segundos": 307.4,
-   "ultimo_ok": "2027-01-01T18:52"
-  },
-  "Yelmo": {
-   "ok": true,
-   "sesiones": 2884,
-   "segundos": 17.4,
-   "ultimo_ok": "2027-01-01T17:08",
-   "no_ejecutada": true,
-   "reutilizadas": 2452
+   "sesiones": 32,
+   "segundos": 306.0,
+   "ultimo_ok": "2027-01-01T22:49"
   },
   "Cinesa": {
    "ok": true,
@@ -117,7 +115,15 @@
    "segundos": 66.0,
    "ultimo_ok": "2027-01-01T17:08",
    "no_ejecutada": true,
-   "reutilizadas": 3618
+   "reutilizadas": 3372
+  },
+  "Yelmo": {
+   "ok": true,
+   "sesiones": 2884,
+   "segundos": 17.4,
+   "ultimo_ok": "2027-01-01T17:08",
+   "no_ejecutada": true,
+   "reutilizadas": 2285
   }
  },
  "cines": [
@@ -1039,16 +1045,6 @@
     "Fantasía",
     "Animación",
     "Familia"
-   ]
-  },
-  {
-   "id": "millennium-actress",
-   "titulo": "Millennium Actress",
-   "duracion": 87,
-   "generos": [
-    "Animación",
-    "Drama",
-    "Romance"
    ]
   },
   {
