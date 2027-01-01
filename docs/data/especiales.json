@@ -1498,5 +1498,33 @@
 "e": [
 "Siempre clásicos"
 ]
+},
+{
+"t": "2027-01-07T18:30",
+"c": "conde-duque-morasol",
+"p": "le-corsaire-ballet-diferido-2027",
+"n": "Le corsaire. Ballet diferido 2027",
+"e": [
+"Ballet",
+"Sesión especial"
+]
+},
+{
+"t": "2027-01-07T20:00",
+"c": "cines-princesa",
+"p": "mi-vecino-totoro",
+"n": "Mi vecino totoro",
+"e": [
+"Ciclo Wilder Cinema"
+]
+},
+{
+"t": "2027-01-07T20:00",
+"c": "cineteca-madrid",
+"p": "i-am-not-a-witch",
+"n": "I Am Not a Witch",
+"e": [
+"Pases especiales"
+]
 }
 ]

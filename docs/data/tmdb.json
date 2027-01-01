@@ -6450,7 +6450,7 @@
 "url": "https://www.themoviedb.org/movie/258480"
 },
 "detective-conan-el-caso-especial-no-30": {
-"no": "2026-12-29",
+"no": "2027-01-01",
 "q": "Detective Conan el caso especial nº 30"
 },
 "intocable": {
@@ -6507,7 +6507,7 @@
 "url": "https://www.themoviedb.org/movie/74126"
 },
 "la-verbena-de-la-paloma-zarzuela-diferido": {
-"no": "2026-12-29",
+"no": "2027-01-01",
 "q": "La verbena de la paloma. Zarzuela diferido"
 },
 "lost-paradise": {
@@ -6559,7 +6559,7 @@
 "url": "https://www.themoviedb.org/movie/10440"
 },
 "zarzuela-la-verbena-de-la-paloma": {
-"no": "2026-12-29",
+"no": "2027-01-01",
 "q": "Zarzuela La Verbena de la Paloma"
 },
 "nuevas-miradas-de-cine-asiatico-river-s-edge": {
@@ -6693,11 +6693,11 @@
 "url": "https://www.themoviedb.org/movie/149871"
 },
 "hamlet-national-theatre-26-27": {
-"no": "2026-12-29",
+"no": "2027-01-01",
 "q": "Hamlet - National Theatre 26-27"
 },
 "simon-boccanegra-teatro-real-26-27": {
-"no": "2026-12-29",
+"no": "2027-01-01",
 "q": "SIMON BOCCANEGRA - Teatro real 26-27"
 },
 "close": {
@@ -7072,7 +7072,7 @@
 "url": "https://www.themoviedb.org/movie/396485"
 },
 "cima-proyecta-maria-y-los-demas-el-palacio-de-la-luna": {
-"no": "2026-12-29",
+"no": "2027-01-01",
 "q": "CIMA Proyecta: María y los demás + El palacio de la luna"
 },
 "el-mar": {
@@ -7693,5 +7693,36 @@
 "duracion": 112,
 "nota": 7.8,
 "url": "https://www.themoviedb.org/movie/1417"
+},
+"12-hombres-sin-piedad": {
+"id": 389,
+"titulo": "Doce hombres sin piedad",
+"original": "12 Angry Men",
+"generos": [
+"Drama"
+],
+"director": [
+"Sidney Lumet"
+],
+"reparto": [
+"Martin Balsam",
+"John Fiedler",
+"Lee J. Cobb",
+"E.G. Marshall",
+"Jack Klugman",
+"Edward Binns"
+],
+"estreno": "1957-04-10",
+"duracion": 92,
+"nota": 8.6,
+"url": "https://www.themoviedb.org/movie/389"
+},
+"aeterna-temblores-tremors": {
+"no": "2027-01-01",
+"q": "Aeterna: Temblores (Tremors)"
+},
+"all-the-long-nights": {
+"no": "2027-01-01",
+"q": "All the Long Nights"
 }
 }
