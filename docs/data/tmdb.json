@@ -7971,5 +7971,29 @@
 "duracion": 132,
 "nota": 6.8,
 "url": "https://www.themoviedb.org/movie/1421967"
+},
+"beekeeper-2": {
+"id": 1440769,
+"titulo": "Beekeeper 2",
+"original": "The Beekeeper 2",
+"generos": [
+"Acción",
+"Crimen",
+"Suspense"
+],
+"director": [
+"Timo Tjahjanto"
+],
+"reparto": [
+"Jason Statham",
+"Jeremy Irons",
+"Yara Shahidi",
+"Emmy Raver-Lampman",
+"Bobby Naderi",
+"Jemma Redgrave"
+],
+"estreno": "2027-01-13",
+"duracion": 116,
+"url": "https://www.themoviedb.org/movie/1440769"
 }
 }
