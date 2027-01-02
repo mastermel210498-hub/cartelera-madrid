@@ -1526,5 +1526,23 @@
 "e": [
 "Pases especiales"
 ]
+},
+{
+"t": "2027-01-08T18:00",
+"c": "cineteca-madrid",
+"p": "el-ultimo-tiburon",
+"n": "El último tiburón",
+"e": [
+"Ciclos"
+]
+},
+{
+"t": "2027-01-08T20:00",
+"c": "cineteca-madrid",
+"p": "cuba-y-la-noche",
+"n": "Cuba y la noche",
+"e": [
+"Ciclo docma"
+]
 }
 ]

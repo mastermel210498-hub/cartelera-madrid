@@ -340,7 +340,7 @@
 "bailar-la-muerte": {
 "primera": "2026-11-20",
 "titulo": "Bailar la muerte",
-"ultima": "2026-12-29"
+"ultima": "2027-01-08"
 },
 "la-odisea": {
 "primera": "2026-11-21",
@@ -373,7 +373,7 @@
 "hermanas": {
 "primera": "2026-11-24",
 "titulo": "Hermanas",
-"ultima": "2026-12-29"
+"ultima": "2027-01-08"
 },
 "telefono-rojo-volamos-hacia-moscu": {
 "primera": "2026-11-24",
@@ -827,7 +827,7 @@
 "la-ciudad-de-las-estrellas-la-la-land": {
 "primera": "2026-12-05",
 "titulo": "La ciudad de las estrellas (La La Land)",
-"ultima": "2026-12-29"
+"ultima": "2027-01-08"
 },
 "domingo-de-clasicos-ladron-de-bicicletas": {
 "primera": "2026-12-06",
@@ -1455,7 +1455,7 @@
 "dune-parte-tres": {
 "primera": "2026-12-15",
 "titulo": "Dune: Parte tres",
-"ultima": "2027-01-07"
+"ultima": "2027-01-08"
 },
 "sucedera-esta-noche": {
 "primera": "2026-12-15",
@@ -2116,7 +2116,7 @@
 "la-bruja": {
 "primera": "2026-12-27",
 "titulo": "La bruja",
-"ultima": "2027-01-02"
+"ultima": "2027-01-07"
 },
 "detective-conan-el-caso-especial-no-30": {
 "primera": "2026-12-25",
@@ -2241,7 +2241,7 @@
 "el-faro": {
 "primera": "2027-01-03",
 "titulo": "El faro",
-"ultima": "2027-01-04"
+"ultima": "2027-01-05"
 },
 "vaya-tropa": {
 "primera": "2027-01-01",
@@ -2327,5 +2327,50 @@
 "primera": "2027-01-07",
 "titulo": "Shadows",
 "ultima": "2027-01-07"
+},
+"licantropo": {
+"primera": "2027-01-08",
+"titulo": "Licántropo",
+"ultima": "2027-01-08"
+},
+"frente-de-madrid": {
+"primera": "2027-01-08",
+"titulo": "Frente de Madrid",
+"ultima": "2027-01-08"
+},
+"el-ultimo-tiburon": {
+"primera": "2027-01-08",
+"titulo": "El último tiburón",
+"ultima": "2027-01-08"
+},
+"avia-el-jardin-de-la-memoria": {
+"primera": "2027-01-08",
+"titulo": "Àvia. El jardín de la memoria",
+"ultima": "2027-01-08"
+},
+"el-cuento-de-la-princesa-kaguya": {
+"primera": "2027-01-08",
+"titulo": "El cuento de la princesa Kaguya",
+"ultima": "2027-01-08"
+},
+"simon-boccanegra-teatro-real-26-27": {
+"primera": "2027-01-08",
+"titulo": "SIMON BOCCANEGRA - Teatro real 26-27",
+"ultima": "2027-01-08"
+},
+"cuba-y-la-noche": {
+"primera": "2027-01-08",
+"titulo": "Cuba y la noche",
+"ultima": "2027-01-08"
+},
+"lolita": {
+"primera": "2027-01-08",
+"titulo": "Lolita",
+"ultima": "2027-01-08"
+},
+"aquel-ultimo-tiburon": {
+"primera": "2027-01-08",
+"titulo": "Aquel último tiburón",
+"ultima": "2027-01-08"
 }
 }
